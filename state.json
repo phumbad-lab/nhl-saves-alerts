@@ -15581,6 +15581,7 @@
     },
     "TOR:8478458": {
       "alerted": true,
+      "missing_since": "2026-11-28T23:54:11Z",
       "out_at": "2026-11-26T17:12:10Z",
       "player": {
         "first": "Jack",
