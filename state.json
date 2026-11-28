@@ -715,7 +715,7 @@
     }
   },
   "corrections_checked": "2026-11-28",
-  "credits_remaining": 16168,
+  "credits_remaining": 16166,
   "events": {
     "05bd16c51ce4454e77900af56cd8997c": {
       "commence_time": "2026-11-27T22:40:00Z",
@@ -1350,7 +1350,7 @@
     "b23cbb8c5378e792e7ac624fec34b7f5": {
       "commence_time": "2026-11-29T02:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-11-28T16:41:10Z",
+      "last_paid_check": "2026-11-28T16:56:12Z",
       "lines": {
         "fanduel": {
           "Alex Nedeljkovic": {
@@ -1414,9 +1414,16 @@
     "b593db6702ca42144f478008ba894214": {
       "commence_time": "2026-11-29T02:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-11-28T16:41:10Z",
+      "last_paid_check": "2026-11-28T16:56:12Z",
       "lines": {
         "draftkings": {
+          "Anton Forsberg": {
+            "over": -135,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA393201682%232383894286_13L42133Q1-598579072Q20",
+            "point": 22.5,
+            "under": 100,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA393201682%232383894299_15L42133Q1874096526Q20"
+          },
           "Lukas Dostal": {
             "over": -115,
             "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA393273104%232385146778_13L42133Q1-1695742073Q20",
@@ -17585,12 +17592,6 @@
     ]
   },
   "sent": {
-    "1995": {
-      "at": "2026-11-25T16:56:10Z",
-      "book": null,
-      "event_id": "696cf3d8787917f769a8d9a18560e2f0",
-      "goalie": "Jesper Wallstedt"
-    },
     "1997": {
       "at": "2026-11-25T17:00:23Z",
       "book": null,
@@ -18352,6 +18353,12 @@
       "book": "DK",
       "event_id": "79a04197d6f55ccaf3fbccea1207874b",
       "goalie": "Joonas Korpisalo"
+    },
+    "2138": {
+      "at": "2026-11-28T16:56:12Z",
+      "book": "DK",
+      "event_id": "b593db6702ca42144f478008ba894214",
+      "goalie": "Anton Forsberg"
     }
   },
   "shot_stats": {
