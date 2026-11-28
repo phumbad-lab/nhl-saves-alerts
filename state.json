@@ -715,7 +715,7 @@
     }
   },
   "corrections_checked": "2026-11-28",
-  "credits_remaining": 16289,
+  "credits_remaining": 16288,
   "events": {
     "05bd16c51ce4454e77900af56cd8997c": {
       "commence_time": "2026-11-27T22:40:00Z",
@@ -823,8 +823,26 @@
     },
     "274d3542bf8eff313ed96f04ff26e743": {
       "commence_time": "2026-11-29T00:10:00Z",
-      "last_paid_check": null,
-      "lines": {},
+      "h2h_sent": true,
+      "last_paid_check": "2026-11-28T12:19:16Z",
+      "lines": {
+        "fanduel": {
+          "Connor Hellebuyck": {
+            "over": -128,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629413835&selectionId=74843125",
+            "point": 21.5,
+            "under": -104,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629413835&selectionId=74843124"
+          },
+          "Nico Daws": {
+            "over": -118,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629413828&selectionId=79796961",
+            "point": 27.5,
+            "under": -112,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629413828&selectionId=79796960"
+          }
+        }
+      },
       "matchup": "Winnipeg Jets @ New Jersey Devils"
     },
     "27cb678af08c1929cf19d9350d9f511e": {
@@ -12448,8 +12466,15 @@
     ]
   },
   "h2h_NJD-WPG": {
-    "fetched": "2026-11-10T15:29:11Z",
+    "fetched": "2026-11-28T12:19:16Z",
     "value": [
+      [
+        "2026-11-10",
+        "NJD",
+        "WPG",
+        21,
+        25
+      ],
       [
         "2026-01-27",
         "WPG",
@@ -12470,13 +12495,6 @@
         "WPG",
         24,
         19
-      ],
-      [
-        "2025-03-07",
-        "WPG",
-        "NJD",
-        35,
-        23
       ]
     ]
   },
@@ -14843,6 +14861,7 @@
     },
     "BOS:8477956": {
       "alerted": false,
+      "missing_since": "2026-11-28T12:19:16Z",
       "out_at": null,
       "player": {
         "first": "David",
@@ -14894,6 +14913,7 @@
     },
     "CHI:8474141": {
       "alerted": true,
+      "missing_since": "2026-11-28T12:19:16Z",
       "out_at": "2026-11-27T18:58:10Z",
       "player": {
         "first": "Patrick",
@@ -14962,6 +14982,7 @@
     },
     "MIN:8480800": {
       "alerted": true,
+      "missing_since": "2026-11-28T12:19:16Z",
       "out_at": "2026-11-21T18:48:10Z",
       "player": {
         "first": "Quinn",
@@ -17116,7 +17137,7 @@
     ]
   },
   "roster_NJD": {
-    "fetched": "2026-11-27T15:56:11Z",
+    "fetched": "2026-11-28T12:19:16Z",
     "value": [
       "Jake Allen",
       "Connor Hellebuyck"
@@ -17224,7 +17245,7 @@
     ]
   },
   "roster_WPG": {
-    "fetched": "2026-11-27T15:26:17Z",
+    "fetched": "2026-11-28T12:19:16Z",
     "value": [
       "Nico Daws",
       "Stuart Skinner"
@@ -17957,6 +17978,18 @@
       "book": null,
       "event_id": "5b55930ad4bc2fc98ab0d37fa53d7a59",
       "goalie": "Justus Annunen"
+    },
+    "2111": {
+      "at": "2026-11-28T12:19:16Z",
+      "book": null,
+      "event_id": "274d3542bf8eff313ed96f04ff26e743",
+      "goalie": "Connor Hellebuyck"
+    },
+    "2112": {
+      "at": "2026-11-28T12:19:16Z",
+      "book": null,
+      "event_id": "274d3542bf8eff313ed96f04ff26e743",
+      "goalie": "Nico Daws"
     }
   },
   "shot_stats": {
