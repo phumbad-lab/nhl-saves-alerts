@@ -715,7 +715,7 @@
     }
   },
   "corrections_checked": "2026-11-28",
-  "credits_remaining": 16279,
+  "credits_remaining": 16278,
   "events": {
     "05bd16c51ce4454e77900af56cd8997c": {
       "commence_time": "2026-11-27T22:40:00Z",
@@ -1040,7 +1040,7 @@
     "6a172659dcbd6344e1b89ea63f20786c": {
       "commence_time": "2026-11-28T21:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-11-28T12:58:11Z",
+      "last_paid_check": "2026-11-28T13:14:16Z",
       "lines": {
         "draftkings": {
           "Jakub Dobes": {
