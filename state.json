@@ -715,7 +715,7 @@
     }
   },
   "corrections_checked": "2026-11-28",
-  "credits_remaining": 16284,
+  "credits_remaining": 16283,
   "events": {
     "05bd16c51ce4454e77900af56cd8997c": {
       "commence_time": "2026-11-27T22:40:00Z",
@@ -1325,8 +1325,26 @@
     },
     "c7d8345f0df3b99a79c00eefada5673a": {
       "commence_time": "2026-11-29T01:10:00Z",
-      "last_paid_check": null,
-      "lines": {},
+      "h2h_sent": true,
+      "last_paid_check": "2026-11-28T12:48:12Z",
+      "lines": {
+        "fanduel": {
+          "Jake Oettinger": {
+            "over": -128,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629420860&selectionId=74880669",
+            "point": 23.5,
+            "under": -104,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629420860&selectionId=74880671"
+          },
+          "Sebastian Cossa": {
+            "over": 100,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629420863&selectionId=103689734",
+            "point": 22.5,
+            "under": -132,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629420863&selectionId=103689735"
+          }
+        }
+      },
       "matchup": "Utah Mammoth @ Dallas Stars"
     },
     "caa1c061c2ace9568a038a36abf48a25": {
@@ -9762,6 +9780,39 @@
       ]
     ]
   },
+  "h2h_DAL-UTA": {
+    "fetched": "2026-11-28T12:48:12Z",
+    "value": [
+      [
+        "2026-03-16",
+        "UTA",
+        "DAL",
+        22,
+        30
+      ],
+      [
+        "2026-01-31",
+        "DAL",
+        "UTA",
+        32,
+        14
+      ],
+      [
+        "2026-01-15",
+        "DAL",
+        "UTA",
+        27,
+        27
+      ],
+      [
+        "2025-11-28",
+        "UTA",
+        "DAL",
+        30,
+        28
+      ]
+    ]
+  },
   "h2h_DAL-VGK": {
     "fetched": "2026-11-19T19:35:14Z",
     "value": [
@@ -14930,6 +14981,7 @@
     },
     "BOS:8477956": {
       "alerted": false,
+      "missing_since": "2026-11-28T12:48:12Z",
       "out_at": null,
       "player": {
         "first": "David",
@@ -14981,6 +15033,7 @@
     },
     "CHI:8474141": {
       "alerted": true,
+      "missing_since": "2026-11-28T12:48:12Z",
       "out_at": "2026-11-27T18:58:10Z",
       "player": {
         "first": "Patrick",
@@ -15049,6 +15102,7 @@
     },
     "MIN:8480800": {
       "alerted": true,
+      "missing_since": "2026-11-28T12:48:12Z",
       "out_at": "2026-11-21T18:48:10Z",
       "player": {
         "first": "Quinn",
@@ -17151,7 +17205,7 @@
     ]
   },
   "roster_DAL": {
-    "fetched": "2026-11-27T17:49:10Z",
+    "fetched": "2026-11-28T12:48:12Z",
     "value": [
       "Casey DeSmith",
       "Jake Oettinger"
@@ -17289,7 +17343,7 @@
     ]
   },
   "roster_UTA": {
-    "fetched": "2026-11-27T17:33:11Z",
+    "fetched": "2026-11-28T12:48:12Z",
     "value": [
       "Sebastian Cossa",
       "Karel Vejmelka"
@@ -18080,6 +18134,18 @@
       "book": null,
       "event_id": "94344b740781b59e4e387c487269635a",
       "goalie": "Joey Daccord"
+    },
+    "2117": {
+      "at": "2026-11-28T12:48:12Z",
+      "book": null,
+      "event_id": "c7d8345f0df3b99a79c00eefada5673a",
+      "goalie": "Jake Oettinger"
+    },
+    "2118": {
+      "at": "2026-11-28T12:48:12Z",
+      "book": null,
+      "event_id": "c7d8345f0df3b99a79c00eefada5673a",
+      "goalie": "Sebastian Cossa"
     }
   },
   "shot_stats": {
