@@ -15547,6 +15547,7 @@
     },
     "TBL:8479542": {
       "alerted": false,
+      "missing_since": "2026-11-28T21:50:17Z",
       "out_at": "2026-11-28T21:48:11Z",
       "player": {
         "first": "Brandon",
