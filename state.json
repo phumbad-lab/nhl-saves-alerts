@@ -15494,6 +15494,23 @@
       "seen": "2026-10-20T03:36:12Z",
       "status": "OUT"
     },
+    "PIT:8476483": {
+      "alerted": false,
+      "out_at": "2026-11-28T21:54:11Z",
+      "player": {
+        "first": "Rickard",
+        "gp": 85,
+        "id": 8476483,
+        "last": "Rakell",
+        "pos": "R",
+        "role": "shooter",
+        "shots": 234,
+        "sog": 2.8,
+        "toi": 19.2
+      },
+      "seen": "2026-11-28T21:54:11Z",
+      "status": "OUT"
+    },
     "SEA:8477955": {
       "alerted": true,
       "out_at": "2026-10-24T17:52:10Z",
@@ -15547,6 +15564,7 @@
     },
     "TBL:8479542": {
       "alerted": true,
+      "missing_since": "2026-11-28T21:54:11Z",
       "out_at": "2026-11-28T21:48:11Z",
       "player": {
         "first": "Brandon",
