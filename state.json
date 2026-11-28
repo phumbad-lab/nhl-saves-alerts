@@ -715,7 +715,7 @@
     }
   },
   "corrections_checked": "2026-11-28",
-  "credits_remaining": 16274,
+  "credits_remaining": 16273,
   "events": {
     "05bd16c51ce4454e77900af56cd8997c": {
       "commence_time": "2026-11-27T22:40:00Z",
@@ -1379,7 +1379,7 @@
     "caa1c061c2ace9568a038a36abf48a25": {
       "commence_time": "2026-11-28T23:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-11-28T13:41:11Z",
+      "last_paid_check": "2026-11-28T13:56:11Z",
       "lines": {
         "fanduel": {
           "Akira Schmid": {
@@ -15050,6 +15050,7 @@
     },
     "BOS:8477956": {
       "alerted": false,
+      "missing_since": "2026-11-28T13:56:11Z",
       "out_at": null,
       "player": {
         "first": "David",
@@ -15101,6 +15102,7 @@
     },
     "CHI:8474141": {
       "alerted": true,
+      "missing_since": "2026-11-28T13:56:11Z",
       "out_at": "2026-11-27T18:58:10Z",
       "player": {
         "first": "Patrick",
@@ -15118,6 +15120,7 @@
     },
     "CHI:8481524": {
       "alerted": true,
+      "missing_since": "2026-11-28T13:56:11Z",
       "out_at": "2026-11-02T18:01:12Z",
       "player": {
         "first": "Bowen",
@@ -15169,6 +15172,7 @@
     },
     "MIN:8480800": {
       "alerted": true,
+      "missing_since": "2026-11-28T13:56:11Z",
       "out_at": "2026-11-21T18:48:10Z",
       "player": {
         "first": "Quinn",
