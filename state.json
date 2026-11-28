@@ -715,7 +715,7 @@
     }
   },
   "corrections_checked": "2026-11-28",
-  "credits_remaining": 16249,
+  "credits_remaining": 16248,
   "events": {
     "05bd16c51ce4454e77900af56cd8997c": {
       "commence_time": "2026-11-27T22:40:00Z",
@@ -1406,7 +1406,7 @@
     "caa1c061c2ace9568a038a36abf48a25": {
       "commence_time": "2026-11-28T23:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-11-28T14:26:11Z",
+      "last_paid_check": "2026-11-28T14:41:11Z",
       "lines": {
         "fanduel": {
           "Akira Schmid": {
@@ -1417,10 +1417,10 @@
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629392162&selectionId=82335729"
           },
           "Andrei Vasilevskiy": {
-            "over": -112,
+            "over": -114,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629391448&selectionId=74932792",
             "point": 24.5,
-            "under": -118,
+            "under": -114,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629391448&selectionId=74932793"
           }
         }
