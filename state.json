@@ -15068,7 +15068,6 @@
     },
     "BOS:8477956": {
       "alerted": false,
-      "missing_since": "2026-11-28T14:13:12Z",
       "out_at": null,
       "player": {
         "first": "David",
@@ -15120,7 +15119,6 @@
     },
     "CHI:8474141": {
       "alerted": true,
-      "missing_since": "2026-11-28T14:13:12Z",
       "out_at": "2026-11-27T18:58:10Z",
       "player": {
         "first": "Patrick",
@@ -15138,7 +15136,6 @@
     },
     "CHI:8481524": {
       "alerted": true,
-      "missing_since": "2026-11-28T14:13:12Z",
       "out_at": "2026-11-02T18:01:12Z",
       "player": {
         "first": "Bowen",
@@ -15190,7 +15187,6 @@
     },
     "MIN:8480800": {
       "alerted": true,
-      "missing_since": "2026-11-28T14:13:12Z",
       "out_at": "2026-11-21T18:48:10Z",
       "player": {
         "first": "Quinn",
@@ -15260,8 +15256,6 @@
     "PHI:8480015": {
       "alerted": true,
       "out_at": "2026-11-27T21:13:10Z",
-      "pending": "DTD",
-      "pending_since": "2026-11-28T14:13:12Z",
       "player": {
         "first": "Owen",
         "gp": 102,
@@ -15347,8 +15341,6 @@
     "TOR:8478458": {
       "alerted": true,
       "out_at": "2026-11-26T17:12:10Z",
-      "pending": "DTD",
-      "pending_since": "2026-11-28T14:13:12Z",
       "player": {
         "first": "Jack",
         "gp": 24,
