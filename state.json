@@ -715,7 +715,7 @@
     }
   },
   "corrections_checked": "2026-11-28",
-  "credits_remaining": 16291,
+  "credits_remaining": 16290,
   "events": {
     "05bd16c51ce4454e77900af56cd8997c": {
       "commence_time": "2026-11-27T22:40:00Z",
@@ -986,8 +986,17 @@
     "6a172659dcbd6344e1b89ea63f20786c": {
       "commence_time": "2026-11-28T21:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-11-28T11:56:12Z",
+      "last_paid_check": "2026-11-28T12:12:14Z",
       "lines": {
+        "draftkings": {
+          "Jakub Dobes": {
+            "over": -120,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA393198672%232383881452_13L42133Q1-389637312Q20",
+            "point": 25.5,
+            "under": -115,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA393198672%232383881497_15L42133Q1458571637Q20"
+          }
+        },
         "fanduel": {
           "Adin Hill": {
             "over": -130,
@@ -17882,6 +17891,12 @@
       "book": null,
       "event_id": "2b6e5d5ff42cf859e0a34051ee14caf2",
       "goalie": "Joseph Woll"
+    },
+    "2108": {
+      "at": "2026-11-28T12:12:14Z",
+      "book": "DK",
+      "event_id": "6a172659dcbd6344e1b89ea63f20786c",
+      "goalie": "Jakub Dobes"
     }
   },
   "shot_stats": {
