@@ -15260,7 +15260,7 @@
       "status": "OUT"
     },
     "BOS:8477956": {
-      "alerted": false,
+      "alerted": true,
       "out_at": "2026-11-28T17:16:12Z",
       "player": {
         "first": "David",
@@ -17656,12 +17656,6 @@
     ]
   },
   "sent": {
-    "2004": {
-      "at": "2026-11-25T17:22:11Z",
-      "book": "DK",
-      "event_id": "c29af8a41ac40846cff6811e8a345682",
-      "goalie": "Joseph Woll"
-    },
     "2005": {
       "at": "2026-11-25T17:26:18Z",
       "book": "DK",
