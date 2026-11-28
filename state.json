@@ -715,7 +715,7 @@
     }
   },
   "corrections_checked": "2026-11-28",
-  "credits_remaining": 16162,
+  "credits_remaining": 16161,
   "events": {
     "05bd16c51ce4454e77900af56cd8997c": {
       "commence_time": "2026-11-27T22:40:00Z",
@@ -1285,8 +1285,17 @@
     "94344b740781b59e4e387c487269635a": {
       "commence_time": "2026-11-29T03:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-11-28T12:42:10Z",
+      "last_paid_check": "2026-11-28T17:10:21Z",
       "lines": {
+        "draftkings": {
+          "Devon Levi": {
+            "over": -105,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA393204870%232384959843_13L42133Q1-1895367418Q20",
+            "point": 23.5,
+            "under": -130,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA393204870%232384959844_15L42133Q184490156Q20"
+          }
+        },
         "fanduel": {
           "Devon Levi": {
             "over": -125,
@@ -15237,6 +15246,8 @@
     "BOS:8477956": {
       "alerted": false,
       "out_at": null,
+      "pending": "OUT",
+      "pending_since": "2026-11-28T17:10:21Z",
       "player": {
         "first": "David",
         "gp": 102,
@@ -18392,6 +18403,12 @@
       "book": "DK",
       "event_id": "13c3edd2c9dc19cce0a916e9db43cc44",
       "goalie": "Jordan Binnington"
+    },
+    "2144": {
+      "at": "2026-11-28T17:10:21Z",
+      "book": "DK",
+      "event_id": "94344b740781b59e4e387c487269635a",
+      "goalie": "Devon Levi"
     }
   },
   "shot_stats": {
