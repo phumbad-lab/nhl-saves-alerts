@@ -15547,6 +15547,7 @@
     },
     "STL:8483516": {
       "alerted": true,
+      "missing_since": "2026-11-28T22:15:17Z",
       "out_at": "2026-11-27T18:10:17Z",
       "player": {
         "first": "Jimmy",
