@@ -715,7 +715,7 @@
     }
   },
   "corrections_checked": "2026-11-28",
-  "credits_remaining": 16196,
+  "credits_remaining": 16195,
   "events": {
     "05bd16c51ce4454e77900af56cd8997c": {
       "commence_time": "2026-11-27T22:40:00Z",
@@ -1417,7 +1417,7 @@
     "c7d8345f0df3b99a79c00eefada5673a": {
       "commence_time": "2026-11-29T01:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-11-28T15:57:10Z",
+      "last_paid_check": "2026-11-28T16:12:11Z",
       "lines": {
         "fanduel": {
           "Jake Oettinger": {
@@ -17514,12 +17514,6 @@
     ]
   },
   "sent": {
-    "1985": {
-      "at": "2026-11-25T16:11:14Z",
-      "book": null,
-      "event_id": "52d88f1e2ea2e8165d992430998b84f1",
-      "goalie": "Dustin Wolf"
-    },
     "1987": {
       "at": "2026-11-25T16:17:12Z",
       "book": null,
