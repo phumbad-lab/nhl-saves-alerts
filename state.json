@@ -715,7 +715,7 @@
     }
   },
   "corrections_checked": "2026-11-28",
-  "credits_remaining": 16219,
+  "credits_remaining": 16218,
   "events": {
     "05bd16c51ce4454e77900af56cd8997c": {
       "commence_time": "2026-11-27T22:40:00Z",
@@ -1067,14 +1067,14 @@
     "6a172659dcbd6344e1b89ea63f20786c": {
       "commence_time": "2026-11-28T21:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-11-28T15:20:17Z",
+      "last_paid_check": "2026-11-28T15:36:12Z",
       "lines": {
         "draftkings": {
           "Jakub Dobes": {
-            "over": -115,
+            "over": -110,
             "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA393198672%232385131258_13L42133Q1-1695742073Q20",
             "point": 24.5,
-            "under": -115,
+            "under": -125,
             "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA393198672%232385131259_15L42133Q1731448625Q20"
           }
         },
