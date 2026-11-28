@@ -715,7 +715,7 @@
     }
   },
   "corrections_checked": "2026-11-28",
-  "credits_remaining": 16238,
+  "credits_remaining": 16237,
   "events": {
     "05bd16c51ce4454e77900af56cd8997c": {
       "commence_time": "2026-11-27T22:40:00Z",
@@ -1382,7 +1382,7 @@
     "c7d8345f0df3b99a79c00eefada5673a": {
       "commence_time": "2026-11-29T01:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-11-28T12:48:12Z",
+      "last_paid_check": "2026-11-28T15:10:16Z",
       "lines": {
         "fanduel": {
           "Jake Oettinger": {
@@ -1393,10 +1393,10 @@
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629420860&selectionId=74880671"
           },
           "Sebastian Cossa": {
-            "over": 100,
+            "over": -132,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629420863&selectionId=103689734",
-            "point": 22.5,
-            "under": -132,
+            "point": 21.5,
+            "under": 100,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629420863&selectionId=103689735"
           }
         }
