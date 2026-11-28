@@ -715,7 +715,7 @@
     }
   },
   "corrections_checked": "2026-11-28",
-  "credits_remaining": 16273,
+  "credits_remaining": 16272,
   "events": {
     "05bd16c51ce4454e77900af56cd8997c": {
       "commence_time": "2026-11-27T22:40:00Z",
@@ -1040,30 +1040,30 @@
     "6a172659dcbd6344e1b89ea63f20786c": {
       "commence_time": "2026-11-28T21:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-11-28T13:46:10Z",
+      "last_paid_check": "2026-11-28T14:01:10Z",
       "lines": {
         "draftkings": {
           "Jakub Dobes": {
-            "over": -110,
+            "over": -105,
             "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA393198672%232383881452_13L42133Q1-389637312Q20",
             "point": 25.5,
-            "under": -125,
+            "under": -130,
             "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA393198672%232383881497_15L42133Q1458571637Q20"
           }
         },
         "fanduel": {
           "Adin Hill": {
-            "over": -130,
+            "over": 100,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629397679&selectionId=74843647",
-            "point": 22.5,
-            "under": -102,
+            "point": 23.5,
+            "under": -132,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629397679&selectionId=74843649"
           },
           "Jakub Dobes": {
-            "over": -122,
+            "over": -132,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629397687&selectionId=78840903",
-            "point": 24.5,
-            "under": -108,
+            "point": 23.5,
+            "under": 100,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629397687&selectionId=78840902"
           }
         }
