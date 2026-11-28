@@ -715,7 +715,7 @@
     }
   },
   "corrections_checked": "2026-11-28",
-  "credits_remaining": 16286,
+  "credits_remaining": 16285,
   "events": {
     "05bd16c51ce4454e77900af56cd8997c": {
       "commence_time": "2026-11-27T22:40:00Z",
@@ -1176,8 +1176,26 @@
     },
     "94344b740781b59e4e387c487269635a": {
       "commence_time": "2026-11-29T03:10:00Z",
-      "last_paid_check": null,
-      "lines": {},
+      "h2h_sent": true,
+      "last_paid_check": "2026-11-28T12:42:10Z",
+      "lines": {
+        "fanduel": {
+          "Devon Levi": {
+            "over": -125,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629419679&selectionId=74676067",
+            "point": 22.5,
+            "under": -106,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629419679&selectionId=74676066"
+          },
+          "Joey Daccord": {
+            "over": -125,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629419598&selectionId=74979817",
+            "point": 22.5,
+            "under": -106,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629419598&selectionId=74979816"
+          }
+        }
+      },
       "matchup": "Edmonton Oilers @ Seattle Kraken"
     },
     "978dfc077c2cba5159882a1f65088b8d": {
@@ -10504,8 +10522,15 @@
     ]
   },
   "h2h_EDM-SEA": {
-    "fetched": "2026-11-27T16:50:19Z",
+    "fetched": "2026-11-28T12:42:10Z",
     "value": [
+      [
+        "2026-11-27",
+        "SEA",
+        "EDM",
+        32,
+        27
+      ],
       [
         "2026-10-03",
         "SEA",
@@ -10526,13 +10551,6 @@
         "EDM",
         32,
         32
-      ],
-      [
-        "2025-11-29",
-        "EDM",
-        "SEA",
-        25,
-        26
       ]
     ]
   },
@@ -17148,7 +17166,7 @@
     ]
   },
   "roster_EDM": {
-    "fetched": "2026-11-27T16:50:19Z",
+    "fetched": "2026-11-28T12:42:10Z",
     "value": [
       "Frederik Andersen",
       "Tristan Jarry",
@@ -17235,7 +17253,7 @@
     ]
   },
   "roster_SEA": {
-    "fetched": "2026-11-27T16:50:19Z",
+    "fetched": "2026-11-28T12:42:10Z",
     "value": [
       "Joey Daccord",
       "Philipp Grubauer"
@@ -18050,6 +18068,18 @@
       "book": null,
       "event_id": "2eb8dba3fd1115cc292ba861af377253",
       "goalie": "Sergei Bobrovsky"
+    },
+    "2115": {
+      "at": "2026-11-28T12:42:10Z",
+      "book": null,
+      "event_id": "94344b740781b59e4e387c487269635a",
+      "goalie": "Devon Levi"
+    },
+    "2116": {
+      "at": "2026-11-28T12:42:10Z",
+      "book": null,
+      "event_id": "94344b740781b59e4e387c487269635a",
+      "goalie": "Joey Daccord"
     }
   },
   "shot_stats": {
