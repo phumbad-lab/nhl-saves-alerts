@@ -15050,6 +15050,7 @@
     },
     "BOS:8477956": {
       "alerted": false,
+      "missing_since": "2026-11-28T14:07:10Z",
       "out_at": null,
       "player": {
         "first": "David",
@@ -15101,6 +15102,7 @@
     },
     "CHI:8474141": {
       "alerted": true,
+      "missing_since": "2026-11-28T14:07:10Z",
       "out_at": "2026-11-27T18:58:10Z",
       "player": {
         "first": "Patrick",
@@ -15118,6 +15120,7 @@
     },
     "CHI:8481524": {
       "alerted": true,
+      "missing_since": "2026-11-28T14:07:10Z",
       "out_at": "2026-11-02T18:01:12Z",
       "player": {
         "first": "Bowen",
@@ -15169,6 +15172,7 @@
     },
     "MIN:8480800": {
       "alerted": true,
+      "missing_since": "2026-11-28T14:07:10Z",
       "out_at": "2026-11-21T18:48:10Z",
       "player": {
         "first": "Quinn",
