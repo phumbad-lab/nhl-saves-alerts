@@ -715,7 +715,7 @@
     }
   },
   "corrections_checked": "2026-11-28",
-  "credits_remaining": 16283,
+  "credits_remaining": 16282,
   "events": {
     "05bd16c51ce4454e77900af56cd8997c": {
       "commence_time": "2026-11-27T22:40:00Z",
@@ -1319,8 +1319,19 @@
     },
     "b593db6702ca42144f478008ba894214": {
       "commence_time": "2026-11-29T02:10:00Z",
-      "last_paid_check": null,
-      "lines": {},
+      "h2h_sent": true,
+      "last_paid_check": "2026-11-28T12:50:15Z",
+      "lines": {
+        "fanduel": {
+          "Anton Forsberg": {
+            "over": -104,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629421901&selectionId=75038726",
+            "point": 22.5,
+            "under": -128,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629421901&selectionId=75038727"
+          }
+        }
+      },
       "matchup": "Anaheim Ducks @ Los Angeles Kings"
     },
     "c7d8345f0df3b99a79c00eefada5673a": {
@@ -5557,8 +5568,15 @@
     ]
   },
   "h2h_ANA-LAK": {
-    "fetched": "2026-11-27T11:36:12Z",
+    "fetched": "2026-11-28T12:50:15Z",
     "value": [
+      [
+        "2026-11-27",
+        "LAK",
+        "ANA",
+        21,
+        28
+      ],
       [
         "2026-01-17",
         "LAK",
@@ -5579,13 +5597,6 @@
         "LAK",
         26,
         30
-      ],
-      [
-        "2025-11-28",
-        "LAK",
-        "ANA",
-        27,
-        31
       ]
     ]
   },
@@ -14981,7 +14992,6 @@
     },
     "BOS:8477956": {
       "alerted": false,
-      "missing_since": "2026-11-28T12:48:12Z",
       "out_at": null,
       "player": {
         "first": "David",
@@ -15033,7 +15043,6 @@
     },
     "CHI:8474141": {
       "alerted": true,
-      "missing_since": "2026-11-28T12:48:12Z",
       "out_at": "2026-11-27T18:58:10Z",
       "player": {
         "first": "Patrick",
@@ -15102,7 +15111,6 @@
     },
     "MIN:8480800": {
       "alerted": true,
-      "missing_since": "2026-11-28T12:48:12Z",
       "out_at": "2026-11-21T18:48:10Z",
       "player": {
         "first": "Quinn",
@@ -17147,7 +17155,7 @@
     "title": "TheSaveMan"
   },
   "roster_ANA": {
-    "fetched": "2026-11-27T11:36:12Z",
+    "fetched": "2026-11-28T12:50:15Z",
     "value": [
       "Laurent Brossoit",
       "Lukas Dostal",
@@ -17235,7 +17243,7 @@
     ]
   },
   "roster_LAK": {
-    "fetched": "2026-11-27T11:36:12Z",
+    "fetched": "2026-11-28T12:50:15Z",
     "value": [
       "Anton Forsberg",
       "Darcy Kuemper"
@@ -18146,6 +18154,12 @@
       "book": null,
       "event_id": "c7d8345f0df3b99a79c00eefada5673a",
       "goalie": "Sebastian Cossa"
+    },
+    "2119": {
+      "at": "2026-11-28T12:50:15Z",
+      "book": null,
+      "event_id": "b593db6702ca42144f478008ba894214",
+      "goalie": "Anton Forsberg"
     }
   },
   "shot_stats": {
