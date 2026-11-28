@@ -715,7 +715,7 @@
     }
   },
   "corrections_checked": "2026-11-28",
-  "credits_remaining": 16151,
+  "credits_remaining": 16149,
   "events": {
     "05bd16c51ce4454e77900af56cd8997c": {
       "commence_time": "2026-11-27T22:40:00Z",
@@ -1292,7 +1292,7 @@
     "94344b740781b59e4e387c487269635a": {
       "commence_time": "2026-11-29T03:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-11-28T18:13:10Z",
+      "last_paid_check": "2026-11-28T18:28:14Z",
       "lines": {
         "draftkings": {
           "Devon Levi": {
@@ -1398,7 +1398,7 @@
     "b23cbb8c5378e792e7ac624fec34b7f5": {
       "commence_time": "2026-11-29T02:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-11-28T18:13:10Z",
+      "last_paid_check": "2026-11-28T18:28:14Z",
       "lines": {
         "draftkings": {
           "Alex Nedeljkovic": {
