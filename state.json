@@ -715,7 +715,7 @@
     }
   },
   "corrections_checked": "2026-11-28",
-  "credits_remaining": 16198,
+  "credits_remaining": 16196,
   "events": {
     "05bd16c51ce4454e77900af56cd8997c": {
       "commence_time": "2026-11-27T22:40:00Z",
@@ -780,6 +780,12 @@
         }
       },
       "matchup": "Washington Capitals @ St Louis Blues"
+    },
+    "181ab785c9c2ca31d695c5e51238f74e": {
+      "commence_time": "2026-11-29T22:10:00Z",
+      "last_paid_check": null,
+      "lines": {},
+      "matchup": "Vancouver Canucks @ Boston Bruins"
     },
     "26c93a0fb3baf8842c064fe3aad7082d": {
       "commence_time": "2026-11-28T00:40:00Z",
@@ -1314,21 +1320,21 @@
     "b23cbb8c5378e792e7ac624fec34b7f5": {
       "commence_time": "2026-11-29T02:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-11-28T13:10:21Z",
+      "last_paid_check": "2026-11-28T16:10:17Z",
       "lines": {
         "fanduel": {
           "Alex Nedeljkovic": {
-            "over": -110,
+            "over": -112,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629426125&selectionId=75304747",
             "point": 27.5,
-            "under": -120,
+            "under": -118,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629426125&selectionId=75304746"
           },
           "Scott Wedgewood": {
-            "over": -132,
+            "over": 100,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629426155&selectionId=74880670",
-            "point": 21.5,
-            "under": 100,
+            "point": 22.5,
+            "under": -132,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629426155&selectionId=74880668"
           }
         }
@@ -1378,15 +1384,31 @@
     "b593db6702ca42144f478008ba894214": {
       "commence_time": "2026-11-29T02:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-11-28T12:50:15Z",
+      "last_paid_check": "2026-11-28T16:10:17Z",
       "lines": {
+        "draftkings": {
+          "Lukas Dostal": {
+            "over": -115,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA393273104%232385146778_13L42133Q1-1695742073Q20",
+            "point": 24.5,
+            "under": -120,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA393273104%232385146779_15L42133Q1731448625Q20"
+          }
+        },
         "fanduel": {
           "Anton Forsberg": {
-            "over": -104,
+            "over": -130,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629421901&selectionId=75038726",
             "point": 22.5,
-            "under": -128,
+            "under": -102,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629421901&selectionId=75038727"
+          },
+          "Lukas Dostal": {
+            "over": -114,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629428173&selectionId=74979813",
+            "point": 24.5,
+            "under": -114,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629428173&selectionId=74979814"
           }
         }
       },
@@ -18247,6 +18269,12 @@
       "book": "DK",
       "event_id": "2b6e5d5ff42cf859e0a34051ee14caf2",
       "goalie": "Joseph Woll"
+    },
+    "2128": {
+      "at": "2026-11-28T16:10:17Z",
+      "book": null,
+      "event_id": "b593db6702ca42144f478008ba894214",
+      "goalie": "Lukas Dostal"
     }
   },
   "shot_stats": {
