@@ -715,7 +715,7 @@
     }
   },
   "corrections_checked": "2026-11-28",
-  "credits_remaining": 16161,
+  "credits_remaining": 16160,
   "events": {
     "05bd16c51ce4454e77900af56cd8997c": {
       "commence_time": "2026-11-27T22:40:00Z",
@@ -1391,8 +1391,17 @@
     "b23cbb8c5378e792e7ac624fec34b7f5": {
       "commence_time": "2026-11-29T02:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-11-28T16:56:12Z",
+      "last_paid_check": "2026-11-28T17:11:12Z",
       "lines": {
+        "draftkings": {
+          "Alex Nedeljkovic": {
+            "over": -105,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA393201749%232384975120_13L42133Q1827957987Q20",
+            "point": 28.5,
+            "under": -125,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA393201749%232384975121_15L42133Q1-245490255Q20"
+          }
+        },
         "fanduel": {
           "Alex Nedeljkovic": {
             "over": -112,
@@ -18409,6 +18418,12 @@
       "book": "DK",
       "event_id": "94344b740781b59e4e387c487269635a",
       "goalie": "Devon Levi"
+    },
+    "2145": {
+      "at": "2026-11-28T17:11:12Z",
+      "book": "DK",
+      "event_id": "b23cbb8c5378e792e7ac624fec34b7f5",
+      "goalie": "Alex Nedeljkovic"
     }
   },
   "shot_stats": {
