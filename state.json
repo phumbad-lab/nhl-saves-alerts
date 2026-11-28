@@ -15187,7 +15187,6 @@
     },
     "MIN:8480800": {
       "alerted": true,
-      "missing_since": "2026-11-28T14:25:19Z",
       "out_at": "2026-11-21T18:48:10Z",
       "player": {
         "first": "Quinn",
