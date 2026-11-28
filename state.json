@@ -15495,7 +15495,7 @@
       "status": "OUT"
     },
     "PIT:8476483": {
-      "alerted": false,
+      "alerted": true,
       "out_at": "2026-11-28T21:54:11Z",
       "player": {
         "first": "Rickard",
