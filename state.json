@@ -715,7 +715,7 @@
     }
   },
   "corrections_checked": "2026-11-28",
-  "credits_remaining": 16272,
+  "credits_remaining": 16266,
   "events": {
     "05bd16c51ce4454e77900af56cd8997c": {
       "commence_time": "2026-11-27T22:40:00Z",
@@ -760,21 +760,21 @@
     "13c3edd2c9dc19cce0a916e9db43cc44": {
       "commence_time": "2026-11-29T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-11-28T11:59:11Z",
+      "last_paid_check": "2026-11-28T14:10:18Z",
       "lines": {
         "fanduel": {
           "Charlie Lindgren": {
             "over": -118,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629407882&selectionId=74975035",
             "point": 23.5,
-            "under": -112,
+            "under": -114,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629407882&selectionId=74975034"
           },
           "Jordan Binnington": {
-            "over": -132,
+            "over": -118,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629407897&selectionId=74801977",
-            "point": 23.5,
-            "under": 100,
+            "point": 24.5,
+            "under": -112,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629407897&selectionId=74801976"
           }
         }
@@ -824,8 +824,17 @@
     "274d3542bf8eff313ed96f04ff26e743": {
       "commence_time": "2026-11-29T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-11-28T12:19:16Z",
+      "last_paid_check": "2026-11-28T14:10:18Z",
       "lines": {
+        "draftkings": {
+          "Connor Hellebuyck": {
+            "over": -130,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA393201237%232383901818_13L42133Q1-659212771Q20",
+            "point": 21.5,
+            "under": -105,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA393201237%232383901999_15L42133Q1888607062Q20"
+          }
+        },
         "fanduel": {
           "Connor Hellebuyck": {
             "over": -128,
@@ -912,8 +921,17 @@
     "2eb8dba3fd1115cc292ba861af377253": {
       "commence_time": "2026-11-29T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-11-28T12:27:12Z",
+      "last_paid_check": "2026-11-28T14:10:18Z",
       "lines": {
+        "draftkings": {
+          "Sergei Bobrovsky": {
+            "over": -105,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA393202526%232383894764_13L42133Q1-54034395Q20",
+            "point": 26.5,
+            "under": -130,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA393202526%232383894926_15L42133Q11150106798Q20"
+          }
+        },
         "fanduel": {
           "Arturs Silovs": {
             "over": -132,
@@ -923,10 +941,10 @@
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629415342&selectionId=74843680"
           },
           "Sergei Bobrovsky": {
-            "over": -128,
+            "over": -104,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629415180&selectionId=74802629",
             "point": 26.5,
-            "under": -104,
+            "under": -128,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629415180&selectionId=74802631"
           }
         }
@@ -976,7 +994,7 @@
     "5b55930ad4bc2fc98ab0d37fa53d7a59": {
       "commence_time": "2026-11-29T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-11-28T12:13:10Z",
+      "last_paid_check": "2026-11-28T14:10:18Z",
       "lines": {
         "fanduel": {
           "Daniil Tarasov": {
@@ -1113,14 +1131,14 @@
     "79a04197d6f55ccaf3fbccea1207874b": {
       "commence_time": "2026-11-29T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-11-28T11:29:10Z",
+      "last_paid_check": "2026-11-28T14:10:18Z",
       "lines": {
         "fanduel": {
           "Dustin Wolf": {
-            "over": -108,
+            "over": -110,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629398818&selectionId=74079401",
             "point": 23.5,
-            "under": -122,
+            "under": -120,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629398818&selectionId=74079383"
           },
           "Joonas Korpisalo": {
@@ -1483,21 +1501,21 @@
     "e52a03fb10019b305f480dbb4b76f824": {
       "commence_time": "2026-11-29T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-11-28T11:42:10Z",
+      "last_paid_check": "2026-11-28T14:10:18Z",
       "lines": {
         "fanduel": {
           "Pyotr Kochetkov": {
-            "over": -102,
+            "over": 100,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629402509&selectionId=75074342",
             "point": 19.5,
-            "under": -130,
+            "under": -132,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629402509&selectionId=75074343"
           },
           "Samuel Ersson": {
-            "over": -110,
+            "over": -104,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629402162&selectionId=74932576",
             "point": 26.5,
-            "under": -120,
+            "under": -128,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629402162&selectionId=74932577"
           }
         }
@@ -15329,6 +15347,8 @@
     "TOR:8478458": {
       "alerted": true,
       "out_at": "2026-11-26T17:12:10Z",
+      "pending": "DTD",
+      "pending_since": "2026-11-28T14:10:18Z",
       "player": {
         "first": "Jack",
         "gp": 24,
@@ -18242,6 +18262,18 @@
       "book": null,
       "event_id": "b23cbb8c5378e792e7ac624fec34b7f5",
       "goalie": "Scott Wedgewood"
+    },
+    "2123": {
+      "at": "2026-11-28T14:10:18Z",
+      "book": "DK",
+      "event_id": "274d3542bf8eff313ed96f04ff26e743",
+      "goalie": "Connor Hellebuyck"
+    },
+    "2124": {
+      "at": "2026-11-28T14:10:18Z",
+      "book": "DK",
+      "event_id": "2eb8dba3fd1115cc292ba861af377253",
+      "goalie": "Sergei Bobrovsky"
     }
   },
   "shot_stats": {
