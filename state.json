@@ -15459,6 +15459,8 @@
     "CAR:8477940": {
       "alerted": true,
       "out_at": "2026-11-28T19:14:10Z",
+      "pending": "DTD",
+      "pending_since": "2026-11-29T14:15:16Z",
       "player": {
         "first": "Nikolaj",
         "gp": 105,
@@ -15560,7 +15562,6 @@
     },
     "DAL:8478449": {
       "alerted": false,
-      "missing_since": "2026-11-29T14:14:12Z",
       "out_at": null,
       "player": {
         "first": "Roope",
@@ -15647,6 +15648,8 @@
     "PHI:8480015": {
       "alerted": true,
       "out_at": "2026-11-29T00:32:11Z",
+      "pending": "DTD",
+      "pending_since": "2026-11-29T14:15:16Z",
       "player": {
         "first": "Owen",
         "gp": 102,
@@ -15734,6 +15737,8 @@
     "SJS:8476885": {
       "alerted": true,
       "out_at": "2026-11-23T19:49:13Z",
+      "pending": "DTD",
+      "pending_since": "2026-11-29T14:15:16Z",
       "player": {
         "first": "Jacob",
         "gp": 25,
@@ -15785,6 +15790,8 @@
     "TBL:8479542": {
       "alerted": true,
       "out_at": "2026-11-28T21:48:11Z",
+      "pending": "DTD",
+      "pending_since": "2026-11-29T14:15:16Z",
       "player": {
         "first": "Brandon",
         "gp": 93,
@@ -15853,6 +15860,8 @@
     "WPG:8477504": {
       "alerted": true,
       "out_at": "2026-11-29T00:13:10Z",
+      "pending": "DTD",
+      "pending_since": "2026-11-29T14:15:16Z",
       "player": {
         "first": "Josh",
         "gp": 90,
@@ -15869,7 +15878,6 @@
     },
     "WSH:8479345": {
       "alerted": false,
-      "missing_since": "2026-11-29T14:14:12Z",
       "out_at": null,
       "player": {
         "first": "Jakob",
