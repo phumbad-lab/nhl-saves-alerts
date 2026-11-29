@@ -15459,8 +15459,6 @@
     "CAR:8477940": {
       "alerted": true,
       "out_at": "2026-11-28T19:14:10Z",
-      "pending": "DTD",
-      "pending_since": "2026-11-29T14:17:11Z",
       "player": {
         "first": "Nikolaj",
         "gp": 105,
@@ -15473,7 +15471,7 @@
         "toi": 16.5
       },
       "seen": "2026-11-21T21:35:14Z",
-      "status": "OUT"
+      "status": "DTD"
     },
     "CGY:8480860": {
       "alerted": true,
@@ -15648,8 +15646,6 @@
     "PHI:8480015": {
       "alerted": true,
       "out_at": "2026-11-29T00:32:11Z",
-      "pending": "DTD",
-      "pending_since": "2026-11-29T14:17:11Z",
       "player": {
         "first": "Owen",
         "gp": 102,
@@ -15662,7 +15658,7 @@
         "toi": 16.5
       },
       "seen": "2026-11-27T21:13:10Z",
-      "status": "OUT"
+      "status": "DTD"
     },
     "PIT:8475810": {
       "alerted": true,
@@ -15735,8 +15731,6 @@
     "SJS:8476885": {
       "alerted": true,
       "out_at": "2026-11-23T19:49:13Z",
-      "pending": "DTD",
-      "pending_since": "2026-11-29T14:17:11Z",
       "player": {
         "first": "Jacob",
         "gp": 25,
@@ -15749,7 +15743,7 @@
         "toi": 22.1
       },
       "seen": "2026-11-23T19:49:13Z",
-      "status": "OUT"
+      "status": "DTD"
     },
     "STL:8483516": {
       "alerted": true,
@@ -15788,8 +15782,6 @@
     "TBL:8479542": {
       "alerted": true,
       "out_at": "2026-11-28T21:48:11Z",
-      "pending": "DTD",
-      "pending_since": "2026-11-29T14:17:11Z",
       "player": {
         "first": "Brandon",
         "gp": 93,
@@ -15802,7 +15794,7 @@
         "toi": 19.9
       },
       "seen": "2026-11-28T21:48:11Z",
-      "status": "OUT"
+      "status": "DTD"
     },
     "UTA:8477951": {
       "alerted": true,
@@ -15858,8 +15850,6 @@
     "WPG:8477504": {
       "alerted": true,
       "out_at": "2026-11-29T00:13:10Z",
-      "pending": "DTD",
-      "pending_since": "2026-11-29T14:17:11Z",
       "player": {
         "first": "Josh",
         "gp": 90,
@@ -15872,7 +15862,7 @@
         "toi": 24.6
       },
       "seen": "2026-11-29T00:13:10Z",
-      "status": "OUT"
+      "status": "DTD"
     },
     "WSH:8479345": {
       "alerted": false,
