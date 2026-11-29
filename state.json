@@ -1229,46 +1229,6 @@
       },
       "matchup": "Calgary Flames @ New York Rangers"
     },
-    "80ad2e83d5b53a2f48a70cfdecd3dc5c": {
-      "commence_time": "2026-11-27T21:14:00Z",
-      "h2h_sent": true,
-      "last_paid_check": "2026-11-27T20:35:13Z",
-      "lines": {
-        "draftkings": {
-          "Carter Hart": {
-            "over": 100,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA392896679%232382544432_13L42133Q1-598579072Q20",
-            "point": 22.5,
-            "under": -135,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA392896679%232382544435_15L42133Q1874096526Q20"
-          },
-          "Yaroslav Askarov": {
-            "over": -105,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA392896921%232383974562_13L42133Q1-389637312Q20",
-            "point": 25.5,
-            "under": -130,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA392896921%232383974563_15L42133Q1458571637Q20"
-          }
-        },
-        "fanduel": {
-          "Carter Hart": {
-            "over": -122,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629233343&selectionId=92390270",
-            "point": 22.5,
-            "under": -106,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629233343&selectionId=92390272"
-          },
-          "Yaroslav Askarov": {
-            "over": -114,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629205426&selectionId=77385758",
-            "point": 24.5,
-            "under": -114,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629205426&selectionId=77385757"
-          }
-        }
-      },
-      "matchup": "Vegas Golden Knights @ San Jose Sharks"
-    },
     "92e7c1d160b09ee3dd29c68a141d2029": {
       "commence_time": "2026-12-01T00:00:00Z",
       "last_paid_check": null,
@@ -19484,7 +19444,7 @@
     ]
   },
   "skaters_BOS": {
-    "fetched": "2026-11-29T20:53:11Z",
+    "fetched": "2026-11-29T21:14:10Z",
     "value": [
       8476374,
       8476854,
