@@ -15613,6 +15613,23 @@
       "seen": "2026-11-12T04:46:11Z",
       "status": "OUT"
     },
+    "UTA:8479410": {
+      "alerted": false,
+      "out_at": null,
+      "player": {
+        "first": "Mikhail",
+        "gp": 105,
+        "id": 8479410,
+        "last": "Sergachev",
+        "pos": "D",
+        "role": "defense",
+        "shots": 226,
+        "sog": 2.2,
+        "toi": 24.4
+      },
+      "seen": "2026-11-29T02:57:10Z",
+      "status": "DTD"
+    },
     "VAN:8480078": {
       "alerted": false,
       "out_at": null,
