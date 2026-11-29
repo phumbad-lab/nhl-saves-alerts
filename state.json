@@ -15463,8 +15463,6 @@
     "PHI:8480015": {
       "alerted": true,
       "out_at": "2026-11-27T21:13:10Z",
-      "pending": "OUT",
-      "pending_since": "2026-11-29T00:21:10Z",
       "player": {
         "first": "Owen",
         "gp": 102,
