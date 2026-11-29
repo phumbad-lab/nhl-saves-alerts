@@ -15786,6 +15786,8 @@
     "VAN:8480078": {
       "alerted": false,
       "out_at": null,
+      "pending": "OUT",
+      "pending_since": "2026-11-29T19:51:11Z",
       "player": {
         "first": "Filip",
         "gp": 27,
@@ -19718,7 +19720,7 @@
     ]
   },
   "skaters_BOS": {
-    "fetched": "2026-11-29T19:31:10Z",
+    "fetched": "2026-11-29T19:51:11Z",
     "value": [
       8476374,
       8476854,
