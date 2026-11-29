@@ -715,7 +715,7 @@
     }
   },
   "corrections_checked": "2026-11-29",
-  "credits_remaining": 16010,
+  "credits_remaining": 16009,
   "events": {
     "05bd16c51ce4454e77900af56cd8997c": {
       "commence_time": "2026-11-27T22:40:00Z",
@@ -800,7 +800,7 @@
     "181ab785c9c2ca31d695c5e51238f74e": {
       "commence_time": "2026-11-29T22:00:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-11-29T20:01:16Z",
+      "last_paid_check": "2026-11-29T20:07:13Z",
       "lines": {
         "draftkings": {
           "Michael DiPietro": {
@@ -15784,7 +15784,7 @@
       "status": "DTD"
     },
     "VAN:8480078": {
-      "alerted": false,
+      "alerted": true,
       "out_at": "2026-11-29T20:01:16Z",
       "player": {
         "first": "Filip",
@@ -20404,7 +20404,7 @@
   "tg_offset": 69088323,
   "watch": {
     "181ab785c9c2ca31d695c5e51238f74e|Michael DiPietro": {
-      "last": "2026-11-29T20:01:16Z",
+      "last": "2026-11-29T20:07:13Z",
       "seen": {
         "DK": {
           "over": 100,
