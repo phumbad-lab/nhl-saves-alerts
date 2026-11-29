@@ -15629,6 +15629,23 @@
       },
       "seen": "2026-11-29T00:13:10Z",
       "status": "OUT"
+    },
+    "WSH:8479345": {
+      "alerted": false,
+      "out_at": null,
+      "player": {
+        "first": "Jakob",
+        "gp": 103,
+        "id": 8479345,
+        "last": "Chychrun",
+        "pos": "D",
+        "role": "shooter",
+        "shots": 292,
+        "sog": 2.8,
+        "toi": 23.5
+      },
+      "seen": "2026-11-29T01:39:11Z",
+      "status": "DTD"
     }
   },
   "injury_teams": [
