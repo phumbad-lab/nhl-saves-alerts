@@ -715,7 +715,7 @@
     }
   },
   "corrections_checked": "2026-11-29",
-  "credits_remaining": 15999,
+  "credits_remaining": 15998,
   "events": {
     "05bd16c51ce4454e77900af56cd8997c": {
       "commence_time": "2026-11-27T22:40:00Z",
@@ -806,7 +806,7 @@
     "181ab785c9c2ca31d695c5e51238f74e": {
       "commence_time": "2026-11-29T22:00:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-11-29T21:34:10Z",
+      "last_paid_check": "2026-11-29T21:35:14Z",
       "lines": {
         "draftkings": {
           "Leevi Merilainen": {
@@ -817,10 +817,10 @@
             "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA393484386%232386466258_15L42133Q1458571637Q20"
           },
           "Michael DiPietro": {
-            "over": 100,
+            "over": -105,
             "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA393496847%232386500450_13L42133Q1-1959470774Q20",
             "point": 20.5,
-            "under": -130,
+            "under": -125,
             "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA393496847%232386500451_15L42133Q1-1449474Q20"
           }
         },
