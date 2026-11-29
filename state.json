@@ -715,7 +715,7 @@
     }
   },
   "corrections_checked": "2026-11-29",
-  "credits_remaining": 16000,
+  "credits_remaining": 15999,
   "events": {
     "05bd16c51ce4454e77900af56cd8997c": {
       "commence_time": "2026-11-27T22:40:00Z",
@@ -806,7 +806,7 @@
     "181ab785c9c2ca31d695c5e51238f74e": {
       "commence_time": "2026-11-29T22:00:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-11-29T21:33:09Z",
+      "last_paid_check": "2026-11-29T21:34:10Z",
       "lines": {
         "draftkings": {
           "Leevi Merilainen": {
@@ -19465,7 +19465,7 @@
     ]
   },
   "skaters_BOS": {
-    "fetched": "2026-11-29T21:14:10Z",
+    "fetched": "2026-11-29T21:34:10Z",
     "value": [
       8476374,
       8476854,
