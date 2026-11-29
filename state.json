@@ -15461,10 +15461,8 @@
       "status": "OUT"
     },
     "PHI:8480015": {
-      "alerted": true,
-      "out_at": "2026-11-27T21:13:10Z",
-      "pending": "OUT",
-      "pending_since": "2026-11-29T00:27:11Z",
+      "alerted": false,
+      "out_at": "2026-11-29T00:32:11Z",
       "player": {
         "first": "Owen",
         "gp": 102,
@@ -15477,7 +15475,7 @@
         "toi": 16.5
       },
       "seen": "2026-11-27T21:13:10Z",
-      "status": "DTD"
+      "status": "OUT"
     },
     "PIT:8475810": {
       "alerted": true,
@@ -19850,7 +19848,7 @@
     ]
   },
   "skaters_PHI": {
-    "fetched": "2026-11-28T14:04:11Z",
+    "fetched": "2026-11-29T00:32:11Z",
     "value": [
       8476372,
       8476461,
