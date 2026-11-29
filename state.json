@@ -15564,6 +15564,7 @@
     },
     "TBL:8476453": {
       "alerted": false,
+      "missing_since": "2026-11-29T02:18:11Z",
       "out_at": null,
       "player": {
         "first": "Nikita",
@@ -19915,7 +19916,7 @@
     ]
   },
   "skaters_SEA": {
-    "fetched": "2026-11-29T01:58:11Z",
+    "fetched": "2026-11-29T02:18:11Z",
     "value": [
       8474586,
       8476457,
