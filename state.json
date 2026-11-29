@@ -715,7 +715,7 @@
     }
   },
   "corrections_checked": "2026-11-29",
-  "credits_remaining": 16118,
+  "credits_remaining": 16100,
   "events": {
     "05bd16c51ce4454e77900af56cd8997c": {
       "commence_time": "2026-11-27T22:40:00Z",
@@ -19819,7 +19819,7 @@
     ]
   },
   "skaters_BOS": {
-    "fetched": "2026-11-29T17:28:11Z",
+    "fetched": "2026-11-29T17:49:10Z",
     "value": [
       8476374,
       8476854,
@@ -19899,7 +19899,7 @@
     ]
   },
   "skaters_CHI": {
-    "fetched": "2026-11-29T17:28:11Z",
+    "fetched": "2026-11-29T17:49:10Z",
     "value": [
       8474013,
       8474141,
@@ -20038,7 +20038,7 @@
     ]
   },
   "skaters_MIN": {
-    "fetched": "2026-11-29T17:28:11Z",
+    "fetched": "2026-11-29T17:49:10Z",
     "value": [
       8473422,
       8474567,
