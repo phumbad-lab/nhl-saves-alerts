@@ -15633,6 +15633,7 @@
     },
     "WPG:8477504": {
       "alerted": false,
+      "missing_since": "2026-11-29T00:15:15Z",
       "out_at": "2026-11-29T00:13:10Z",
       "player": {
         "first": "Josh",
