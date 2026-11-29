@@ -715,7 +715,7 @@
     }
   },
   "corrections_checked": "2026-11-29",
-  "credits_remaining": 16011,
+  "credits_remaining": 16010,
   "events": {
     "05bd16c51ce4454e77900af56cd8997c": {
       "commence_time": "2026-11-27T22:40:00Z",
@@ -800,7 +800,7 @@
     "181ab785c9c2ca31d695c5e51238f74e": {
       "commence_time": "2026-11-29T22:00:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-11-29T19:56:10Z",
+      "last_paid_check": "2026-11-29T20:01:16Z",
       "lines": {
         "draftkings": {
           "Michael DiPietro": {
@@ -15785,9 +15785,7 @@
     },
     "VAN:8480078": {
       "alerted": false,
-      "out_at": null,
-      "pending": "OUT",
-      "pending_since": "2026-11-29T19:56:10Z",
+      "out_at": "2026-11-29T20:01:16Z",
       "player": {
         "first": "Filip",
         "gp": 27,
@@ -15800,7 +15798,7 @@
         "toi": 16.9
       },
       "seen": "2026-11-27T22:15:18Z",
-      "status": "DTD"
+      "status": "OUT"
     },
     "WPG:8477504": {
       "alerted": true,
@@ -20285,7 +20283,7 @@
     ]
   },
   "skaters_VAN": {
-    "fetched": "2026-11-13T23:16:11Z",
+    "fetched": "2026-11-29T20:01:16Z",
     "value": [
       8474568,
       8475848,
@@ -20299,14 +20297,16 @@
       8480078,
       8481024,
       8481032,
+      8481133,
+      8481163,
       8482055,
       8482079,
       8483395,
       8483476,
       8483499,
       8483678,
-      8484136,
       8484240,
+      8484406,
       8484798,
       8484901
     ]
@@ -20404,7 +20404,7 @@
   "tg_offset": 69088323,
   "watch": {
     "181ab785c9c2ca31d695c5e51238f74e|Michael DiPietro": {
-      "last": "2026-11-29T19:56:10Z",
+      "last": "2026-11-29T20:01:16Z",
       "seen": {
         "DK": {
           "over": 100,
