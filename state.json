@@ -15463,6 +15463,8 @@
     "PHI:8480015": {
       "alerted": true,
       "out_at": "2026-11-27T21:13:10Z",
+      "pending": "OUT",
+      "pending_since": "2026-11-29T00:27:11Z",
       "player": {
         "first": "Owen",
         "gp": 102,
@@ -15578,24 +15580,6 @@
       },
       "seen": "2026-11-28T21:48:11Z",
       "status": "OUT"
-    },
-    "TOR:8478458": {
-      "alerted": true,
-      "missing_since": "2026-11-28T23:57:10Z",
-      "out_at": "2026-11-26T17:12:10Z",
-      "player": {
-        "first": "Jack",
-        "gp": 24,
-        "id": 8478458,
-        "last": "Roslovic",
-        "pos": "C",
-        "role": "shooter",
-        "shots": 61,
-        "sog": 2.5,
-        "toi": 17.4
-      },
-      "seen": "2026-11-22T17:14:10Z",
-      "status": "DTD"
     },
     "UTA:8477951": {
       "alerted": true,
