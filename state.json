@@ -757,6 +757,12 @@
       },
       "matchup": "New York Rangers @ Chicago Blackhawks"
     },
+    "0c0256e4976c6cc2f31e529e734f2831": {
+      "commence_time": "2026-12-01T02:30:00Z",
+      "last_paid_check": null,
+      "lines": {},
+      "matchup": "Montr\u00e9al Canadiens @ Utah Mammoth"
+    },
     "13c3edd2c9dc19cce0a916e9db43cc44": {
       "commence_time": "2026-11-29T00:10:00Z",
       "h2h_sent": true,
