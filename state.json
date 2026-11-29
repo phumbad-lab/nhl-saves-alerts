@@ -717,46 +717,6 @@
   "corrections_checked": "2026-11-29",
   "credits_remaining": 15982,
   "events": {
-    "05bd16c51ce4454e77900af56cd8997c": {
-      "commence_time": "2026-11-27T22:40:00Z",
-      "h2h_sent": true,
-      "last_paid_check": "2026-11-27T22:15:18Z",
-      "lines": {
-        "draftkings": {
-          "Dylan Garand": {
-            "over": -105,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA392894364%232383418997_13L42133Q1-598579072Q20",
-            "point": 22.5,
-            "under": -125,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA392894364%232383418998_15L42133Q1874096526Q20"
-          },
-          "Spencer Knight": {
-            "over": -105,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA392894517%232384228421_13L42133Q1-1895367418Q20",
-            "point": 23.5,
-            "under": -130,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA392894517%232384228422_15L42133Q184490156Q20"
-          }
-        },
-        "fanduel": {
-          "Dylan Garand": {
-            "over": -106,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629231202&selectionId=96675312",
-            "point": 22.5,
-            "under": -125,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629231202&selectionId=96675313"
-          },
-          "Spencer Knight": {
-            "over": -106,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629250023&selectionId=74973970",
-            "point": 23.5,
-            "under": -125,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629250023&selectionId=74973969"
-          }
-        }
-      },
-      "matchup": "New York Rangers @ Chicago Blackhawks"
-    },
     "0c0256e4976c6cc2f31e529e734f2831": {
       "commence_time": "2026-12-01T02:30:00Z",
       "last_paid_check": null,
