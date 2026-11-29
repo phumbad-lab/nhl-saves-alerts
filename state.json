@@ -715,7 +715,7 @@
     }
   },
   "corrections_checked": "2026-11-29",
-  "credits_remaining": 16119,
+  "credits_remaining": 16118,
   "events": {
     "05bd16c51ce4454e77900af56cd8997c": {
       "commence_time": "2026-11-27T22:40:00Z",
@@ -986,7 +986,7 @@
     "2e9a7d84e410bdc748e3ae873274abe8": {
       "commence_time": "2026-11-29T19:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-11-29T17:33:10Z",
+      "last_paid_check": "2026-11-29T17:48:10Z",
       "lines": {
         "fanduel": {
           "Filip Gustavsson": {
@@ -999,7 +999,9 @@
           "Spencer Knight": {
             "over": -125,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629732858&selectionId=74973970",
-            "point": 25.5
+            "point": 25.5,
+            "under": -106,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629732858&selectionId=74973969"
           }
         }
       },
