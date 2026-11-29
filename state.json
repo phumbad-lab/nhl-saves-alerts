@@ -1469,6 +1469,12 @@
       },
       "matchup": "Anaheim Ducks @ Los Angeles Kings"
     },
+    "c4b95270452b6b1f7d3e24b0ebbc92a6": {
+      "commence_time": "2026-12-01T00:30:00Z",
+      "last_paid_check": null,
+      "lines": {},
+      "matchup": "Philadelphia Flyers @ Toronto Maple Leafs"
+    },
     "c7d8345f0df3b99a79c00eefada5673a": {
       "commence_time": "2026-11-29T01:15:00Z",
       "h2h_sent": true,
@@ -1634,6 +1640,12 @@
         }
       },
       "matchup": "Ottawa Senators @ Tampa Bay Lightning"
+    },
+    "e50f9ea415b1d9ac72776dc7b15ecdc2": {
+      "commence_time": "2026-12-01T00:30:00Z",
+      "last_paid_check": null,
+      "lines": {},
+      "matchup": "Chicago Blackhawks @ Winnipeg Jets"
     },
     "e52a03fb10019b305f480dbb4b76f824": {
       "commence_time": "2026-11-29T00:20:00Z",
@@ -19746,7 +19758,7 @@
     ]
   },
   "skaters_BOS": {
-    "fetched": "2026-11-29T18:09:13Z",
+    "fetched": "2026-11-29T18:30:19Z",
     "value": [
       8476374,
       8476854,
@@ -19826,7 +19838,7 @@
     ]
   },
   "skaters_CHI": {
-    "fetched": "2026-11-29T18:09:13Z",
+    "fetched": "2026-11-29T18:30:19Z",
     "value": [
       8474013,
       8474141,
@@ -19965,7 +19977,7 @@
     ]
   },
   "skaters_MIN": {
-    "fetched": "2026-11-29T18:09:13Z",
+    "fetched": "2026-11-29T18:30:19Z",
     "value": [
       8473422,
       8474567,
