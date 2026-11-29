@@ -1327,6 +1327,12 @@
       },
       "matchup": "Vegas Golden Knights @ San Jose Sharks"
     },
+    "92e7c1d160b09ee3dd29c68a141d2029": {
+      "commence_time": "2026-12-01T00:00:00Z",
+      "last_paid_check": null,
+      "lines": {},
+      "matchup": "Columbus Blue Jackets @ Pittsburgh Penguins"
+    },
     "94344b740781b59e4e387c487269635a": {
       "commence_time": "2026-11-29T03:10:00Z",
       "h2h_sent": true,
@@ -1772,6 +1778,12 @@
         }
       },
       "matchup": "Ottawa Senators @ Carolina Hurricanes"
+    },
+    "e57f7eecd0a73bcdc59c19bbfac0a67e": {
+      "commence_time": "2026-12-01T00:00:00Z",
+      "last_paid_check": null,
+      "lines": {},
+      "matchup": "Carolina Hurricanes @ New York Rangers"
     },
     "f23fc3f7fb3bfb06c2bee42fcfe8f050": {
       "commence_time": "2026-11-27T19:14:00Z",
