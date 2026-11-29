@@ -924,7 +924,7 @@
       "matchup": "Toronto Maple Leafs @ Boston Bruins"
     },
     "2b6e5d5ff42cf859e0a34051ee14caf2": {
-      "commence_time": "2026-11-29T00:40:00Z",
+      "commence_time": "2026-11-29T00:45:00Z",
       "h2h_sent": true,
       "last_paid_check": "2026-11-28T15:58:11Z",
       "lines": {
@@ -17704,12 +17704,6 @@
     ]
   },
   "sent": {
-    "2028": {
-      "at": "2026-11-26T00:41:11Z",
-      "book": "DK",
-      "event_id": "73d5e978fab618f46090f2dc47721bda",
-      "goalie": "Juuse Saros"
-    },
     "2029": {
       "at": "2026-11-26T00:42:17Z",
       "book": "DK",
