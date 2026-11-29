@@ -15461,7 +15461,7 @@
       "status": "OUT"
     },
     "PHI:8480015": {
-      "alerted": false,
+      "alerted": true,
       "out_at": "2026-11-29T00:32:11Z",
       "player": {
         "first": "Owen",
@@ -17596,7 +17596,7 @@
     ]
   },
   "roster_NYI": {
-    "fetched": "2026-11-28T12:05:14Z",
+    "fetched": "2026-11-29T00:38:10Z",
     "value": [
       "Ilya Sorokin",
       "Semyon Varlamov"
@@ -17618,7 +17618,7 @@
     ]
   },
   "roster_PHI": {
-    "fetched": "2026-11-28T12:05:14Z",
+    "fetched": "2026-11-29T00:38:10Z",
     "value": [
       "Dan Vladar",
       "Joseph Woll"
