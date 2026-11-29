@@ -15562,6 +15562,23 @@
       "seen": "2026-11-24T18:34:14Z",
       "status": "OUT"
     },
+    "TBL:8476453": {
+      "alerted": false,
+      "out_at": null,
+      "player": {
+        "first": "Nikita",
+        "gp": 101,
+        "id": 8476453,
+        "last": "Kucherov",
+        "pos": "R",
+        "role": "shooter",
+        "shots": 307,
+        "sog": 3.0,
+        "toi": 20.5
+      },
+      "seen": "2026-11-29T02:15:17Z",
+      "status": "DTD"
+    },
     "TBL:8479542": {
       "alerted": true,
       "out_at": "2026-11-28T21:48:11Z",
