@@ -235,7 +235,7 @@
       "text": "Skinner (WPG) - UTA@WPG 7:40PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.628065160&selectionId=74079397\u0004o24.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA391803051%232377271573_13L42133Q1-1695742073Q20\u0004o24.5\u0005"
     }
   },
-  "channel_recap_sent": "2026-11-28",
+  "channel_recap_sent": "2026-11-29",
   "channel_record": {
     "026d37181dd4ace0df7565d9b208ce7e|Dustin Wolf": {
       "d": "2026-10-30",
@@ -714,8 +714,8 @@
       "r": "W"
     }
   },
-  "corrections_checked": "2026-11-28",
-  "credits_remaining": 16144,
+  "corrections_checked": "2026-11-29",
+  "credits_remaining": 16143,
   "events": {
     "05bd16c51ce4454e77900af56cd8997c": {
       "commence_time": "2026-11-27T22:40:00Z",
@@ -800,7 +800,7 @@
     "181ab785c9c2ca31d695c5e51238f74e": {
       "commence_time": "2026-11-29T22:00:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-11-29T10:01:28Z",
+      "last_paid_check": "2026-11-29T12:00:27Z",
       "lines": {
         "draftkings": {
           "Michael DiPietro": {
@@ -4954,7 +4954,7 @@
     ]
   },
   "gl_8474141": {
-    "fetched": "2026-11-27T20:25:14Z",
+    "fetched": "2026-11-29T12:00:27Z",
     "value": [
       "2026-09-29",
       "2026-10-01",
@@ -5506,7 +5506,7 @@
     ]
   },
   "gl_8480800": {
-    "fetched": "2026-11-27T20:32:11Z",
+    "fetched": "2026-11-29T12:00:27Z",
     "value": [
       "2026-10-01",
       "2026-10-03",
@@ -5586,7 +5586,7 @@
     ]
   },
   "gl_8481524": {
-    "fetched": "2026-11-27T20:25:14Z",
+    "fetched": "2026-11-29T12:00:27Z",
     "value": [
       "2026-09-29",
       "2026-10-01",
@@ -5715,7 +5715,7 @@
     ]
   },
   "gl_8484144": {
-    "fetched": "2026-11-27T20:25:14Z",
+    "fetched": "2026-11-29T12:00:27Z",
     "value": [
       "2026-10-13",
       "2026-10-15",
@@ -15866,6 +15866,7 @@
     },
     "WSH:8479345": {
       "alerted": false,
+      "missing_since": "2026-11-29T12:00:27Z",
       "out_at": null,
       "player": {
         "first": "Jakob",
@@ -15916,7 +15917,7 @@
     "WPG",
     "WSH"
   ],
-  "injury_update_sent": "2026-11-28",
+  "injury_update_sent": "2026-11-29",
   "keys_ANA": {
     "fetched": "2026-11-29T00:31:11Z",
     "value": [
