@@ -15382,7 +15382,7 @@
       "status": "OUT"
     },
     "UTA:8479410": {
-      "alerted": false,
+      "alerted": true,
       "out_at": "2026-11-30T18:42:16Z",
       "player": {
         "first": "Mikhail",
@@ -17506,12 +17506,6 @@
     ]
   },
   "sent": {
-    "2072": {
-      "at": "2026-11-27T18:47:18Z",
-      "book": null,
-      "event_id": "80ad2e83d5b53a2f48a70cfdecd3dc5c",
-      "goalie": "Yaroslav Askarov"
-    },
     "2073": {
       "at": "2026-11-27T18:52:12Z",
       "book": null,
