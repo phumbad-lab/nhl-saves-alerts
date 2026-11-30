@@ -1,238 +1,14 @@
 {
   "channel_posts": {
-    "133b6fa32f89f05a14d7146ee5070a83|Alex Nedeljkovic": {
-      "alt": {
-        "DK": 22.5
-      },
-      "done": true,
+    "e57f7eecd0a73bcdc59c19bbfac0a67e|Joonas Korpisalo": {
+      "alt": {},
       "lines": {
-        "FD": 22.5
+        "FD": 26.5
       },
-      "mid": 356,
+      "mid": 408,
       "side": "OVER",
-      "start": "2026-11-22T03:00:00Z",
-      "text": "Nedeljkovic (SJS) - SEA@SJS 10:00PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.627579618&selectionId=75304747\u0004o22.5\u0005"
-    },
-    "133b6fa32f89f05a14d7146ee5070a83|Philipp Grubauer": {
-      "alt": {
-        "DK": 25.5
-      },
-      "done": true,
-      "lines": {
-        "FD": 25.5
-      },
-      "mid": 366,
-      "side": "UNDER",
-      "start": "2026-11-22T03:00:00Z",
-      "text": "Grubauer (SEA) - SEA@SJS 10:00PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.627692573&selectionId=74802624\u0004u25.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA391109679%232374864279_15L42133Q1458571637Q20\u0004u25.5\u0005"
-    },
-    "155fbdda10b6474a41649023baadfdf3|Carter Hart": {
-      "alt": {
-        "DK": 21.5
-      },
-      "done": true,
-      "lines": {
-        "FD": 21.5
-      },
-      "mid": 398,
-      "side": "OVER",
-      "start": "2026-11-25T01:10:00Z",
-      "text": "Hart (VGK) - VGK@EDM 8:10PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.628370246&selectionId=92390270\u0004o21.5\u0005"
-    },
-    "2c807988a077495f0a1349ddd3ab6936|Sebastian Cossa": {
-      "alt": {
-        "DK": 22.5
-      },
-      "done": true,
-      "lines": {
-        "FD": 22.5
-      },
-      "mid": 353,
-      "side": "UNDER",
-      "start": "2026-11-22T02:00:00Z",
-      "text": "Cossa (UTA) - ANA@UTA 9:00PM\nFD u22.5"
-    },
-    "2d095386ab1321c89df24896d98495ee|Ilya Sorokin": {
-      "alt": {
-        "DK": 23.5
-      },
-      "done": true,
-      "lines": {
-        "FD": 23.5
-      },
-      "mid": 389,
-      "side": "OVER",
-      "start": "2026-11-24T00:40:00Z",
-      "text": "Sorokin (NYI) - TOR@NYI 7:40PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.628065728&selectionId=75039652\u0004o23.5\u0005"
-    },
-    "3a8553e25e16a66e676afc349395fec6|Drew Commesso": {
-      "alt": {
-        "FD": 23.5
-      },
-      "done": true,
-      "lines": {
-        "DK": 22.5
-      },
-      "mid": 378,
-      "side": "OVER",
-      "start": "2026-11-23T01:10:00Z",
-      "text": "Commesso (CHI) - CHI@VAN 8:10PM\n\ud83d\udc49 in at DK \u0003https://sportsbook.draftkings.com/?outcomes=0QA391479170%232376863715_13L42133Q1-598579072Q20\u0004o22.5\u0005\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.627800007&selectionId=74315236\u0004o23.5\u0005"
-    },
-    "3e00ca5a69a2b305ed1f78590d590c7e|Jesper Wallstedt": {
-      "alt": {
-        "FD": 20.5
-      },
-      "done": true,
-      "lines": {
-        "DK": 19.5
-      },
-      "mid": 357,
-      "side": "OVER",
-      "start": "2026-11-22T03:00:00Z",
-      "text": "Wallstedt (MIN) - MIN@VAN 10:00PM\n\ud83d\udc49 in at DK \u0003https://sportsbook.draftkings.com/?outcomes=0QA391111407%232374950423_13L42133Q1980555505Q20\u0004o19.5\u0005\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.627584415&selectionId=78172460\u0004o20.5\u0005"
-    },
-    "3e00ca5a69a2b305ed1f78590d590c7e|Leevi Merilainen": {
-      "alt": {
-        "DK": 26.5
-      },
-      "done": true,
-      "lines": {
-        "FD": 24.5
-      },
-      "mid": 355,
-      "side": "OVER",
-      "start": "2026-11-22T03:00:00Z",
-      "text": "Merilainen (VAN) - MIN@VAN 10:00PM\n\ud83d\udc49 in at FD o24.5\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA391111442%232375405384_13L42133Q1-54034395Q20\u0004o26.5\u0005"
-    },
-    "43376208ec2111794696249fe50f5e84|Yaroslav Askarov": {
-      "alt": {
-        "FD": 25.5
-      },
-      "done": true,
-      "lines": {
-        "DK": 27.5
-      },
-      "mid": 391,
-      "side": "UNDER",
-      "start": "2026-11-24T03:10:00Z",
-      "text": "Askarov (SJS) - MIN@SJS 10:10PM\n\ud83d\udc49 in at DK \u0003https://sportsbook.draftkings.com/?outcomes=0QA391805321%232378591767_15L42133Q1-941301704Q20\u0004u27.5\u0005\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.628106320&selectionId=77385757\u0004u25.5\u0005"
-    },
-    "5a749c9d02c984e711e097f31a446542|Dennis Hildeby": {
-      "alt": {
-        "DK": 22.5
-      },
-      "done": true,
-      "lines": {
-        "FD": 23.5
-      },
-      "mid": 381,
-      "side": "UNDER",
-      "start": "2026-11-22T22:10:00Z",
-      "text": "Hildeby (TBL) - BUF@TBL 5:10PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.627891089&selectionId=74486095\u0004u23.5\u0005"
-    },
-    "627813427faf8d3b73ff1fe4be6bc7d6|Jacob Markstrom": {
-      "alt": {
-        "FD": 22.5
-      },
-      "done": true,
-      "lines": {
-        "DK": 22.5
-      },
-      "mid": 349,
-      "side": "UNDER",
-      "start": "2026-11-21T23:00:00Z",
-      "text": "Markstrom (FLA) - BUF@FLA 6:00PM\n\ud83d\udc49 in at DK \u0003https://sportsbook.draftkings.com/?outcomes=0QA391104186%232375207890_15L42133Q1874096526Q20\u0004u22.5\u0005\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.627509646&selectionId=74591081\u0004u22.5\u0005"
-    },
-    "6b3ca9f550a96d09fdd079e3c7e1158a|Anthony Stolarz": {
-      "alt": {
-        "DK": 24.5
-      },
-      "done": true,
-      "lines": {
-        "FD": 22.5
-      },
-      "mid": 347,
-      "side": "OVER",
-      "start": "2026-11-22T00:00:00Z",
-      "text": "Stolarz (TOR) - CBJ@TOR 7:00PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.627512521&selectionId=74842534\u0004o22.5\u0005"
-    },
-    "95e13bf4ee868af6f8fe243270b31835|Brandon Bussi": {
-      "alt": {
-        "FD": 20.5
-      },
-      "done": true,
-      "lines": {
-        "DK": 21.5
-      },
-      "mid": 376,
-      "side": "UNDER",
-      "start": "2026-11-22T17:40:00Z",
-      "text": "Bussi (CAR) - CAR@NYR 12:40PM\n\ud83d\udc49 in at DK \u0003https://sportsbook.draftkings.com/?outcomes=0QA391487708%232376445369_15L42133Q1888607062Q20\u0004u21.5\u0005\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.627797252&selectionId=89960227\u0004u20.5\u0005"
-    },
-    "b1d9949c5ac7b55124c035186871f97f|Dan Vladar": {
-      "alt": {
-        "DK": 23.5
-      },
-      "done": true,
-      "lines": {
-        "FD": 25.5
-      },
-      "mid": 346,
-      "side": "UNDER",
-      "start": "2026-11-22T00:00:00Z",
-      "text": "Vladar (PHI) - PHI@MTL 7:00PM\nFD u25.5"
-    },
-    "d393852cc4dc6ab621ca0cd1f6ccaccc|Sergei Murashov": {
-      "alt": {
-        "DK": 23.5
-      },
-      "done": true,
-      "lines": {
-        "FD": 23.5
-      },
-      "mid": 360,
-      "side": "OVER",
-      "start": "2026-11-21T23:00:00Z",
-      "text": "Murashov (PIT) - PIT@NSH 6:00PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.627626772&selectionId=91004572\u0004o23.5\u0005"
-    },
-    "d58a81d96dc96c937a865548f3a1a7c5|Arturs Silovs": {
-      "alt": {
-        "DK": 23.5
-      },
-      "done": true,
-      "lines": {
-        "FD": 23.5
-      },
-      "mid": 374,
-      "side": "OVER",
-      "start": "2026-11-23T00:10:00Z",
-      "text": "Silovs (PIT) - PIT@DAL 7:10PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.627802933&selectionId=74843679\u0004o23.5\u0005"
-    },
-    "d58a81d96dc96c937a865548f3a1a7c5|Jake Oettinger": {
-      "alt": {
-        "DK": 22.5
-      },
-      "done": true,
-      "lines": {
-        "FD": 24.5
-      },
-      "mid": 375,
-      "side": "UNDER",
-      "start": "2026-11-23T00:10:00Z",
-      "text": "Oettinger (DAL) - PIT@DAL 7:10PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.627830444&selectionId=74880671\u0004u24.5\u0005"
-    },
-    "e2efcb24b2d9689232946057b7e43d23|Stuart Skinner": {
-      "alt": {
-        "DK": 24.5
-      },
-      "done": true,
-      "lines": {
-        "FD": 24.5
-      },
-      "mid": 392,
-      "side": "OVER",
-      "start": "2026-11-24T00:40:00Z",
-      "text": "Skinner (WPG) - UTA@WPG 7:40PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.628065160&selectionId=74079397\u0004o24.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA391803051%232377271573_13L42133Q1-1695742073Q20\u0004o24.5\u0005"
+      "start": "2026-12-01T00:09:00Z",
+      "text": "Korpisalo (NYR) - CAR@NYR 7:09PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.629967366&selectionId=74802630\u0004o26.5\u0005"
     }
   },
   "channel_recap_sent": "2026-11-30",
@@ -715,7 +491,7 @@
     }
   },
   "corrections_checked": "2026-11-30",
-  "credits_remaining": 15954,
+  "credits_remaining": 15953,
   "events": {
     "0c0256e4976c6cc2f31e529e734f2831": {
       "commence_time": "2026-12-01T02:40:00Z",
@@ -1280,7 +1056,7 @@
     "ca5adb5a5f74083e71eef04bfd6315bc": {
       "commence_time": "2026-11-30T18:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-11-30T15:47:10Z",
+      "last_paid_check": "2026-11-30T16:02:11Z",
       "lines": {
         "fanduel": {
           "Juuse Saros": {
@@ -20112,6 +19888,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088324,
+  "tg_offset": 69088325,
   "watch": {}
 }
