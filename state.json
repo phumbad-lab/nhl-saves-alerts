@@ -715,7 +715,7 @@
     }
   },
   "corrections_checked": "2026-11-30",
-  "credits_remaining": 15957,
+  "credits_remaining": 15956,
   "events": {
     "0c0256e4976c6cc2f31e529e734f2831": {
       "commence_time": "2026-12-01T02:40:00Z",
@@ -1222,8 +1222,19 @@
     },
     "c4b95270452b6b1f7d3e24b0ebbc92a6": {
       "commence_time": "2026-12-01T00:39:00Z",
-      "last_paid_check": null,
-      "lines": {},
+      "h2h_sent": true,
+      "last_paid_check": "2026-11-30T15:54:10Z",
+      "lines": {
+        "fanduel": {
+          "Anthony Stolarz": {
+            "over": -132,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629966069&selectionId=74842534",
+            "point": 22.5,
+            "under": 100,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629966069&selectionId=74842533"
+          }
+        }
+      },
       "matchup": "Philadelphia Flyers @ Toronto Maple Leafs"
     },
     "c7d8345f0df3b99a79c00eefada5673a": {
@@ -13829,6 +13840,39 @@
       ]
     ]
   },
+  "h2h_PHI-TOR": {
+    "fetched": "2026-11-30T15:54:10Z",
+    "value": [
+      [
+        "2026-03-02",
+        "PHI",
+        "TOR",
+        25,
+        31
+      ],
+      [
+        "2026-01-08",
+        "TOR",
+        "PHI",
+        23,
+        23
+      ],
+      [
+        "2025-11-01",
+        "TOR",
+        "PHI",
+        27,
+        33
+      ],
+      [
+        "2025-03-25",
+        "PHI",
+        "TOR",
+        19,
+        30
+      ]
+    ]
+  },
   "h2h_PHI-UTA": {
     "fetched": "2026-11-01T17:31:11Z",
     "value": [
@@ -15294,7 +15338,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-11-30T15:53:11Z",
       "out_at": "2026-11-30T11:01:11Z",
       "player": {
         "first": "Jared",
@@ -17468,7 +17511,7 @@
     ]
   },
   "roster_PHI": {
-    "fetched": "2026-11-29T00:38:10Z",
+    "fetched": "2026-11-30T15:54:10Z",
     "value": [
       "Dan Vladar",
       "Joseph Woll"
@@ -17510,7 +17553,7 @@
     ]
   },
   "roster_TOR": {
-    "fetched": "2026-11-28T12:27:12Z",
+    "fetched": "2026-11-30T15:54:10Z",
     "value": [
       "Artur Akhtyamov",
       "Sergei Bobrovsky",
@@ -18213,6 +18256,12 @@
       "book": null,
       "event_id": "e50f9ea415b1d9ac72776dc7b15ecdc2",
       "goalie": "Stuart Skinner"
+    },
+    "2177": {
+      "at": "2026-11-30T15:54:10Z",
+      "book": null,
+      "event_id": "c4b95270452b6b1f7d3e24b0ebbc92a6",
+      "goalie": "Anthony Stolarz"
     }
   },
   "shot_stats": {
