@@ -963,46 +963,6 @@
       },
       "matchup": "Toronto Maple Leafs @ Pittsburgh Penguins"
     },
-    "3553bd967a739912ede178eb373433b8": {
-      "commence_time": "2026-11-28T01:20:00Z",
-      "h2h_sent": true,
-      "last_paid_check": "2026-11-27T17:36:09Z",
-      "lines": {
-        "draftkings": {
-          "Sergei Murashov": {
-            "over": -105,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA393197991%232383879864_13L42133Q1-389637312Q20",
-            "point": 25.5,
-            "under": -130,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA393197991%232383879865_15L42133Q1458571637Q20"
-          },
-          "Ukko-Pekka Luukkonen": {
-            "over": -125,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA393138292%232383595446_13L42133Q1-1895367418Q20",
-            "point": 23.5,
-            "under": -105,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA393138292%232383595447_15L42133Q184490156Q20"
-          }
-        },
-        "fanduel": {
-          "Sergei Murashov": {
-            "over": -130,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629178639&selectionId=91004572",
-            "point": 23.5,
-            "under": -102,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629178639&selectionId=91004573"
-          },
-          "Ukko-Pekka Luukkonen": {
-            "over": -114,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629154333&selectionId=77455874",
-            "point": 23.5,
-            "under": -114,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629154333&selectionId=77455873"
-          }
-        }
-      },
-      "matchup": "Pittsburgh Penguins @ Buffalo Sabres"
-    },
     "5b55930ad4bc2fc98ab0d37fa53d7a59": {
       "commence_time": "2026-11-29T00:10:00Z",
       "h2h_sent": true,
