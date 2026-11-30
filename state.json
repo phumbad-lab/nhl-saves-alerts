@@ -517,7 +517,7 @@
     }
   },
   "corrections_checked": "2026-11-30",
-  "credits_remaining": 15925,
+  "credits_remaining": 15924,
   "events": {
     "0c0256e4976c6cc2f31e529e734f2831": {
       "commence_time": "2026-12-01T02:40:00Z",
@@ -1214,7 +1214,7 @@
     "e50f9ea415b1d9ac72776dc7b15ecdc2": {
       "commence_time": "2026-12-01T00:40:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-11-30T17:17:10Z",
+      "last_paid_check": "2026-11-30T17:32:17Z",
       "lines": {
         "draftkings": {
           "Stuart Skinner": {
@@ -15250,7 +15250,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-11-30T17:31:17Z",
       "out_at": "2026-11-30T11:01:11Z",
       "player": {
         "first": "Jared",
@@ -17493,12 +17492,6 @@
     ]
   },
   "sent": {
-    "2055": {
-      "at": "2026-11-27T17:32:12Z",
-      "book": null,
-      "event_id": "f59fbb4eb34e72efeecfce2b7adc2198",
-      "goalie": "Jacob Markstrom"
-    },
     "2056": {
       "at": "2026-11-27T17:33:11Z",
       "book": null,
