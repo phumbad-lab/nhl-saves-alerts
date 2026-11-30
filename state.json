@@ -15251,7 +15251,7 @@
       "status": "DTD"
     },
     "SEA:8477955": {
-      "alerted": false,
+      "alerted": true,
       "out_at": "2026-11-30T11:01:11Z",
       "player": {
         "first": "Jared",
