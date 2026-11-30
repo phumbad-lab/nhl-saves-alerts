@@ -15378,6 +15378,8 @@
     "UTA:8479410": {
       "alerted": false,
       "out_at": null,
+      "pending": "OUT",
+      "pending_since": "2026-11-30T18:37:10Z",
       "player": {
         "first": "Mikhail",
         "gp": 106,
