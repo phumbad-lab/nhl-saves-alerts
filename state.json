@@ -638,6 +638,12 @@
       "lines": {},
       "matchup": "Calgary Flames @ Detroit Red Wings"
     },
+    "24951cb0c4ce9bbd312763a6c8752afe": {
+      "commence_time": "2026-12-02T01:10:00Z",
+      "last_paid_check": null,
+      "lines": {},
+      "matchup": "Colorado Avalanche @ Boston Bruins"
+    },
     "274d3542bf8eff313ed96f04ff26e743": {
       "commence_time": "2026-11-29T00:10:00Z",
       "h2h_sent": true,
@@ -1049,6 +1055,12 @@
         }
       },
       "matchup": "San Jose Sharks @ Colorado Avalanche"
+    },
+    "b2ab1be5c7d687498cac7c541dcc4d74": {
+      "commence_time": "2026-12-02T01:10:00Z",
+      "last_paid_check": null,
+      "lines": {},
+      "matchup": "Buffalo Sabres @ Edmonton Oilers"
     },
     "b593db6702ca42144f478008ba894214": {
       "commence_time": "2026-11-29T02:10:00Z",
