@@ -15250,6 +15250,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-11-30T17:38:11Z",
       "out_at": "2026-11-30T11:01:11Z",
       "player": {
         "first": "Jared",
@@ -17492,12 +17493,6 @@
     ]
   },
   "sent": {
-    "2061": {
-      "at": "2026-11-27T17:37:11Z",
-      "book": "DK",
-      "event_id": "978dfc077c2cba5159882a1f65088b8d",
-      "goalie": "Devin Cooley"
-    },
     "2062": {
       "at": "2026-11-27T17:48:12Z",
       "book": "DK",
