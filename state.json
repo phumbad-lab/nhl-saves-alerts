@@ -1083,46 +1083,6 @@
       },
       "matchup": "Montr\u00e9al Canadiens @ Vegas Golden Knights"
     },
-    "6be85c97118cc429ba24770044f011cd": {
-      "commence_time": "2026-11-28T01:10:00Z",
-      "h2h_sent": true,
-      "last_paid_check": "2026-11-27T19:23:10Z",
-      "lines": {
-        "draftkings": {
-          "Philipp Grubauer": {
-            "over": -110,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA392892454%232383995468_13L42133Q1-389637312Q20",
-            "point": 25.5,
-            "under": -125,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA392892454%232383995469_15L42133Q1458571637Q20"
-          },
-          "Tristan Jarry": {
-            "over": -105,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA393190568%232383845654_13L42133Q1-598579072Q20",
-            "point": 22.5,
-            "under": -130,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA393190568%232383845655_15L42133Q1874096526Q20"
-          }
-        },
-        "fanduel": {
-          "Philipp Grubauer": {
-            "over": -120,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629204477&selectionId=74802625",
-            "point": 24.5,
-            "under": -110,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629204477&selectionId=74802624"
-          },
-          "Tristan Jarry": {
-            "over": -136,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629169566&selectionId=74843127",
-            "point": 21.5,
-            "under": 102,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629169566&selectionId=74843126"
-          }
-        }
-      },
-      "matchup": "Seattle Kraken @ Edmonton Oilers"
-    },
     "79a04197d6f55ccaf3fbccea1207874b": {
       "commence_time": "2026-11-29T00:10:00Z",
       "h2h_sent": true,
