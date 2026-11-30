@@ -15239,7 +15239,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-11-30T18:03:11Z",
       "out_at": "2026-11-30T11:01:11Z",
       "player": {
         "first": "Jared",
@@ -17482,24 +17481,6 @@
     ]
   },
   "sent": {
-    "2064": {
-      "at": "2026-11-27T18:03:12Z",
-      "book": null,
-      "event_id": "f59fbb4eb34e72efeecfce2b7adc2198",
-      "goalie": "Logan Thompson"
-    },
-    "2065": {
-      "at": "2026-11-27T18:04:10Z",
-      "book": null,
-      "event_id": "f23fc3f7fb3bfb06c2bee42fcfe8f050",
-      "goalie": "Joel Hofer"
-    },
-    "2066": {
-      "at": "2026-11-27T18:04:10Z",
-      "book": "DK",
-      "event_id": "f23fc3f7fb3bfb06c2bee42fcfe8f050",
-      "goalie": "Casey DeSmith"
-    },
     "2067": {
       "at": "2026-11-27T18:08:16Z",
       "book": null,
