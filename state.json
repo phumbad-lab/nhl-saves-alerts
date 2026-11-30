@@ -15259,6 +15259,7 @@
     },
     "PIT:8476483": {
       "alerted": true,
+      "missing_since": "2026-11-30T23:53:17Z",
       "out_at": "2026-11-28T21:54:11Z",
       "player": {
         "first": "Rickard",
