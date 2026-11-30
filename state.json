@@ -515,7 +515,7 @@
     }
   },
   "corrections_checked": "2026-11-30",
-  "credits_remaining": 15934,
+  "credits_remaining": 15933,
   "events": {
     "0c0256e4976c6cc2f31e529e734f2831": {
       "commence_time": "2026-12-01T02:40:00Z",
@@ -1180,8 +1180,17 @@
     "e50f9ea415b1d9ac72776dc7b15ecdc2": {
       "commence_time": "2026-12-01T00:40:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-11-30T16:46:11Z",
+      "last_paid_check": "2026-11-30T17:01:11Z",
       "lines": {
+        "draftkings": {
+          "Stuart Skinner": {
+            "over": -110,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA393808795%232387977229_13L42133Q1980555505Q20",
+            "point": 19.5,
+            "under": -125,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA393808795%232387977230_15L42133Q1-767247327Q20"
+          }
+        },
         "fanduel": {
           "Stuart Skinner": {
             "over": -120,
@@ -18142,20 +18151,26 @@
       "book": "DK",
       "event_id": "e57f7eecd0a73bcdc59c19bbfac0a67e",
       "goalie": "Joonas Korpisalo"
+    },
+    "2188": {
+      "at": "2026-11-30T17:01:11Z",
+      "book": "DK",
+      "event_id": "e50f9ea415b1d9ac72776dc7b15ecdc2",
+      "goalie": "Stuart Skinner"
     }
   },
   "shot_stats": {
     "adjusted": true,
     "avg_shots": 27.28,
-    "fetched": "2026-11-30T11:00:32Z",
+    "fetched": "2026-11-30T17:01:11Z",
     "raw": {
       "anaheimducks": {
         "sa": 25.78571,
         "sf": 26.64285
       },
       "bostonbruins": {
-        "sa": 27.07692,
-        "sf": 27.6923
+        "sa": 27.11538,
+        "sf": 27.73076
       },
       "buffalosabres": {
         "sa": 28.0,
@@ -18226,7 +18241,7 @@
         "sf": 26.46153
       },
       "ottawasenators": {
-        "sa": 26.46428,
+        "sa": 26.5,
         "sf": 26.28571
       },
       "philadelphiaflyers": {
@@ -18251,7 +18266,7 @@
       },
       "tampabaylightning": {
         "sa": 24.88461,
-        "sf": 28.46153
+        "sf": 28.5
       },
       "torontomapleleafs": {
         "sa": 29.21428,
@@ -18262,8 +18277,8 @@
         "sf": 29.42857
       },
       "vancouvercanucks": {
-        "sa": 31.20689,
-        "sf": 22.68965
+        "sa": 31.24137,
+        "sf": 22.72413
       },
       "vegasgoldenknights": {
         "sa": 25.82142,
@@ -19247,7 +19262,7 @@
     "version": 5
   },
   "skaters_ANA": {
-    "fetched": "2026-11-30T11:00:32Z",
+    "fetched": "2026-11-30T17:01:11Z",
     "value": [
       8473986,
       8475798,
@@ -19275,7 +19290,7 @@
     ]
   },
   "skaters_BOS": {
-    "fetched": "2026-11-30T11:00:32Z",
+    "fetched": "2026-11-30T17:01:11Z",
     "value": [
       8476374,
       8476854,
@@ -19293,6 +19308,7 @@
       8481219,
       8482175,
       8482177,
+      8482213,
       8482511,
       8483017,
       8483489,
@@ -19327,7 +19343,7 @@
     ]
   },
   "skaters_CGY": {
-    "fetched": "2026-11-30T11:00:32Z",
+    "fetched": "2026-11-30T17:01:11Z",
     "value": [
       8474150,
       8476456,
@@ -19383,7 +19399,7 @@
     ]
   },
   "skaters_COL": {
-    "fetched": "2026-11-30T11:00:32Z",
+    "fetched": "2026-11-30T17:01:11Z",
     "value": [
       8470613,
       8475172,
@@ -19548,7 +19564,7 @@
     ]
   },
   "skaters_NYI": {
-    "fetched": "2026-11-30T11:00:32Z",
+    "fetched": "2026-11-30T17:01:11Z",
     "value": [
       8475151,
       8475170,
@@ -19562,6 +19578,7 @@
       8477500,
       8477506,
       8477950,
+      8478115,
       8478445,
       8479378,
       8481014,
@@ -19663,7 +19680,7 @@
     ]
   },
   "skaters_SEA": {
-    "fetched": "2026-11-30T11:01:11Z",
+    "fetched": "2026-11-30T17:01:11Z",
     "value": [
       8474586,
       8476457,
@@ -19719,7 +19736,7 @@
     ]
   },
   "skaters_STL": {
-    "fetched": "2026-11-30T11:00:32Z",
+    "fetched": "2026-11-30T17:01:11Z",
     "value": [
       8475764,
       8476892,
@@ -19838,7 +19855,7 @@
     ]
   },
   "skaters_VAN": {
-    "fetched": "2026-11-30T11:00:32Z",
+    "fetched": "2026-11-30T17:01:11Z",
     "value": [
       8474568,
       8475848,
@@ -19857,6 +19874,7 @@
       8482055,
       8482079,
       8483395,
+      8483467,
       8483476,
       8483499,
       8483678,
