@@ -15328,7 +15328,7 @@
       "status": "OUT"
     },
     "SEA:8482259": {
-      "alerted": false,
+      "alerted": true,
       "out_at": "2026-11-30T19:21:13Z",
       "player": {
         "first": "Bobby",
