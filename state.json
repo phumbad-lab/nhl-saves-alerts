@@ -15281,7 +15281,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-11-30T15:22:15Z",
       "out_at": "2026-11-30T11:01:11Z",
       "player": {
         "first": "Jared",
@@ -20017,7 +20016,7 @@
     ]
   },
   "team_abbrevs": {
-    "fetched": "2026-11-29T15:23:10Z",
+    "fetched": "2026-11-30T15:23:12Z",
     "value": {
       "anaheimducks": "ANA",
       "bostonbruins": "BOS",
