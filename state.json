@@ -15091,7 +15091,7 @@
       "status": "OUT"
     },
     "BOS:8477956": {
-      "alerted": false,
+      "alerted": true,
       "out_at": "2026-11-30T15:56:12Z",
       "player": {
         "first": "David",
@@ -15347,7 +15347,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-11-30T15:59:16Z",
       "out_at": "2026-11-30T11:01:11Z",
       "player": {
         "first": "Jared",
