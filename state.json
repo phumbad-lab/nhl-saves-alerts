@@ -15281,6 +15281,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-11-30T15:27:11Z",
       "out_at": "2026-11-30T11:01:11Z",
       "player": {
         "first": "Jared",
@@ -17540,12 +17541,6 @@
     ]
   },
   "sent": {
-    "2042": {
-      "at": "2026-11-27T15:26:17Z",
-      "book": null,
-      "event_id": "26c93a0fb3baf8842c064fe3aad7082d",
-      "goalie": "Semyon Varlamov"
-    },
     "2043": {
       "at": "2026-11-27T15:33:10Z",
       "book": null,
