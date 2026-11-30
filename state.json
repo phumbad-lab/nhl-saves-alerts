@@ -15304,6 +15304,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-11-30T23:02:17Z",
       "out_at": "2026-11-30T11:01:11Z",
       "player": {
         "first": "Jared",
@@ -18054,11 +18055,11 @@
   "shot_stats": {
     "adjusted": true,
     "avg_shots": 27.28,
-    "fetched": "2026-11-30T17:01:11Z",
+    "fetched": "2026-11-30T23:02:17Z",
     "raw": {
       "anaheimducks": {
         "sa": 25.78571,
-        "sf": 26.64285
+        "sf": 26.67857
       },
       "bostonbruins": {
         "sa": 27.11538,
@@ -18074,7 +18075,7 @@
       },
       "carolinahurricanes": {
         "sa": 22.15384,
-        "sf": 33.46153
+        "sf": 33.5
       },
       "chicagoblackhawks": {
         "sa": 30.29629,
@@ -18090,7 +18091,7 @@
       },
       "dallasstars": {
         "sa": 24.76923,
-        "sf": 25.88461
+        "sf": 25.92307
       },
       "detroitredwings": {
         "sa": 25.73076,
@@ -18105,7 +18106,7 @@
         "sf": 28.7037
       },
       "losangeleskings": {
-        "sa": 27.91666,
+        "sa": 27.95833,
         "sf": 27.16666
       },
       "minnesotawild": {
@@ -18117,31 +18118,31 @@
         "sf": 27.29629
       },
       "nashvillepredators": {
-        "sa": 29.76923,
-        "sf": 26.46153
+        "sa": 29.77777,
+        "sf": 26.51851
       },
       "newjerseydevils": {
-        "sa": 25.96296,
+        "sa": 26.0,
         "sf": 32.59259
       },
       "newyorkislanders": {
         "sa": 28.42307,
-        "sf": 26.07692
+        "sf": 26.11538
       },
       "newyorkrangers": {
         "sa": 26.61538,
         "sf": 26.46153
       },
       "ottawasenators": {
-        "sa": 26.5,
-        "sf": 26.28571
+        "sa": 26.5862,
+        "sf": 26.41379
       },
       "philadelphiaflyers": {
         "sa": 27.48275,
         "sf": 24.44827
       },
       "pittsburghpenguins": {
-        "sa": 27.5,
+        "sa": 27.46153,
         "sf": 28.26923
       },
       "sanjosesharks": {
@@ -18154,7 +18155,7 @@
       },
       "stlouisblues": {
         "sa": 29.81481,
-        "sf": 26.25925
+        "sf": 26.29629
       },
       "tampabaylightning": {
         "sa": 24.88461,
@@ -18162,10 +18163,10 @@
       },
       "torontomapleleafs": {
         "sa": 29.21428,
-        "sf": 27.21428
+        "sf": 27.17857
       },
       "utahmammoth": {
-        "sa": 24.92857,
+        "sa": 24.96428,
         "sf": 29.42857
       },
       "vancouvercanucks": {
@@ -18177,15 +18178,15 @@
         "sf": 29.07142
       },
       "washingtoncapitals": {
-        "sa": 26.625,
+        "sa": 26.66666,
         "sf": 29.25
       },
       "winnipegjets": {
-        "sa": 28.25,
-        "sf": 27.03571
+        "sa": 28.28571,
+        "sf": 27.07142
       }
     },
-    "save_pct": 0.8853,
+    "save_pct": 0.8854,
     "season": "20262027",
     "teams": {
       "anaheimducks": {
@@ -19154,7 +19155,7 @@
     "version": 5
   },
   "skaters_ANA": {
-    "fetched": "2026-11-30T17:01:11Z",
+    "fetched": "2026-11-30T23:02:17Z",
     "value": [
       8473986,
       8475798,
@@ -19182,7 +19183,7 @@
     ]
   },
   "skaters_BOS": {
-    "fetched": "2026-11-30T17:01:11Z",
+    "fetched": "2026-11-30T23:02:17Z",
     "value": [
       8476374,
       8476854,
@@ -19235,7 +19236,7 @@
     ]
   },
   "skaters_CGY": {
-    "fetched": "2026-11-30T17:01:11Z",
+    "fetched": "2026-11-30T23:02:17Z",
     "value": [
       8474150,
       8476456,
@@ -19291,7 +19292,7 @@
     ]
   },
   "skaters_COL": {
-    "fetched": "2026-11-30T17:01:11Z",
+    "fetched": "2026-11-30T23:02:17Z",
     "value": [
       8470613,
       8475172,
@@ -19457,7 +19458,7 @@
     ]
   },
   "skaters_NYI": {
-    "fetched": "2026-11-30T17:01:11Z",
+    "fetched": "2026-11-30T23:02:17Z",
     "value": [
       8475151,
       8475170,
@@ -19572,7 +19573,7 @@
     ]
   },
   "skaters_SEA": {
-    "fetched": "2026-11-30T17:01:11Z",
+    "fetched": "2026-11-30T23:02:17Z",
     "value": [
       8474586,
       8476457,
@@ -19628,7 +19629,7 @@
     ]
   },
   "skaters_STL": {
-    "fetched": "2026-11-30T17:01:11Z",
+    "fetched": "2026-11-30T23:02:17Z",
     "value": [
       8475764,
       8476892,
@@ -19747,7 +19748,7 @@
     ]
   },
   "skaters_VAN": {
-    "fetched": "2026-11-30T17:01:11Z",
+    "fetched": "2026-11-30T23:02:17Z",
     "value": [
       8474568,
       8475848,
