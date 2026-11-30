@@ -15319,7 +15319,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-11-30T19:40:16Z",
       "out_at": "2026-11-30T11:01:11Z",
       "player": {
         "first": "Jared",
@@ -17562,18 +17561,6 @@
     ]
   },
   "sent": {
-    "2080": {
-      "at": "2026-11-27T19:40:17Z",
-      "book": null,
-      "event_id": "f4f067c12199285d9589564210a2a7d5",
-      "goalie": "John Gibson"
-    },
-    "2081": {
-      "at": "2026-11-27T19:40:17Z",
-      "book": null,
-      "event_id": "e455a88aa787a29717a862a536046895",
-      "goalie": "Dennis Hildeby"
-    },
     "2082": {
       "at": "2026-11-27T19:53:10Z",
       "book": "DK",
