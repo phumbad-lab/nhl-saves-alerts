@@ -15304,6 +15304,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-11-30T22:16:12Z",
       "out_at": "2026-11-30T11:01:11Z",
       "player": {
         "first": "Jared",
@@ -17546,12 +17547,6 @@
     ]
   },
   "sent": {
-    "2094": {
-      "at": "2026-11-27T22:15:18Z",
-      "book": "DK",
-      "event_id": "05bd16c51ce4454e77900af56cd8997c",
-      "goalie": "Spencer Knight"
-    },
     "2095": {
       "at": "2026-11-28T11:08:10Z",
       "book": null,
