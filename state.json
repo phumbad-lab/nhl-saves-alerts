@@ -1,5 +1,15 @@
 {
   "channel_posts": {
+    "0c0256e4976c6cc2f31e529e734f2831|Jacob Fowler": {
+      "alt": {},
+      "lines": {
+        "FD": 25.5
+      },
+      "mid": 409,
+      "side": "OVER",
+      "start": "2026-12-01T02:40:00Z",
+      "text": "Fowler (MTL) - MTL@UTA 9:40PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.629905593&selectionId=92532103\u0004o25.5\u0005"
+    },
     "e57f7eecd0a73bcdc59c19bbfac0a67e|Joonas Korpisalo": {
       "alt": {},
       "lines": {
@@ -19905,6 +19915,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088325,
+  "tg_offset": 69088326,
   "watch": {}
 }
