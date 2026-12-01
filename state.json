@@ -588,7 +588,7 @@
     }
   },
   "corrections_checked": "2026-12-01",
-  "credits_remaining": 19929,
+  "credits_remaining": 19928,
   "events": {
     "0c0256e4976c6cc2f31e529e734f2831": {
       "commence_time": "2026-12-01T02:40:00Z",
@@ -673,7 +673,7 @@
     "18f5021e317bfc92f99f41354a3004ae": {
       "commence_time": "2026-12-02T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-01T15:54:11Z",
+      "last_paid_check": "2026-12-01T16:09:16Z",
       "lines": {
         "fanduel": {
           "Daniil Tarasov": {
@@ -15220,6 +15220,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-01T16:09:16Z",
       "out_at": "2026-12-01T11:01:12Z",
       "player": {
         "first": "Jared",
@@ -15289,8 +15290,6 @@
     "TBL:8476453": {
       "alerted": false,
       "out_at": null,
-      "pending": "OUT",
-      "pending_since": "2026-12-01T16:05:14Z",
       "player": {
         "first": "Nikita",
         "gp": 102,
@@ -15306,10 +15305,8 @@
       "status": "DTD"
     },
     "TBL:8479542": {
-      "alerted": true,
-      "out_at": "2026-11-28T21:48:11Z",
-      "pending": "OUT",
-      "pending_since": "2026-12-01T16:03:13Z",
+      "alerted": false,
+      "out_at": "2026-12-01T16:09:16Z",
       "player": {
         "first": "Brandon",
         "gp": 93,
@@ -15322,7 +15319,7 @@
         "toi": 19.9
       },
       "seen": "2026-11-28T21:48:11Z",
-      "status": "DTD"
+      "status": "OUT"
     },
     "UTA:8477951": {
       "alerted": true,
@@ -19446,7 +19443,7 @@
     ]
   },
   "skaters_TBL": {
-    "fetched": "2026-11-29T11:00:22Z",
+    "fetched": "2026-12-01T16:09:16Z",
     "value": [
       8474151,
       8474590,
