@@ -576,7 +576,7 @@
     }
   },
   "corrections_checked": "2026-12-01",
-  "credits_remaining": 19951,
+  "credits_remaining": 19950,
   "events": {
     "0c0256e4976c6cc2f31e529e734f2831": {
       "commence_time": "2026-12-01T02:40:00Z",
@@ -725,14 +725,14 @@
     "8cc194f857794535b569d3138dbcb2fe": {
       "commence_time": "2026-12-02T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-01T12:09:12Z",
+      "last_paid_check": "2026-12-01T14:10:17Z",
       "lines": {
         "fanduel": {
           "Ilya Sorokin": {
-            "over": -125,
+            "over": -112,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630188452&selectionId=75039652",
             "point": 24.5,
-            "under": -106,
+            "under": -118,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630188452&selectionId=75039651"
           }
         }
@@ -14862,8 +14862,6 @@
     "CAR:8477940": {
       "alerted": true,
       "out_at": "2026-12-01T00:02:11Z",
-      "pending": "DTD",
-      "pending_since": "2026-12-01T14:05:15Z",
       "player": {
         "first": "Nikolaj",
         "gp": 105,
@@ -14876,7 +14874,7 @@
         "toi": 16.5
       },
       "seen": "2026-11-21T21:35:14Z",
-      "status": "OUT"
+      "status": "DTD"
     },
     "CGY:8480860": {
       "alerted": true,
@@ -15033,6 +15031,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-01T14:10:17Z",
       "out_at": "2026-12-01T11:01:12Z",
       "player": {
         "first": "Jared",
