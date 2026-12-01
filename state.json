@@ -588,7 +588,7 @@
     }
   },
   "corrections_checked": "2026-12-01",
-  "credits_remaining": 19928,
+  "credits_remaining": 19926,
   "events": {
     "0c0256e4976c6cc2f31e529e734f2831": {
       "commence_time": "2026-12-01T02:40:00Z",
@@ -753,7 +753,7 @@
     "73f5b6d09294aee7eca8a4fa6e6d4edf": {
       "commence_time": "2026-12-02T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-01T15:56:12Z",
+      "last_paid_check": "2026-12-01T16:11:14Z",
       "lines": {
         "draftkings": {
           "Logan Thompson": {
@@ -845,7 +845,7 @@
     "b2ab1be5c7d687498cac7c541dcc4d74": {
       "commence_time": "2026-12-02T01:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-01T15:56:12Z",
+      "last_paid_check": "2026-12-01T16:11:14Z",
       "lines": {
         "draftkings": {
           "Devon Levi": {
@@ -15220,7 +15220,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-01T16:09:16Z",
       "out_at": "2026-12-01T11:01:12Z",
       "player": {
         "first": "Jared",
@@ -15290,6 +15289,8 @@
     "TBL:8476453": {
       "alerted": false,
       "out_at": null,
+      "pending": "OUT",
+      "pending_since": "2026-12-01T16:11:14Z",
       "player": {
         "first": "Nikita",
         "gp": 102,
