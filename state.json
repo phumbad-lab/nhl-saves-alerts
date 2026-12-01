@@ -1032,7 +1032,7 @@
       "matchup": "Minnesota Wild @ Anaheim Ducks"
     },
     "e50f9ea415b1d9ac72776dc7b15ecdc2": {
-      "commence_time": "2026-12-01T00:40:00Z",
+      "commence_time": "2026-12-01T00:45:00Z",
       "h2h_sent": true,
       "last_paid_check": "2026-12-01T00:37:11Z",
       "lines": {
@@ -15025,6 +15025,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-01T00:43:17Z",
       "out_at": "2026-11-30T11:01:11Z",
       "player": {
         "first": "Jared",
