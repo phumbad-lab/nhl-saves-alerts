@@ -15463,7 +15463,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-01T23:33:16Z",
       "out_at": "2026-12-01T11:01:12Z",
       "player": {
         "first": "Jared",
@@ -15613,6 +15612,23 @@
         "toi": 16.9
       },
       "seen": "2026-11-27T22:15:18Z",
+      "status": "OUT"
+    },
+    "VAN:8484798": {
+      "alerted": false,
+      "out_at": "2026-12-01T23:37:10Z",
+      "player": {
+        "first": "Zeev",
+        "gp": 74,
+        "id": 8484798,
+        "last": "Buium",
+        "pos": "D",
+        "role": "defense",
+        "shots": 68,
+        "sog": 0.9,
+        "toi": 21.1
+      },
+      "seen": "2026-12-01T23:37:10Z",
       "status": "OUT"
     },
     "WSH:8479345": {
