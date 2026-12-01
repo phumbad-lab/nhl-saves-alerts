@@ -14874,7 +14874,7 @@
       "status": "OUT"
     },
     "SEA:8477955": {
-      "alerted": false,
+      "alerted": true,
       "out_at": "2026-12-01T11:01:12Z",
       "player": {
         "first": "Jared",
