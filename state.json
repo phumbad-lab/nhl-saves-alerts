@@ -638,7 +638,7 @@
     }
   },
   "corrections_checked": "2026-12-01",
-  "credits_remaining": 19867,
+  "credits_remaining": 19866,
   "events": {
     "0c0256e4976c6cc2f31e529e734f2831": {
       "commence_time": "2026-12-01T02:40:00Z",
@@ -1114,18 +1114,25 @@
     "d54abe02837015c791eca34685669b40": {
       "commence_time": "2026-12-02T03:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-01T19:54:12Z",
+      "last_paid_check": "2026-12-01T20:10:16Z",
       "lines": {
         "draftkings": {
           "Laurent Brossoit": {
-            "over": -120,
+            "over": -115,
             "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA394415735%232389823747_13L42133Q1-1895367418Q20",
             "point": 23.5,
-            "under": -110,
+            "under": -115,
             "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA394415735%232389823748_15L42133Q184490156Q20"
           }
         },
         "fanduel": {
+          "Jesper Wallstedt": {
+            "over": -130,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630319129&selectionId=78172460",
+            "point": 24.5,
+            "under": -102,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630319129&selectionId=78172459"
+          },
           "Laurent Brossoit": {
             "over": -114,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630302210&selectionId=96409455",
@@ -18095,6 +18102,12 @@
       "book": "DK",
       "event_id": "f20ffee436df5e851cd1a97a25a087e4",
       "goalie": "Jake Oettinger"
+    },
+    "2255": {
+      "at": "2026-12-01T20:10:16Z",
+      "book": null,
+      "event_id": "d54abe02837015c791eca34685669b40",
+      "goalie": "Jesper Wallstedt"
     }
   },
   "shot_stats": {
