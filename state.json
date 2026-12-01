@@ -15291,6 +15291,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-01T17:01:13Z",
       "out_at": "2026-12-01T11:01:12Z",
       "player": {
         "first": "Jared",
@@ -17874,7 +17875,7 @@
   "shot_stats": {
     "adjusted": true,
     "avg_shots": 27.27,
-    "fetched": "2026-12-01T11:00:30Z",
+    "fetched": "2026-12-01T17:01:13Z",
     "raw": {
       "anaheimducks": {
         "sa": 25.78571,
@@ -17937,7 +17938,7 @@
         "sf": 27.42857
       },
       "nashvillepredators": {
-        "sa": 29.77777,
+        "sa": 29.81481,
         "sf": 26.51851
       },
       "newjerseydevils": {
@@ -17954,7 +17955,7 @@
       },
       "ottawasenators": {
         "sa": 26.5862,
-        "sf": 26.41379
+        "sf": 26.44827
       },
       "philadelphiaflyers": {
         "sa": 27.6,
@@ -19082,7 +19083,7 @@
     ]
   },
   "skaters_CHI": {
-    "fetched": "2026-12-01T11:00:30Z",
+    "fetched": "2026-12-01T17:01:13Z",
     "value": [
       8474013,
       8474141,
@@ -19248,7 +19249,7 @@
     ]
   },
   "skaters_MTL": {
-    "fetched": "2026-12-01T11:00:30Z",
+    "fetched": "2026-12-01T17:01:13Z",
     "value": [
       8475184,
       8476479,
@@ -19448,7 +19449,7 @@
     ]
   },
   "skaters_STL": {
-    "fetched": "2026-12-01T11:00:30Z",
+    "fetched": "2026-12-01T17:01:13Z",
     "value": [
       8475764,
       8476892,
@@ -19536,7 +19537,7 @@
     ]
   },
   "skaters_UTA": {
-    "fetched": "2026-12-01T11:00:30Z",
+    "fetched": "2026-12-01T17:01:13Z",
     "value": [
       8475314,
       8476389,
