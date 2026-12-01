@@ -588,7 +588,7 @@
     }
   },
   "corrections_checked": "2026-12-01",
-  "credits_remaining": 19923,
+  "credits_remaining": 19922,
   "events": {
     "0c0256e4976c6cc2f31e529e734f2831": {
       "commence_time": "2026-12-01T02:40:00Z",
@@ -673,8 +673,17 @@
     "18f5021e317bfc92f99f41354a3004ae": {
       "commence_time": "2026-12-02T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-01T16:09:16Z",
+      "last_paid_check": "2026-12-01T16:25:14Z",
       "lines": {
+        "draftkings": {
+          "Daniil Tarasov": {
+            "over": -130,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA394094818%232389689932_13L42133Q1-598579072Q20",
+            "point": 22.5,
+            "under": -105,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA394094818%232389689933_15L42133Q1874096526Q20"
+          }
+        },
         "fanduel": {
           "Daniil Tarasov": {
             "over": 102,
@@ -17837,6 +17846,12 @@
       "book": "DK",
       "event_id": "24951cb0c4ce9bbd312763a6c8752afe",
       "goalie": "Jeremy Swayman"
+    },
+    "2227": {
+      "at": "2026-12-01T16:25:14Z",
+      "book": "DK",
+      "event_id": "18f5021e317bfc92f99f41354a3004ae",
+      "goalie": "Daniil Tarasov"
     }
   },
   "shot_stats": {
