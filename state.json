@@ -15423,24 +15423,6 @@
       "seen": "2026-11-13T02:08:11Z",
       "status": "OUT"
     },
-    "DAL:8478449": {
-      "alerted": false,
-      "missing_since": "2026-12-01T19:52:12Z",
-      "out_at": null,
-      "player": {
-        "first": "Roope",
-        "gp": 79,
-        "id": 8478449,
-        "last": "Hintz",
-        "pos": "C",
-        "role": "shooter",
-        "shots": 173,
-        "sog": 2.2,
-        "toi": 17.0
-      },
-      "seen": "2026-11-29T03:30:20Z",
-      "status": "DTD"
-    },
     "MIN:8480800": {
       "alerted": true,
       "out_at": "2026-11-21T18:48:10Z",
