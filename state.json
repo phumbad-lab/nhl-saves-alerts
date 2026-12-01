@@ -576,7 +576,7 @@
     }
   },
   "corrections_checked": "2026-12-01",
-  "credits_remaining": 19949,
+  "credits_remaining": 19948,
   "events": {
     "0c0256e4976c6cc2f31e529e734f2831": {
       "commence_time": "2026-12-01T02:40:00Z",
@@ -725,7 +725,7 @@
     "8cc194f857794535b569d3138dbcb2fe": {
       "commence_time": "2026-12-02T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-01T14:25:19Z",
+      "last_paid_check": "2026-12-01T14:41:11Z",
       "lines": {
         "fanduel": {
           "Ilya Sorokin": {
@@ -15031,6 +15031,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-01T14:41:11Z",
       "out_at": "2026-12-01T11:01:12Z",
       "player": {
         "first": "Jared",
@@ -17273,12 +17274,6 @@
     ]
   },
   "sent": {
-    "2125": {
-      "at": "2026-11-28T14:40:19Z",
-      "book": "DK",
-      "event_id": "2b6e5d5ff42cf859e0a34051ee14caf2",
-      "goalie": "Ilya Sorokin"
-    },
     "2126": {
       "at": "2026-11-28T15:42:13Z",
       "book": null,
