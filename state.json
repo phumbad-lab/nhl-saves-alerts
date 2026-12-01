@@ -588,7 +588,7 @@
     }
   },
   "corrections_checked": "2026-12-01",
-  "credits_remaining": 19916,
+  "credits_remaining": 19914,
   "events": {
     "0c0256e4976c6cc2f31e529e734f2831": {
       "commence_time": "2026-12-01T02:40:00Z",
@@ -771,23 +771,30 @@
     "73f5b6d09294aee7eca8a4fa6e6d4edf": {
       "commence_time": "2026-12-02T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-01T16:27:11Z",
+      "last_paid_check": "2026-12-01T16:42:12Z",
       "lines": {
         "draftkings": {
           "Logan Thompson": {
-            "over": -110,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA394092119%232389667861_13L42133Q1-1959470774Q20",
-            "point": 20.5,
-            "under": -125,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA394092119%232389667862_15L42133Q1-1449474Q20"
+            "over": -130,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA394092119%232389668301_13L42133Q1980555505Q20",
+            "point": 19.5,
+            "under": -105,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA394092119%232389668302_15L42133Q1-767247327Q20"
           }
         },
         "fanduel": {
+          "Kevin Lankinen": {
+            "over": -110,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630264102&selectionId=74923651",
+            "point": 25.5,
+            "under": -120,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630264102&selectionId=74923650"
+          },
           "Logan Thompson": {
-            "over": -112,
+            "over": -114,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630249652&selectionId=75074479",
             "point": 20.5,
-            "under": -118,
+            "under": -114,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630249652&selectionId=75074478"
           }
         }
@@ -863,7 +870,7 @@
     "b2ab1be5c7d687498cac7c541dcc4d74": {
       "commence_time": "2026-12-02T01:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-01T16:27:11Z",
+      "last_paid_check": "2026-12-01T16:42:12Z",
       "lines": {
         "draftkings": {
           "Devon Levi": {
@@ -15238,6 +15245,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-01T16:42:12Z",
       "out_at": "2026-12-01T11:01:12Z",
       "player": {
         "first": "Jared",
@@ -17834,6 +17842,12 @@
       "book": "DK",
       "event_id": "18f5021e317bfc92f99f41354a3004ae",
       "goalie": "Daniil Tarasov"
+    },
+    "2228": {
+      "at": "2026-12-01T16:42:12Z",
+      "book": null,
+      "event_id": "73f5b6d09294aee7eca8a4fa6e6d4edf",
+      "goalie": "Kevin Lankinen"
     }
   },
   "shot_stats": {
