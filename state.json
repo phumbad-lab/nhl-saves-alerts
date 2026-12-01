@@ -586,7 +586,7 @@
     }
   },
   "corrections_checked": "2026-12-01",
-  "credits_remaining": 19934,
+  "credits_remaining": 19932,
   "events": {
     "0c0256e4976c6cc2f31e529e734f2831": {
       "commence_time": "2026-12-01T02:40:00Z",
@@ -751,8 +751,17 @@
     "73f5b6d09294aee7eca8a4fa6e6d4edf": {
       "commence_time": "2026-12-02T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-01T15:40:21Z",
+      "last_paid_check": "2026-12-01T15:56:12Z",
       "lines": {
+        "draftkings": {
+          "Logan Thompson": {
+            "over": -110,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA394092119%232389667861_13L42133Q1-1959470774Q20",
+            "point": 20.5,
+            "under": -125,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA394092119%232389667862_15L42133Q1-1449474Q20"
+          }
+        },
         "fanduel": {
           "Logan Thompson": {
             "over": -112,
@@ -825,14 +834,14 @@
     "b2ab1be5c7d687498cac7c541dcc4d74": {
       "commence_time": "2026-12-02T01:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-01T15:40:21Z",
+      "last_paid_check": "2026-12-01T15:56:12Z",
       "lines": {
         "draftkings": {
           "Devon Levi": {
-            "over": -130,
+            "over": -110,
             "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA394096212%232389294116_13L42133Q1-598579072Q20",
             "point": 22.5,
-            "under": -105,
+            "under": -120,
             "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA394096212%232389294117_15L42133Q1874096526Q20"
           }
         },
@@ -17806,6 +17815,12 @@
     "2223": {
       "at": "2026-12-01T15:40:21Z",
       "book": null,
+      "event_id": "73f5b6d09294aee7eca8a4fa6e6d4edf",
+      "goalie": "Logan Thompson"
+    },
+    "2224": {
+      "at": "2026-12-01T15:56:12Z",
+      "book": "DK",
       "event_id": "73f5b6d09294aee7eca8a4fa6e6d4edf",
       "goalie": "Logan Thompson"
     }
