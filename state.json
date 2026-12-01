@@ -24,6 +24,18 @@
       "start": "2026-12-01T00:39:00Z",
       "text": "Stolarz (TOR) - PHI@TOR 7:39PM\n\ud83d\udc49 in at DK \u0003https://sportsbook.draftkings.com/?outcomes=0QA393806478%232387628190_15L42133Q184490156Q20\u0004u23.5\u0005\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.629966069&selectionId=74842533\u0004u23.5\u0005"
     },
+    "e50f9ea415b1d9ac72776dc7b15ecdc2|Drew Commesso": {
+      "alt": {
+        "FD": 24.5
+      },
+      "lines": {
+        "DK": 26.5
+      },
+      "mid": 416,
+      "side": "UNDER",
+      "start": "2026-12-01T00:40:00Z",
+      "text": "Commesso (CHI) - CHI@WPG 7:40PM\n\ud83d\udc49 in at DK \u0003https://sportsbook.draftkings.com/?outcomes=0QA393808248%232388372535_15L42133Q11150106798Q20\u0004u26.5\u0005\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.630019838&selectionId=74315237\u0004u24.5\u0005"
+    },
     "e57f7eecd0a73bcdc59c19bbfac0a67e|Brandon Bussi": {
       "alt": {
         "DK": 21.5
@@ -529,7 +541,7 @@
     }
   },
   "corrections_checked": "2026-11-30",
-  "credits_remaining": 19983,
+  "credits_remaining": 19980,
   "events": {
     "0c0256e4976c6cc2f31e529e734f2831": {
       "commence_time": "2026-12-01T02:40:00Z",
@@ -1022,37 +1034,37 @@
     "e50f9ea415b1d9ac72776dc7b15ecdc2": {
       "commence_time": "2026-12-01T00:40:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-11-30T20:06:11Z",
+      "last_paid_check": "2026-12-01T00:37:11Z",
       "lines": {
         "draftkings": {
           "Drew Commesso": {
-            "over": -130,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA393808248%232388525225_13L42133Q1-389637312Q20",
-            "point": 25.5,
-            "under": -105,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA393808248%232388525226_15L42133Q1458571637Q20"
+            "over": -105,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA393808248%232388372534_13L42133Q1-54034395Q20",
+            "point": 26.5,
+            "under": -130,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA393808248%232388372535_15L42133Q11150106798Q20"
           },
           "Stuart Skinner": {
-            "over": -110,
+            "over": -115,
             "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA393808795%232387977229_13L42133Q1980555505Q20",
             "point": 19.5,
-            "under": -125,
+            "under": -120,
             "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA393808795%232387977230_15L42133Q1-767247327Q20"
           }
         },
         "fanduel": {
           "Drew Commesso": {
-            "over": -112,
+            "over": -130,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630019838&selectionId=74315236",
-            "point": 25.5,
-            "under": -118,
+            "point": 24.5,
+            "under": -102,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630019838&selectionId=74315237"
           },
           "Stuart Skinner": {
-            "over": -120,
+            "over": -128,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629959582&selectionId=74079397",
             "point": 19.5,
-            "under": -110,
+            "under": -104,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629959582&selectionId=74079396"
           }
         }
@@ -19604,6 +19616,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088328,
+  "tg_offset": 69088329,
   "watch": {}
 }
