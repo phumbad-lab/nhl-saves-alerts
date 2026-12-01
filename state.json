@@ -13,6 +13,16 @@
       "start": "2026-12-01T02:40:00Z",
       "text": "Fowler (MTL) - MTL@UTA 9:40PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.629905593&selectionId=92532103\u0004o25.5\u0005"
     },
+    "8cc194f857794535b569d3138dbcb2fe|Ilya Sorokin": {
+      "alt": {},
+      "lines": {
+        "FD": 24.5
+      },
+      "mid": 424,
+      "side": "OVER",
+      "start": "2026-12-02T00:10:00Z",
+      "text": "Sorokin (NYI) - FLA@NYI 7:10PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.630188452&selectionId=75039652\u0004o24.5\u0005"
+    },
     "c4b95270452b6b1f7d3e24b0ebbc92a6|Anthony Stolarz": {
       "alt": {
         "FD": 23.5
@@ -19505,6 +19515,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088329,
+  "tg_offset": 69088330,
   "watch": {}
 }
