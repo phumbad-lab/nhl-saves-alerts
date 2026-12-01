@@ -14,7 +14,9 @@
       "text": "Fowler (MTL) - MTL@UTA 9:40PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.629905593&selectionId=92532103\u0004o25.5\u0005"
     },
     "8cc194f857794535b569d3138dbcb2fe|Ilya Sorokin": {
-      "alt": {},
+      "alt": {
+        "DK": 24.5
+      },
       "lines": {
         "FD": 24.5
       },
@@ -586,7 +588,7 @@
     }
   },
   "corrections_checked": "2026-12-01",
-  "credits_remaining": 19932,
+  "credits_remaining": 19931,
   "events": {
     "0c0256e4976c6cc2f31e529e734f2831": {
       "commence_time": "2026-12-01T02:40:00Z",
@@ -777,14 +779,23 @@
     "8cc194f857794535b569d3138dbcb2fe": {
       "commence_time": "2026-12-02T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-01T15:42:12Z",
+      "last_paid_check": "2026-12-01T15:57:16Z",
       "lines": {
+        "draftkings": {
+          "Ilya Sorokin": {
+            "over": -115,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA394090927%232389667464_13L42133Q1-1695742073Q20",
+            "point": 24.5,
+            "under": -115,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA394090927%232389667465_15L42133Q1731448625Q20"
+          }
+        },
         "fanduel": {
           "Ilya Sorokin": {
             "over": -114,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630188452&selectionId=75039652",
             "point": 24.5,
-            "under": -114,
+            "under": -118,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630188452&selectionId=75039651"
           }
         }
@@ -17823,6 +17834,12 @@
       "book": "DK",
       "event_id": "73f5b6d09294aee7eca8a4fa6e6d4edf",
       "goalie": "Logan Thompson"
+    },
+    "2225": {
+      "at": "2026-12-01T15:57:16Z",
+      "book": "DK",
+      "event_id": "8cc194f857794535b569d3138dbcb2fe",
+      "goalie": "Ilya Sorokin"
     }
   },
   "shot_stats": {
