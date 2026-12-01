@@ -15465,7 +15465,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-01T18:59:12Z",
       "out_at": "2026-12-01T11:01:12Z",
       "player": {
         "first": "Jared",
@@ -17710,18 +17709,6 @@
     ]
   },
   "sent": {
-    "2147": {
-      "at": "2026-11-28T18:59:16Z",
-      "book": "DK",
-      "event_id": "b23cbb8c5378e792e7ac624fec34b7f5",
-      "goalie": "Scott Wedgewood"
-    },
-    "2148": {
-      "at": "2026-11-28T18:59:16Z",
-      "book": "DK",
-      "event_id": "94344b740781b59e4e387c487269635a",
-      "goalie": "Joey Daccord"
-    },
     "2153": {
       "at": "2026-11-29T10:01:28Z",
       "book": null,
