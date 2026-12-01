@@ -15021,6 +15021,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-01T12:42:12Z",
       "out_at": "2026-12-01T11:01:12Z",
       "player": {
         "first": "Jared",
@@ -17263,18 +17264,6 @@
     ]
   },
   "sent": {
-    "2115": {
-      "at": "2026-11-28T12:42:10Z",
-      "book": null,
-      "event_id": "94344b740781b59e4e387c487269635a",
-      "goalie": "Devon Levi"
-    },
-    "2116": {
-      "at": "2026-11-28T12:42:10Z",
-      "book": null,
-      "event_id": "94344b740781b59e4e387c487269635a",
-      "goalie": "Joey Daccord"
-    },
     "2117": {
       "at": "2026-11-28T12:48:12Z",
       "book": null,
