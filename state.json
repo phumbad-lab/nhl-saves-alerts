@@ -886,6 +886,12 @@
       },
       "matchup": "Vancouver Canucks @ Washington Capitals"
     },
+    "81a0c36038e6d89ebe4df0fcce190466": {
+      "commence_time": "2026-12-03T00:40:00Z",
+      "last_paid_check": null,
+      "lines": {},
+      "matchup": "Tampa Bay Lightning @ Montr\u00e9al Canadiens"
+    },
     "8cc194f857794535b569d3138dbcb2fe": {
       "commence_time": "2026-12-02T00:10:00Z",
       "h2h_sent": true,
@@ -15404,6 +15410,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-01T18:40:17Z",
       "out_at": "2026-12-01T11:01:12Z",
       "player": {
         "first": "Jared",
