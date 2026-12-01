@@ -638,7 +638,7 @@
     }
   },
   "corrections_checked": "2026-12-01",
-  "credits_remaining": 19897,
+  "credits_remaining": 19896,
   "events": {
     "0c0256e4976c6cc2f31e529e734f2831": {
       "commence_time": "2026-12-01T02:40:00Z",
@@ -1193,8 +1193,19 @@
     },
     "f20ffee436df5e851cd1a97a25a087e4": {
       "commence_time": "2026-12-02T02:50:00Z",
-      "last_paid_check": null,
-      "lines": {},
+      "h2h_sent": true,
+      "last_paid_check": "2026-12-01T17:50:17Z",
+      "lines": {
+        "fanduel": {
+          "Joey Daccord": {
+            "over": -112,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630282926&selectionId=74979817",
+            "point": 22.5,
+            "under": -118,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630282926&selectionId=74979816"
+          }
+        }
+      },
       "matchup": "Dallas Stars @ Seattle Kraken"
     }
   },
@@ -9767,6 +9778,39 @@
       ]
     ]
   },
+  "h2h_DAL-SEA": {
+    "fetched": "2026-12-01T17:50:17Z",
+    "value": [
+      [
+        "2026-02-25",
+        "SEA",
+        "DAL",
+        19,
+        32
+      ],
+      [
+        "2025-11-26",
+        "DAL",
+        "SEA",
+        21,
+        28
+      ],
+      [
+        "2025-11-09",
+        "SEA",
+        "DAL",
+        31,
+        25
+      ],
+      [
+        "2025-03-31",
+        "DAL",
+        "SEA",
+        31,
+        36
+      ]
+    ]
+  },
   "h2h_DAL-SJS": {
     "fetched": "2026-11-07T15:01:10Z",
     "value": [
@@ -15353,6 +15397,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-01T17:50:17Z",
       "out_at": "2026-12-01T11:01:12Z",
       "player": {
         "first": "Jared",
@@ -17421,7 +17466,7 @@
     ]
   },
   "roster_DAL": {
-    "fetched": "2026-11-28T12:48:12Z",
+    "fetched": "2026-12-01T17:50:17Z",
     "value": [
       "Casey DeSmith",
       "Jake Oettinger"
@@ -17523,10 +17568,11 @@
     ]
   },
   "roster_SEA": {
-    "fetched": "2026-11-28T12:42:10Z",
+    "fetched": "2026-12-01T17:50:17Z",
     "value": [
       "Joey Daccord",
-      "Philipp Grubauer"
+      "Philipp Grubauer",
+      "Nikke Kokko"
     ]
   },
   "roster_SJS": {
@@ -17919,6 +17965,12 @@
       "book": null,
       "event_id": "24951cb0c4ce9bbd312763a6c8752afe",
       "goalie": "Mackenzie Blackwood"
+    },
+    "2245": {
+      "at": "2026-12-01T17:50:17Z",
+      "book": null,
+      "event_id": "f20ffee436df5e851cd1a97a25a087e4",
+      "goalie": "Joey Daccord"
     }
   },
   "shot_stats": {
