@@ -638,7 +638,7 @@
     }
   },
   "corrections_checked": "2026-12-01",
-  "credits_remaining": 19856,
+  "credits_remaining": 19855,
   "events": {
     "0c0256e4976c6cc2f31e529e734f2831": {
       "commence_time": "2026-12-01T02:40:00Z",
@@ -855,7 +855,7 @@
     "8cc194f857794535b569d3138dbcb2fe": {
       "commence_time": "2026-12-02T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-01T22:07:12Z",
+      "last_paid_check": "2026-12-01T22:22:13Z",
       "lines": {
         "draftkings": {
           "Ilya Sorokin": {
@@ -864,6 +864,13 @@
             "point": 24.5,
             "under": -115,
             "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA394090927%232389667465_15L42133Q1731448625Q20"
+          },
+          "Jacob Markstrom": {
+            "over": 100,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA394090827%232389997757_13L42133Q1-1895367418Q20",
+            "point": 23.5,
+            "under": -135,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA394090827%232389997758_15L42133Q184490156Q20"
           }
         },
         "fanduel": {
@@ -18094,6 +18101,12 @@
     "2259": {
       "at": "2026-12-01T21:52:11Z",
       "book": null,
+      "event_id": "8cc194f857794535b569d3138dbcb2fe",
+      "goalie": "Jacob Markstrom"
+    },
+    "2260": {
+      "at": "2026-12-01T22:22:13Z",
+      "book": "DK",
       "event_id": "8cc194f857794535b569d3138dbcb2fe",
       "goalie": "Jacob Markstrom"
     }
