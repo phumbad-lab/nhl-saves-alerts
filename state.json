@@ -15238,6 +15238,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-01T16:39:11Z",
       "out_at": "2026-12-01T11:01:12Z",
       "player": {
         "first": "Jared",
@@ -17481,12 +17482,6 @@
     ]
   },
   "sent": {
-    "2132": {
-      "at": "2026-11-28T16:38:16Z",
-      "book": "DK",
-      "event_id": "6a172659dcbd6344e1b89ea63f20786c",
-      "goalie": "Adin Hill"
-    },
     "2133": {
       "at": "2026-11-28T16:44:11Z",
       "book": "DK",
