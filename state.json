@@ -15291,7 +15291,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-01T17:01:13Z",
       "out_at": "2026-12-01T11:01:12Z",
       "player": {
         "first": "Jared",
@@ -17535,36 +17534,6 @@
     ]
   },
   "sent": {
-    "2139": {
-      "at": "2026-11-28T17:02:11Z",
-      "book": "DK",
-      "event_id": "e52a03fb10019b305f480dbb4b76f824",
-      "goalie": "Samuel Ersson"
-    },
-    "2140": {
-      "at": "2026-11-28T17:02:11Z",
-      "book": "DK",
-      "event_id": "5b55930ad4bc2fc98ab0d37fa53d7a59",
-      "goalie": "Justus Annunen"
-    },
-    "2141": {
-      "at": "2026-11-28T17:02:11Z",
-      "book": "DK",
-      "event_id": "2eb8dba3fd1115cc292ba861af377253",
-      "goalie": "Arturs Silovs"
-    },
-    "2142": {
-      "at": "2026-11-28T17:02:11Z",
-      "book": "DK",
-      "event_id": "13c3edd2c9dc19cce0a916e9db43cc44",
-      "goalie": "Charlie Lindgren"
-    },
-    "2143": {
-      "at": "2026-11-28T17:02:11Z",
-      "book": "DK",
-      "event_id": "13c3edd2c9dc19cce0a916e9db43cc44",
-      "goalie": "Jordan Binnington"
-    },
     "2144": {
       "at": "2026-11-28T17:10:21Z",
       "book": "DK",
