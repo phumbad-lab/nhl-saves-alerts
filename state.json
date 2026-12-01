@@ -15031,6 +15031,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-01T12:50:17Z",
       "out_at": "2026-12-01T11:01:12Z",
       "player": {
         "first": "Jared",
@@ -17273,12 +17274,6 @@
     ]
   },
   "sent": {
-    "2119": {
-      "at": "2026-11-28T12:50:15Z",
-      "book": null,
-      "event_id": "b593db6702ca42144f478008ba894214",
-      "goalie": "Anton Forsberg"
-    },
     "2120": {
       "at": "2026-11-28T13:10:21Z",
       "book": null,
