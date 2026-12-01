@@ -638,7 +638,7 @@
     }
   },
   "corrections_checked": "2026-12-01",
-  "credits_remaining": 19894,
+  "credits_remaining": 19893,
   "events": {
     "0c0256e4976c6cc2f31e529e734f2831": {
       "commence_time": "2026-12-01T02:40:00Z",
@@ -1194,7 +1194,7 @@
     "f20ffee436df5e851cd1a97a25a087e4": {
       "commence_time": "2026-12-02T02:50:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-01T17:50:17Z",
+      "last_paid_check": "2026-12-01T18:06:17Z",
       "lines": {
         "fanduel": {
           "Joey Daccord": {
@@ -15397,6 +15397,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-01T18:06:17Z",
       "out_at": "2026-12-01T11:01:12Z",
       "player": {
         "first": "Jared",
