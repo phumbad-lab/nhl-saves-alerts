@@ -588,7 +588,7 @@
     }
   },
   "corrections_checked": "2026-12-01",
-  "credits_remaining": 19925,
+  "credits_remaining": 19923,
   "events": {
     "0c0256e4976c6cc2f31e529e734f2831": {
       "commence_time": "2026-12-01T02:40:00Z",
@@ -690,8 +690,17 @@
     "24951cb0c4ce9bbd312763a6c8752afe": {
       "commence_time": "2026-12-02T01:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-01T16:07:12Z",
+      "last_paid_check": "2026-12-01T16:22:12Z",
       "lines": {
+        "draftkings": {
+          "Jeremy Swayman": {
+            "over": -110,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA394093496%232389308330_13L42133Q1-389637312Q20",
+            "point": 25.5,
+            "under": -125,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA394093496%232389308331_15L42133Q1458571637Q20"
+          }
+        },
         "fanduel": {
           "Jeremy Swayman": {
             "over": -128,
@@ -958,7 +967,7 @@
     "cc139bd079840111d83d62bc353b6f46": {
       "commence_time": "2026-12-02T00:40:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-01T16:06:13Z",
+      "last_paid_check": "2026-12-01T16:22:12Z",
       "lines": {
         "fanduel": {
           "Connor Hellebuyck": {
@@ -15288,9 +15297,7 @@
     },
     "TBL:8476453": {
       "alerted": false,
-      "out_at": null,
-      "pending": "OUT",
-      "pending_since": "2026-12-01T16:17:12Z",
+      "out_at": "2026-12-01T16:22:12Z",
       "player": {
         "first": "Nikita",
         "gp": 102,
@@ -15303,7 +15310,7 @@
         "toi": 20.4
       },
       "seen": "2026-11-29T02:15:17Z",
-      "status": "DTD"
+      "status": "OUT"
     },
     "TBL:8479542": {
       "alerted": true,
@@ -17824,6 +17831,12 @@
       "book": "DK",
       "event_id": "8cc194f857794535b569d3138dbcb2fe",
       "goalie": "Ilya Sorokin"
+    },
+    "2226": {
+      "at": "2026-12-01T16:22:12Z",
+      "book": "DK",
+      "event_id": "24951cb0c4ce9bbd312763a6c8752afe",
+      "goalie": "Jeremy Swayman"
     }
   },
   "shot_stats": {
