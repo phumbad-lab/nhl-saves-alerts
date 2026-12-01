@@ -638,7 +638,7 @@
     }
   },
   "corrections_checked": "2026-12-01",
-  "credits_remaining": 19886,
+  "credits_remaining": 19885,
   "events": {
     "0c0256e4976c6cc2f31e529e734f2831": {
       "commence_time": "2026-12-01T02:40:00Z",
@@ -1120,8 +1120,19 @@
     },
     "d54abe02837015c791eca34685669b40": {
       "commence_time": "2026-12-02T03:10:00Z",
-      "last_paid_check": null,
-      "lines": {},
+      "h2h_sent": true,
+      "last_paid_check": "2026-12-01T18:53:10Z",
+      "lines": {
+        "fanduel": {
+          "Laurent Brossoit": {
+            "over": -114,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630302210&selectionId=96409455",
+            "point": 23.5,
+            "under": -114,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630302210&selectionId=96409454"
+          }
+        }
+      },
       "matchup": "Minnesota Wild @ Anaheim Ducks"
     },
     "e50f9ea415b1d9ac72776dc7b15ecdc2": {
@@ -4995,7 +5006,7 @@
     ]
   },
   "gl_8480800": {
-    "fetched": "2026-12-01T12:00:27Z",
+    "fetched": "2026-12-01T18:53:10Z",
     "value": [
       "2026-10-01",
       "2026-10-03",
@@ -5253,7 +5264,7 @@
     ]
   },
   "gl_8484153": {
-    "fetched": "2026-12-01T12:00:27Z",
+    "fetched": "2026-12-01T18:53:10Z",
     "value": [
       "2026-10-02",
       "2026-10-04",
@@ -5498,6 +5509,39 @@
         "LAK",
         26,
         30
+      ]
+    ]
+  },
+  "h2h_ANA-MIN": {
+    "fetched": "2026-12-01T18:53:10Z",
+    "value": [
+      [
+        "2026-04-14",
+        "ANA",
+        "MIN",
+        37,
+        20
+      ],
+      [
+        "2026-01-02",
+        "MIN",
+        "ANA",
+        34,
+        28
+      ],
+      [
+        "2025-11-15",
+        "ANA",
+        "MIN",
+        28,
+        30
+      ],
+      [
+        "2025-04-15",
+        "ANA",
+        "MIN",
+        29,
+        40
       ]
     ]
   },
@@ -15410,7 +15454,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-01T18:52:12Z",
       "out_at": "2026-12-01T11:01:12Z",
       "player": {
         "first": "Jared",
@@ -17421,7 +17464,7 @@
     "title": "TheSaveMan"
   },
   "roster_ANA": {
-    "fetched": "2026-11-28T12:50:15Z",
+    "fetched": "2026-12-01T18:53:10Z",
     "value": [
       "Laurent Brossoit",
       "Lukas Dostal",
@@ -17516,7 +17559,7 @@
     ]
   },
   "roster_MIN": {
-    "fetched": "2026-11-29T17:33:10Z",
+    "fetched": "2026-12-01T18:53:10Z",
     "value": [
       "Filip Gustavsson",
       "Calvin Pickard",
@@ -17990,6 +18033,12 @@
       "book": "DK",
       "event_id": "24951cb0c4ce9bbd312763a6c8752afe",
       "goalie": "Mackenzie Blackwood"
+    },
+    "2247": {
+      "at": "2026-12-01T18:53:10Z",
+      "book": null,
+      "event_id": "d54abe02837015c791eca34685669b40",
+      "goalie": "Laurent Brossoit"
     }
   },
   "shot_stats": {
