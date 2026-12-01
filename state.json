@@ -638,7 +638,7 @@
     }
   },
   "corrections_checked": "2026-12-01",
-  "credits_remaining": 19896,
+  "credits_remaining": 19895,
   "events": {
     "0c0256e4976c6cc2f31e529e734f2831": {
       "commence_time": "2026-12-01T02:40:00Z",
@@ -763,7 +763,7 @@
     "24951cb0c4ce9bbd312763a6c8752afe": {
       "commence_time": "2026-12-02T01:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-01T17:41:12Z",
+      "last_paid_check": "2026-12-01T17:56:12Z",
       "lines": {
         "draftkings": {
           "Jeremy Swayman": {
@@ -776,10 +776,10 @@
         },
         "fanduel": {
           "Jeremy Swayman": {
-            "over": -110,
+            "over": -112,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630249099&selectionId=74879760",
             "point": 25.5,
-            "under": -120,
+            "under": -118,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630249099&selectionId=74879759"
           },
           "Mackenzie Blackwood": {
