@@ -14873,6 +14873,23 @@
       "seen": "2026-11-24T02:45:15Z",
       "status": "OUT"
     },
+    "SEA:8477955": {
+      "alerted": false,
+      "out_at": "2026-12-01T11:01:12Z",
+      "player": {
+        "first": "Jared",
+        "gp": 63,
+        "id": 8477955,
+        "last": "McCann",
+        "pos": "L",
+        "role": "shooter",
+        "shots": 145,
+        "sog": 2.3,
+        "toi": 16.4
+      },
+      "seen": "2026-12-01T11:01:12Z",
+      "status": "OUT"
+    },
     "SEA:8482259": {
       "alerted": true,
       "out_at": "2026-11-30T19:21:13Z",
