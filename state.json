@@ -566,7 +566,7 @@
     }
   },
   "corrections_checked": "2026-12-01",
-  "credits_remaining": 19952,
+  "credits_remaining": 19951,
   "events": {
     "0c0256e4976c6cc2f31e529e734f2831": {
       "commence_time": "2026-12-01T02:40:00Z",
@@ -714,8 +714,19 @@
     },
     "8cc194f857794535b569d3138dbcb2fe": {
       "commence_time": "2026-12-02T00:10:00Z",
-      "last_paid_check": null,
-      "lines": {},
+      "h2h_sent": true,
+      "last_paid_check": "2026-12-01T12:09:12Z",
+      "lines": {
+        "fanduel": {
+          "Ilya Sorokin": {
+            "over": -125,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630188452&selectionId=75039652",
+            "point": 24.5,
+            "under": -106,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630188452&selectionId=75039651"
+          }
+        }
+      },
       "matchup": "Florida Panthers @ New York Islanders"
     },
     "92e7c1d160b09ee3dd29c68a141d2029": {
@@ -10645,6 +10656,39 @@
       ]
     ]
   },
+  "h2h_FLA-NYI": {
+    "fetched": "2026-12-01T12:09:12Z",
+    "value": [
+      [
+        "2026-03-28",
+        "FLA",
+        "NYI",
+        21,
+        40
+      ],
+      [
+        "2026-03-01",
+        "FLA",
+        "NYI",
+        33,
+        26
+      ],
+      [
+        "2025-12-07",
+        "NYI",
+        "FLA",
+        21,
+        30
+      ],
+      [
+        "2025-03-16",
+        "FLA",
+        "NYI",
+        24,
+        34
+      ]
+    ]
+  },
   "h2h_FLA-OTT": {
     "fetched": "2026-11-25T15:15:16Z",
     "value": [
@@ -14977,6 +15021,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-01T12:09:12Z",
       "out_at": "2026-12-01T11:01:12Z",
       "player": {
         "first": "Jared",
@@ -17068,7 +17113,7 @@
     ]
   },
   "roster_FLA": {
-    "fetched": "2026-11-28T11:08:10Z",
+    "fetched": "2026-12-01T12:09:12Z",
     "value": [
       "Jacob Markstrom",
       "Akira Schmid"
@@ -17111,7 +17156,7 @@
     ]
   },
   "roster_NYI": {
-    "fetched": "2026-11-29T00:38:10Z",
+    "fetched": "2026-12-01T12:09:12Z",
     "value": [
       "Ilya Sorokin",
       "Semyon Varlamov"
@@ -17662,6 +17707,12 @@
       "book": null,
       "event_id": "b2ab1be5c7d687498cac7c541dcc4d74",
       "goalie": "Colten Ellis"
+    },
+    "2216": {
+      "at": "2026-12-01T12:09:12Z",
+      "book": null,
+      "event_id": "8cc194f857794535b569d3138dbcb2fe",
+      "goalie": "Ilya Sorokin"
     }
   },
   "shot_stats": {
