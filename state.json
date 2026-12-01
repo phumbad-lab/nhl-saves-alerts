@@ -15220,7 +15220,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-01T16:13:18Z",
       "out_at": "2026-12-01T11:01:12Z",
       "player": {
         "first": "Jared",
@@ -15290,6 +15289,8 @@
     "TBL:8476453": {
       "alerted": false,
       "out_at": null,
+      "pending": "OUT",
+      "pending_since": "2026-12-01T16:14:12Z",
       "player": {
         "first": "Nikita",
         "gp": 102,
@@ -17464,12 +17465,6 @@
     ]
   },
   "sent": {
-    "2129": {
-      "at": "2026-11-28T16:14:11Z",
-      "book": "DK",
-      "event_id": "274d3542bf8eff313ed96f04ff26e743",
-      "goalie": "Nico Daws"
-    },
     "2130": {
       "at": "2026-11-28T16:30:19Z",
       "book": "DK",
