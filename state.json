@@ -743,46 +743,6 @@
       },
       "matchup": "Columbus Blue Jackets @ Pittsburgh Penguins"
     },
-    "94344b740781b59e4e387c487269635a": {
-      "commence_time": "2026-11-29T03:10:00Z",
-      "h2h_sent": true,
-      "last_paid_check": "2026-11-28T18:59:16Z",
-      "lines": {
-        "draftkings": {
-          "Devon Levi": {
-            "over": -110,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA393204870%232384959843_13L42133Q1-1895367418Q20",
-            "point": 23.5,
-            "under": -125,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA393204870%232384959844_15L42133Q184490156Q20"
-          },
-          "Joey Daccord": {
-            "over": -115,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA393205235%232385574472_13L42133Q1-1695742073Q20",
-            "point": 24.5,
-            "under": -115,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA393205235%232385574473_15L42133Q1731448625Q20"
-          }
-        },
-        "fanduel": {
-          "Devon Levi": {
-            "over": -125,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629419679&selectionId=74676067",
-            "point": 22.5,
-            "under": -106,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629419679&selectionId=74676066"
-          },
-          "Joey Daccord": {
-            "over": -125,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629419598&selectionId=74979817",
-            "point": 22.5,
-            "under": -106,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629419598&selectionId=74979816"
-          }
-        }
-      },
-      "matchup": "Edmonton Oilers @ Seattle Kraken"
-    },
     "b2ab1be5c7d687498cac7c541dcc4d74": {
       "commence_time": "2026-12-02T01:10:00Z",
       "last_paid_check": null,
