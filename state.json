@@ -39,6 +39,16 @@
       "start": "2026-12-02T00:10:00Z",
       "text": "Thompson (WSH) - VAN@WSH 7:10PM\n\ud83d\udc49 in at DK \u0003https://sportsbook.draftkings.com/?outcomes=0QA394092119%232389668301_13L42133Q1980555505Q20\u0004o19.5\u0005\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.630249652&selectionId=75074479\u0004o20.5\u0005"
     },
+    "8a7c76b3c978cbf6c99ae29602b9aae8|Joel Hofer": {
+      "alt": {},
+      "lines": {
+        "FD": 23.5
+      },
+      "mid": 442,
+      "side": "OVER",
+      "start": "2026-12-03T01:10:00Z",
+      "text": "Hofer (STL) - PIT@STL 8:10PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.630570814&selectionId=74882014\u0004o23.5\u0005"
+    },
     "8cc194f857794535b569d3138dbcb2fe|Ilya Sorokin": {
       "alt": {
         "DK": 24.5
@@ -15654,6 +15664,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-02T16:45:17Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -20158,6 +20169,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088337,
+  "tg_offset": 69088338,
   "watch": {}
 }
