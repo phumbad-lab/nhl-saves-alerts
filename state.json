@@ -39,6 +39,18 @@
       "start": "2026-12-02T00:10:00Z",
       "text": "Thompson (WSH) - VAN@WSH 7:10PM\n\ud83d\udc49 in at DK \u0003https://sportsbook.draftkings.com/?outcomes=0QA394092119%232389668301_13L42133Q1980555505Q20\u0004o19.5\u0005\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.630249652&selectionId=75074479\u0004o20.5\u0005"
     },
+    "81a0c36038e6d89ebe4df0fcce190466|Jacob Fowler": {
+      "alt": {
+        "DK": 22.5
+      },
+      "lines": {
+        "FD": 22.5
+      },
+      "mid": 443,
+      "side": "UNDER",
+      "start": "2026-12-03T00:40:00Z",
+      "text": "Fowler (MTL) - TBL@MTL 7:40PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.630561448&selectionId=92532105\u0004u22.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA394496735%232391102430_15L42133Q1874096526Q20\u0004u22.5\u0005"
+    },
     "8a7c76b3c978cbf6c99ae29602b9aae8|Joel Hofer": {
       "alt": {},
       "lines": {
@@ -15664,6 +15676,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-02T17:00:28Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -20168,6 +20181,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088338,
+  "tg_offset": 69088339,
   "watch": {}
 }
