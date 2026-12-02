@@ -692,7 +692,7 @@
     }
   },
   "corrections_checked": "2026-12-02",
-  "credits_remaining": 19815,
+  "credits_remaining": 19814,
   "events": {
     "0c0256e4976c6cc2f31e529e734f2831": {
       "commence_time": "2026-12-01T02:40:00Z",
@@ -923,7 +923,7 @@
     "8a7c76b3c978cbf6c99ae29602b9aae8": {
       "commence_time": "2026-12-03T01:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-02T17:30:25Z",
+      "last_paid_check": "2026-12-02T17:46:11Z",
       "lines": {
         "draftkings": {
           "Joel Hofer": {
@@ -15687,7 +15687,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-02T17:45:17Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
