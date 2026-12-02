@@ -638,7 +638,7 @@
     }
   },
   "corrections_checked": "2026-12-01",
-  "credits_remaining": 19842,
+  "credits_remaining": 19841,
   "events": {
     "0c0256e4976c6cc2f31e529e734f2831": {
       "commence_time": "2026-12-01T02:40:00Z",
@@ -15687,7 +15687,7 @@
   ],
   "injury_update_sent": "2026-12-01",
   "keys_ANA": {
-    "fetched": "2026-12-01T12:34:46Z",
+    "fetched": "2026-12-02T00:35:14Z",
     "value": [
       {
         "first": "Cutter",
@@ -15747,7 +15747,7 @@
     ]
   },
   "keys_BOS": {
-    "fetched": "2026-12-01T12:34:46Z",
+    "fetched": "2026-12-02T00:35:14Z",
     "value": [
       {
         "first": "David",
@@ -15807,7 +15807,7 @@
     ]
   },
   "keys_BUF": {
-    "fetched": "2026-12-01T12:34:46Z",
+    "fetched": "2026-12-02T00:35:14Z",
     "value": [
       {
         "first": "Tage",
@@ -15856,7 +15856,7 @@
     ]
   },
   "keys_CAR": {
-    "fetched": "2026-12-01T12:34:46Z",
+    "fetched": "2026-12-02T00:35:14Z",
     "value": [
       {
         "first": "Seth",
@@ -15916,7 +15916,7 @@
     ]
   },
   "keys_CBJ": {
-    "fetched": "2026-12-01T12:34:46Z",
+    "fetched": "2026-12-02T00:35:14Z",
     "value": [
       {
         "first": "Zach",
@@ -15954,7 +15954,7 @@
     ]
   },
   "keys_CGY": {
-    "fetched": "2026-12-01T12:34:46Z",
+    "fetched": "2026-12-02T00:35:14Z",
     "value": [
       {
         "first": "Matt",
@@ -16014,7 +16014,7 @@
     ]
   },
   "keys_CHI": {
-    "fetched": "2026-12-01T12:34:46Z",
+    "fetched": "2026-12-02T00:35:14Z",
     "value": [
       {
         "first": "Connor",
@@ -16074,7 +16074,7 @@
     ]
   },
   "keys_COL": {
-    "fetched": "2026-12-01T12:34:46Z",
+    "fetched": "2026-12-02T00:35:14Z",
     "value": [
       {
         "first": "Nathan",
@@ -16123,7 +16123,7 @@
     ]
   },
   "keys_DAL": {
-    "fetched": "2026-12-01T12:34:46Z",
+    "fetched": "2026-12-02T00:35:14Z",
     "value": [
       {
         "first": "Jason",
@@ -16183,7 +16183,7 @@
     ]
   },
   "keys_DET": {
-    "fetched": "2026-12-01T12:34:46Z",
+    "fetched": "2026-12-02T00:35:14Z",
     "value": [
       {
         "first": "Alex",
@@ -16243,7 +16243,7 @@
     ]
   },
   "keys_EDM": {
-    "fetched": "2026-12-01T12:34:46Z",
+    "fetched": "2026-12-02T00:35:14Z",
     "value": [
       {
         "first": "Connor",
@@ -16292,7 +16292,7 @@
     ]
   },
   "keys_FLA": {
-    "fetched": "2026-12-01T12:34:46Z",
+    "fetched": "2026-12-02T00:35:14Z",
     "value": [
       {
         "first": "Brady",
@@ -16352,7 +16352,7 @@
     ]
   },
   "keys_LAK": {
-    "fetched": "2026-12-01T12:34:46Z",
+    "fetched": "2026-12-02T00:35:14Z",
     "value": [
       {
         "first": "Adrian",
@@ -16412,7 +16412,7 @@
     ]
   },
   "keys_MIN": {
-    "fetched": "2026-12-01T12:34:46Z",
+    "fetched": "2026-12-02T00:35:14Z",
     "value": [
       {
         "first": "Matt",
@@ -16472,7 +16472,7 @@
     ]
   },
   "keys_MTL": {
-    "fetched": "2026-12-01T12:34:46Z",
+    "fetched": "2026-12-02T00:35:14Z",
     "value": [
       {
         "first": "Cole",
@@ -16532,7 +16532,7 @@
     ]
   },
   "keys_NJD": {
-    "fetched": "2026-12-01T12:34:46Z",
+    "fetched": "2026-12-02T00:35:14Z",
     "value": [
       {
         "first": "Jack",
@@ -16581,7 +16581,7 @@
     ]
   },
   "keys_NSH": {
-    "fetched": "2026-12-01T12:34:46Z",
+    "fetched": "2026-12-02T00:35:14Z",
     "value": [
       {
         "first": "Filip",
@@ -16630,7 +16630,7 @@
     ]
   },
   "keys_NYI": {
-    "fetched": "2026-12-01T12:34:46Z",
+    "fetched": "2026-12-02T00:35:14Z",
     "value": [
       {
         "first": "Bo",
@@ -16679,7 +16679,7 @@
     ]
   },
   "keys_NYR": {
-    "fetched": "2026-12-01T12:34:46Z",
+    "fetched": "2026-12-02T00:35:14Z",
     "value": [
       {
         "first": "Pavel",
@@ -16739,7 +16739,7 @@
     ]
   },
   "keys_OTT": {
-    "fetched": "2026-12-01T12:34:46Z",
+    "fetched": "2026-12-02T00:35:14Z",
     "value": [
       {
         "first": "Dylan",
@@ -16799,7 +16799,7 @@
     ]
   },
   "keys_PHI": {
-    "fetched": "2026-12-01T12:34:46Z",
+    "fetched": "2026-12-02T00:35:14Z",
     "value": [
       {
         "first": "Owen",
@@ -16859,7 +16859,7 @@
     ]
   },
   "keys_PIT": {
-    "fetched": "2026-12-01T12:34:46Z",
+    "fetched": "2026-12-02T00:35:14Z",
     "value": [
       {
         "first": "Rickard",
@@ -16919,7 +16919,7 @@
     ]
   },
   "keys_SEA": {
-    "fetched": "2026-12-01T12:34:46Z",
+    "fetched": "2026-12-02T00:35:14Z",
     "value": [
       {
         "first": "Bobby",
@@ -16968,7 +16968,7 @@
     ]
   },
   "keys_SJS": {
-    "fetched": "2026-12-01T12:34:46Z",
+    "fetched": "2026-12-02T00:35:14Z",
     "value": [
       {
         "first": "Macklin",
@@ -17028,7 +17028,7 @@
     ]
   },
   "keys_STL": {
-    "fetched": "2026-12-01T12:34:46Z",
+    "fetched": "2026-12-02T00:35:14Z",
     "value": [
       {
         "first": "Dylan",
@@ -17088,7 +17088,7 @@
     ]
   },
   "keys_TBL": {
-    "fetched": "2026-12-01T12:34:46Z",
+    "fetched": "2026-12-02T00:35:14Z",
     "value": [
       {
         "first": "Brandon",
@@ -17148,7 +17148,7 @@
     ]
   },
   "keys_TOR": {
-    "fetched": "2026-12-01T12:34:46Z",
+    "fetched": "2026-12-02T00:35:14Z",
     "value": [
       {
         "first": "Auston",
@@ -17197,7 +17197,7 @@
     ]
   },
   "keys_UTA": {
-    "fetched": "2026-12-01T12:34:46Z",
+    "fetched": "2026-12-02T00:35:14Z",
     "value": [
       {
         "first": "Dylan",
@@ -17257,7 +17257,7 @@
     ]
   },
   "keys_VAN": {
-    "fetched": "2026-12-01T12:34:46Z",
+    "fetched": "2026-12-02T00:35:14Z",
     "value": [
       {
         "first": "Jake",
@@ -17317,7 +17317,7 @@
     ]
   },
   "keys_VGK": {
-    "fetched": "2026-12-01T12:34:46Z",
+    "fetched": "2026-12-02T00:35:14Z",
     "value": [
       {
         "first": "Jack",
@@ -17377,7 +17377,7 @@
     ]
   },
   "keys_WPG": {
-    "fetched": "2026-12-01T12:34:46Z",
+    "fetched": "2026-12-02T00:35:14Z",
     "value": [
       {
         "first": "Kyle",
@@ -17437,7 +17437,7 @@
     ]
   },
   "keys_WSH": {
-    "fetched": "2026-12-01T12:34:46Z",
+    "fetched": "2026-12-02T00:35:14Z",
     "value": [
       {
         "first": "Jakob",
