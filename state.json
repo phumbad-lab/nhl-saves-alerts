@@ -15727,8 +15727,6 @@
     "VAN:8484798": {
       "alerted": true,
       "out_at": "2026-12-01T23:37:10Z",
-      "pending": "DTD",
-      "pending_since": "2026-12-02T14:20:23Z",
       "player": {
         "first": "Zeev",
         "gp": 74,
@@ -15741,7 +15739,7 @@
         "toi": 21.1
       },
       "seen": "2026-12-01T23:37:10Z",
-      "status": "OUT"
+      "status": "DTD"
     },
     "WSH:8479345": {
       "alerted": true,
