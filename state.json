@@ -692,8 +692,20 @@
     }
   },
   "corrections_checked": "2026-12-02",
-  "credits_remaining": 19811,
+  "credits_remaining": 19810,
   "events": {
+    "0375b6f5d1e52ad15dad40ecb78c8fa1": {
+      "commence_time": "2026-12-04T00:10:00Z",
+      "last_paid_check": null,
+      "lines": {},
+      "matchup": "New Jersey Devils @ Ottawa Senators"
+    },
+    "08840057371e7c21d1357486985e47c3": {
+      "commence_time": "2026-12-04T00:10:00Z",
+      "last_paid_check": null,
+      "lines": {},
+      "matchup": "San Jose Sharks @ New York Rangers"
+    },
     "0c0256e4976c6cc2f31e529e734f2831": {
       "commence_time": "2026-12-01T02:40:00Z",
       "h2h_sent": true,
@@ -773,6 +785,12 @@
         }
       },
       "matchup": "Calgary Flames @ Detroit Red Wings"
+    },
+    "235055b9975e567062ba6e5a554560c6": {
+      "commence_time": "2026-12-04T00:10:00Z",
+      "last_paid_check": null,
+      "lines": {},
+      "matchup": "Florida Panthers @ Toronto Maple Leafs"
     },
     "24951cb0c4ce9bbd312763a6c8752afe": {
       "commence_time": "2026-12-02T01:15:00Z",
@@ -854,6 +872,12 @@
       },
       "matchup": "Vegas Golden Knights @ Los Angeles Kings"
     },
+    "57b5563dd51547861c24c8e51ee66c8e": {
+      "commence_time": "2026-12-04T00:10:00Z",
+      "last_paid_check": null,
+      "lines": {},
+      "matchup": "Colorado Avalanche @ Detroit Red Wings"
+    },
     "73f5b6d09294aee7eca8a4fa6e6d4edf": {
       "commence_time": "2026-12-02T00:15:00Z",
       "h2h_sent": true,
@@ -893,6 +917,12 @@
         }
       },
       "matchup": "Vancouver Canucks @ Washington Capitals"
+    },
+    "74a492badcfb5a143c15071563f351b9": {
+      "commence_time": "2026-12-04T00:10:00Z",
+      "last_paid_check": null,
+      "lines": {},
+      "matchup": "Columbus Blue Jackets @ Carolina Hurricanes"
     },
     "81a0c36038e6d89ebe4df0fcce190466": {
       "commence_time": "2026-12-03T00:40:00Z",
@@ -1036,9 +1066,32 @@
     "acc75cbc94e4d331aecc8fbaef409406": {
       "commence_time": "2026-12-03T02:40:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-02T17:55:15Z",
+      "last_paid_check": "2026-12-02T18:10:16Z",
       "lines": {
+        "draftkings": {
+          "Karel Vejmelka": {
+            "over": 100,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA394395736%232390651307_13L42133Q1-598579072Q20",
+            "point": 22.5,
+            "under": -135,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA394395736%232390651308_15L42133Q1874096526Q20"
+          },
+          "Stuart Skinner": {
+            "over": -110,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA394395732%232389724198_13L42133Q1-1695742073Q20",
+            "point": 24.5,
+            "under": -120,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA394395732%232389724223_15L42133Q1731448625Q20"
+          }
+        },
         "fanduel": {
+          "Karel Vejmelka": {
+            "over": -136,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630594457&selectionId=75028426",
+            "point": 20.5,
+            "under": 102,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630594457&selectionId=75028425"
+          },
           "Stuart Skinner": {
             "over": -106,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630593910&selectionId=74079397",
@@ -4851,7 +4904,7 @@
     ]
   },
   "gl_8477951": {
-    "fetched": "2026-12-02T12:00:26Z",
+    "fetched": "2026-12-02T18:10:16Z",
     "value": [
       "2026-10-01",
       "2026-10-03",
@@ -5077,7 +5130,7 @@
     ]
   },
   "gl_8479410": {
-    "fetched": "2026-12-02T12:00:26Z",
+    "fetched": "2026-12-02T18:10:16Z",
     "value": [
       "2026-10-01",
       "2026-10-03",
@@ -18346,6 +18399,18 @@
       "book": null,
       "event_id": "8a7c76b3c978cbf6c99ae29602b9aae8",
       "goalie": "Arturs Silovs"
+    },
+    "2280": {
+      "at": "2026-12-02T18:10:16Z",
+      "book": null,
+      "event_id": "acc75cbc94e4d331aecc8fbaef409406",
+      "goalie": "Karel Vejmelka"
+    },
+    "2281": {
+      "at": "2026-12-02T18:10:16Z",
+      "book": "DK",
+      "event_id": "acc75cbc94e4d331aecc8fbaef409406",
+      "goalie": "Stuart Skinner"
     }
   },
   "shot_stats": {
