@@ -15687,6 +15687,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-02T17:38:13Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -17932,12 +17933,6 @@
     ]
   },
   "sent": {
-    "2158": {
-      "at": "2026-11-29T17:38:10Z",
-      "book": "FD",
-      "event_id": "181ab785c9c2ca31d695c5e51238f74e",
-      "goalie": "Michael DiPietro"
-    },
     "2159": {
       "at": "2026-11-29T18:20:16Z",
       "book": "DK",
