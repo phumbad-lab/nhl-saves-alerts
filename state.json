@@ -15718,6 +15718,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-02T18:20:19Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -17945,18 +17946,6 @@
     ]
   },
   "sent": {
-    "2159": {
-      "at": "2026-11-29T18:20:16Z",
-      "book": "DK",
-      "event_id": "2e9a7d84e410bdc748e3ae873274abe8",
-      "goalie": "Filip Gustavsson"
-    },
-    "2160": {
-      "at": "2026-11-29T18:20:16Z",
-      "book": "DK",
-      "event_id": "2e9a7d84e410bdc748e3ae873274abe8",
-      "goalie": "Spencer Knight"
-    },
     "2168": {
       "at": "2026-11-29T21:30:20Z",
       "book": null,
