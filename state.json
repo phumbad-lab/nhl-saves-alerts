@@ -52,7 +52,9 @@
       "text": "Fowler (MTL) - TBL@MTL 7:40PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.630561448&selectionId=92532105\u0004u22.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA394496735%232391102430_15L42133Q1874096526Q20\u0004u22.5\u0005"
     },
     "8a7c76b3c978cbf6c99ae29602b9aae8|Joel Hofer": {
-      "alt": {},
+      "alt": {
+        "DK": 23.5
+      },
       "lines": {
         "FD": 23.5
       },
@@ -690,7 +692,7 @@
     }
   },
   "corrections_checked": "2026-12-02",
-  "credits_remaining": 19819,
+  "credits_remaining": 19818,
   "events": {
     "0c0256e4976c6cc2f31e529e734f2831": {
       "commence_time": "2026-12-01T02:40:00Z",
@@ -921,14 +923,23 @@
     "8a7c76b3c978cbf6c99ae29602b9aae8": {
       "commence_time": "2026-12-03T01:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-02T16:59:16Z",
+      "last_paid_check": "2026-12-02T17:15:22Z",
       "lines": {
+        "draftkings": {
+          "Joel Hofer": {
+            "over": -130,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA394394927%232391206918_13L42133Q1-1895367418Q20",
+            "point": 23.5,
+            "under": -105,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA394394927%232391206919_15L42133Q184490156Q20"
+          }
+        },
         "fanduel": {
           "Joel Hofer": {
-            "over": -114,
+            "over": -132,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630570814&selectionId=74882014",
             "point": 23.5,
-            "under": -118,
+            "under": 100,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630570814&selectionId=74882015"
           }
         }
@@ -15676,6 +15687,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-02T17:15:22Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -18331,6 +18343,12 @@
     "2273": {
       "at": "2026-12-02T16:44:12Z",
       "book": null,
+      "event_id": "8a7c76b3c978cbf6c99ae29602b9aae8",
+      "goalie": "Joel Hofer"
+    },
+    "2276": {
+      "at": "2026-12-02T17:15:22Z",
+      "book": "DK",
       "event_id": "8a7c76b3c978cbf6c99ae29602b9aae8",
       "goalie": "Joel Hofer"
     }
