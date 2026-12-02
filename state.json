@@ -692,7 +692,7 @@
     }
   },
   "corrections_checked": "2026-12-02",
-  "credits_remaining": 19813,
+  "credits_remaining": 19812,
   "events": {
     "0c0256e4976c6cc2f31e529e734f2831": {
       "commence_time": "2026-12-01T02:40:00Z",
@@ -897,7 +897,7 @@
     "81a0c36038e6d89ebe4df0fcce190466": {
       "commence_time": "2026-12-03T00:40:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-02T17:42:15Z",
+      "last_paid_check": "2026-12-02T17:57:15Z",
       "lines": {
         "draftkings": {
           "Jacob Fowler": {
@@ -15698,7 +15698,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-02T17:55:15Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
