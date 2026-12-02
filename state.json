@@ -668,7 +668,7 @@
     }
   },
   "corrections_checked": "2026-12-02",
-  "credits_remaining": 19825,
+  "credits_remaining": 19824,
   "events": {
     "0c0256e4976c6cc2f31e529e734f2831": {
       "commence_time": "2026-12-01T02:40:00Z",
@@ -873,8 +873,17 @@
     "81a0c36038e6d89ebe4df0fcce190466": {
       "commence_time": "2026-12-03T00:40:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-02T16:09:12Z",
+      "last_paid_check": "2026-12-02T16:25:15Z",
       "lines": {
+        "draftkings": {
+          "Jacob Fowler": {
+            "over": -130,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA394496735%232391102429_13L42133Q1-598579072Q20",
+            "point": 22.5,
+            "under": -105,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA394496735%232391102430_15L42133Q1874096526Q20"
+          }
+        },
         "fanduel": {
           "Jacob Fowler": {
             "over": -125,
@@ -18277,6 +18286,12 @@
     "2271": {
       "at": "2026-12-02T16:09:12Z",
       "book": null,
+      "event_id": "81a0c36038e6d89ebe4df0fcce190466",
+      "goalie": "Jacob Fowler"
+    },
+    "2272": {
+      "at": "2026-12-02T16:25:15Z",
+      "book": "DK",
       "event_id": "81a0c36038e6d89ebe4df0fcce190466",
       "goalie": "Jacob Fowler"
     }
