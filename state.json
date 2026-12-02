@@ -43,6 +43,7 @@
       "alt": {
         "DK": 24.5
       },
+      "done": true,
       "lines": {
         "FD": 24.5
       },
@@ -461,6 +462,10 @@
     "8b83d890c678327027f602ee80fe58cb|Logan Thompson": {
       "d": "2026-11-12",
       "r": "W"
+    },
+    "8cc194f857794535b569d3138dbcb2fe|Ilya Sorokin": {
+      "d": "2026-12-01",
+      "r": "L"
     },
     "8fe46a5692910faf8de7ac94676f4029|Devon Levi": {
       "d": "2026-11-07",
@@ -17480,7 +17485,8 @@
   "night_graded": {
     "2026-12-01": [
       "73f5b6d09294aee7eca8a4fa6e6d4edf|Kevin Lankinen",
-      "73f5b6d09294aee7eca8a4fa6e6d4edf|Logan Thompson"
+      "73f5b6d09294aee7eca8a4fa6e6d4edf|Logan Thompson",
+      "8cc194f857794535b569d3138dbcb2fe|Ilya Sorokin"
     ]
   },
   "picks_channel": {
