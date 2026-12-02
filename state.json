@@ -15657,6 +15657,7 @@
     },
     "CGY:8480860": {
       "alerted": true,
+      "missing_since": "2026-12-02T21:12:13Z",
       "out_at": "2026-11-08T15:56:10Z",
       "player": {
         "first": "Kevin",
@@ -15793,6 +15794,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-02T21:12:13Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
