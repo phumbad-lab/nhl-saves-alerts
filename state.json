@@ -692,7 +692,7 @@
     }
   },
   "corrections_checked": "2026-12-02",
-  "credits_remaining": 19812,
+  "credits_remaining": 19811,
   "events": {
     "0c0256e4976c6cc2f31e529e734f2831": {
       "commence_time": "2026-12-01T02:40:00Z",
@@ -923,7 +923,7 @@
     "8a7c76b3c978cbf6c99ae29602b9aae8": {
       "commence_time": "2026-12-03T01:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-02T17:46:11Z",
+      "last_paid_check": "2026-12-02T18:01:11Z",
       "lines": {
         "draftkings": {
           "Joel Hofer": {
@@ -935,6 +935,13 @@
           }
         },
         "fanduel": {
+          "Arturs Silovs": {
+            "over": -104,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630595346&selectionId=74843679",
+            "point": 23.5,
+            "under": -128,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630595346&selectionId=74843680"
+          },
           "Joel Hofer": {
             "over": -132,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630570814&selectionId=74882014",
@@ -5443,7 +5450,7 @@
     ]
   },
   "gl_8483516": {
-    "fetched": "2026-12-02T12:00:26Z",
+    "fetched": "2026-12-02T18:01:11Z",
     "value": [
       "2026-10-02",
       "2026-10-03",
@@ -15698,7 +15705,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-02T17:58:13Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -18351,6 +18357,12 @@
       "book": null,
       "event_id": "acc75cbc94e4d331aecc8fbaef409406",
       "goalie": "Stuart Skinner"
+    },
+    "2278": {
+      "at": "2026-12-02T18:01:11Z",
+      "book": null,
+      "event_id": "8a7c76b3c978cbf6c99ae29602b9aae8",
+      "goalie": "Arturs Silovs"
     }
   },
   "shot_stats": {
