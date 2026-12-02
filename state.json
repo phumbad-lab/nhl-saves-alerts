@@ -638,7 +638,7 @@
     }
   },
   "corrections_checked": "2026-12-01",
-  "credits_remaining": 19834,
+  "credits_remaining": 19833,
   "events": {
     "0c0256e4976c6cc2f31e529e734f2831": {
       "commence_time": "2026-12-01T02:40:00Z",
@@ -721,7 +721,7 @@
       "matchup": "Calgary Flames @ Detroit Red Wings"
     },
     "24951cb0c4ce9bbd312763a6c8752afe": {
-      "commence_time": "2026-12-02T01:10:00Z",
+      "commence_time": "2026-12-02T01:15:00Z",
       "h2h_sent": true,
       "last_paid_check": "2026-12-01T18:11:12Z",
       "lines": {
@@ -939,7 +939,7 @@
       "matchup": "Winnipeg Jets @ Utah Mammoth"
     },
     "b2ab1be5c7d687498cac7c541dcc4d74": {
-      "commence_time": "2026-12-02T01:10:00Z",
+      "commence_time": "2026-12-02T01:15:00Z",
       "h2h_sent": true,
       "last_paid_check": "2026-12-01T17:12:19Z",
       "lines": {
@@ -15463,6 +15463,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-02T01:05:14Z",
       "out_at": "2026-12-01T11:01:12Z",
       "player": {
         "first": "Jared",
