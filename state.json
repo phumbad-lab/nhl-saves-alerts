@@ -81,6 +81,7 @@
       "alt": {
         "DK": 22.5
       },
+      "done": true,
       "lines": {
         "FD": 21.5
       },
@@ -93,6 +94,7 @@
       "alt": {
         "DK": 29.5
       },
+      "done": true,
       "lines": {
         "FD": 28.5
       },
@@ -542,6 +544,14 @@
     "c8abddd6d4a9c96f45dcdd287f392537|Colten Ellis": {
       "d": "2026-10-29",
       "r": "L"
+    },
+    "cc139bd079840111d83d62bc353b6f46|Connor Hellebuyck": {
+      "d": "2026-12-01",
+      "r": "L"
+    },
+    "cc139bd079840111d83d62bc353b6f46|Yaroslav Askarov": {
+      "d": "2026-12-01",
+      "r": "W"
     },
     "ccdee466b63a2accb1d804d5ca9e4bdc|Joey Daccord": {
       "d": "2026-11-14",
@@ -15478,7 +15488,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-02T03:05:14Z",
       "out_at": "2026-12-01T11:01:12Z",
       "player": {
         "first": "Jared",
@@ -17487,7 +17496,9 @@
     "2026-12-01": [
       "73f5b6d09294aee7eca8a4fa6e6d4edf|Kevin Lankinen",
       "73f5b6d09294aee7eca8a4fa6e6d4edf|Logan Thompson",
-      "8cc194f857794535b569d3138dbcb2fe|Ilya Sorokin"
+      "8cc194f857794535b569d3138dbcb2fe|Ilya Sorokin",
+      "cc139bd079840111d83d62bc353b6f46|Connor Hellebuyck",
+      "cc139bd079840111d83d62bc353b6f46|Yaroslav Askarov"
     ]
   },
   "picks_channel": {
@@ -19235,7 +19246,7 @@
     "version": 5
   },
   "skaters_ANA": {
-    "fetched": "2026-12-02T02:45:16Z",
+    "fetched": "2026-12-02T03:06:11Z",
     "value": [
       8473986,
       8475798,
@@ -19482,7 +19493,7 @@
     ]
   },
   "skaters_MIN": {
-    "fetched": "2026-12-02T02:45:16Z",
+    "fetched": "2026-12-02T03:06:11Z",
     "value": [
       8473422,
       8474567,
