@@ -1122,6 +1122,12 @@
       },
       "matchup": "Winnipeg Jets @ Utah Mammoth"
     },
+    "b0d35d8982ac56723695d78784afab02": {
+      "commence_time": "2026-12-04T00:40:00Z",
+      "last_paid_check": null,
+      "lines": {},
+      "matchup": "New York Islanders @ Philadelphia Flyers"
+    },
     "b2ab1be5c7d687498cac7c541dcc4d74": {
       "commence_time": "2026-12-02T01:15:00Z",
       "h2h_sent": true,
@@ -15737,7 +15743,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-02T18:39:12Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
