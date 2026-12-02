@@ -668,7 +668,7 @@
     }
   },
   "corrections_checked": "2026-12-02",
-  "credits_remaining": 19824,
+  "credits_remaining": 19823,
   "events": {
     "0c0256e4976c6cc2f31e529e734f2831": {
       "commence_time": "2026-12-01T02:40:00Z",
@@ -873,7 +873,7 @@
     "81a0c36038e6d89ebe4df0fcce190466": {
       "commence_time": "2026-12-03T00:40:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-02T16:25:15Z",
+      "last_paid_check": "2026-12-02T16:40:16Z",
       "lines": {
         "draftkings": {
           "Jacob Fowler": {
