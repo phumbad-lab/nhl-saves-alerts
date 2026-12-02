@@ -15737,24 +15737,6 @@
       "seen": "2026-11-29T10:01:28Z",
       "status": "OUT"
     },
-    "STL:8483516": {
-      "alerted": true,
-      "missing_since": "2026-12-02T17:33:11Z",
-      "out_at": "2026-11-27T18:10:17Z",
-      "player": {
-        "first": "Jimmy",
-        "gp": 94,
-        "id": 8483516,
-        "last": "Snuggerud",
-        "pos": "R",
-        "role": "shooter",
-        "shots": 222,
-        "sog": 2.4,
-        "toi": 17.0
-      },
-      "seen": "2026-11-24T18:34:14Z",
-      "status": "OUT"
-    },
     "TBL:8476453": {
       "alerted": true,
       "out_at": "2026-12-01T16:22:12Z",
