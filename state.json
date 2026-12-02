@@ -1183,46 +1183,6 @@
       },
       "matchup": "Philadelphia Flyers @ Toronto Maple Leafs"
     },
-    "ca5adb5a5f74083e71eef04bfd6315bc": {
-      "commence_time": "2026-11-30T18:15:00Z",
-      "h2h_sent": true,
-      "last_paid_check": "2026-11-30T17:04:10Z",
-      "lines": {
-        "draftkings": {
-          "Juuse Saros": {
-            "over": -125,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA393804712%232388411448_13L42133Q1-1895367418Q20",
-            "point": 23.5,
-            "under": -105,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA393804712%232388411449_15L42133Q184490156Q20"
-          },
-          "Linus Ullmark": {
-            "over": -110,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA393804474%232387676344_13L42133Q1-598579072Q20",
-            "point": 22.5,
-            "under": -125,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA393804474%232387676345_15L42133Q1874096526Q20"
-          }
-        },
-        "fanduel": {
-          "Juuse Saros": {
-            "over": -118,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629931706&selectionId=74973972",
-            "point": 23.5,
-            "under": -112,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629931706&selectionId=74973971"
-          },
-          "Linus Ullmark": {
-            "over": -125,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629931691&selectionId=74880127",
-            "point": 22.5,
-            "under": -106,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629931691&selectionId=74880126"
-          }
-        }
-      },
-      "matchup": "Ottawa Senators @ Nashville Predators"
-    },
     "cc139bd079840111d83d62bc353b6f46": {
       "commence_time": "2026-12-02T00:45:00Z",
       "h2h_sent": true,
@@ -15758,6 +15718,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-02T18:15:24Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
