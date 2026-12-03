@@ -1045,6 +1045,12 @@
       },
       "matchup": "Vegas Golden Knights @ Los Angeles Kings"
     },
+    "5752b61ba32837f68f50dbf83aee464f": {
+      "commence_time": "2026-12-05T02:10:00Z",
+      "last_paid_check": null,
+      "lines": {},
+      "matchup": "Buffalo Sabres @ Vancouver Canucks"
+    },
     "57b5563dd51547861c24c8e51ee66c8e": {
       "commence_time": "2026-12-04T00:10:00Z",
       "h2h_sent": true,
@@ -16210,7 +16216,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-03T20:09:11Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
