@@ -1,5 +1,15 @@
 {
   "channel_posts": {
+    "0375b6f5d1e52ad15dad40ecb78c8fa1|Connor Hellebuyck": {
+      "alt": {},
+      "lines": {
+        "DK": 24.5
+      },
+      "mid": 456,
+      "side": "UNDER",
+      "start": "2026-12-04T00:10:00Z",
+      "text": "Hellebuyck (NJD) - NJD@OTT 7:10PM\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA394771022%232391371780_15L42133Q1731448625Q20\u0004u24.5\u0005"
+    },
     "08840057371e7c21d1357486985e47c3|Alex Nedeljkovic": {
       "alt": {
         "DK": 24.5
@@ -16182,6 +16192,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-03T19:39:15Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -20704,6 +20715,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088346,
+  "tg_offset": 69088347,
   "watch": {}
 }
