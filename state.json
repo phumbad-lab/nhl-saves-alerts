@@ -15770,7 +15770,7 @@
       "status": "OUT"
     },
     "CAR:8477940": {
-      "alerted": false,
+      "alerted": true,
       "out_at": "2026-12-03T16:53:12Z",
       "player": {
         "first": "Nikolaj",
