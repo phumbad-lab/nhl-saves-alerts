@@ -15665,8 +15665,6 @@
     "TBL:8476453": {
       "alerted": true,
       "out_at": "2026-12-01T16:22:12Z",
-      "pending": "DTD",
-      "pending_since": "2026-12-03T14:31:12Z",
       "player": {
         "first": "Nikita",
         "gp": 102,
@@ -15679,13 +15677,11 @@
         "toi": 20.4
       },
       "seen": "2026-11-29T02:15:17Z",
-      "status": "OUT"
+      "status": "DTD"
     },
     "TBL:8479542": {
       "alerted": true,
       "out_at": "2026-12-01T16:09:16Z",
-      "pending": "DTD",
-      "pending_since": "2026-12-03T14:31:12Z",
       "player": {
         "first": "Brandon",
         "gp": 93,
@@ -15698,7 +15694,7 @@
         "toi": 19.9
       },
       "seen": "2026-11-28T21:48:11Z",
-      "status": "OUT"
+      "status": "DTD"
     },
     "UTA:8477951": {
       "alerted": true,
