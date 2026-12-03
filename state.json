@@ -729,7 +729,7 @@
     }
   },
   "corrections_checked": "2026-12-03",
-  "credits_remaining": 19741,
+  "credits_remaining": 19739,
   "events": {
     "0375b6f5d1e52ad15dad40ecb78c8fa1": {
       "commence_time": "2026-12-04T00:10:00Z",
@@ -952,8 +952,17 @@
     "57b5563dd51547861c24c8e51ee66c8e": {
       "commence_time": "2026-12-04T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-03T16:24:18Z",
+      "last_paid_check": "2026-12-03T16:40:21Z",
       "lines": {
+        "draftkings": {
+          "Daniil Tarasov": {
+            "over": -110,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA394801977%232392669445_13L42133Q1-1695742073Q20",
+            "point": 24.5,
+            "under": -120,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA394801977%232392669446_15L42133Q1731448625Q20"
+          }
+        },
         "fanduel": {
           "Daniil Tarasov": {
             "over": -112,
@@ -961,6 +970,13 @@
             "point": 24.5,
             "under": -118,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630865161&selectionId=74979848"
+          },
+          "Mackenzie Blackwood": {
+            "over": -118,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630876798&selectionId=74101473",
+            "point": 24.5,
+            "under": -114,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630876798&selectionId=74101476"
           }
         }
       },
@@ -1199,7 +1215,7 @@
     "b0d35d8982ac56723695d78784afab02": {
       "commence_time": "2026-12-04T00:40:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-03T16:24:18Z",
+      "last_paid_check": "2026-12-03T16:40:21Z",
       "lines": {
         "draftkings": {
           "Joseph Woll": {
@@ -18107,12 +18123,6 @@
     ]
   },
   "sent": {
-    "2186": {
-      "at": "2026-11-30T16:40:15Z",
-      "book": "DK",
-      "event_id": "0c0256e4976c6cc2f31e529e734f2831",
-      "goalie": "Jacob Fowler"
-    },
     "2187": {
       "at": "2026-11-30T16:47:12Z",
       "book": "DK",
@@ -18538,6 +18548,18 @@
       "book": null,
       "event_id": "08840057371e7c21d1357486985e47c3",
       "goalie": "Alex Nedeljkovic"
+    },
+    "2306": {
+      "at": "2026-12-03T16:40:21Z",
+      "book": null,
+      "event_id": "57b5563dd51547861c24c8e51ee66c8e",
+      "goalie": "Mackenzie Blackwood"
+    },
+    "2307": {
+      "at": "2026-12-03T16:40:21Z",
+      "book": "DK",
+      "event_id": "57b5563dd51547861c24c8e51ee66c8e",
+      "goalie": "Daniil Tarasov"
     }
   },
   "shot_stats": {
