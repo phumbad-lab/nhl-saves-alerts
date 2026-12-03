@@ -15751,7 +15751,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-03T15:59:12Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -17978,12 +17977,6 @@
     ]
   },
   "sent": {
-    "2178": {
-      "at": "2026-11-30T16:00:24Z",
-      "book": null,
-      "event_id": "e57f7eecd0a73bcdc59c19bbfac0a67e",
-      "goalie": "Joonas Korpisalo"
-    },
     "2180": {
       "at": "2026-11-30T16:06:12Z",
       "book": null,
