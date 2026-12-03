@@ -16113,7 +16113,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-03T18:49:13Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -16232,10 +16231,8 @@
       "status": "OUT"
     },
     "VAN:8484798": {
-      "alerted": true,
-      "out_at": "2026-12-01T23:37:10Z",
-      "pending": "OUT",
-      "pending_since": "2026-12-03T18:44:19Z",
+      "alerted": false,
+      "out_at": "2026-12-03T18:50:17Z",
       "player": {
         "first": "Zeev",
         "gp": 74,
@@ -16248,7 +16245,7 @@
         "toi": 21.1
       },
       "seen": "2026-12-01T23:37:10Z",
-      "status": "DTD"
+      "status": "OUT"
     },
     "WSH:8479345": {
       "alerted": true,
