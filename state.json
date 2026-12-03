@@ -16243,6 +16243,8 @@
     "CAR:8480830": {
       "alerted": false,
       "out_at": null,
+      "pending": "OUT",
+      "pending_since": "2026-12-03T23:35:14Z",
       "player": {
         "first": "Andrei",
         "gp": 106,
