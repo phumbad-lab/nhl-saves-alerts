@@ -16231,7 +16231,7 @@
       "status": "OUT"
     },
     "VAN:8484798": {
-      "alerted": false,
+      "alerted": true,
       "out_at": "2026-12-03T18:50:17Z",
       "player": {
         "first": "Zeev",
