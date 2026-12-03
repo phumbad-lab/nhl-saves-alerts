@@ -37,6 +37,18 @@
       "start": "2026-12-01T02:40:00Z",
       "text": "Fowler (MTL) - MTL@UTA 9:40PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.629905593&selectionId=92532103\u0004o25.5\u0005"
     },
+    "3c9c12dd09fa11bfd64e53f0d52dcb58|Spencer Knight": {
+      "alt": {
+        "FD": 26.5
+      },
+      "lines": {
+        "DK": 26.5
+      },
+      "mid": 463,
+      "side": "UNDER",
+      "start": "2026-12-04T01:10:00Z",
+      "text": "Knight (CHI) - CHI@NSH 8:10PM\n\ud83d\udc49 in at DK \u0003https://sportsbook.draftkings.com/?outcomes=0QA394807889%232392124496_15L42133Q11150106798Q20\u0004u26.5\u0005\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.630956074&selectionId=74973969\u0004u26.5\u0005"
+    },
     "57b5563dd51547861c24c8e51ee66c8e|Scott Wedgewood": {
       "alt": {
         "FD": 24.5
@@ -16366,7 +16378,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-03T23:15:22Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -20984,6 +20995,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088351,
+  "tg_offset": 69088352,
   "watch": {}
 }
