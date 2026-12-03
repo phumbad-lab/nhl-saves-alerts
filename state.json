@@ -16377,8 +16377,7 @@
       "status": "OUT"
     },
     "NYR:8481604": {
-      "alerted": false,
-      "missing_since": "2026-12-03T23:45:16Z",
+      "alerted": true,
       "out_at": "2026-12-03T23:41:10Z",
       "player": {
         "first": "Pavel",
@@ -16396,7 +16395,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-03T23:45:16Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
