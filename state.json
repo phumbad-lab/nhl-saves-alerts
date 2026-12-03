@@ -16242,9 +16242,7 @@
     },
     "CAR:8480830": {
       "alerted": false,
-      "out_at": null,
-      "pending": "OUT",
-      "pending_since": "2026-12-03T23:35:14Z",
+      "out_at": "2026-12-03T23:40:16Z",
       "player": {
         "first": "Andrei",
         "gp": 106,
@@ -16257,7 +16255,7 @@
         "toi": 17.1
       },
       "seen": "2026-12-03T16:33:12Z",
-      "status": "DTD"
+      "status": "OUT"
     },
     "CGY:8480860": {
       "alerted": true,
@@ -16380,6 +16378,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-03T23:40:16Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -20311,7 +20310,7 @@
     ]
   },
   "skaters_CAR": {
-    "fetched": "2026-12-03T23:20:16Z",
+    "fetched": "2026-12-03T23:40:16Z",
     "value": [
       8473533,
       8475235,
