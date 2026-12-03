@@ -91,6 +91,16 @@
       "start": "2026-12-03T02:40:00Z",
       "text": "Vejmelka (UTA) - WPG@UTA 9:40PM\n\ud83d\udc49 in at DK \u0003https://sportsbook.draftkings.com/?outcomes=0QA394395736%232389816367_13L42133Q1-659212771Q20\u0004o21.5\u0005\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.630594457&selectionId=75028426\u0004o21.5\u0005"
     },
+    "b0d35d8982ac56723695d78784afab02|Joseph Woll": {
+      "alt": {},
+      "lines": {
+        "DK": 23.5
+      },
+      "mid": 451,
+      "side": "UNDER",
+      "start": "2026-12-04T00:40:00Z",
+      "text": "Woll (PHI) - NYI@PHI 7:40PM\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA394781309%232391429683_15L42133Q184490156Q20\u0004u23.5\u0005"
+    },
     "b2ab1be5c7d687498cac7c541dcc4d74|Colten Ellis": {
       "alt": {
         "FD": 23.5
@@ -15760,6 +15770,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-03T16:10:27Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -20246,6 +20257,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088340,
+  "tg_offset": 69088341,
   "watch": {}
 }
