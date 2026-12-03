@@ -704,7 +704,7 @@
     }
   },
   "corrections_checked": "2026-12-02",
-  "credits_remaining": 19793,
+  "credits_remaining": 19792,
   "events": {
     "0375b6f5d1e52ad15dad40ecb78c8fa1": {
       "commence_time": "2026-12-04T00:10:00Z",
@@ -19698,7 +19698,7 @@
     ]
   },
   "skaters_MTL": {
-    "fetched": "2026-12-03T00:22:12Z",
+    "fetched": "2026-12-03T00:43:15Z",
     "value": [
       8475184,
       8476479,
@@ -19927,7 +19927,7 @@
     ]
   },
   "skaters_TBL": {
-    "fetched": "2026-12-03T00:22:12Z",
+    "fetched": "2026-12-03T00:43:15Z",
     "value": [
       8474151,
       8474590,
@@ -19988,7 +19988,7 @@
     ]
   },
   "skaters_UTA": {
-    "fetched": "2026-12-03T00:22:12Z",
+    "fetched": "2026-12-03T00:43:15Z",
     "value": [
       8475314,
       8476389,
