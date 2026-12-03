@@ -943,7 +943,7 @@
       "matchup": "Columbus Blue Jackets @ Carolina Hurricanes"
     },
     "81a0c36038e6d89ebe4df0fcce190466": {
-      "commence_time": "2026-12-03T00:45:00Z",
+      "commence_time": "2026-12-03T00:50:00Z",
       "h2h_sent": true,
       "last_paid_check": "2026-12-02T18:45:17Z",
       "lines": {
@@ -15673,7 +15673,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-03T00:44:11Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
