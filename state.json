@@ -729,7 +729,7 @@
     }
   },
   "corrections_checked": "2026-12-03",
-  "credits_remaining": 19735,
+  "credits_remaining": 19732,
   "events": {
     "0375b6f5d1e52ad15dad40ecb78c8fa1": {
       "commence_time": "2026-12-04T00:10:00Z",
@@ -905,8 +905,19 @@
     },
     "3c9c12dd09fa11bfd64e53f0d52dcb58": {
       "commence_time": "2026-12-04T01:10:00Z",
-      "last_paid_check": null,
-      "lines": {},
+      "h2h_sent": true,
+      "last_paid_check": "2026-12-03T16:56:13Z",
+      "lines": {
+        "draftkings": {
+          "Juuse Saros": {
+            "over": -120,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA394807829%232391515930_13L42133Q1-659212771Q20",
+            "point": 21.5,
+            "under": -115,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA394807829%232391515997_15L42133Q1888607062Q20"
+          }
+        }
+      },
       "matchup": "Chicago Blackhawks @ Nashville Predators"
     },
     "50ca2b6f2d713f0d49bced9241511f5c": {
@@ -952,14 +963,14 @@
     "57b5563dd51547861c24c8e51ee66c8e": {
       "commence_time": "2026-12-04T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-03T16:40:21Z",
+      "last_paid_check": "2026-12-03T16:56:13Z",
       "lines": {
         "draftkings": {
           "Daniil Tarasov": {
-            "over": -110,
+            "over": -120,
             "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA394801977%232392669445_13L42133Q1-1695742073Q20",
             "point": 24.5,
-            "under": -120,
+            "under": -110,
             "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA394801977%232392669446_15L42133Q1731448625Q20"
           }
         },
@@ -1215,15 +1226,15 @@
     "b0d35d8982ac56723695d78784afab02": {
       "commence_time": "2026-12-04T00:40:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-03T16:40:21Z",
+      "last_paid_check": "2026-12-03T16:56:13Z",
       "lines": {
         "draftkings": {
           "Joseph Woll": {
-            "over": -105,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA394781309%232391429682_13L42133Q1-1895367418Q20",
-            "point": 23.5,
-            "under": -130,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA394781309%232391429683_15L42133Q184490156Q20"
+            "over": -135,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA394781309%232392196628_13L42133Q1-598579072Q20",
+            "point": 22.5,
+            "under": 100,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA394781309%232392196629_15L42133Q1874096526Q20"
           }
         }
       },
@@ -9285,6 +9296,39 @@
         "CHI",
         40,
         26
+      ]
+    ]
+  },
+  "h2h_CHI-NSH": {
+    "fetched": "2026-12-03T16:56:13Z",
+    "value": [
+      [
+        "2026-03-22",
+        "NSH",
+        "CHI",
+        33,
+        29
+      ],
+      [
+        "2026-02-26",
+        "CHI",
+        "NSH",
+        23,
+        26
+      ],
+      [
+        "2026-01-10",
+        "CHI",
+        "NSH",
+        21,
+        36
+      ],
+      [
+        "2025-11-28",
+        "NSH",
+        "CHI",
+        29,
+        27
       ]
     ]
   },
@@ -17935,7 +17979,7 @@
     ]
   },
   "roster_CHI": {
-    "fetched": "2026-11-30T15:29:11Z",
+    "fetched": "2026-12-03T16:56:13Z",
     "value": [
       "Drew Commesso",
       "Spencer Knight"
@@ -18008,7 +18052,7 @@
     ]
   },
   "roster_NSH": {
-    "fetched": "2026-11-30T13:27:12Z",
+    "fetched": "2026-12-03T16:56:13Z",
     "value": [
       "Justus Annunen",
       "Juuse Saros"
@@ -18555,6 +18599,12 @@
       "book": "DK",
       "event_id": "57b5563dd51547861c24c8e51ee66c8e",
       "goalie": "Daniil Tarasov"
+    },
+    "2308": {
+      "at": "2026-12-03T16:56:13Z",
+      "book": null,
+      "event_id": "3c9c12dd09fa11bfd64e53f0d52dcb58",
+      "goalie": "Juuse Saros"
     }
   },
   "shot_stats": {
