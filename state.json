@@ -799,12 +799,12 @@
     }
   },
   "corrections_checked": "2026-12-03",
-  "credits_remaining": 19623,
+  "credits_remaining": 19619,
   "events": {
     "0375b6f5d1e52ad15dad40ecb78c8fa1": {
       "commence_time": "2026-12-04T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-03T21:20:17Z",
+      "last_paid_check": "2026-12-03T21:36:12Z",
       "lines": {
         "draftkings": {
           "Connor Hellebuyck": {
@@ -824,10 +824,10 @@
         },
         "fanduel": {
           "Linus Ullmark": {
-            "over": -128,
+            "over": -130,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630864140&selectionId=74880127",
             "point": 24.5,
-            "under": -104,
+            "under": -102,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630864140&selectionId=74880126"
           }
         }
@@ -1003,7 +1003,7 @@
     "3c9c12dd09fa11bfd64e53f0d52dcb58": {
       "commence_time": "2026-12-04T01:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-03T21:20:17Z",
+      "last_paid_check": "2026-12-03T21:36:12Z",
       "lines": {
         "draftkings": {
           "Juuse Saros": {
@@ -1400,7 +1400,7 @@
     "b0d35d8982ac56723695d78784afab02": {
       "commence_time": "2026-12-04T00:40:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-03T21:20:17Z",
+      "last_paid_check": "2026-12-03T21:36:12Z",
       "lines": {
         "draftkings": {
           "Ilya Sorokin": {
@@ -1464,7 +1464,7 @@
     "b41e3393a8af7e5ec563d7c3022020ad": {
       "commence_time": "2026-12-04T01:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-03T21:20:17Z",
+      "last_paid_check": "2026-12-03T21:36:12Z",
       "lines": {
         "draftkings": {
           "Dustin Wolf": {
