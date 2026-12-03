@@ -56,6 +56,7 @@
       "alt": {
         "DK": 23.5
       },
+      "done": true,
       "lines": {
         "FD": 23.5
       },
@@ -502,6 +503,10 @@
     "875368ed11228a45263f84f54223e264|Pyotr Kochetkov": {
       "d": "2026-11-01",
       "r": "L"
+    },
+    "8a7c76b3c978cbf6c99ae29602b9aae8|Joel Hofer": {
+      "d": "2026-12-02",
+      "r": "W"
     },
     "8b83d890c678327027f602ee80fe58cb|Logan Thompson": {
       "d": "2026-11-12",
@@ -17587,7 +17592,8 @@
   "low_credit_warned": false,
   "night_graded": {
     "2026-12-02": [
-      "81a0c36038e6d89ebe4df0fcce190466|Jacob Fowler"
+      "81a0c36038e6d89ebe4df0fcce190466|Jacob Fowler",
+      "8a7c76b3c978cbf6c99ae29602b9aae8|Joel Hofer"
     ]
   },
   "picks_channel": {
