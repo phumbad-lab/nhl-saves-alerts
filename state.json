@@ -25,6 +25,18 @@
       "start": "2026-12-01T02:40:00Z",
       "text": "Fowler (MTL) - MTL@UTA 9:40PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.629905593&selectionId=92532103\u0004o25.5\u0005"
     },
+    "57b5563dd51547861c24c8e51ee66c8e|Scott Wedgewood": {
+      "alt": {
+        "FD": 24.5
+      },
+      "lines": {
+        "DK": 22.5
+      },
+      "mid": 455,
+      "side": "OVER",
+      "start": "2026-12-04T00:10:00Z",
+      "text": "Wedgewood (COL) - COL@DET 7:10PM\n\ud83d\udc49 in at DK \u0003https://sportsbook.draftkings.com/?outcomes=0QA395064395%232392716483_13L42133Q1-598579072Q20\u0004o22.5\u0005\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.630888375&selectionId=74880670\u0004o24.5\u0005"
+    },
     "73f5b6d09294aee7eca8a4fa6e6d4edf|Kevin Lankinen": {
       "alt": {
         "DK": 26.5
@@ -20541,6 +20553,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088345,
+  "tg_offset": 69088346,
   "watch": {}
 }
