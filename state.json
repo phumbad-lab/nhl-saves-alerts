@@ -729,7 +729,7 @@
     }
   },
   "corrections_checked": "2026-12-03",
-  "credits_remaining": 19752,
+  "credits_remaining": 19751,
   "events": {
     "0375b6f5d1e52ad15dad40ecb78c8fa1": {
       "commence_time": "2026-12-04T00:10:00Z",
@@ -985,8 +985,26 @@
     },
     "74a492badcfb5a143c15071563f351b9": {
       "commence_time": "2026-12-04T00:10:00Z",
-      "last_paid_check": null,
-      "lines": {},
+      "h2h_sent": true,
+      "last_paid_check": "2026-12-03T16:17:12Z",
+      "lines": {
+        "fanduel": {
+          "Cam Talbot": {
+            "over": -130,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630872449&selectionId=74101477",
+            "point": 27.5,
+            "under": -102,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630872449&selectionId=74101478"
+          },
+          "Pyotr Kochetkov": {
+            "over": -114,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630872411&selectionId=75074342",
+            "point": 20.5,
+            "under": -114,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630872411&selectionId=75074343"
+          }
+        }
+      },
       "matchup": "Columbus Blue Jackets @ Carolina Hurricanes"
     },
     "81a0c36038e6d89ebe4df0fcce190466": {
@@ -7439,8 +7457,15 @@
     ]
   },
   "h2h_CAR-CBJ": {
-    "fetched": "2026-10-29T14:47:11Z",
+    "fetched": "2026-12-03T16:17:12Z",
     "value": [
+      [
+        "2026-10-29",
+        "CBJ",
+        "CAR",
+        26,
+        27
+      ],
       [
         "2026-04-02",
         "CBJ",
@@ -7461,13 +7486,6 @@
         "CBJ",
         29,
         30
-      ],
-      [
-        "2025-12-09",
-        "CBJ",
-        "CAR",
-        24,
-        32
       ]
     ]
   },
@@ -15779,7 +15797,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-03T16:16:12Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -17796,14 +17813,14 @@
     ]
   },
   "roster_CAR": {
-    "fetched": "2026-11-30T16:00:24Z",
+    "fetched": "2026-12-03T16:17:12Z",
     "value": [
       "Brandon Bussi",
       "Pyotr Kochetkov"
     ]
   },
   "roster_CBJ": {
-    "fetched": "2026-11-30T16:06:12Z",
+    "fetched": "2026-12-03T16:17:12Z",
     "value": [
       "Jet Greaves",
       "Cam Talbot"
@@ -18419,6 +18436,18 @@
       "book": "DK",
       "event_id": "235055b9975e567062ba6e5a554560c6",
       "goalie": "Sergei Bobrovsky"
+    },
+    "2301": {
+      "at": "2026-12-03T16:17:12Z",
+      "book": null,
+      "event_id": "74a492badcfb5a143c15071563f351b9",
+      "goalie": "Cam Talbot"
+    },
+    "2302": {
+      "at": "2026-12-03T16:17:12Z",
+      "book": null,
+      "event_id": "74a492badcfb5a143c15071563f351b9",
+      "goalie": "Pyotr Kochetkov"
     }
   },
   "shot_stats": {
