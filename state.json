@@ -1,5 +1,17 @@
 {
   "channel_posts": {
+    "08840057371e7c21d1357486985e47c3|Alex Nedeljkovic": {
+      "alt": {
+        "DK": 24.5
+      },
+      "lines": {
+        "FD": 23.5
+      },
+      "mid": 452,
+      "side": "OVER",
+      "start": "2026-12-04T00:10:00Z",
+      "text": "Nedeljkovic (SJS) - SJS@NYR 7:10PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.630874371&selectionId=75304747\u0004o23.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA395043882%232392649492_13L42133Q1-1695742073Q20\u0004o24.5\u0005"
+    },
     "0c0256e4976c6cc2f31e529e734f2831|Jacob Fowler": {
       "alt": {
         "DK": 25.5
@@ -38,6 +50,18 @@
       "side": "OVER",
       "start": "2026-12-02T00:10:00Z",
       "text": "Thompson (WSH) - VAN@WSH 7:10PM\n\ud83d\udc49 in at DK \u0003https://sportsbook.draftkings.com/?outcomes=0QA394092119%232389668301_13L42133Q1980555505Q20\u0004o19.5\u0005\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.630249652&selectionId=75074479\u0004o20.5\u0005"
+    },
+    "74a492badcfb5a143c15071563f351b9|Cam Talbot": {
+      "alt": {
+        "FD": 27.5
+      },
+      "lines": {
+        "DK": 29.5
+      },
+      "mid": 453,
+      "side": "UNDER",
+      "start": "2026-12-04T00:10:00Z",
+      "text": "Talbot (CBJ) - CBJ@CAR 7:10PM\n\ud83d\udc49 in at DK \u0003https://sportsbook.draftkings.com/?outcomes=0QA394713395%232392694843_15L42133Q11580205260Q20\u0004u29.5\u0005\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.630872449&selectionId=74101478\u0004u27.5\u0005"
     },
     "81a0c36038e6d89ebe4df0fcce190466|Jacob Fowler": {
       "alt": {
@@ -18177,18 +18201,6 @@
     ]
   },
   "sent": {
-    "2190": {
-      "at": "2026-11-30T17:04:10Z",
-      "book": "DK",
-      "event_id": "ca5adb5a5f74083e71eef04bfd6315bc",
-      "goalie": "Juuse Saros"
-    },
-    "2191": {
-      "at": "2026-11-30T17:04:10Z",
-      "book": "DK",
-      "event_id": "ca5adb5a5f74083e71eef04bfd6315bc",
-      "goalie": "Linus Ullmark"
-    },
     "2192": {
       "at": "2026-11-30T17:07:15Z",
       "book": "DK",
@@ -20456,6 +20468,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088342,
+  "tg_offset": 69088344,
   "watch": {}
 }
