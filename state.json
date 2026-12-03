@@ -15633,7 +15633,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-03T02:18:16Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -15651,7 +15650,6 @@
     },
     "SEA:8482259": {
       "alerted": true,
-      "missing_since": "2026-12-03T02:18:16Z",
       "out_at": "2026-11-30T19:21:13Z",
       "player": {
         "first": "Bobby",
