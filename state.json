@@ -138,6 +138,18 @@
       "start": "2026-12-02T01:10:00Z",
       "text": "Ellis (BUF) - BUF@EDM 8:10PM\n\ud83d\udc49 in at DK \u0003https://sportsbook.draftkings.com/?outcomes=0QA394356746%232389591516_15L42133Q1731448625Q20\u0004u24.5\u0005\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.630185137&selectionId=90265834\u0004u23.5\u0005"
     },
+    "b41e3393a8af7e5ec563d7c3022020ad|Dustin Wolf": {
+      "alt": {
+        "FD": 24.5
+      },
+      "lines": {
+        "DK": 25.5
+      },
+      "mid": 454,
+      "side": "UNDER",
+      "start": "2026-12-04T01:10:00Z",
+      "text": "Wolf (CGY) - BUF@CGY 8:10PM\n\ud83d\udc49 in at DK \u0003https://sportsbook.draftkings.com/?outcomes=0QA394873333%232392702685_15L42133Q1458571637Q20\u0004u25.5\u0005\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.630873654&selectionId=74079383\u0004u24.5\u0005"
+    },
     "c4b95270452b6b1f7d3e24b0ebbc92a6|Anthony Stolarz": {
       "alt": {
         "FD": 23.5
@@ -15983,6 +15995,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-03T17:09:14Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -20476,6 +20489,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088344,
+  "tg_offset": 69088345,
   "watch": {}
 }
