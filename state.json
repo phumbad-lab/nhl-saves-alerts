@@ -43,6 +43,7 @@
       "alt": {
         "DK": 22.5
       },
+      "done": true,
       "lines": {
         "FD": 22.5
       },
@@ -481,6 +482,10 @@
     "7f07a205e325038963274f255cb856cc|Devon Levi": {
       "d": "2026-11-14",
       "r": "L"
+    },
+    "81a0c36038e6d89ebe4df0fcce190466|Jacob Fowler": {
+      "d": "2026-12-02",
+      "r": "W"
     },
     "8261a14ac1f636f0b382af43b97ef915|Spencer Knight": {
       "d": "2026-11-17",
@@ -17581,7 +17586,11 @@
     ]
   },
   "low_credit_warned": false,
-  "night_graded": {},
+  "night_graded": {
+    "2026-12-02": [
+      "81a0c36038e6d89ebe4df0fcce190466|Jacob Fowler"
+    ]
+  },
   "picks_channel": {
     "id": -1004494282683,
     "title": "TheSaveMan"
