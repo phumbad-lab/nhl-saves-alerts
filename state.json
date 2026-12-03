@@ -87,6 +87,16 @@
       "start": "2026-12-04T00:10:00Z",
       "text": "Talbot (CBJ) - CBJ@CAR 7:10PM\n\ud83d\udc49 in at DK \u0003https://sportsbook.draftkings.com/?outcomes=0QA394713395%232392694843_15L42133Q11580205260Q20\u0004u29.5\u0005\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.630872449&selectionId=74101478\u0004u27.5\u0005"
     },
+    "74a492badcfb5a143c15071563f351b9|Jet Greaves": {
+      "alt": {},
+      "lines": {
+        "DK": 28.5
+      },
+      "mid": 462,
+      "side": "UNDER",
+      "start": "2026-12-04T00:10:00Z",
+      "text": "Greaves (CBJ) - CBJ@CAR 7:10PM\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA395060386%232392702841_15L42133Q1-245490255Q20\u0004u28.5\u0005"
+    },
     "81a0c36038e6d89ebe4df0fcce190466|Jacob Fowler": {
       "alt": {
         "DK": 22.5
@@ -20891,6 +20901,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088350,
+  "tg_offset": 69088351,
   "watch": {}
 }
