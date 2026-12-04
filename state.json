@@ -16165,7 +16165,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-04T16:22:11Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -18402,12 +18401,6 @@
     ]
   },
   "sent": {
-    "2226": {
-      "at": "2026-12-01T16:22:12Z",
-      "book": "DK",
-      "event_id": "24951cb0c4ce9bbd312763a6c8752afe",
-      "goalie": "Jeremy Swayman"
-    },
     "2227": {
       "at": "2026-12-01T16:25:14Z",
       "book": "DK",
