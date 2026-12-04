@@ -16122,6 +16122,7 @@
   "injuries": {
     "ANA:8484153": {
       "alerted": true,
+      "missing_since": "2026-12-04T19:09:12Z",
       "out_at": "2026-11-27T17:25:13Z",
       "player": {
         "first": "Leo",
@@ -16343,6 +16344,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-04T19:09:12Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -18579,12 +18581,6 @@
     ]
   },
   "sent": {
-    "2249": {
-      "at": "2026-12-01T19:08:14Z",
-      "book": "DK",
-      "event_id": "d54abe02837015c791eca34685669b40",
-      "goalie": "Laurent Brossoit"
-    },
     "2250": {
       "at": "2026-12-01T19:12:12Z",
       "book": "DK",
