@@ -837,7 +837,7 @@
     }
   },
   "corrections_checked": "2026-12-03",
-  "credits_remaining": 19584,
+  "credits_remaining": 19582,
   "events": {
     "0375b6f5d1e52ad15dad40ecb78c8fa1": {
       "commence_time": "2026-12-04T00:10:00Z",
@@ -20326,7 +20326,7 @@
     ]
   },
   "skaters_CAR": {
-    "fetched": "2026-12-03T23:40:16Z",
+    "fetched": "2026-12-04T00:00:25Z",
     "value": [
       8473533,
       8475235,
