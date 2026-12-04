@@ -4,6 +4,7 @@
       "alt": {
         "FD": 24.5
       },
+      "done": true,
       "lines": {
         "DK": 24.5
       },
@@ -307,6 +308,10 @@
     "026d37181dd4ace0df7565d9b208ce7e|Dustin Wolf": {
       "d": "2026-10-30",
       "r": "W"
+    },
+    "0375b6f5d1e52ad15dad40ecb78c8fa1|Connor Hellebuyck": {
+      "d": "2026-12-03",
+      "r": "L"
     },
     "05a8ed51399342594c33ae0faa0f9027|Jet Greaves": {
       "d": "2026-10-29",
@@ -18149,7 +18154,8 @@
   "low_credit_warned": false,
   "night_graded": {
     "2026-12-03": [
-      "57b5563dd51547861c24c8e51ee66c8e|Scott Wedgewood"
+      "57b5563dd51547861c24c8e51ee66c8e|Scott Wedgewood",
+      "0375b6f5d1e52ad15dad40ecb78c8fa1|Connor Hellebuyck"
     ]
   },
   "picks_channel": {
