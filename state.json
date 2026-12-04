@@ -16135,7 +16135,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-04T15:55:13Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -18372,12 +18371,6 @@
     ]
   },
   "sent": {
-    "2224": {
-      "at": "2026-12-01T15:56:12Z",
-      "book": "DK",
-      "event_id": "73f5b6d09294aee7eca8a4fa6e6d4edf",
-      "goalie": "Logan Thompson"
-    },
     "2225": {
       "at": "2026-12-01T15:57:16Z",
       "book": "DK",
