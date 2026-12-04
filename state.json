@@ -986,6 +986,12 @@
       },
       "matchup": "Chicago Blackhawks @ Nashville Predators"
     },
+    "52ae2e941683c481406b9de58cd3baa3": {
+      "commence_time": "2026-12-05T18:10:00Z",
+      "last_paid_check": null,
+      "lines": {},
+      "matchup": "Detroit Red Wings @ Boston Bruins"
+    },
     "5752b61ba32837f68f50dbf83aee464f": {
       "commence_time": "2026-12-05T02:10:00Z",
       "last_paid_check": null,
@@ -1039,6 +1045,18 @@
       },
       "matchup": "Colorado Avalanche @ Detroit Red Wings"
     },
+    "67ab241d8f91e2f712554f3b544ebd0b": {
+      "commence_time": "2026-12-05T20:40:00Z",
+      "last_paid_check": null,
+      "lines": {},
+      "matchup": "Washington Capitals @ Calgary Flames"
+    },
+    "6c174497d0013941d3e252f8a10d9ddf": {
+      "commence_time": "2026-12-05T19:10:00Z",
+      "last_paid_check": null,
+      "lines": {},
+      "matchup": "Columbus Blue Jackets @ Nashville Predators"
+    },
     "74a492badcfb5a143c15071563f351b9": {
       "commence_time": "2026-12-04T00:10:00Z",
       "h2h_sent": true,
@@ -1085,6 +1103,12 @@
         }
       },
       "matchup": "Columbus Blue Jackets @ Carolina Hurricanes"
+    },
+    "7ddbb0a2ef1564cbfd54e9ce2e535aab": {
+      "commence_time": "2026-12-05T18:10:00Z",
+      "last_paid_check": null,
+      "lines": {},
+      "matchup": "Florida Panthers @ Montr\u00e9al Canadiens"
     },
     "81a0c36038e6d89ebe4df0fcce190466": {
       "commence_time": "2026-12-03T00:50:00Z",
@@ -1417,6 +1441,12 @@
       "last_paid_check": null,
       "lines": {},
       "matchup": "Seattle Kraken @ Anaheim Ducks"
+    },
+    "e801bea2525f49ff468786f9e634ef23": {
+      "commence_time": "2026-12-05T20:10:00Z",
+      "last_paid_check": null,
+      "lines": {},
+      "matchup": "New Jersey Devils @ Pittsburgh Penguins"
     },
     "f4c392afa60ccead6063cc2a8f466541": {
       "commence_time": "2026-12-04T03:10:00Z",
@@ -16135,7 +16165,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-04T15:57:12Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -18372,12 +18401,6 @@
     ]
   },
   "sent": {
-    "2225": {
-      "at": "2026-12-01T15:57:16Z",
-      "book": "DK",
-      "event_id": "8cc194f857794535b569d3138dbcb2fe",
-      "goalie": "Ilya Sorokin"
-    },
     "2226": {
       "at": "2026-12-01T16:22:12Z",
       "book": "DK",
