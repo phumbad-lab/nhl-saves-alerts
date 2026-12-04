@@ -818,7 +818,7 @@
     }
   },
   "corrections_checked": "2026-12-04",
-  "credits_remaining": 19494,
+  "credits_remaining": 19493,
   "events": {
     "0375b6f5d1e52ad15dad40ecb78c8fa1": {
       "commence_time": "2026-12-04T00:15:00Z",
@@ -902,8 +902,19 @@
     },
     "218a62ec819ad6431dd5dc200d9159ff": {
       "commence_time": "2026-12-05T00:10:00Z",
-      "last_paid_check": null,
-      "lines": {},
+      "h2h_sent": true,
+      "last_paid_check": "2026-12-04T17:01:17Z",
+      "lines": {
+        "draftkings": {
+          "Semyon Varlamov": {
+            "over": -115,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA395055992%232393295721_13L42133Q1-1895367418Q20",
+            "point": 23.5,
+            "under": -115,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA395055992%232393295722_15L42133Q184490156Q20"
+          }
+        }
+      },
       "matchup": "San Jose Sharks @ New York Islanders"
     },
     "235055b9975e567062ba6e5a554560c6": {
@@ -13924,8 +13935,15 @@
     ]
   },
   "h2h_NYI-SJS": {
-    "fetched": "2026-11-09T19:00:23Z",
+    "fetched": "2026-12-04T17:01:17Z",
     "value": [
+      [
+        "2026-11-09",
+        "NYI",
+        "SJS",
+        32,
+        41
+      ],
       [
         "2026-03-07",
         "NYI",
@@ -13946,13 +13964,6 @@
         "SJS",
         28,
         40
-      ],
-      [
-        "2025-01-18",
-        "SJS",
-        "NYI",
-        19,
-        31
       ]
     ]
   },
@@ -16209,7 +16220,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-04T17:00:31Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -18337,7 +18347,7 @@
     ]
   },
   "roster_NYI": {
-    "fetched": "2026-12-03T15:53:13Z",
+    "fetched": "2026-12-04T17:01:17Z",
     "value": [
       "Ilya Sorokin",
       "Semyon Varlamov"
@@ -18381,7 +18391,7 @@
     ]
   },
   "roster_SJS": {
-    "fetched": "2026-12-03T15:48:11Z",
+    "fetched": "2026-12-04T17:01:17Z",
     "value": [
       "Yaroslav Askarov",
       "Alex Nedeljkovic"
@@ -18913,6 +18923,12 @@
       "book": null,
       "event_id": "cb7bf8f46cd3dc0e96887169dd05f2a4",
       "goalie": "Joel Hofer"
+    },
+    "2372": {
+      "at": "2026-12-04T17:01:17Z",
+      "book": null,
+      "event_id": "218a62ec819ad6431dd5dc200d9159ff",
+      "goalie": "Semyon Varlamov"
     }
   },
   "shot_stats": {
