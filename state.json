@@ -15966,8 +15966,6 @@
     "CAR:8477940": {
       "alerted": true,
       "out_at": "2026-12-03T16:53:12Z",
-      "pending": "DTD",
-      "pending_since": "2026-12-04T14:39:11Z",
       "player": {
         "first": "Nikolaj",
         "gp": 105,
@@ -15980,13 +15978,11 @@
         "toi": 16.5
       },
       "seen": "2026-11-21T21:35:14Z",
-      "status": "OUT"
+      "status": "DTD"
     },
     "CAR:8480830": {
       "alerted": true,
       "out_at": "2026-12-03T23:40:16Z",
-      "pending": "DTD",
-      "pending_since": "2026-12-04T14:39:11Z",
       "player": {
         "first": "Andrei",
         "gp": 106,
@@ -15999,7 +15995,7 @@
         "toi": 17.1
       },
       "seen": "2026-12-03T16:33:12Z",
-      "status": "OUT"
+      "status": "DTD"
     },
     "CGY:8480860": {
       "alerted": true,
