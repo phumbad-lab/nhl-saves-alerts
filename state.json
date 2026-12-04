@@ -818,7 +818,7 @@
     }
   },
   "corrections_checked": "2026-12-04",
-  "credits_remaining": 19463,
+  "credits_remaining": 19461,
   "events": {
     "0375b6f5d1e52ad15dad40ecb78c8fa1": {
       "commence_time": "2026-12-04T00:15:00Z",
@@ -909,7 +909,7 @@
     "218a62ec819ad6431dd5dc200d9159ff": {
       "commence_time": "2026-12-05T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-04T19:22:12Z",
+      "last_paid_check": "2026-12-04T19:38:11Z",
       "lines": {
         "draftkings": {
           "Semyon Varlamov": {
@@ -1536,7 +1536,7 @@
     "e3f669dd03b3990212177a5202480869": {
       "commence_time": "2026-12-05T03:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-04T19:22:12Z",
+      "last_paid_check": "2026-12-04T19:38:11Z",
       "lines": {
         "draftkings": {
           "Joey Daccord": {
@@ -1552,6 +1552,15 @@
             "point": 20.5,
             "under": -110,
             "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA395130683%232393337686_15L42133Q1-1449474Q20"
+          }
+        },
+        "fanduel": {
+          "Joey Daccord": {
+            "over": -130,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631219096&selectionId=74979817",
+            "point": 26.5,
+            "under": -102,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631219096&selectionId=74979816"
           }
         }
       },
@@ -16364,6 +16373,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-04T19:38:11Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -19043,6 +19053,12 @@
       "book": null,
       "event_id": "5752b61ba32837f68f50dbf83aee464f",
       "goalie": "Colten Ellis"
+    },
+    "2380": {
+      "at": "2026-12-04T19:38:11Z",
+      "book": "FD",
+      "event_id": "e3f669dd03b3990212177a5202480869",
+      "goalie": "Joey Daccord"
     }
   },
   "shot_stats": {
