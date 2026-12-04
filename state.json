@@ -837,7 +837,7 @@
     }
   },
   "corrections_checked": "2026-12-03",
-  "credits_remaining": 19539,
+  "credits_remaining": 19538,
   "events": {
     "0375b6f5d1e52ad15dad40ecb78c8fa1": {
       "commence_time": "2026-12-04T00:15:00Z",
@@ -964,46 +964,6 @@
         }
       },
       "matchup": "Florida Panthers @ Toronto Maple Leafs"
-    },
-    "24951cb0c4ce9bbd312763a6c8752afe": {
-      "commence_time": "2026-12-02T01:15:00Z",
-      "h2h_sent": true,
-      "last_paid_check": "2026-12-01T18:11:12Z",
-      "lines": {
-        "draftkings": {
-          "Jeremy Swayman": {
-            "over": -110,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA394093496%232389308330_13L42133Q1-389637312Q20",
-            "point": 25.5,
-            "under": -125,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA394093496%232389308331_15L42133Q1458571637Q20"
-          },
-          "Mackenzie Blackwood": {
-            "over": -135,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA394093735%232389725581_13L42133Q1-598579072Q20",
-            "point": 22.5,
-            "under": 100,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA394093735%232389725582_15L42133Q1874096526Q20"
-          }
-        },
-        "fanduel": {
-          "Jeremy Swayman": {
-            "over": -112,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630249099&selectionId=74879760",
-            "point": 25.5,
-            "under": -118,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630249099&selectionId=74879759"
-          },
-          "Mackenzie Blackwood": {
-            "over": -130,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630275293&selectionId=74101473",
-            "point": 22.5,
-            "under": -102,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630275293&selectionId=74101476"
-          }
-        }
-      },
-      "matchup": "Colorado Avalanche @ Boston Bruins"
     },
     "3c9c12dd09fa11bfd64e53f0d52dcb58": {
       "commence_time": "2026-12-04T01:10:00Z",
@@ -1385,46 +1345,6 @@
       },
       "matchup": "New York Islanders @ Philadelphia Flyers"
     },
-    "b2ab1be5c7d687498cac7c541dcc4d74": {
-      "commence_time": "2026-12-02T01:15:00Z",
-      "h2h_sent": true,
-      "last_paid_check": "2026-12-01T17:12:19Z",
-      "lines": {
-        "draftkings": {
-          "Colten Ellis": {
-            "over": -105,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA394356746%232389591515_13L42133Q1-1695742073Q20",
-            "point": 24.5,
-            "under": -130,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA394356746%232389591516_15L42133Q1731448625Q20"
-          },
-          "Devon Levi": {
-            "over": -110,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA394096212%232389294116_13L42133Q1-598579072Q20",
-            "point": 22.5,
-            "under": -120,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA394096212%232389294117_15L42133Q1874096526Q20"
-          }
-        },
-        "fanduel": {
-          "Colten Ellis": {
-            "over": -125,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630185137&selectionId=90265835",
-            "point": 23.5,
-            "under": -106,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630185137&selectionId=90265834"
-          },
-          "Devon Levi": {
-            "over": -130,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630185271&selectionId=74676067",
-            "point": 21.5,
-            "under": -102,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630185271&selectionId=74676066"
-          }
-        }
-      },
-      "matchup": "Buffalo Sabres @ Edmonton Oilers"
-    },
     "b41e3393a8af7e5ec563d7c3022020ad": {
       "commence_time": "2026-12-04T01:10:00Z",
       "h2h_sent": true,
@@ -1640,7 +1560,7 @@
     "f4c392afa60ccead6063cc2a8f466541": {
       "commence_time": "2026-12-04T03:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-04T01:00:42Z",
+      "last_paid_check": "2026-12-04T01:17:41Z",
       "lines": {
         "draftkings": {
           "Casey DeSmith": {
@@ -16235,7 +16155,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-04T01:14:22Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -20530,7 +20449,7 @@
     ]
   },
   "skaters_SEA": {
-    "fetched": "2026-12-04T00:57:20Z",
+    "fetched": "2026-12-04T01:17:41Z",
     "value": [
       8474586,
       8476457,
@@ -20677,7 +20596,7 @@
     ]
   },
   "skaters_UTA": {
-    "fetched": "2026-12-04T00:57:20Z",
+    "fetched": "2026-12-04T01:17:41Z",
     "value": [
       8475314,
       8476389,
