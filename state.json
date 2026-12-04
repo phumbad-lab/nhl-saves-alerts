@@ -209,6 +209,7 @@
       "alt": {
         "FD": 24.5
       },
+      "done": true,
       "lines": {
         "DK": 25.5
       },
@@ -712,6 +713,10 @@
     },
     "b2ab1be5c7d687498cac7c541dcc4d74|Colten Ellis": {
       "d": "2026-12-01",
+      "r": "W"
+    },
+    "b41e3393a8af7e5ec563d7c3022020ad|Dustin Wolf": {
+      "d": "2026-12-03",
       "r": "W"
     },
     "b7da08b293b1ae703c71b26ad69eb52b|Jacob Fowler": {
@@ -18061,7 +18066,8 @@
       "74a492badcfb5a143c15071563f351b9|Jet Greaves",
       "08840057371e7c21d1357486985e47c3|Alex Nedeljkovic",
       "b0d35d8982ac56723695d78784afab02|Ilya Sorokin",
-      "b0d35d8982ac56723695d78784afab02|Joseph Woll"
+      "b0d35d8982ac56723695d78784afab02|Joseph Woll",
+      "b41e3393a8af7e5ec563d7c3022020ad|Dustin Wolf"
     ]
   },
   "picks_channel": {
