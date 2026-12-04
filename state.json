@@ -16210,6 +16210,23 @@
       "seen": "2026-11-24T02:45:15Z",
       "status": "OUT"
     },
+    "NYR:8479323": {
+      "alerted": false,
+      "out_at": null,
+      "player": {
+        "first": "Adam",
+        "gp": 83,
+        "id": 8479323,
+        "last": "Fox",
+        "pos": "D",
+        "role": "defense",
+        "shots": 134,
+        "sog": 1.6,
+        "toi": 23.3
+      },
+      "seen": "2026-12-04T17:14:16Z",
+      "status": "DTD"
+    },
     "NYR:8481604": {
       "alerted": true,
       "out_at": "2026-12-03T23:41:10Z",
