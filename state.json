@@ -842,7 +842,7 @@
     }
   },
   "corrections_checked": "2026-12-04",
-  "credits_remaining": 19436,
+  "credits_remaining": 19435,
   "events": {
     "0375b6f5d1e52ad15dad40ecb78c8fa1": {
       "commence_time": "2026-12-04T00:15:00Z",
@@ -939,7 +939,7 @@
     "218a62ec819ad6431dd5dc200d9159ff": {
       "commence_time": "2026-12-05T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-04T22:12:18Z",
+      "last_paid_check": "2026-12-04T22:28:10Z",
       "lines": {
         "draftkings": {
           "Semyon Varlamov": {
@@ -948,6 +948,13 @@
             "point": 23.5,
             "under": -130,
             "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA395055992%232393295722_15L42133Q184490156Q20"
+          },
+          "Yaroslav Askarov": {
+            "over": -105,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA395056583%232393289624_13L42133Q1-389637312Q20",
+            "point": 25.5,
+            "under": -130,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA395056583%232393289625_15L42133Q1458571637Q20"
           }
         },
         "fanduel": {
@@ -19059,6 +19066,12 @@
     "2386": {
       "at": "2026-12-04T22:12:18Z",
       "book": null,
+      "event_id": "218a62ec819ad6431dd5dc200d9159ff",
+      "goalie": "Yaroslav Askarov"
+    },
+    "2387": {
+      "at": "2026-12-04T22:28:10Z",
+      "book": "DK",
       "event_id": "218a62ec819ad6431dd5dc200d9159ff",
       "goalie": "Yaroslav Askarov"
     }
