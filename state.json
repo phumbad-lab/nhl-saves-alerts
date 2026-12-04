@@ -93,6 +93,7 @@
       "alt": {
         "FD": 27.5
       },
+      "done": true,
       "lines": {
         "DK": 29.5
       },
@@ -103,6 +104,7 @@
     },
     "74a492badcfb5a143c15071563f351b9|Jet Greaves": {
       "alt": {},
+      "done": true,
       "lines": {
         "DK": 28.5
       },
@@ -569,6 +571,10 @@
       "d": "2026-12-01",
       "r": "W"
     },
+    "74a492badcfb5a143c15071563f351b9|Jet Greaves": {
+      "d": "2026-12-03",
+      "r": "L"
+    },
     "74a990b939cd35873c9bb47d6e37e057|Anton Forsberg": {
       "d": "2026-10-27",
       "r": "L"
@@ -847,7 +853,7 @@
     }
   },
   "corrections_checked": "2026-12-03",
-  "credits_remaining": 19527,
+  "credits_remaining": 19526,
   "events": {
     "0375b6f5d1e52ad15dad40ecb78c8fa1": {
       "commence_time": "2026-12-04T00:15:00Z",
@@ -1570,7 +1576,7 @@
     "f4c392afa60ccead6063cc2a8f466541": {
       "commence_time": "2026-12-04T03:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-04T02:45:20Z",
+      "last_paid_check": "2026-12-04T02:46:10Z",
       "lines": {
         "draftkings": {
           "Casey DeSmith": {
@@ -16165,7 +16171,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-04T02:45:20Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -18156,7 +18161,9 @@
   "night_graded": {
     "2026-12-03": [
       "57b5563dd51547861c24c8e51ee66c8e|Scott Wedgewood",
-      "0375b6f5d1e52ad15dad40ecb78c8fa1|Connor Hellebuyck"
+      "0375b6f5d1e52ad15dad40ecb78c8fa1|Connor Hellebuyck",
+      "74a492badcfb5a143c15071563f351b9|Cam Talbot",
+      "74a492badcfb5a143c15071563f351b9|Jet Greaves"
     ]
   },
   "picks_channel": {
