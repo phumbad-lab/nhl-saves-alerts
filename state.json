@@ -16373,6 +16373,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-04T19:40:21Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -18609,18 +18610,6 @@
     ]
   },
   "sent": {
-    "2251": {
-      "at": "2026-12-01T19:39:12Z",
-      "book": null,
-      "event_id": "f20ffee436df5e851cd1a97a25a087e4",
-      "goalie": "Jake Oettinger"
-    },
-    "2252": {
-      "at": "2026-12-01T19:39:12Z",
-      "book": "DK",
-      "event_id": "f20ffee436df5e851cd1a97a25a087e4",
-      "goalie": "Joey Daccord"
-    },
     "2253": {
       "at": "2026-12-01T19:43:11Z",
       "book": null,
