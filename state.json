@@ -43,6 +43,7 @@
       "alt": {
         "FD": 26.5
       },
+      "done": true,
       "lines": {
         "DK": 26.5
       },
@@ -434,6 +435,10 @@
     "3a8553e25e16a66e676afc349395fec6|Drew Commesso": {
       "d": "2026-11-22",
       "r": "L"
+    },
+    "3c9c12dd09fa11bfd64e53f0d52dcb58|Spencer Knight": {
+      "d": "2026-12-03",
+      "r": "W"
     },
     "3d788aa0737d2ab5b2bf92f8e40ea63f|Adin Hill": {
       "d": "2026-11-17",
@@ -16071,6 +16076,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-04T03:40:15Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -18067,7 +18073,8 @@
       "08840057371e7c21d1357486985e47c3|Alex Nedeljkovic",
       "b0d35d8982ac56723695d78784afab02|Ilya Sorokin",
       "b0d35d8982ac56723695d78784afab02|Joseph Woll",
-      "b41e3393a8af7e5ec563d7c3022020ad|Dustin Wolf"
+      "b41e3393a8af7e5ec563d7c3022020ad|Dustin Wolf",
+      "3c9c12dd09fa11bfd64e53f0d52dcb58|Spencer Knight"
     ]
   },
   "picks_channel": {
