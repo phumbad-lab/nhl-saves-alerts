@@ -26,19 +26,6 @@
       "start": "2026-12-04T00:10:00Z",
       "text": "Nedeljkovic (SJS) - SJS@NYR 7:10PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.630874371&selectionId=75304747\u0004o23.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA395043882%232392649492_13L42133Q1-1695742073Q20\u0004o24.5\u0005"
     },
-    "0c0256e4976c6cc2f31e529e734f2831|Jacob Fowler": {
-      "alt": {
-        "DK": 25.5
-      },
-      "done": true,
-      "lines": {
-        "FD": 25.5
-      },
-      "mid": 409,
-      "side": "OVER",
-      "start": "2026-12-01T02:40:00Z",
-      "text": "Fowler (MTL) - MTL@UTA 9:40PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.629905593&selectionId=92532103\u0004o25.5\u0005"
-    },
     "3c9c12dd09fa11bfd64e53f0d52dcb58|Spencer Knight": {
       "alt": {
         "FD": 26.5
@@ -219,19 +206,6 @@
       "start": "2026-12-04T01:10:00Z",
       "text": "Wolf (CGY) - BUF@CGY 8:10PM\n\ud83d\udc49 in at DK \u0003https://sportsbook.draftkings.com/?outcomes=0QA394873333%232392702685_15L42133Q1458571637Q20\u0004u25.5\u0005\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.630873654&selectionId=74079383\u0004u24.5\u0005"
     },
-    "c4b95270452b6b1f7d3e24b0ebbc92a6|Anthony Stolarz": {
-      "alt": {
-        "FD": 23.5
-      },
-      "done": true,
-      "lines": {
-        "DK": 23.5
-      },
-      "mid": 415,
-      "side": "UNDER",
-      "start": "2026-12-01T00:39:00Z",
-      "text": "Stolarz (TOR) - PHI@TOR 7:39PM\n\ud83d\udc49 in at DK \u0003https://sportsbook.draftkings.com/?outcomes=0QA393806478%232387628190_15L42133Q184490156Q20\u0004u23.5\u0005\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.629966069&selectionId=74842533\u0004u23.5\u0005"
-    },
     "cc139bd079840111d83d62bc353b6f46|Connor Hellebuyck": {
       "alt": {
         "DK": 22.5
@@ -257,45 +231,6 @@
       "side": "UNDER",
       "start": "2026-12-02T00:40:00Z",
       "text": "Askarov (SJS) - SJS@NJD 7:40PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.630264559&selectionId=77385757\u0004u28.5\u0005"
-    },
-    "e50f9ea415b1d9ac72776dc7b15ecdc2|Drew Commesso": {
-      "alt": {
-        "FD": 24.5
-      },
-      "done": true,
-      "lines": {
-        "DK": 26.5
-      },
-      "mid": 416,
-      "side": "UNDER",
-      "start": "2026-12-01T00:40:00Z",
-      "text": "Commesso (CHI) - CHI@WPG 7:40PM\n\ud83d\udc49 in at DK \u0003https://sportsbook.draftkings.com/?outcomes=0QA393808248%232388372535_15L42133Q11150106798Q20\u0004u26.5\u0005\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.630019838&selectionId=74315237\u0004u24.5\u0005"
-    },
-    "e57f7eecd0a73bcdc59c19bbfac0a67e|Brandon Bussi": {
-      "alt": {
-        "DK": 21.5
-      },
-      "done": true,
-      "lines": {
-        "FD": 21.5
-      },
-      "mid": 410,
-      "side": "UNDER",
-      "start": "2026-12-01T00:09:00Z",
-      "text": "Bussi (CAR) - CAR@NYR 7:09PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.629967997&selectionId=89960227\u0004u21.5\u0005"
-    },
-    "e57f7eecd0a73bcdc59c19bbfac0a67e|Joonas Korpisalo": {
-      "alt": {
-        "DK": 26.5
-      },
-      "done": true,
-      "lines": {
-        "FD": 26.5
-      },
-      "mid": 408,
-      "side": "OVER",
-      "start": "2026-12-01T00:09:00Z",
-      "text": "Korpisalo (NYR) - CAR@NYR 7:09PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.629967366&selectionId=74802630\u0004o26.5\u0005"
     },
     "f4c392afa60ccead6063cc2a8f466541|Casey DeSmith": {
       "alt": {
@@ -16200,7 +16135,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-04T11:59:11Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -20813,6 +20747,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088352,
+  "tg_offset": 69088353,
   "watch": {}
 }
