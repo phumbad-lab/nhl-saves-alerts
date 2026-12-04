@@ -837,7 +837,7 @@
     }
   },
   "corrections_checked": "2026-12-03",
-  "credits_remaining": 19547,
+  "credits_remaining": 19546,
   "events": {
     "0375b6f5d1e52ad15dad40ecb78c8fa1": {
       "commence_time": "2026-12-04T00:15:00Z",
@@ -1511,46 +1511,6 @@
       "lines": {},
       "matchup": "Chicago Blackhawks @ St Louis Blues"
     },
-    "cc139bd079840111d83d62bc353b6f46": {
-      "commence_time": "2026-12-02T00:45:00Z",
-      "h2h_sent": true,
-      "last_paid_check": "2026-12-01T17:10:16Z",
-      "lines": {
-        "draftkings": {
-          "Connor Hellebuyck": {
-            "over": -105,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA394095614%232389270586_13L42133Q1-598579072Q20",
-            "point": 22.5,
-            "under": -130,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA394095614%232389270587_15L42133Q1874096526Q20"
-          },
-          "Yaroslav Askarov": {
-            "over": -115,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA394095704%232389729652_13L42133Q1833536087Q20",
-            "point": 29.5,
-            "under": -120,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA394095704%232389729653_15L42133Q11580205260Q20"
-          }
-        },
-        "fanduel": {
-          "Connor Hellebuyck": {
-            "over": -132,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630248420&selectionId=74843125",
-            "point": 21.5,
-            "under": 100,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630248420&selectionId=74843124"
-          },
-          "Yaroslav Askarov": {
-            "over": -106,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630264559&selectionId=77385758",
-            "point": 28.5,
-            "under": -125,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630264559&selectionId=77385757"
-          }
-        }
-      },
-      "matchup": "San Jose Sharks @ New Jersey Devils"
-    },
     "d54abe02837015c791eca34685669b40": {
       "commence_time": "2026-12-02T03:10:00Z",
       "h2h_sent": true,
@@ -1680,7 +1640,7 @@
     "f4c392afa60ccead6063cc2a8f466541": {
       "commence_time": "2026-12-04T03:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-04T00:29:22Z",
+      "last_paid_check": "2026-12-04T00:45:14Z",
       "lines": {
         "draftkings": {
           "Casey DeSmith": {
@@ -1693,10 +1653,10 @@
         },
         "fanduel": {
           "Casey DeSmith": {
-            "over": -125,
+            "over": -106,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630928743&selectionId=69574675",
             "point": 21.5,
-            "under": -106,
+            "under": -125,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630928743&selectionId=69574674"
           }
         }
