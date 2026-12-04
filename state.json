@@ -1012,6 +1012,12 @@
       },
       "matchup": "Chicago Blackhawks @ Nashville Predators"
     },
+    "445739ead4aa8b65c0b90c9f6d47b0c6": {
+      "commence_time": "2026-12-06T01:10:00Z",
+      "last_paid_check": null,
+      "lines": {},
+      "matchup": "Philadelphia Flyers @ Minnesota Wild"
+    },
     "52ae2e941683c481406b9de58cd3baa3": {
       "commence_time": "2026-12-05T18:10:00Z",
       "last_paid_check": null,
@@ -16122,7 +16128,6 @@
   "injuries": {
     "ANA:8484153": {
       "alerted": true,
-      "missing_since": "2026-12-04T19:09:12Z",
       "out_at": "2026-11-27T17:25:13Z",
       "player": {
         "first": "Leo",
@@ -16344,7 +16349,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-04T19:09:12Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
