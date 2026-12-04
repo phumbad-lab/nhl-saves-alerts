@@ -16166,6 +16166,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-04T11:57:11Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -18404,12 +18405,6 @@
     ]
   },
   "sent": {
-    "2212": {
-      "at": "2026-12-01T11:57:11Z",
-      "book": null,
-      "event_id": "b2ab1be5c7d687498cac7c541dcc4d74",
-      "goalie": "Colten Ellis"
-    },
     "2216": {
       "at": "2026-12-01T12:09:12Z",
       "book": null,
