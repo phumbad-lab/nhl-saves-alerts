@@ -16229,7 +16229,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-04T17:10:15Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -18466,18 +18465,6 @@
     ]
   },
   "sent": {
-    "2234": {
-      "at": "2026-12-01T17:10:16Z",
-      "book": "DK",
-      "event_id": "cc139bd079840111d83d62bc353b6f46",
-      "goalie": "Connor Hellebuyck"
-    },
-    "2235": {
-      "at": "2026-12-01T17:10:16Z",
-      "book": "DK",
-      "event_id": "cc139bd079840111d83d62bc353b6f46",
-      "goalie": "Yaroslav Askarov"
-    },
     "2240": {
       "at": "2026-12-01T17:11:19Z",
       "book": "DK",
