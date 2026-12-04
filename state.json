@@ -16128,6 +16128,7 @@
   "injuries": {
     "ANA:8484153": {
       "alerted": true,
+      "missing_since": "2026-12-04T19:15:15Z",
       "out_at": "2026-11-27T17:25:13Z",
       "player": {
         "first": "Leo",
