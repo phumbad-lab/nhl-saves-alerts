@@ -16149,24 +16149,6 @@
     ]
   },
   "injuries": {
-    "ANA:8484153": {
-      "alerted": true,
-      "missing_since": "2026-12-04T19:15:15Z",
-      "out_at": "2026-11-27T17:25:13Z",
-      "player": {
-        "first": "Leo",
-        "gp": 94,
-        "id": 8484153,
-        "last": "Carlsson",
-        "pos": "C",
-        "role": "shooter",
-        "shots": 234,
-        "sog": 2.5,
-        "toi": 19.3
-      },
-      "seen": "2026-11-22T04:17:15Z",
-      "status": "OUT"
-    },
     "BOS:8477956": {
       "alerted": true,
       "out_at": "2026-11-30T15:56:12Z",
