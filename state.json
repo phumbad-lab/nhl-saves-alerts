@@ -39,6 +39,18 @@
       "start": "2026-12-04T01:10:00Z",
       "text": "Knight (CHI) - CHI@NSH 8:10PM\n\ud83d\udc49 in at DK \u0003https://sportsbook.draftkings.com/?outcomes=0QA394807889%232392124496_15L42133Q11150106798Q20\u0004u26.5\u0005\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.630956074&selectionId=74973969\u0004u26.5\u0005"
     },
+    "5752b61ba32837f68f50dbf83aee464f|Leevi Merilainen": {
+      "alt": {
+        "DK": 24.5
+      },
+      "lines": {
+        "FD": 25.5
+      },
+      "mid": 476,
+      "side": "UNDER",
+      "start": "2026-12-05T02:10:00Z",
+      "text": "Merilainen (VAN) - BUF@VAN 9:10PM\n\ud83d\udc49 in at FD u25.5\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA395055500%232393724487_15L42133Q1731448625Q20\u0004u24.5\u0005"
+    },
     "57b5563dd51547861c24c8e51ee66c8e|Scott Wedgewood": {
       "alt": {
         "FD": 24.5
@@ -818,7 +830,7 @@
     }
   },
   "corrections_checked": "2026-12-04",
-  "credits_remaining": 19457,
+  "credits_remaining": 19456,
   "events": {
     "0375b6f5d1e52ad15dad40ecb78c8fa1": {
       "commence_time": "2026-12-04T00:15:00Z",
@@ -1027,7 +1039,7 @@
     "5752b61ba32837f68f50dbf83aee464f": {
       "commence_time": "2026-12-05T02:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-04T19:47:11Z",
+      "last_paid_check": "2026-12-04T19:57:14Z",
       "lines": {
         "draftkings": {
           "Colten Ellis": {
@@ -16362,6 +16374,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-04T19:57:14Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -20877,6 +20890,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088353,
+  "tg_offset": 69088354,
   "watch": {}
 }
