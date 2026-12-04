@@ -16373,6 +16373,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-04T19:43:11Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -18609,12 +18610,6 @@
     ]
   },
   "sent": {
-    "2253": {
-      "at": "2026-12-01T19:43:11Z",
-      "book": null,
-      "event_id": "50ca2b6f2d713f0d49bced9241511f5c",
-      "goalie": "Carter Hart"
-    },
     "2254": {
       "at": "2026-12-01T19:54:12Z",
       "book": "DK",
