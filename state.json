@@ -53,6 +53,7 @@
       "alt": {
         "FD": 24.5
       },
+      "done": true,
       "lines": {
         "DK": 22.5
       },
@@ -481,6 +482,10 @@
     },
     "54a0d86217b79fbc969d6fca0e1564e8|Sergei Bobrovsky": {
       "d": "2026-11-10",
+      "r": "W"
+    },
+    "57b5563dd51547861c24c8e51ee66c8e|Scott Wedgewood": {
+      "d": "2026-12-03",
       "r": "W"
     },
     "5a2820b80e20b69258bd5eb25c18eb78|Brandon Bussi": {
@@ -16155,7 +16160,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-04T02:26:12Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -18143,7 +18147,11 @@
     ]
   },
   "low_credit_warned": false,
-  "night_graded": {},
+  "night_graded": {
+    "2026-12-03": [
+      "57b5563dd51547861c24c8e51ee66c8e|Scott Wedgewood"
+    ]
+  },
   "picks_channel": {
     "id": -1004494282683,
     "title": "TheSaveMan"
