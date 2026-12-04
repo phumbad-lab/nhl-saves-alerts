@@ -15966,6 +15966,8 @@
     "CAR:8477940": {
       "alerted": true,
       "out_at": "2026-12-03T16:53:12Z",
+      "pending": "DTD",
+      "pending_since": "2026-12-04T14:39:11Z",
       "player": {
         "first": "Nikolaj",
         "gp": 105,
@@ -15983,6 +15985,8 @@
     "CAR:8480830": {
       "alerted": true,
       "out_at": "2026-12-03T23:40:16Z",
+      "pending": "DTD",
+      "pending_since": "2026-12-04T14:39:11Z",
       "player": {
         "first": "Andrei",
         "gp": 106,
@@ -16119,8 +16123,6 @@
     "NYR:8481604": {
       "alerted": true,
       "out_at": "2026-12-03T23:41:10Z",
-      "pending": "DTD",
-      "pending_since": "2026-12-04T14:35:14Z",
       "player": {
         "first": "Pavel",
         "gp": 22,
@@ -16137,7 +16139,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-04T14:32:12Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
