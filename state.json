@@ -854,7 +854,7 @@
     }
   },
   "corrections_checked": "2026-12-05",
-  "credits_remaining": 19315,
+  "credits_remaining": 19312,
   "events": {
     "0375b6f5d1e52ad15dad40ecb78c8fa1": {
       "commence_time": "2026-12-04T00:15:00Z",
@@ -899,7 +899,7 @@
     "04739240b7624d53dc2a21983d7f536b": {
       "commence_time": "2026-12-06T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-05T18:28:10Z",
+      "last_paid_check": "2026-12-05T18:43:10Z",
       "lines": {
         "draftkings": {
           "Stuart Skinner": {
@@ -956,7 +956,7 @@
     "1b08f39f06abe1bee984e48e7724214d": {
       "commence_time": "2026-12-06T03:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-05T18:27:11Z",
+      "last_paid_check": "2026-12-05T18:43:10Z",
       "lines": {
         "fanduel": {
           "Kevin Lankinen": {
@@ -1099,9 +1099,16 @@
     "445739ead4aa8b65c0b90c9f6d47b0c6": {
       "commence_time": "2026-12-06T01:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-05T18:28:10Z",
+      "last_paid_check": "2026-12-05T18:43:10Z",
       "lines": {
         "draftkings": {
+          "Filip Gustavsson": {
+            "over": -130,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA395576322%232394880805_13L42133Q1-659212771Q20",
+            "point": 21.5,
+            "under": -105,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA395576322%232394880806_15L42133Q1888607062Q20"
+          },
           "Joseph Woll": {
             "over": -110,
             "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA395570347%232394880807_13L42133Q1-389637312Q20",
@@ -19668,6 +19675,12 @@
       "book": null,
       "event_id": "6c174497d0013941d3e252f8a10d9ddf",
       "goalie": "Juuse Saros"
+    },
+    "2436": {
+      "at": "2026-12-05T18:43:10Z",
+      "book": "DK",
+      "event_id": "445739ead4aa8b65c0b90c9f6d47b0c6",
+      "goalie": "Filip Gustavsson"
     }
   },
   "shot_stats": {
