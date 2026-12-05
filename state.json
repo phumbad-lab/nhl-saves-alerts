@@ -912,7 +912,7 @@
     }
   },
   "corrections_checked": "2026-12-05",
-  "credits_remaining": 19222,
+  "credits_remaining": 19220,
   "events": {
     "0375b6f5d1e52ad15dad40ecb78c8fa1": {
       "commence_time": "2026-12-04T00:15:00Z",
@@ -957,15 +957,24 @@
     "04739240b7624d53dc2a21983d7f536b": {
       "commence_time": "2026-12-06T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-05T23:40:15Z",
+      "last_paid_check": "2026-12-05T23:50:14Z",
       "lines": {
         "draftkings": {
           "Stuart Skinner": {
             "over": -125,
             "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA395384315%232394421271_13L42133Q1-1695742073Q20",
             "point": 24.5,
-            "under": -105,
+            "under": -110,
             "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA395384315%232394421272_15L42133Q1731448625Q20"
+          }
+        },
+        "fanduel": {
+          "Nico Daws": {
+            "over": -120,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631603781&selectionId=79796961",
+            "point": 25.5,
+            "under": -110,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631603781&selectionId=79796960"
           }
         }
       },
@@ -1720,7 +1729,7 @@
     "b1ae067c63404367702432053e877779": {
       "commence_time": "2026-12-06T00:00:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-05T23:49:09Z",
+      "last_paid_check": "2026-12-05T23:50:14Z",
       "lines": {
         "draftkings": {
           "Linus Ullmark": {
@@ -1733,10 +1742,10 @@
         },
         "fanduel": {
           "Linus Ullmark": {
-            "over": 116,
+            "over": 114,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631483041&selectionId=74880127",
             "point": 23.5,
-            "under": -158,
+            "under": -152,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631483041&selectionId=74880126"
           }
         }
@@ -17082,9 +17091,7 @@
     },
     "NYR:8479323": {
       "alerted": false,
-      "out_at": null,
-      "pending": "OUT",
-      "pending_since": "2026-12-05T23:44:12Z",
+      "out_at": "2026-12-05T23:50:14Z",
       "player": {
         "first": "Adam",
         "gp": 83,
@@ -17097,7 +17104,7 @@
         "toi": 23.3
       },
       "seen": "2026-12-04T17:14:16Z",
-      "status": "DTD"
+      "status": "OUT"
     },
     "NYR:8481604": {
       "alerted": true,
@@ -19973,6 +19980,12 @@
       "book": "DK",
       "event_id": "6d3f9778321f30aca5cbf1682c7967f5",
       "goalie": "Scott Wedgewood"
+    },
+    "2456": {
+      "at": "2026-12-05T23:50:14Z",
+      "book": null,
+      "event_id": "04739240b7624d53dc2a21983d7f536b",
+      "goalie": "Nico Daws"
     }
   },
   "shot_stats": {
