@@ -856,7 +856,7 @@
     }
   },
   "corrections_checked": "2026-12-05",
-  "credits_remaining": 19281,
+  "credits_remaining": 19280,
   "events": {
     "0375b6f5d1e52ad15dad40ecb78c8fa1": {
       "commence_time": "2026-12-04T00:15:00Z",
@@ -901,7 +901,7 @@
     "04739240b7624d53dc2a21983d7f536b": {
       "commence_time": "2026-12-06T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-05T20:14:10Z",
+      "last_paid_check": "2026-12-05T20:29:16Z",
       "lines": {
         "draftkings": {
           "Stuart Skinner": {
@@ -16976,6 +16976,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-05T20:29:16Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -20976,7 +20977,7 @@
     ]
   },
   "skaters_CAR": {
-    "fetched": "2026-12-05T20:08:12Z",
+    "fetched": "2026-12-05T20:29:16Z",
     "value": [
       8473533,
       8475235,
@@ -21002,7 +21003,7 @@
     ]
   },
   "skaters_CGY": {
-    "fetched": "2026-12-05T20:08:12Z",
+    "fetched": "2026-12-05T20:29:16Z",
     "value": [
       8474150,
       8476456,
@@ -21059,7 +21060,7 @@
     ]
   },
   "skaters_COL": {
-    "fetched": "2026-12-05T20:08:12Z",
+    "fetched": "2026-12-05T20:29:16Z",
     "value": [
       8470613,
       8475172,
@@ -21488,7 +21489,7 @@
     ]
   },
   "skaters_UTA": {
-    "fetched": "2026-12-05T20:08:12Z",
+    "fetched": "2026-12-05T20:29:16Z",
     "value": [
       8475314,
       8476389,
@@ -21518,7 +21519,7 @@
     ]
   },
   "skaters_VAN": {
-    "fetched": "2026-12-05T20:08:12Z",
+    "fetched": "2026-12-05T20:29:16Z",
     "value": [
       8474568,
       8475848,
@@ -21601,7 +21602,7 @@
     ]
   },
   "skaters_WSH": {
-    "fetched": "2026-12-05T20:08:12Z",
+    "fetched": "2026-12-05T20:29:16Z",
     "value": [
       8471214,
       8476432,
