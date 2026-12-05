@@ -818,7 +818,7 @@
     }
   },
   "corrections_checked": "2026-12-05",
-  "credits_remaining": 19353,
+  "credits_remaining": 19352,
   "events": {
     "0375b6f5d1e52ad15dad40ecb78c8fa1": {
       "commence_time": "2026-12-04T00:15:00Z",
@@ -919,8 +919,19 @@
     },
     "1b08f39f06abe1bee984e48e7724214d": {
       "commence_time": "2026-12-06T03:10:00Z",
-      "last_paid_check": null,
-      "lines": {},
+      "h2h_sent": true,
+      "last_paid_check": "2026-12-05T17:25:13Z",
+      "lines": {
+        "fanduel": {
+          "Kevin Lankinen": {
+            "over": -114,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631517475&selectionId=74923651",
+            "point": 22.5,
+            "under": -114,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631517475&selectionId=74923650"
+          }
+        }
+      },
       "matchup": "Dallas Stars @ Vancouver Canucks"
     },
     "218a62ec819ad6431dd5dc200d9159ff": {
@@ -10975,6 +10986,39 @@
       ]
     ]
   },
+  "h2h_DAL-VAN": {
+    "fetched": "2026-12-05T17:25:13Z",
+    "value": [
+      [
+        "2026-03-02",
+        "DAL",
+        "VAN",
+        37,
+        14
+      ],
+      [
+        "2025-11-20",
+        "DAL",
+        "VAN",
+        24,
+        36
+      ],
+      [
+        "2025-10-16",
+        "VAN",
+        "DAL",
+        26,
+        31
+      ],
+      [
+        "2025-04-08",
+        "VAN",
+        "DAL",
+        32,
+        28
+      ]
+    ]
+  },
   "h2h_DAL-VGK": {
     "fetched": "2026-11-19T19:35:14Z",
     "value": [
@@ -18739,7 +18783,7 @@
     ]
   },
   "roster_DAL": {
-    "fetched": "2026-12-03T20:04:12Z",
+    "fetched": "2026-12-05T17:25:13Z",
     "value": [
       "Casey DeSmith",
       "Jake Oettinger"
@@ -18883,7 +18927,7 @@
     ]
   },
   "roster_VAN": {
-    "fetched": "2026-12-04T17:45:15Z",
+    "fetched": "2026-12-05T17:25:13Z",
     "value": [
       "Thatcher Demko",
       "Kevin Lankinen",
@@ -19428,6 +19472,12 @@
       "book": null,
       "event_id": "445739ead4aa8b65c0b90c9f6d47b0c6",
       "goalie": "Joseph Woll"
+    },
+    "2422": {
+      "at": "2026-12-05T17:25:13Z",
+      "book": null,
+      "event_id": "1b08f39f06abe1bee984e48e7724214d",
+      "goalie": "Kevin Lankinen"
     }
   },
   "shot_stats": {
@@ -20561,7 +20611,7 @@
     ]
   },
   "skaters_BOS": {
-    "fetched": "2026-12-05T17:04:16Z",
+    "fetched": "2026-12-05T17:25:13Z",
     "value": [
       8476374,
       8476854,
@@ -20616,7 +20666,7 @@
     ]
   },
   "skaters_CAR": {
-    "fetched": "2026-12-05T17:04:16Z",
+    "fetched": "2026-12-05T17:25:13Z",
     "value": [
       8473533,
       8475235,
@@ -20642,7 +20692,7 @@
     ]
   },
   "skaters_CGY": {
-    "fetched": "2026-12-05T17:04:16Z",
+    "fetched": "2026-12-05T17:25:13Z",
     "value": [
       8474150,
       8476456,
@@ -20699,7 +20749,7 @@
     ]
   },
   "skaters_COL": {
-    "fetched": "2026-12-05T17:04:16Z",
+    "fetched": "2026-12-05T17:25:13Z",
     "value": [
       8470613,
       8475172,
@@ -20836,7 +20886,7 @@
     ]
   },
   "skaters_MTL": {
-    "fetched": "2026-12-05T17:04:16Z",
+    "fetched": "2026-12-05T17:25:13Z",
     "value": [
       8475184,
       8476479,
@@ -21127,7 +21177,7 @@
     ]
   },
   "skaters_UTA": {
-    "fetched": "2026-12-05T17:04:16Z",
+    "fetched": "2026-12-05T17:25:13Z",
     "value": [
       8475314,
       8476389,
@@ -21157,7 +21207,7 @@
     ]
   },
   "skaters_VAN": {
-    "fetched": "2026-12-05T17:04:16Z",
+    "fetched": "2026-12-05T17:25:13Z",
     "value": [
       8474568,
       8475848,
@@ -21240,7 +21290,7 @@
     ]
   },
   "skaters_WSH": {
-    "fetched": "2026-12-05T17:04:16Z",
+    "fetched": "2026-12-05T17:25:13Z",
     "value": [
       8471214,
       8476432,
