@@ -840,7 +840,7 @@
     }
   },
   "corrections_checked": "2026-12-05",
-  "credits_remaining": 19328,
+  "credits_remaining": 19326,
   "events": {
     "0375b6f5d1e52ad15dad40ecb78c8fa1": {
       "commence_time": "2026-12-04T00:15:00Z",
@@ -885,7 +885,7 @@
     "04739240b7624d53dc2a21983d7f536b": {
       "commence_time": "2026-12-06T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-05T17:57:11Z",
+      "last_paid_check": "2026-12-05T18:13:09Z",
       "lines": {
         "draftkings": {
           "Stuart Skinner": {
@@ -1085,7 +1085,7 @@
     "445739ead4aa8b65c0b90c9f6d47b0c6": {
       "commence_time": "2026-12-06T01:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-05T17:57:11Z",
+      "last_paid_check": "2026-12-05T18:13:09Z",
       "lines": {
         "draftkings": {
           "Joseph Woll": {
