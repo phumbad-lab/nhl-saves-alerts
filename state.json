@@ -127,7 +127,9 @@
       "text": "Saros (NSH) - CBJ@NSH 2:10PM\n\ud83d\udc49 in at DK \u0003https://sportsbook.draftkings.com/?outcomes=0QA395349615%232394922563_15L42133Q1458571637Q20\u0004u25.5\u0005\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.631542522&selectionId=74973971\u0004u23.5\u0005"
     },
     "6d3f9778321f30aca5cbf1682c7967f5|Joonas Korpisalo": {
-      "alt": {},
+      "alt": {
+        "DK": 25.5
+      },
       "lines": {
         "FD": 25.5
       },
@@ -886,7 +888,7 @@
     }
   },
   "corrections_checked": "2026-12-05",
-  "credits_remaining": 19245,
+  "credits_remaining": 19244,
   "events": {
     "0375b6f5d1e52ad15dad40ecb78c8fa1": {
       "commence_time": "2026-12-04T00:15:00Z",
@@ -1487,8 +1489,24 @@
     "6d3f9778321f30aca5cbf1682c7967f5": {
       "commence_time": "2026-12-06T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-05T23:08:10Z",
+      "last_paid_check": "2026-12-05T23:24:10Z",
       "lines": {
+        "draftkings": {
+          "Joonas Korpisalo": {
+            "over": -115,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA395371226%232394838375_13L42133Q1-389637312Q20",
+            "point": 25.5,
+            "under": -115,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA395371226%232394838376_15L42133Q1458571637Q20"
+          },
+          "Scott Wedgewood": {
+            "over": -115,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA395371480%232395377656_13L42133Q1-1895367418Q20",
+            "point": 23.5,
+            "under": -120,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA395371480%232395377657_15L42133Q184490156Q20"
+          }
+        },
         "fanduel": {
           "Joonas Korpisalo": {
             "over": -108,
@@ -19915,6 +19933,18 @@
     "2449": {
       "at": "2026-12-05T22:07:11Z",
       "book": null,
+      "event_id": "6d3f9778321f30aca5cbf1682c7967f5",
+      "goalie": "Scott Wedgewood"
+    },
+    "2452": {
+      "at": "2026-12-05T23:24:10Z",
+      "book": "DK",
+      "event_id": "6d3f9778321f30aca5cbf1682c7967f5",
+      "goalie": "Joonas Korpisalo"
+    },
+    "2453": {
+      "at": "2026-12-05T23:24:10Z",
+      "book": "DK",
       "event_id": "6d3f9778321f30aca5cbf1682c7967f5",
       "goalie": "Scott Wedgewood"
     }
