@@ -808,7 +808,7 @@
     }
   },
   "corrections_checked": "2026-12-05",
-  "credits_remaining": 19370,
+  "credits_remaining": 19369,
   "events": {
     "0375b6f5d1e52ad15dad40ecb78c8fa1": {
       "commence_time": "2026-12-04T00:15:00Z",
@@ -1385,7 +1385,7 @@
     "b1ae067c63404367702432053e877779": {
       "commence_time": "2026-12-06T00:00:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-05T16:14:11Z",
+      "last_paid_check": "2026-12-05T16:30:19Z",
       "lines": {
         "fanduel": {
           "Linus Ullmark": {
