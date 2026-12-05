@@ -784,7 +784,7 @@
     }
   },
   "corrections_checked": "2026-12-05",
-  "credits_remaining": 19392,
+  "credits_remaining": 19390,
   "events": {
     "0375b6f5d1e52ad15dad40ecb78c8fa1": {
       "commence_time": "2026-12-04T00:15:00Z",
@@ -1130,7 +1130,7 @@
     "67ab241d8f91e2f712554f3b544ebd0b": {
       "commence_time": "2026-12-05T20:40:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-05T14:28:16Z",
+      "last_paid_check": "2026-12-05T14:44:11Z",
       "lines": {
         "fanduel": {
           "Devin Cooley": {
@@ -1206,14 +1206,14 @@
     "7ddbb0a2ef1564cbfd54e9ce2e535aab": {
       "commence_time": "2026-12-05T18:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-05T14:28:16Z",
+      "last_paid_check": "2026-12-05T14:44:11Z",
       "lines": {
         "fanduel": {
           "Jacob Fowler": {
-            "over": -106,
+            "over": -132,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631426898&selectionId=92532103",
-            "point": 25.5,
-            "under": -125,
+            "point": 24.5,
+            "under": 100,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631426898&selectionId=92532105"
           }
         }
