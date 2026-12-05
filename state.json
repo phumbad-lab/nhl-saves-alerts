@@ -116,6 +116,7 @@
       "alt": {
         "FD": 23.5
       },
+      "done": true,
       "lines": {
         "DK": 25.5
       },
@@ -533,6 +534,10 @@
     },
     "6b3ca9f550a96d09fdd079e3c7e1158a|Anthony Stolarz": {
       "d": "2026-11-21",
+      "r": "W"
+    },
+    "6c174497d0013941d3e252f8a10d9ddf|Juuse Saros": {
+      "d": "2026-12-05",
       "r": "W"
     },
     "6c4d4bc698a434e4b1d5492b9bff28cb|Adin Hill": {
@@ -18997,7 +19002,8 @@
   "low_credit_warned": false,
   "night_graded": {
     "2026-12-05": [
-      "52ae2e941683c481406b9de58cd3baa3|John Gibson"
+      "52ae2e941683c481406b9de58cd3baa3|John Gibson",
+      "6c174497d0013941d3e252f8a10d9ddf|Juuse Saros"
     ]
   },
   "picks_channel": {
@@ -21013,7 +21019,7 @@
     ]
   },
   "skaters_CAR": {
-    "fetched": "2026-12-05T21:10:15Z",
+    "fetched": "2026-12-05T21:30:19Z",
     "value": [
       8473533,
       8475235,
@@ -21096,7 +21102,7 @@
     ]
   },
   "skaters_COL": {
-    "fetched": "2026-12-05T21:10:15Z",
+    "fetched": "2026-12-05T21:30:19Z",
     "value": [
       8470613,
       8475172,
@@ -21525,7 +21531,7 @@
     ]
   },
   "skaters_UTA": {
-    "fetched": "2026-12-05T21:10:15Z",
+    "fetched": "2026-12-05T21:30:19Z",
     "value": [
       8475314,
       8476389,
@@ -21555,7 +21561,7 @@
     ]
   },
   "skaters_VAN": {
-    "fetched": "2026-12-05T21:10:15Z",
+    "fetched": "2026-12-05T21:30:19Z",
     "value": [
       8474568,
       8475848,
