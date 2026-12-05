@@ -16911,7 +16911,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-05T19:19:11Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -19149,12 +19148,6 @@
     ]
   },
   "sent": {
-    "2285": {
-      "at": "2026-12-02T19:20:17Z",
-      "book": "DK",
-      "event_id": "8a7c76b3c978cbf6c99ae29602b9aae8",
-      "goalie": "Arturs Silovs"
-    },
     "2293": {
       "at": "2026-12-03T15:48:11Z",
       "book": null,
@@ -21171,7 +21164,7 @@
     ]
   },
   "skaters_NYR": {
-    "fetched": "2026-12-05T19:00:23Z",
+    "fetched": "2026-12-05T19:21:11Z",
     "value": [
       8476459,
       8476468,
