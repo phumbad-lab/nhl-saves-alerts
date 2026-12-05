@@ -830,7 +830,7 @@
     }
   },
   "corrections_checked": "2026-12-05",
-  "credits_remaining": 19337,
+  "credits_remaining": 19334,
   "events": {
     "0375b6f5d1e52ad15dad40ecb78c8fa1": {
       "commence_time": "2026-12-04T00:15:00Z",
@@ -1307,8 +1307,17 @@
     "6c174497d0013941d3e252f8a10d9ddf": {
       "commence_time": "2026-12-05T19:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-05T17:50:16Z",
+      "last_paid_check": "2026-12-05T18:05:17Z",
       "lines": {
+        "draftkings": {
+          "Cam Talbot": {
+            "over": -110,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA395551721%232394791721_13L42133Q1-389637312Q20",
+            "point": 25.5,
+            "under": -125,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA395551721%232394791722_15L42133Q1458571637Q20"
+          }
+        },
         "fanduel": {
           "Cam Talbot": {
             "over": 100,
@@ -1728,8 +1737,26 @@
     },
     "e801bea2525f49ff468786f9e634ef23": {
       "commence_time": "2026-12-05T20:10:00Z",
-      "last_paid_check": null,
-      "lines": {},
+      "h2h_sent": true,
+      "last_paid_check": "2026-12-05T18:05:17Z",
+      "lines": {
+        "fanduel": {
+          "Arturs Silovs": {
+            "over": -104,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631532852&selectionId=74843679",
+            "point": 24.5,
+            "under": -128,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631532852&selectionId=74843680"
+          },
+          "Jake Allen": {
+            "over": -130,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631532870&selectionId=74675853",
+            "point": 21.5,
+            "under": -102,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631532870&selectionId=74675854"
+          }
+        }
+      },
       "matchup": "New Jersey Devils @ Pittsburgh Penguins"
     },
     "f4c392afa60ccead6063cc2a8f466541": {
@@ -13861,6 +13888,39 @@
       ]
     ]
   },
+  "h2h_NJD-PIT": {
+    "fetched": "2026-12-05T18:05:17Z",
+    "value": [
+      [
+        "2026-04-09",
+        "PIT",
+        "NJD",
+        30,
+        21
+      ],
+      [
+        "2026-02-26",
+        "NJD",
+        "PIT",
+        30,
+        37
+      ],
+      [
+        "2026-01-08",
+        "NJD",
+        "PIT",
+        29,
+        29
+      ],
+      [
+        "2025-11-08",
+        "PIT",
+        "NJD",
+        34,
+        24
+      ]
+    ]
+  },
   "h2h_NJD-SJS": {
     "fetched": "2026-12-01T15:36:11Z",
     "value": [
@@ -18873,7 +18933,7 @@
     ]
   },
   "roster_NJD": {
-    "fetched": "2026-12-03T15:51:10Z",
+    "fetched": "2026-12-05T18:05:17Z",
     "value": [
       "Jake Allen",
       "Connor Hellebuyck"
@@ -18916,7 +18976,7 @@
     ]
   },
   "roster_PIT": {
-    "fetched": "2026-12-02T16:44:12Z",
+    "fetched": "2026-12-05T18:05:17Z",
     "value": [
       "Sergei Murashov",
       "Arturs Silovs"
@@ -19523,6 +19583,24 @@
       "book": "DK",
       "event_id": "b1ae067c63404367702432053e877779",
       "goalie": "Linus Ullmark"
+    },
+    "2427": {
+      "at": "2026-12-05T18:05:17Z",
+      "book": "DK",
+      "event_id": "6c174497d0013941d3e252f8a10d9ddf",
+      "goalie": "Cam Talbot"
+    },
+    "2428": {
+      "at": "2026-12-05T18:05:17Z",
+      "book": null,
+      "event_id": "e801bea2525f49ff468786f9e634ef23",
+      "goalie": "Arturs Silovs"
+    },
+    "2429": {
+      "at": "2026-12-05T18:05:17Z",
+      "book": null,
+      "event_id": "e801bea2525f49ff468786f9e634ef23",
+      "goalie": "Jake Allen"
     }
   },
   "shot_stats": {
@@ -20656,7 +20734,7 @@
     ]
   },
   "skaters_BOS": {
-    "fetched": "2026-12-05T17:45:14Z",
+    "fetched": "2026-12-05T18:05:17Z",
     "value": [
       8476374,
       8476854,
@@ -20711,7 +20789,7 @@
     ]
   },
   "skaters_CAR": {
-    "fetched": "2026-12-05T17:45:14Z",
+    "fetched": "2026-12-05T18:05:17Z",
     "value": [
       8473533,
       8475235,
@@ -20737,7 +20815,7 @@
     ]
   },
   "skaters_CGY": {
-    "fetched": "2026-12-05T17:45:14Z",
+    "fetched": "2026-12-05T18:05:17Z",
     "value": [
       8474150,
       8476456,
@@ -20794,7 +20872,7 @@
     ]
   },
   "skaters_COL": {
-    "fetched": "2026-12-05T17:45:14Z",
+    "fetched": "2026-12-05T18:05:17Z",
     "value": [
       8470613,
       8475172,
@@ -20931,7 +21009,7 @@
     ]
   },
   "skaters_MTL": {
-    "fetched": "2026-12-05T17:45:14Z",
+    "fetched": "2026-12-05T18:05:17Z",
     "value": [
       8475184,
       8476479,
@@ -21222,7 +21300,7 @@
     ]
   },
   "skaters_UTA": {
-    "fetched": "2026-12-05T17:45:14Z",
+    "fetched": "2026-12-05T18:05:17Z",
     "value": [
       8475314,
       8476389,
@@ -21252,7 +21330,7 @@
     ]
   },
   "skaters_VAN": {
-    "fetched": "2026-12-05T17:45:14Z",
+    "fetched": "2026-12-05T18:05:17Z",
     "value": [
       8474568,
       8475848,
@@ -21335,7 +21413,7 @@
     ]
   },
   "skaters_WSH": {
-    "fetched": "2026-12-05T17:45:14Z",
+    "fetched": "2026-12-05T18:05:17Z",
     "value": [
       8471214,
       8476432,
