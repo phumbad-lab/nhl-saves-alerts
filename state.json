@@ -236,6 +236,16 @@
       "start": "2026-12-05T01:10:00Z",
       "text": "Hofer (STL) - CHI@STL 8:10PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.631168356&selectionId=74882015\u0004u21.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA395054450%232392684234_15L42133Q1-1449474Q20\u0004u20.5\u0005"
     },
+    "e801bea2525f49ff468786f9e634ef23|Jake Allen": {
+      "alt": {},
+      "lines": {
+        "FD": 21.5
+      },
+      "mid": 489,
+      "side": "OVER",
+      "start": "2026-12-05T20:10:00Z",
+      "text": "Allen (NJD) - NJD@PIT 3:10PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.631532870&selectionId=74675853\u0004o21.5\u0005"
+    },
     "f4c392afa60ccead6063cc2a8f466541|Casey DeSmith": {
       "alt": {
         "DK": 21.5
@@ -830,7 +840,7 @@
     }
   },
   "corrections_checked": "2026-12-05",
-  "credits_remaining": 19333,
+  "credits_remaining": 19332,
   "events": {
     "0375b6f5d1e52ad15dad40ecb78c8fa1": {
       "commence_time": "2026-12-04T00:15:00Z",
@@ -21476,6 +21486,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088360,
+  "tg_offset": 69088361,
   "watch": {}
 }
