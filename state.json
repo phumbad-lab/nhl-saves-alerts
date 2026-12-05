@@ -16539,6 +16539,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-05T16:15:15Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -16591,8 +16592,6 @@
     "TBL:8479542": {
       "alerted": true,
       "out_at": "2026-12-01T16:09:16Z",
-      "pending": "OUT",
-      "pending_since": "2026-12-05T16:14:11Z",
       "player": {
         "first": "Brandon",
         "gp": 93,
