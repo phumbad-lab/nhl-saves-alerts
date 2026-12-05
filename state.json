@@ -65,31 +65,15 @@
       "start": "2026-12-04T00:10:00Z",
       "text": "Wedgewood (COL) - COL@DET 7:10PM\n\ud83d\udc49 in at DK \u0003https://sportsbook.draftkings.com/?outcomes=0QA395064395%232392716483_13L42133Q1-598579072Q20\u0004o22.5\u0005\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.630888375&selectionId=74880670\u0004o24.5\u0005"
     },
-    "73f5b6d09294aee7eca8a4fa6e6d4edf|Kevin Lankinen": {
-      "alt": {
-        "DK": 26.5
-      },
-      "done": true,
+    "67ab241d8f91e2f712554f3b544ebd0b|Devin Cooley": {
+      "alt": {},
       "lines": {
-        "FD": 25.5
+        "FD": 23.5
       },
-      "mid": 427,
+      "mid": 482,
       "side": "OVER",
-      "start": "2026-12-02T00:10:00Z",
-      "text": "Lankinen (VAN) - VAN@WSH 7:10PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.630264102&selectionId=74923651\u0004o25.5\u0005"
-    },
-    "73f5b6d09294aee7eca8a4fa6e6d4edf|Logan Thompson": {
-      "alt": {
-        "FD": 20.5
-      },
-      "done": true,
-      "lines": {
-        "DK": 19.5
-      },
-      "mid": 429,
-      "side": "OVER",
-      "start": "2026-12-02T00:10:00Z",
-      "text": "Thompson (WSH) - VAN@WSH 7:10PM\n\ud83d\udc49 in at DK \u0003https://sportsbook.draftkings.com/?outcomes=0QA394092119%232389668301_13L42133Q1980555505Q20\u0004o19.5\u0005\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.630249652&selectionId=75074479\u0004o20.5\u0005"
+      "start": "2026-12-05T20:40:00Z",
+      "text": "Cooley (CGY) - WSH@CGY 3:40PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.631427120&selectionId=89998349\u0004o23.5\u0005"
     },
     "74a492badcfb5a143c15071563f351b9|Cam Talbot": {
       "alt": {
@@ -141,19 +125,6 @@
       "start": "2026-12-03T01:10:00Z",
       "text": "Hofer (STL) - PIT@STL 8:10PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.630570814&selectionId=74882014\u0004o23.5\u0005"
     },
-    "8cc194f857794535b569d3138dbcb2fe|Ilya Sorokin": {
-      "alt": {
-        "DK": 24.5
-      },
-      "done": true,
-      "lines": {
-        "FD": 24.5
-      },
-      "mid": 424,
-      "side": "OVER",
-      "start": "2026-12-02T00:10:00Z",
-      "text": "Sorokin (NYI) - FLA@NYI 7:10PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.630188452&selectionId=75039652\u0004o24.5\u0005"
-    },
     "acc75cbc94e4d331aecc8fbaef409406|Karel Vejmelka": {
       "alt": {
         "FD": 21.5
@@ -193,19 +164,6 @@
       "start": "2026-12-04T00:40:00Z",
       "text": "Woll (PHI) - NYI@PHI 7:40PM\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA394781309%232391429683_15L42133Q184490156Q20\u0004u23.5\u0005"
     },
-    "b2ab1be5c7d687498cac7c541dcc4d74|Colten Ellis": {
-      "alt": {
-        "FD": 23.5
-      },
-      "done": true,
-      "lines": {
-        "DK": 24.5
-      },
-      "mid": 433,
-      "side": "UNDER",
-      "start": "2026-12-02T01:10:00Z",
-      "text": "Ellis (BUF) - BUF@EDM 8:10PM\n\ud83d\udc49 in at DK \u0003https://sportsbook.draftkings.com/?outcomes=0QA394356746%232389591516_15L42133Q1731448625Q20\u0004u24.5\u0005\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.630185137&selectionId=90265834\u0004u23.5\u0005"
-    },
     "b41e3393a8af7e5ec563d7c3022020ad|Dustin Wolf": {
       "alt": {
         "FD": 24.5
@@ -231,32 +189,6 @@
       "side": "UNDER",
       "start": "2026-12-05T01:10:00Z",
       "text": "Hofer (STL) - CHI@STL 8:10PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.631168356&selectionId=74882015\u0004u21.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA395054450%232392684234_15L42133Q1-1449474Q20\u0004u20.5\u0005"
-    },
-    "cc139bd079840111d83d62bc353b6f46|Connor Hellebuyck": {
-      "alt": {
-        "DK": 22.5
-      },
-      "done": true,
-      "lines": {
-        "FD": 21.5
-      },
-      "mid": 425,
-      "side": "OVER",
-      "start": "2026-12-02T00:40:00Z",
-      "text": "Hellebuyck (NJD) - SJS@NJD 7:40PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.630248420&selectionId=74843125\u0004o21.5\u0005"
-    },
-    "cc139bd079840111d83d62bc353b6f46|Yaroslav Askarov": {
-      "alt": {
-        "DK": 29.5
-      },
-      "done": true,
-      "lines": {
-        "FD": 28.5
-      },
-      "mid": 428,
-      "side": "UNDER",
-      "start": "2026-12-02T00:40:00Z",
-      "text": "Askarov (SJS) - SJS@NJD 7:40PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.630264559&selectionId=77385757\u0004u28.5\u0005"
     },
     "f4c392afa60ccead6063cc2a8f466541|Casey DeSmith": {
       "alt": {
@@ -16475,7 +16407,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-05T14:31:10Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -21042,6 +20973,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088355,
+  "tg_offset": 69088356,
   "watch": {}
 }
