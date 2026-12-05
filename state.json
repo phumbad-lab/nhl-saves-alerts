@@ -16167,8 +16167,6 @@
     "BUF:8480807": {
       "alerted": false,
       "out_at": null,
-      "pending": "OUT",
-      "pending_since": "2026-12-05T01:41:10Z",
       "player": {
         "first": "Mattias",
         "gp": 106,
@@ -16372,6 +16370,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-05T01:42:11Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
