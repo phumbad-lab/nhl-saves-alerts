@@ -266,6 +266,7 @@
       "alt": {
         "DK": 22.5
       },
+      "done": true,
       "lines": {
         "FD": 21.5
       },
@@ -816,6 +817,10 @@
     },
     "e7f30a1c549ae1d91aac850b81bad637|Yaroslav Askarov": {
       "d": "2026-11-14",
+      "r": "W"
+    },
+    "e801bea2525f49ff468786f9e634ef23|Jake Allen": {
+      "d": "2026-12-05",
       "r": "W"
     },
     "ec0cd2ebb977023698a5f16ca4de0e6c|Sebastian Cossa": {
@@ -19066,7 +19071,8 @@
   "night_graded": {
     "2026-12-05": [
       "52ae2e941683c481406b9de58cd3baa3|John Gibson",
-      "6c174497d0013941d3e252f8a10d9ddf|Juuse Saros"
+      "6c174497d0013941d3e252f8a10d9ddf|Juuse Saros",
+      "e801bea2525f49ff468786f9e634ef23|Jake Allen"
     ]
   },
   "picks_channel": {
