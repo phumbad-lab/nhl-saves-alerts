@@ -109,6 +109,18 @@
       "start": "2026-12-05T20:40:00Z",
       "text": "Cooley (CGY) - WSH@CGY 3:40PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.631427120&selectionId=89998349\u0004o23.5\u0005"
     },
+    "6c174497d0013941d3e252f8a10d9ddf|Juuse Saros": {
+      "alt": {
+        "FD": 23.5
+      },
+      "lines": {
+        "DK": 25.5
+      },
+      "mid": 491,
+      "side": "UNDER",
+      "start": "2026-12-05T19:10:00Z",
+      "text": "Saros (NSH) - CBJ@NSH 2:10PM\n\ud83d\udc49 in at DK \u0003https://sportsbook.draftkings.com/?outcomes=0QA395349615%232394922563_15L42133Q1458571637Q20\u0004u25.5\u0005\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.631542522&selectionId=74973971\u0004u23.5\u0005"
+    },
     "74a492badcfb5a143c15071563f351b9|Cam Talbot": {
       "alt": {
         "FD": 27.5
@@ -21293,7 +21305,7 @@
     ]
   },
   "skaters_TBL": {
-    "fetched": "2026-12-05T18:22:10Z",
+    "fetched": "2026-12-05T18:42:10Z",
     "value": [
       8474151,
       8474590,
@@ -21532,6 +21544,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088361,
+  "tg_offset": 69088362,
   "watch": {}
 }
