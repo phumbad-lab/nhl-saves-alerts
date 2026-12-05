@@ -1485,7 +1485,7 @@
       "matchup": "Washington Capitals @ Edmonton Oilers"
     },
     "e3f669dd03b3990212177a5202480869": {
-      "commence_time": "2026-12-05T03:10:00Z",
+      "commence_time": "2026-12-05T03:15:00Z",
       "h2h_sent": true,
       "last_paid_check": "2026-12-04T20:09:11Z",
       "lines": {
@@ -16330,7 +16330,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-05T03:07:17Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
