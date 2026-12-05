@@ -39,6 +39,18 @@
       "start": "2026-12-04T01:10:00Z",
       "text": "Knight (CHI) - CHI@NSH 8:10PM\n\ud83d\udc49 in at DK \u0003https://sportsbook.draftkings.com/?outcomes=0QA394807889%232392124496_15L42133Q11150106798Q20\u0004u26.5\u0005\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.630956074&selectionId=74973969\u0004u26.5\u0005"
     },
+    "52ae2e941683c481406b9de58cd3baa3|John Gibson": {
+      "alt": {
+        "DK": 22.5
+      },
+      "lines": {
+        "FD": 21.5
+      },
+      "mid": 483,
+      "side": "OVER",
+      "start": "2026-12-05T18:10:00Z",
+      "text": "Gibson (DET) - DET@BOS 1:10PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.631426756&selectionId=76247482\u0004o21.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA395306894%232394718695_13L42133Q1-598579072Q20\u0004o22.5\u0005"
+    },
     "5752b61ba32837f68f50dbf83aee464f|Leevi Merilainen": {
       "alt": {
         "DK": 24.5
@@ -21001,6 +21013,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088356,
+  "tg_offset": 69088357,
   "watch": {}
 }
