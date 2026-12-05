@@ -842,7 +842,7 @@
     }
   },
   "corrections_checked": "2026-12-04",
-  "credits_remaining": 19425,
+  "credits_remaining": 19424,
   "events": {
     "0375b6f5d1e52ad15dad40ecb78c8fa1": {
       "commence_time": "2026-12-04T00:15:00Z",
@@ -1527,14 +1527,21 @@
     "cb7bf8f46cd3dc0e96887169dd05f2a4": {
       "commence_time": "2026-12-05T01:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-05T00:41:10Z",
+      "last_paid_check": "2026-12-05T00:42:11Z",
       "lines": {
         "draftkings": {
+          "Drew Commesso": {
+            "over": -130,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA395054280%232394161550_13L42133Q1-1695742073Q20",
+            "point": 24.5,
+            "under": -105,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA395054280%232394161551_15L42133Q1731448625Q20"
+          },
           "Joel Hofer": {
-            "over": -115,
+            "over": -120,
             "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA395054450%232392684176_13L42133Q1-1959470774Q20",
             "point": 20.5,
-            "under": -115,
+            "under": -110,
             "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA395054450%232392684234_15L42133Q1-1449474Q20"
           }
         },
@@ -16443,6 +16450,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-05T00:42:11Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -19102,6 +19110,12 @@
     "2388": {
       "at": "2026-12-05T00:40:16Z",
       "book": null,
+      "event_id": "cb7bf8f46cd3dc0e96887169dd05f2a4",
+      "goalie": "Drew Commesso"
+    },
+    "2389": {
+      "at": "2026-12-05T00:42:11Z",
+      "book": "DK",
       "event_id": "cb7bf8f46cd3dc0e96887169dd05f2a4",
       "goalie": "Drew Commesso"
     }
