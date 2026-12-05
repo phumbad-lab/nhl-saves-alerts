@@ -36,6 +36,16 @@
       "start": "2026-12-04T00:10:00Z",
       "text": "Nedeljkovic (SJS) - SJS@NYR 7:10PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.630874371&selectionId=75304747\u0004o23.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA395043882%232392649492_13L42133Q1-1695742073Q20\u0004o24.5\u0005"
     },
+    "1b08f39f06abe1bee984e48e7724214d|Kevin Lankinen": {
+      "alt": {},
+      "lines": {
+        "FD": 22.5
+      },
+      "mid": 487,
+      "side": "OVER",
+      "start": "2026-12-06T03:10:00Z",
+      "text": "Lankinen (VAN) - DAL@VAN 10:10PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.631517475&selectionId=74923651\u0004o22.5\u0005"
+    },
     "3c9c12dd09fa11bfd64e53f0d52dcb58|Spencer Knight": {
       "alt": {
         "FD": 26.5
@@ -21382,6 +21392,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088359,
+  "tg_offset": 69088360,
   "watch": {}
 }
