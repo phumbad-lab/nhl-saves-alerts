@@ -16232,6 +16232,7 @@
     },
     "BUF:8480807": {
       "alerted": false,
+      "missing_since": "2026-12-05T00:18:15Z",
       "out_at": null,
       "player": {
         "first": "Mattias",
@@ -16436,7 +16437,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-05T00:16:12Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -20306,7 +20306,7 @@
     ]
   },
   "skaters_CHI": {
-    "fetched": "2026-12-04T23:58:10Z",
+    "fetched": "2026-12-05T00:18:15Z",
     "value": [
       8474013,
       8474141,
@@ -20616,7 +20616,7 @@
     ]
   },
   "skaters_SEA": {
-    "fetched": "2026-12-04T23:58:10Z",
+    "fetched": "2026-12-05T00:18:15Z",
     "value": [
       8474586,
       8476457,
@@ -20793,7 +20793,7 @@
     ]
   },
   "skaters_VAN": {
-    "fetched": "2026-12-04T23:58:10Z",
+    "fetched": "2026-12-05T00:18:15Z",
     "value": [
       8474568,
       8475848,
