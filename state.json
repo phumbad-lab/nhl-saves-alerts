@@ -43,6 +43,7 @@
       "alt": {
         "DK": 24.5
       },
+      "done": true,
       "lines": {
         "FD": 25.5
       },
@@ -463,6 +464,10 @@
     },
     "54a0d86217b79fbc969d6fca0e1564e8|Sergei Bobrovsky": {
       "d": "2026-11-10",
+      "r": "W"
+    },
+    "5752b61ba32837f68f50dbf83aee464f|Leevi Merilainen": {
+      "d": "2026-12-04",
       "r": "W"
     },
     "57b5563dd51547861c24c8e51ee66c8e|Scott Wedgewood": {
@@ -16335,7 +16340,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-05T04:34:11Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -18336,7 +18340,8 @@
   "low_credit_warned": false,
   "night_graded": {
     "2026-12-04": [
-      "cb7bf8f46cd3dc0e96887169dd05f2a4|Joel Hofer"
+      "cb7bf8f46cd3dc0e96887169dd05f2a4|Joel Hofer",
+      "5752b61ba32837f68f50dbf83aee464f|Leevi Merilainen"
     ]
   },
   "picks_channel": {
