@@ -61,6 +61,18 @@
       "start": "2026-12-04T01:10:00Z",
       "text": "Knight (CHI) - CHI@NSH 8:10PM\n\ud83d\udc49 in at DK \u0003https://sportsbook.draftkings.com/?outcomes=0QA394807889%232392124496_15L42133Q11150106798Q20\u0004u26.5\u0005\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.630956074&selectionId=74973969\u0004u26.5\u0005"
     },
+    "4c584428a1d2fa3d88888188f308bf85|Karel Vejmelka": {
+      "alt": {
+        "DK": 23.5
+      },
+      "lines": {
+        "FD": 23.5
+      },
+      "mid": 499,
+      "side": "OVER",
+      "start": "2026-12-06T03:10:00Z",
+      "text": "Vejmelka (UTA) - UTA@LAK 10:10PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.631569235&selectionId=75028426\u0004o23.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA395285220%232394534815_13L42133Q1-1895367418Q20\u0004o23.5\u0005"
+    },
     "52ae2e941683c481406b9de58cd3baa3|John Gibson": {
       "alt": {
         "DK": 22.5
@@ -17092,6 +17104,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-05T23:26:13Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -21413,7 +21426,7 @@
     ]
   },
   "skaters_NYR": {
-    "fetched": "2026-12-05T23:05:13Z",
+    "fetched": "2026-12-05T23:26:13Z",
     "value": [
       8476459,
       8476468,
@@ -21586,7 +21599,7 @@
     ]
   },
   "skaters_TBL": {
-    "fetched": "2026-12-05T23:05:13Z",
+    "fetched": "2026-12-05T23:26:13Z",
     "value": [
       8474151,
       8474590,
@@ -21825,6 +21838,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088363,
+  "tg_offset": 69088364,
   "watch": {}
 }
