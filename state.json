@@ -1745,6 +1745,12 @@
       },
       "matchup": "Seattle Kraken @ Anaheim Ducks"
     },
+    "e3fc5666497f17fd331bb57e617f154e": {
+      "commence_time": "2026-12-07T00:10:00Z",
+      "last_paid_check": null,
+      "lines": {},
+      "matchup": "Ottawa Senators @ Montr\u00e9al Canadiens"
+    },
     "e801bea2525f49ff468786f9e634ef23": {
       "commence_time": "2026-12-05T20:10:00Z",
       "h2h_sent": true,
@@ -1794,6 +1800,12 @@
         }
       },
       "matchup": "Dallas Stars @ Seattle Kraken"
+    },
+    "fc29626a06f77b9446666bdf1a483756": {
+      "commence_time": "2026-12-07T00:10:00Z",
+      "last_paid_check": null,
+      "lines": {},
+      "matchup": "Edmonton Oilers @ Chicago Blackhawks"
     }
   },
   "game_log": {
@@ -16829,6 +16841,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-05T18:10:16Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -19065,18 +19078,6 @@
     ]
   },
   "sent": {
-    "2280": {
-      "at": "2026-12-02T18:10:16Z",
-      "book": null,
-      "event_id": "acc75cbc94e4d331aecc8fbaef409406",
-      "goalie": "Karel Vejmelka"
-    },
-    "2281": {
-      "at": "2026-12-02T18:10:16Z",
-      "book": "DK",
-      "event_id": "acc75cbc94e4d331aecc8fbaef409406",
-      "goalie": "Stuart Skinner"
-    },
     "2283": {
       "at": "2026-12-02T18:28:19Z",
       "book": null,
