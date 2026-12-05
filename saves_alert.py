@@ -73,7 +73,7 @@ PICK_FIELDS = ["date", "game", "goalie", "team", "book", "line", "over_odds", "u
                "event_id", "commence_time", "away_team", "home_team", "logged_at", "fire",
                "taken", "taken_line", "taken_result", "taken_at",
                "key_out",
-               "shadow_a_exp", "shadow_a_tag", "shadow_b_exp", "shadow_b_tag",
+               "shadow_a_exp", "shadow_a_tag", "shadow_b_exp", "shadow_b_tag", "old_tag",
                "matchup", "warn", "hr_l5", "play", "play_road",
                "taken_odds", "close_line", "close_odds"]  # 🎯 UNDER/OVER when both raw ranks are top/bottom MATCHUP_RANK (Oct 24)  # key players injured when the line was logged, e.g. "WSH:Ovechkin;NYR:"  # taken_* = bets you logged with "in"
 GRADE_AFTER_HOUR = 7  # grade yesterday's games once it's past 7 AM Eastern
@@ -579,10 +579,10 @@ def shadow_numbers(event, stats, m, side, point):
         own_split, opp_split = ("home", "road") if side == "home" else ("road", "home")
         shots = (blend(opp, opp_split, "sf") + blend(own, own_split, "sa")) / 2
         out["shadow_a_exp"] = f"{shots * sv:.1f}"
-        out["shadow_a_tag"] = tag_code(shots * sv, point, shots - avg, SHADOW_A_THRESHOLD)
+        out["shadow_a_tag"] = old_tag_code(shots * sv, point, shots - avg, SHADOW_A_THRESHOLD)
     shots = m[side]["shots"] + (HOME_ADJ if side == "home" else -ROAD_ADJ)  # back out the nudge
     out["shadow_b_exp"] = f"{shots * sv:.1f}"
-    out["shadow_b_tag"] = tag_code(shots * sv, point, shots - avg)
+    out["shadow_b_tag"] = old_tag_code(shots * sv, point, shots - avg)
     return out
 
 
@@ -642,8 +642,38 @@ def goalie_sides(event, players, state, now):
     return out
 
 
-def tag_code(expected, point, delta, threshold=None):
-    """The matchup picks the direction; the line picks the strength.
+TAG_SWITCH_DATE = "2026-12-05"  # owner Dec 4: new tags live from this date; season tag records start here
+NEW_UNDER_CUSHION = 1.0      # UNDER: line at least this many saves ABOVE expected...
+NEW_UNDER_MIN_LINE = 23.0    # ...and the line 23.5 or higher
+NEW_OVER_CUSHION = 2.5       # OVER: line at least this many saves BELOW expected...
+NEW_OVER_CUSHION_EASY = 2.0  # ...or 2+ below when he's at home or the line is low
+NEW_OVER_LOW_LINE = 23.0     # "low" = 22.5 or less
+
+
+def tag_code(expected, point, side):
+    """Tags since Dec 5 (owner Dec 4: "change the tags moving forward and shadow the old tags").
+    Only the gap between the line and the model's expected saves counts; no shot-lean needed.
+      UNDER: line >= expected + 1 and line >= 23.5
+      OVER:  line <= expected - 2.5, or <= expected - 2 when he's at home or the line is <= 22.5
+      else NO EDGE (FADE).
+    Retro Oct 7-Dec 3 (777 goalie-games, first line each): UNDER 100-58 (63%), OVER 62-41 (60%),
+    62% together (60% Oct 7-Nov 5, 65% Nov 6+); the old tags were 48% on the same games.
+    Cutoffs were picked on that same data, so expect a bit less going forward."""
+    if expected is None or point is None or side not in ("home", "away"):
+        return ""
+    point = float(point)
+    gap = point - expected
+    if gap >= NEW_UNDER_CUSHION and point >= NEW_UNDER_MIN_LINE:
+        return "UNDER"
+    if gap <= -NEW_OVER_CUSHION or (gap <= -NEW_OVER_CUSHION_EASY
+                                    and (side == "home" or point < NEW_OVER_LOW_LINE)):
+        return "OVER"
+    return "FADE"
+
+
+def old_tag_code(expected, point, delta, threshold=None):
+    """Tags used Oct 7-Dec 4; since Dec 5 logged only (picks.csv old_tag, shadows A/B).
+    The matchup picks the direction; the line picks the strength.
     delta = goalie's expected shots minus league average.
       delta >= +SHOT_THRESHOLD (overs only):  line <= expected -> OVER,
           line within LEAN_SAVES above expected -> LEAN_OVER, else FADE (never an under)
@@ -710,9 +740,9 @@ def target_tag(expected, point, delta, side=None, ctx=None, ln=None):
     """' UNDER 🔥 O/U' etc. The tag is plain text; with the book's line (ln), ' O/U' follows and
     O and U each open that bet on the slip (owner Oct 17; Oct 28: tag on its own, both sides
     linked on every tag, so a bet against the tag is one tap too)."""
-    code = tag_code(expected, point, delta)
+    code = tag_code(expected, point, side)
     ln = ln or {}
-    fire = " 🔥" if code in BET_SIDE and is_fire(code, expected, point, side, ctx) else ""
+    fire = ""  # 🔥 removed Dec 4 (owner: "reduce the noise"; it was 18-18)
     ou = (f" {link('O', ln.get('over_link'))}{fav_juice(ln, 'over')}/{link('U', ln.get('under_link'))}{fav_juice(ln, 'under')}"
           if ln.get("over_link") or ln.get("under_link") else "")
     return (f" {TAG_LABELS[code]}" if code else "") + fire + ou
@@ -771,9 +801,9 @@ def log_picks(event, new_pairs, lines, m, sides, abbrevs, now, h2h=None, raw=Non
             "book": BOOK_SHORT.get(book, book), "line": ln.get("point"),
             "over_odds": fmt_odds(ln.get("over")), "under_odds": fmt_odds(ln.get("under")),
             "expected_saves": f"{expected:.1f}" if expected is not None else "",
-            "tag": tag_code(expected, ln.get("point"), m[side]["delta"] if (m and side) else None),
-            "fire": "1" if is_fire(tag_code(expected, ln.get("point"), m[side]["delta"] if (m and side) else None),
-                                   expected, ln.get("point"), side, ctx) else "",
+            "tag": tag_code(expected, ln.get("point"), side),
+            "old_tag": old_tag_code(expected, ln.get("point"), m[side]["delta"] if (m and side) else None),
+            "fire": "",  # 🔥 removed Dec 4
             "event_id": event["id"], "commence_time": event["commence_time"],
             "away_team": event["away_team"], "home_team": event["home_team"],
             "logged_at": iso(now),
@@ -1070,22 +1100,19 @@ def results_message(graded, abbrevs=None, skip_bets=()):
             label = {"OVER": f"o{x['line']} OVER", "LEAN_OVER": f"o{x['line']} LEAN OVER",
                      "UNDER": f"u{x['line']} UNDER", "LEAN_UNDER": f"u{x['line']} LEAN UNDER"}.get(
                          x["tag"], f"{x['line']} NO EDGE")
-            if x.get("fire") == "1":
-                label += " 🔥"
             mark = {"W": "", "L": "", "P": " push"}.get(x["result"], f" → went {x['outcome'].lower()}")
             parts.append(f"{label} ({books}){mark}")
         bets = sorted((x for x in mine if x.get("taken")), key=lambda x: x.get("taken_at", ""))
         yours = "".join({"W": "✅", "L": "❌", "P": "➖"}.get(x.get("taken_result"), "") for x in bets)
         lines.append((f"{yours} " if yours else "") + f"{who(r, abbrevs)} " + " · ".join(parts)
                      + f": {r['actual_saves']} saves")
+    # New tags from Dec 5 (owner Dec 4): the tag records start fresh then; old tags are shadow only.
     all_rows = load_picks()
-    season = " · ".join(f"{TAG_LABELS[t]} {fmt_record(*record_line(all_rows, t))}"
-                        for t in ("OVER", "LEAN_OVER", "UNDER", "LEAN_UNDER"))
-    fire_rows = [r for r in all_rows if r.get("fire") == "1"]
-    season += " · 🔥 " + fmt_record(*[a + b for a, b in zip(record_line(fire_rows, "OVER"),
-                                                          record_line(fire_rows, "UNDER"))])
-    season += " · " + no_edge_split(all_rows)
-    out = "\n".join(lines) + "\n\nSeason: " + season
+    new_rows = [r for r in all_rows if r.get("date", "") >= TAG_SWITCH_DATE]
+    season = " · ".join(f"{TAG_LABELS[t]} {fmt_record(*record_line(new_rows, t))}"
+                        for t in ("OVER", "UNDER"))
+    season += " · " + no_edge_split(new_rows)
+    out = "\n".join(lines) + "\n\nTags since Dec 5: " + season
     mine = [r for r in graded if r.get("taken") and f"{r['event_id']}|{r['goalie']}" not in skip_bets]
     if mine:
         out += "\n\nYour bets:\n" + "\n".join(
@@ -1355,7 +1382,7 @@ def build_messages(event, new_pairs, current, m=None, sides=None, abbrevs=None, 
             mk = matchup_marker(event, side, raw)
             warn = rank_warning(event, side, ab, raw, g["delta"])
             out.append(f"{g['shots']:.1f} shots, {g['saves']:.1f} saves expected"
-                       + (f" · 🎯 {mk.lower()} matchup" if mk else "")
+                       + (f" · 🎯 {mk.lower()} matchup" if mk == "UNDER" else "")  # 🎯 over dropped Dec 4 (24-37)
                        + (f" · ⚠️ {warn}" if warn else "")
                        + venue_marker(games, ab, side, g["shots"],
                                       g["saves"] / g["shots"] if g["shots"] else None))
@@ -1409,7 +1436,7 @@ def play_under(g, ln, side, road=None):
     if not (g and side and ln) or ln.get("point") is None:
         return False
     point = float(ln["point"])
-    code = tag_code(g["saves"], point, g["delta"])
+    code = old_tag_code(g["saves"], point, g["delta"])  # the ⬇️ spots were defined on the old tags
     road = PLAY_UNDER_ROAD if road is None else road
     spot = ((road and side == "away" and code in ("OVER", "LEAN_OVER"))
             or (code == "UNDER" and point - g["saves"] >= PLAY_UNDER_CUSHION))
