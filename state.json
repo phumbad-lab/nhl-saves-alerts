@@ -16167,6 +16167,8 @@
     "BUF:8480807": {
       "alerted": false,
       "out_at": null,
+      "pending": "OUT",
+      "pending_since": "2026-12-05T01:41:10Z",
       "player": {
         "first": "Mattias",
         "gp": 106,
