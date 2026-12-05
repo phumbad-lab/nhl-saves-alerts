@@ -16870,7 +16870,7 @@
       "status": "DTD"
     },
     "NYR:8481604": {
-      "alerted": false,
+      "alerted": true,
       "out_at": "2026-12-05T18:40:15Z",
       "player": {
         "first": "Pavel",
@@ -18943,9 +18943,10 @@
     ]
   },
   "roster_COL": {
-    "fetched": "2026-12-03T15:53:13Z",
+    "fetched": "2026-12-05T18:45:16Z",
     "value": [
       "Mackenzie Blackwood",
+      "Ilya Nabokov",
       "Scott Wedgewood"
     ]
   },
@@ -19022,7 +19023,7 @@
     ]
   },
   "roster_NYR": {
-    "fetched": "2026-12-03T15:48:11Z",
+    "fetched": "2026-12-05T18:45:16Z",
     "value": [
       "Dylan Garand",
       "Joonas Korpisalo",
