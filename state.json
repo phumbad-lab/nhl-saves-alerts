@@ -178,6 +178,16 @@
       "start": "2026-12-04T00:40:00Z",
       "text": "Woll (PHI) - NYI@PHI 7:40PM\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA394781309%232391429683_15L42133Q184490156Q20\u0004u23.5\u0005"
     },
+    "b1ae067c63404367702432053e877779|Linus Ullmark": {
+      "alt": {},
+      "lines": {
+        "FD": 23.5
+      },
+      "mid": 485,
+      "side": "UNDER",
+      "start": "2026-12-06T00:00:00Z",
+      "text": "Ullmark (OTT) - TBL@OTT 7:00PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.631483041&selectionId=74880126\u0004u23.5\u0005"
+    },
     "b41e3393a8af7e5ec563d7c3022020ad|Dustin Wolf": {
       "alt": {
         "FD": 24.5
@@ -21135,6 +21145,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088357,
+  "tg_offset": 69088358,
   "watch": {}
 }
