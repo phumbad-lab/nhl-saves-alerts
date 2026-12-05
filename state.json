@@ -16710,7 +16710,7 @@
       "status": "OUT"
     },
     "TBL:8476453": {
-      "alerted": false,
+      "alerted": true,
       "out_at": "2026-12-05T17:09:12Z",
       "player": {
         "first": "Nikita",
