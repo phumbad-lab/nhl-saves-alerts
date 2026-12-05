@@ -842,7 +842,7 @@
     }
   },
   "corrections_checked": "2026-12-04",
-  "credits_remaining": 19424,
+  "credits_remaining": 19423,
   "events": {
     "0375b6f5d1e52ad15dad40ecb78c8fa1": {
       "commence_time": "2026-12-04T00:15:00Z",
@@ -1277,46 +1277,6 @@
         }
       },
       "matchup": "Utah Mammoth @ Vegas Golden Knights"
-    },
-    "8a7c76b3c978cbf6c99ae29602b9aae8": {
-      "commence_time": "2026-12-03T01:10:00Z",
-      "h2h_sent": true,
-      "last_paid_check": "2026-12-02T19:20:17Z",
-      "lines": {
-        "draftkings": {
-          "Arturs Silovs": {
-            "over": -105,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA394395072%232389721881_13L42133Q1-1695742073Q20",
-            "point": 24.5,
-            "under": -130,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA394395072%232389721914_15L42133Q1731448625Q20"
-          },
-          "Joel Hofer": {
-            "over": -125,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA394394927%232391206918_13L42133Q1-1895367418Q20",
-            "point": 23.5,
-            "under": -110,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA394394927%232391206919_15L42133Q184490156Q20"
-          }
-        },
-        "fanduel": {
-          "Arturs Silovs": {
-            "over": -104,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630595346&selectionId=74843679",
-            "point": 23.5,
-            "under": -128,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630595346&selectionId=74843680"
-          },
-          "Joel Hofer": {
-            "over": -132,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630570814&selectionId=74882014",
-            "point": 23.5,
-            "under": 100,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630570814&selectionId=74882015"
-          }
-        }
-      },
-      "matchup": "Pittsburgh Penguins @ St Louis Blues"
     },
     "acc75cbc94e4d331aecc8fbaef409406": {
       "commence_time": "2026-12-03T02:40:00Z",
@@ -16410,6 +16370,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-05T01:10:17Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
