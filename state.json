@@ -840,7 +840,7 @@
     }
   },
   "corrections_checked": "2026-12-05",
-  "credits_remaining": 19332,
+  "credits_remaining": 19330,
   "events": {
     "0375b6f5d1e52ad15dad40ecb78c8fa1": {
       "commence_time": "2026-12-04T00:15:00Z",
@@ -1291,7 +1291,7 @@
     "67ab241d8f91e2f712554f3b544ebd0b": {
       "commence_time": "2026-12-05T20:40:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-05T17:52:11Z",
+      "last_paid_check": "2026-12-05T18:08:15Z",
       "lines": {
         "draftkings": {
           "Devin Cooley": {
