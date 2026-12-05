@@ -16666,6 +16666,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-05T17:09:12Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -16699,10 +16700,8 @@
       "status": "OUT"
     },
     "TBL:8476453": {
-      "alerted": true,
-      "out_at": "2026-12-01T16:22:12Z",
-      "pending": "OUT",
-      "pending_since": "2026-12-05T17:03:11Z",
+      "alerted": false,
+      "out_at": "2026-12-05T17:09:12Z",
       "player": {
         "first": "Nikita",
         "gp": 102,
@@ -16715,7 +16714,7 @@
         "toi": 20.4
       },
       "seen": "2026-11-29T02:15:17Z",
-      "status": "DTD"
+      "status": "OUT"
     },
     "TBL:8479542": {
       "alerted": true,
