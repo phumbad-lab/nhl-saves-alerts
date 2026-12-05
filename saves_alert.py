@@ -1452,6 +1452,8 @@ def play_under(g, ln, side, road=None):
     return True
 
 
+PLAY_OVER_ON = False  # owner Dec 4: "Remove that over tag too" - every ⬆️ spot also gets the new OVER tag
+                      # (Dec 5 tags), so the call was a duplicate. ⬆️ was 12-5 live through Nov 23.
 PLAY_OVER_MAX_LINE = 22.5   # low lines only
 PLAY_OVER_CUSHION = 2.0     # expected saves at least this far above the line
 
@@ -1468,7 +1470,7 @@ def play_over(g, ln):
 def play_call(g, ln, side):
     """'UNDER', 'OVER' or None for one book's line. Both at once (rare: a road OVER tag on a low
     line) -> None, so the alert never contradicts itself."""
-    u, o = PLAY_UNDER_ON and play_under(g, ln, side), play_over(g, ln)
+    u, o = PLAY_UNDER_ON and play_under(g, ln, side), PLAY_OVER_ON and play_over(g, ln)
     if o and not u and play_under(g, ln, side, road=True):
         return None  # a road OVER tag on a low line: still no call while the road ⬇️ is paused
     return "UNDER" if u and not o else "OVER" if o and not u else None
