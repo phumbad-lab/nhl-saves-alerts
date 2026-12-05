@@ -104,6 +104,7 @@
       "alt": {
         "DK": 23.5
       },
+      "done": true,
       "lines": {
         "FD": 23.5
       },
@@ -538,6 +539,10 @@
     "64955eccc864e1b34e23754d71319db4|Philipp Grubauer": {
       "d": "2026-11-19",
       "r": "W"
+    },
+    "67ab241d8f91e2f712554f3b544ebd0b|Devin Cooley": {
+      "d": "2026-12-05",
+      "r": "L"
     },
     "6ae369b96d70482d384c0894ff450c5c|Jesper Wallstedt": {
       "d": "2026-11-17",
@@ -19072,7 +19077,8 @@
     "2026-12-05": [
       "52ae2e941683c481406b9de58cd3baa3|John Gibson",
       "6c174497d0013941d3e252f8a10d9ddf|Juuse Saros",
-      "e801bea2525f49ff468786f9e634ef23|Jake Allen"
+      "e801bea2525f49ff468786f9e634ef23|Jake Allen",
+      "67ab241d8f91e2f712554f3b544ebd0b|Devin Cooley"
     ]
   },
   "picks_channel": {
