@@ -1238,46 +1238,6 @@
       "lines": {},
       "matchup": "Florida Panthers @ Montr\u00e9al Canadiens"
     },
-    "81a0c36038e6d89ebe4df0fcce190466": {
-      "commence_time": "2026-12-03T00:50:00Z",
-      "h2h_sent": true,
-      "last_paid_check": "2026-12-02T18:45:17Z",
-      "lines": {
-        "draftkings": {
-          "Andrei Vasilevskiy": {
-            "over": -120,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA394382747%232389678115_13L42133Q1-1895367418Q20",
-            "point": 23.5,
-            "under": -110,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA394382747%232389678123_15L42133Q184490156Q20"
-          },
-          "Jacob Fowler": {
-            "over": -115,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA394496735%232391102429_13L42133Q1-598579072Q20",
-            "point": 22.5,
-            "under": -120,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA394496735%232391102430_15L42133Q1874096526Q20"
-          }
-        },
-        "fanduel": {
-          "Andrei Vasilevskiy": {
-            "over": -104,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630603819&selectionId=74932792",
-            "point": 23.5,
-            "under": -128,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630603819&selectionId=74932793"
-          },
-          "Jacob Fowler": {
-            "over": -125,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630561448&selectionId=92532103",
-            "point": 22.5,
-            "under": -106,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630561448&selectionId=92532105"
-          }
-        }
-      },
-      "matchup": "Tampa Bay Lightning @ Montr\u00e9al Canadiens"
-    },
     "886cd34ea2a2246465c928c58db9bf31": {
       "commence_time": "2026-12-04T03:10:00Z",
       "h2h_sent": true,
@@ -16450,6 +16410,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-05T00:50:22Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
