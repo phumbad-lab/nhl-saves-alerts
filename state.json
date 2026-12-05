@@ -818,7 +818,7 @@
     }
   },
   "corrections_checked": "2026-12-05",
-  "credits_remaining": 19360,
+  "credits_remaining": 19359,
   "events": {
     "0375b6f5d1e52ad15dad40ecb78c8fa1": {
       "commence_time": "2026-12-04T00:15:00Z",
@@ -1256,8 +1256,19 @@
     },
     "6c174497d0013941d3e252f8a10d9ddf": {
       "commence_time": "2026-12-05T19:10:00Z",
-      "last_paid_check": null,
-      "lines": {},
+      "h2h_sent": true,
+      "last_paid_check": "2026-12-05T17:03:11Z",
+      "lines": {
+        "fanduel": {
+          "Cam Talbot": {
+            "over": 100,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631509152&selectionId=74101477",
+            "point": 24.5,
+            "under": -132,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631509152&selectionId=74101478"
+          }
+        }
+      },
       "matchup": "Columbus Blue Jackets @ Nashville Predators"
     },
     "6d3f9778321f30aca5cbf1682c7967f5": {
@@ -8804,6 +8815,39 @@
         "CBJ",
         "NJD",
         25,
+        33
+      ]
+    ]
+  },
+  "h2h_CBJ-NSH": {
+    "fetched": "2026-12-05T17:03:11Z",
+    "value": [
+      [
+        "2026-03-03",
+        "NSH",
+        "CBJ",
+        25,
+        27
+      ],
+      [
+        "2025-10-09",
+        "CBJ",
+        "NSH",
+        39,
+        32
+      ],
+      [
+        "2025-04-01",
+        "NSH",
+        "CBJ",
+        28,
+        37
+      ],
+      [
+        "2024-10-26",
+        "CBJ",
+        "NSH",
+        28,
         33
       ]
     ]
@@ -16622,7 +16666,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-05T17:02:11Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -16658,6 +16701,8 @@
     "TBL:8476453": {
       "alerted": true,
       "out_at": "2026-12-01T16:22:12Z",
+      "pending": "OUT",
+      "pending_since": "2026-12-05T17:03:11Z",
       "player": {
         "first": "Nikita",
         "gp": 102,
@@ -18657,7 +18702,7 @@
     ]
   },
   "roster_CBJ": {
-    "fetched": "2026-12-03T16:17:12Z",
+    "fetched": "2026-12-05T17:03:11Z",
     "value": [
       "Jet Greaves",
       "Cam Talbot"
@@ -18743,7 +18788,7 @@
     ]
   },
   "roster_NSH": {
-    "fetched": "2026-12-03T16:56:13Z",
+    "fetched": "2026-12-05T17:03:11Z",
     "value": [
       "Justus Annunen",
       "Juuse Saros"
@@ -19368,6 +19413,12 @@
       "book": null,
       "event_id": "61e8f0aa571c9388ce40cbe7af43b54b",
       "goalie": "Sergei Bobrovsky"
+    },
+    "2419": {
+      "at": "2026-12-05T17:03:11Z",
+      "book": null,
+      "event_id": "6c174497d0013941d3e252f8a10d9ddf",
+      "goalie": "Cam Talbot"
     }
   },
   "shot_stats": {
