@@ -912,7 +912,7 @@
     }
   },
   "corrections_checked": "2026-12-05",
-  "credits_remaining": 19236,
+  "credits_remaining": 19235,
   "events": {
     "0375b6f5d1e52ad15dad40ecb78c8fa1": {
       "commence_time": "2026-12-04T00:15:00Z",
@@ -1720,7 +1720,7 @@
     "b1ae067c63404367702432053e877779": {
       "commence_time": "2026-12-06T00:00:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-05T23:36:10Z",
+      "last_paid_check": "2026-12-05T23:37:09Z",
       "lines": {
         "draftkings": {
           "Linus Ullmark": {
@@ -17083,6 +17083,8 @@
     "NYR:8479323": {
       "alerted": false,
       "out_at": null,
+      "pending": "OUT",
+      "pending_since": "2026-12-05T23:37:09Z",
       "player": {
         "first": "Adam",
         "gp": 83,
