@@ -222,6 +222,7 @@
       "alt": {
         "DK": 20.5
       },
+      "done": true,
       "lines": {
         "FD": 21.5
       },
@@ -719,6 +720,10 @@
     "c8abddd6d4a9c96f45dcdd287f392537|Colten Ellis": {
       "d": "2026-10-29",
       "r": "L"
+    },
+    "cb7bf8f46cd3dc0e96887169dd05f2a4|Joel Hofer": {
+      "d": "2026-12-04",
+      "r": "W"
     },
     "cc139bd079840111d83d62bc353b6f46|Connor Hellebuyck": {
       "d": "2026-12-01",
@@ -18329,7 +18334,11 @@
     ]
   },
   "low_credit_warned": false,
-  "night_graded": {},
+  "night_graded": {
+    "2026-12-04": [
+      "cb7bf8f46cd3dc0e96887169dd05f2a4|Joel Hofer"
+    ]
+  },
   "picks_channel": {
     "id": -1004494282683,
     "title": "TheSaveMan"
