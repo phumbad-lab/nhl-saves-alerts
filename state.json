@@ -856,7 +856,7 @@
     }
   },
   "corrections_checked": "2026-12-05",
-  "credits_remaining": 19298,
+  "credits_remaining": 19297,
   "events": {
     "0375b6f5d1e52ad15dad40ecb78c8fa1": {
       "commence_time": "2026-12-04T00:15:00Z",
@@ -1156,8 +1156,19 @@
     },
     "4c584428a1d2fa3d88888188f308bf85": {
       "commence_time": "2026-12-06T03:10:00Z",
-      "last_paid_check": null,
-      "lines": {},
+      "h2h_sent": true,
+      "last_paid_check": "2026-12-05T19:35:14Z",
+      "lines": {
+        "fanduel": {
+          "Anton Forsberg": {
+            "over": -106,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631561880&selectionId=75038726",
+            "point": 24.5,
+            "under": -125,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631561880&selectionId=75038727"
+          }
+        }
+      },
       "matchup": "Utah Mammoth @ Los Angeles Kings"
     },
     "52ae2e941683c481406b9de58cd3baa3": {
@@ -5519,7 +5530,7 @@
     ]
   },
   "gl_8477951": {
-    "fetched": "2026-12-05T12:00:23Z",
+    "fetched": "2026-12-05T19:35:14Z",
     "value": [
       "2026-10-01",
       "2026-10-03",
@@ -5745,7 +5756,7 @@
     ]
   },
   "gl_8479410": {
-    "fetched": "2026-12-05T12:00:23Z",
+    "fetched": "2026-12-05T19:35:14Z",
     "value": [
       "2026-10-01",
       "2026-10-03",
@@ -12982,6 +12993,39 @@
       ]
     ]
   },
+  "h2h_LAK-UTA": {
+    "fetched": "2026-12-05T19:35:14Z",
+    "value": [
+      [
+        "2026-03-28",
+        "UTA",
+        "LAK",
+        28,
+        31
+      ],
+      [
+        "2026-03-22",
+        "LAK",
+        "UTA",
+        36,
+        34
+      ],
+      [
+        "2025-12-08",
+        "LAK",
+        "UTA",
+        27,
+        21
+      ],
+      [
+        "2025-04-03",
+        "LAK",
+        "UTA",
+        20,
+        30
+      ]
+    ]
+  },
   "h2h_LAK-VGK": {
     "fetched": "2026-12-01T18:56:12Z",
     "value": [
@@ -19011,7 +19055,7 @@
     ]
   },
   "roster_LAK": {
-    "fetched": "2026-12-03T19:25:14Z",
+    "fetched": "2026-12-05T19:35:14Z",
     "value": [
       "Anton Forsberg",
       "Darcy Kuemper"
@@ -19118,7 +19162,7 @@
     ]
   },
   "roster_UTA": {
-    "fetched": "2026-12-03T19:35:14Z",
+    "fetched": "2026-12-05T19:35:14Z",
     "value": [
       "Sebastian Cossa",
       "Karel Vejmelka"
@@ -19712,6 +19756,12 @@
       "book": null,
       "event_id": "1b08f39f06abe1bee984e48e7724214d",
       "goalie": "Jake Oettinger"
+    },
+    "2440": {
+      "at": "2026-12-05T19:35:14Z",
+      "book": null,
+      "event_id": "4c584428a1d2fa3d88888188f308bf85",
+      "goalie": "Anton Forsberg"
     }
   },
   "shot_stats": {
