@@ -16230,6 +16230,23 @@
       "seen": "2026-11-27T19:06:11Z",
       "status": "OUT"
     },
+    "BUF:8480807": {
+      "alerted": false,
+      "out_at": null,
+      "player": {
+        "first": "Mattias",
+        "gp": 106,
+        "id": 8480807,
+        "last": "Samuelsson",
+        "pos": "D",
+        "role": "defense",
+        "shots": 152,
+        "sog": 1.4,
+        "toi": 23.0
+      },
+      "seen": "2026-12-05T00:14:12Z",
+      "status": "DTD"
+    },
     "CAR:8477940": {
       "alerted": true,
       "out_at": "2026-12-03T16:53:12Z",
@@ -16419,6 +16436,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-05T00:14:12Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
