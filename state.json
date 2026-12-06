@@ -16853,8 +16853,6 @@
     "NYR:8479323": {
       "alerted": true,
       "out_at": "2026-12-05T23:50:14Z",
-      "pending": "DTD",
-      "pending_since": "2026-12-06T13:55:13Z",
       "player": {
         "first": "Adam",
         "gp": 83,
@@ -16867,7 +16865,7 @@
         "toi": 23.3
       },
       "seen": "2026-12-04T17:14:16Z",
-      "status": "OUT"
+      "status": "DTD"
     },
     "NYR:8481604": {
       "alerted": true,
