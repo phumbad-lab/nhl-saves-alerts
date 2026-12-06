@@ -17073,7 +17073,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-06T17:56:11Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -19328,12 +19327,6 @@
     ]
   },
   "sent": {
-    "2322": {
-      "at": "2026-12-03T17:56:12Z",
-      "book": null,
-      "event_id": "b41e3393a8af7e5ec563d7c3022020ad",
-      "goalie": "Ukko-Pekka Luukkonen"
-    },
     "2323": {
       "at": "2026-12-03T17:58:18Z",
       "book": null,
