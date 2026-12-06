@@ -63,6 +63,18 @@
       "start": "2026-12-06T03:10:00Z",
       "text": "Lankinen (VAN) - DAL@VAN 10:10PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.631517475&selectionId=74923651\u0004o22.5\u0005"
     },
+    "255113db19ec8c1f5e1c45d16b7e2469|Justus Annunen": {
+      "alt": {
+        "FD": 24.5
+      },
+      "lines": {
+        "DK": 25.5
+      },
+      "mid": 511,
+      "side": "UNDER",
+      "start": "2026-12-06T22:10:00Z",
+      "text": "Annunen (NSH) - NSH@STL 5:10PM\n\ud83d\udc49 in at DK \u0003https://sportsbook.draftkings.com/?outcomes=0QA395559843%232395755025_15L42133Q1458571637Q20\u0004u25.5\u0005\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.631721595&selectionId=75313420\u0004u24.5\u0005"
+    },
     "3c9c12dd09fa11bfd64e53f0d52dcb58|Spencer Knight": {
       "alt": {
         "FD": 26.5
@@ -17046,6 +17058,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-06T16:53:11Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -21824,6 +21837,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088367,
+  "tg_offset": 69088368,
   "watch": {}
 }
