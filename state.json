@@ -17064,6 +17064,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-06T17:27:11Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -19318,18 +19319,6 @@
     ]
   },
   "sent": {
-    "2319": {
-      "at": "2026-12-03T17:27:11Z",
-      "book": null,
-      "event_id": "57b5563dd51547861c24c8e51ee66c8e",
-      "goalie": "Scott Wedgewood"
-    },
-    "2320": {
-      "at": "2026-12-03T17:27:11Z",
-      "book": null,
-      "event_id": "b0d35d8982ac56723695d78784afab02",
-      "goalie": "Ilya Sorokin"
-    },
     "2322": {
       "at": "2026-12-03T17:56:12Z",
       "book": null,
