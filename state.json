@@ -943,7 +943,7 @@
     }
   },
   "corrections_checked": "2026-12-06",
-  "credits_remaining": 18769,
+  "credits_remaining": 18767,
   "events": {
     "04739240b7624d53dc2a21983d7f536b": {
       "commence_time": "2026-12-06T00:20:00Z",
@@ -1261,7 +1261,7 @@
     "58e8095f55f85cef7bb391345102317a": {
       "commence_time": "2026-12-07T01:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-06T18:21:10Z",
+      "last_paid_check": "2026-12-06T18:36:14Z",
       "lines": {
         "draftkings": {
           "Lukas Dostal": {
@@ -1617,7 +1617,7 @@
     "cf6055f70698c0f9d6223f6a4dc1302e": {
       "commence_time": "2026-12-07T01:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-06T18:21:10Z",
+      "last_paid_check": "2026-12-06T18:36:14Z",
       "lines": {
         "draftkings": {
           "Joey Daccord": {
