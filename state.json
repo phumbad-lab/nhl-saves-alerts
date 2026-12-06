@@ -912,7 +912,7 @@
     }
   },
   "corrections_checked": "2026-12-05",
-  "credits_remaining": 19192,
+  "credits_remaining": 19182,
   "events": {
     "0375b6f5d1e52ad15dad40ecb78c8fa1": {
       "commence_time": "2026-12-04T00:15:00Z",
@@ -957,9 +957,23 @@
     "04739240b7624d53dc2a21983d7f536b": {
       "commence_time": "2026-12-06T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-05T23:50:14Z",
+      "last_paid_check": "2026-12-06T00:07:13Z",
       "lines": {
         "draftkings": {
+          "Carter Hart": {
+            "over": -105,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA395384066%232395474579_13L42133Q1-1895367418Q20",
+            "point": 23.5,
+            "under": -130,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA395384066%232395474580_15L42133Q184490156Q20"
+          },
+          "Nico Daws": {
+            "over": -110,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA395679782%232395479679_13L42133Q1-389637312Q20",
+            "point": 25.5,
+            "under": -120,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA395679782%232395479680_15L42133Q1458571637Q20"
+          },
           "Stuart Skinner": {
             "over": -125,
             "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA395384315%232394421271_13L42133Q1-1695742073Q20",
@@ -969,11 +983,18 @@
           }
         },
         "fanduel": {
+          "Carter Hart": {
+            "over": -122,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631604345&selectionId=92390270",
+            "point": 22.5,
+            "under": -108,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631604345&selectionId=92390272"
+          },
           "Nico Daws": {
-            "over": -120,
+            "over": -118,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631603781&selectionId=79796961",
             "point": 25.5,
-            "under": -110,
+            "under": -112,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631603781&selectionId=79796960"
           }
         }
@@ -1727,9 +1748,9 @@
       "matchup": "New York Islanders @ Philadelphia Flyers"
     },
     "b1ae067c63404367702432053e877779": {
-      "commence_time": "2026-12-06T00:08:00Z",
+      "commence_time": "2026-12-06T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-06T00:05:12Z",
+      "last_paid_check": "2026-12-06T00:07:13Z",
       "lines": {
         "draftkings": {
           "Andrei Vasilevskiy": {
@@ -1749,10 +1770,10 @@
         },
         "fanduel": {
           "Linus Ullmark": {
-            "over": 110,
+            "over": -112,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631483041&selectionId=74880127",
-            "point": 23.5,
-            "under": -148,
+            "point": 22.5,
+            "under": -118,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631483041&selectionId=74880126"
           }
         }
@@ -19999,6 +20020,18 @@
       "book": null,
       "event_id": "b1ae067c63404367702432053e877779",
       "goalie": "Andrei Vasilevskiy"
+    },
+    "2460": {
+      "at": "2026-12-06T00:07:13Z",
+      "book": null,
+      "event_id": "04739240b7624d53dc2a21983d7f536b",
+      "goalie": "Carter Hart"
+    },
+    "2461": {
+      "at": "2026-12-06T00:07:13Z",
+      "book": "DK",
+      "event_id": "04739240b7624d53dc2a21983d7f536b",
+      "goalie": "Nico Daws"
     }
   },
   "shot_stats": {
@@ -21408,7 +21441,7 @@
     ]
   },
   "skaters_MTL": {
-    "fetched": "2026-12-05T18:05:17Z",
+    "fetched": "2026-12-06T00:07:13Z",
     "value": [
       8475184,
       8476479,
