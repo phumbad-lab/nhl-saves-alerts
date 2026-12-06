@@ -943,7 +943,7 @@
     }
   },
   "corrections_checked": "2026-12-06",
-  "credits_remaining": 18744,
+  "credits_remaining": 18743,
   "events": {
     "04739240b7624d53dc2a21983d7f536b": {
       "commence_time": "2026-12-06T00:20:00Z",
@@ -17104,6 +17104,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-06T20:07:11Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -19358,18 +19359,6 @@
     ]
   },
   "sent": {
-    "2333": {
-      "at": "2026-12-03T20:06:20Z",
-      "book": null,
-      "event_id": "886cd34ea2a2246465c928c58db9bf31",
-      "goalie": "Sebastian Cossa"
-    },
-    "2334": {
-      "at": "2026-12-03T20:06:20Z",
-      "book": "DK",
-      "event_id": "886cd34ea2a2246465c928c58db9bf31",
-      "goalie": "Adin Hill"
-    },
     "2335": {
       "at": "2026-12-03T20:28:11Z",
       "book": null,
