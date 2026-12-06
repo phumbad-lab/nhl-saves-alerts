@@ -128,6 +128,16 @@
       "start": "2026-12-04T00:10:00Z",
       "text": "Wedgewood (COL) - COL@DET 7:10PM\n\ud83d\udc49 in at DK \u0003https://sportsbook.draftkings.com/?outcomes=0QA395064395%232392716483_13L42133Q1-598579072Q20\u0004o22.5\u0005\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.630888375&selectionId=74880670\u0004o24.5\u0005"
     },
+    "58e8095f55f85cef7bb391345102317a|Lukas Dostal": {
+      "alt": {},
+      "lines": {
+        "DK": 21.5
+      },
+      "mid": 510,
+      "side": "OVER",
+      "start": "2026-12-07T01:10:00Z",
+      "text": "Dostal (ANA) - WPG@ANA 8:10PM\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA395561722%232394821596_13L42133Q1-659212771Q20\u0004o21.5\u0005"
+    },
     "58e8095f55f85cef7bb391345102317a|Stuart Skinner": {
       "alt": {},
       "lines": {
@@ -909,7 +919,7 @@
     }
   },
   "corrections_checked": "2026-12-06",
-  "credits_remaining": 18818,
+  "credits_remaining": 18817,
   "events": {
     "04739240b7624d53dc2a21983d7f536b": {
       "commence_time": "2026-12-06T00:20:00Z",
@@ -1690,9 +1700,32 @@
     "fc29626a06f77b9446666bdf1a483756": {
       "commence_time": "2026-12-07T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-06T16:34:11Z",
+      "last_paid_check": "2026-12-06T16:50:14Z",
       "lines": {
+        "draftkings": {
+          "Devon Levi": {
+            "over": -135,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA395561227%232395744155_13L42133Q1-1959470774Q20",
+            "point": 20.5,
+            "under": 100,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA395561227%232395744156_15L42133Q1-1449474Q20"
+          },
+          "Spencer Knight": {
+            "over": -130,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA395561361%232395747372_13L42133Q1-1695742073Q20",
+            "point": 24.5,
+            "under": -105,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA395561361%232395747373_15L42133Q1731448625Q20"
+          }
+        },
         "fanduel": {
+          "Devon Levi": {
+            "over": -128,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631769054&selectionId=74676067",
+            "point": 19.5,
+            "under": -104,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631769054&selectionId=74676066"
+          },
           "Spencer Knight": {
             "over": -114,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631747108&selectionId=74973970",
@@ -19887,6 +19920,18 @@
       "book": null,
       "event_id": "cf6055f70698c0f9d6223f6a4dc1302e",
       "goalie": "Ukko-Pekka Luukkonen"
+    },
+    "2486": {
+      "at": "2026-12-06T16:50:14Z",
+      "book": null,
+      "event_id": "fc29626a06f77b9446666bdf1a483756",
+      "goalie": "Devon Levi"
+    },
+    "2487": {
+      "at": "2026-12-06T16:50:14Z",
+      "book": "DK",
+      "event_id": "fc29626a06f77b9446666bdf1a483756",
+      "goalie": "Spencer Knight"
     }
   },
   "shot_stats": {
@@ -21764,6 +21809,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088366,
+  "tg_offset": 69088367,
   "watch": {}
 }
