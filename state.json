@@ -945,7 +945,7 @@
     }
   },
   "corrections_checked": "2026-12-06",
-  "credits_remaining": 18685,
+  "credits_remaining": 18681,
   "events": {
     "04739240b7624d53dc2a21983d7f536b": {
       "commence_time": "2026-12-06T00:20:00Z",
@@ -1077,14 +1077,14 @@
     "255113db19ec8c1f5e1c45d16b7e2469": {
       "commence_time": "2026-12-06T22:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-06T20:59:15Z",
+      "last_paid_check": "2026-12-06T21:15:15Z",
       "lines": {
         "draftkings": {
           "Jordan Binnington": {
             "over": -125,
             "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA395894101%232396441005_13L42133Q1-1895367418Q20",
             "point": 23.5,
-            "under": -110,
+            "under": -105,
             "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA395894101%232396441006_15L42133Q184490156Q20"
           },
           "Justus Annunen": {
@@ -1097,10 +1097,10 @@
         },
         "fanduel": {
           "Justus Annunen": {
-            "over": -104,
+            "over": 100,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631721595&selectionId=75313419",
             "point": 25.5,
-            "under": -128,
+            "under": -132,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631721595&selectionId=75313420"
           }
         }
@@ -17128,6 +17128,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-06T21:15:15Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -21081,7 +21082,7 @@
     ]
   },
   "skaters_BUF": {
-    "fetched": "2026-12-06T20:55:12Z",
+    "fetched": "2026-12-06T21:15:15Z",
     "value": [
       8475722,
       8475842,
@@ -21164,7 +21165,7 @@
     ]
   },
   "skaters_CHI": {
-    "fetched": "2026-12-06T20:55:12Z",
+    "fetched": "2026-12-06T21:15:15Z",
     "value": [
       8474013,
       8474141,
@@ -21330,7 +21331,7 @@
     ]
   },
   "skaters_MTL": {
-    "fetched": "2026-12-06T20:55:12Z",
+    "fetched": "2026-12-06T21:15:15Z",
     "value": [
       8475184,
       8476479,
@@ -21474,7 +21475,7 @@
     ]
   },
   "skaters_SEA": {
-    "fetched": "2026-12-06T20:55:12Z",
+    "fetched": "2026-12-06T21:15:15Z",
     "value": [
       8474586,
       8476457,
