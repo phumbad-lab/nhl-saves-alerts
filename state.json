@@ -943,7 +943,7 @@
     }
   },
   "corrections_checked": "2026-12-06",
-  "credits_remaining": 18754,
+  "credits_remaining": 18752,
   "events": {
     "04739240b7624d53dc2a21983d7f536b": {
       "commence_time": "2026-12-06T00:20:00Z",
@@ -1261,7 +1261,7 @@
     "58e8095f55f85cef7bb391345102317a": {
       "commence_time": "2026-12-07T01:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-06T19:37:14Z",
+      "last_paid_check": "2026-12-06T19:53:10Z",
       "lines": {
         "draftkings": {
           "Lukas Dostal": {
@@ -1617,7 +1617,7 @@
     "cf6055f70698c0f9d6223f6a4dc1302e": {
       "commence_time": "2026-12-07T01:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-06T19:37:14Z",
+      "last_paid_check": "2026-12-06T19:53:10Z",
       "lines": {
         "draftkings": {
           "Joey Daccord": {
@@ -21087,7 +21087,7 @@
     ]
   },
   "skaters_BUF": {
-    "fetched": "2026-12-06T19:32:10Z",
+    "fetched": "2026-12-06T19:53:10Z",
     "value": [
       8475722,
       8475842,
@@ -21170,7 +21170,7 @@
     ]
   },
   "skaters_CHI": {
-    "fetched": "2026-12-06T19:32:10Z",
+    "fetched": "2026-12-06T19:53:10Z",
     "value": [
       8474013,
       8474141,
@@ -21336,7 +21336,7 @@
     ]
   },
   "skaters_MTL": {
-    "fetched": "2026-12-06T19:32:10Z",
+    "fetched": "2026-12-06T19:53:10Z",
     "value": [
       8475184,
       8476479,
@@ -21480,7 +21480,7 @@
     ]
   },
   "skaters_SEA": {
-    "fetched": "2026-12-06T19:32:10Z",
+    "fetched": "2026-12-06T19:53:10Z",
     "value": [
       8474586,
       8476457,
