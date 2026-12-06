@@ -938,7 +938,7 @@
     }
   },
   "corrections_checked": "2026-12-06",
-  "credits_remaining": 18857,
+  "credits_remaining": 18856,
   "events": {
     "04739240b7624d53dc2a21983d7f536b": {
       "commence_time": "2026-12-06T00:20:00Z",
@@ -1573,8 +1573,26 @@
     },
     "e3fc5666497f17fd331bb57e617f154e": {
       "commence_time": "2026-12-07T00:10:00Z",
-      "last_paid_check": null,
-      "lines": {},
+      "h2h_sent": true,
+      "last_paid_check": "2026-12-06T13:44:09Z",
+      "lines": {
+        "fanduel": {
+          "Jakub Dobes": {
+            "over": -132,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631721272&selectionId=78840903",
+            "point": 21.5,
+            "under": 100,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631721272&selectionId=78840902"
+          },
+          "Samuel Ersson": {
+            "over": -114,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631721288&selectionId=74932576",
+            "point": 23.5,
+            "under": -114,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631721288&selectionId=74932577"
+          }
+        }
+      },
       "matchup": "Ottawa Senators @ Montr\u00e9al Canadiens"
     },
     "e801bea2525f49ff468786f9e634ef23": {
@@ -13482,6 +13500,39 @@
       ]
     ]
   },
+  "h2h_MTL-OTT": {
+    "fetched": "2026-12-06T13:44:09Z",
+    "value": [
+      [
+        "2026-03-11",
+        "MTL",
+        "OTT",
+        23,
+        34
+      ],
+      [
+        "2026-01-17",
+        "MTL",
+        "OTT",
+        19,
+        34
+      ],
+      [
+        "2025-12-02",
+        "OTT",
+        "MTL",
+        29,
+        22
+      ],
+      [
+        "2025-11-01",
+        "OTT",
+        "MTL",
+        17,
+        27
+      ]
+    ]
+  },
   "h2h_MTL-PHI": {
     "fetched": "2026-11-21T14:34:10Z",
     "value": [
@@ -18948,7 +18999,7 @@
     ]
   },
   "roster_MTL": {
-    "fetched": "2026-12-05T13:42:11Z",
+    "fetched": "2026-12-06T13:44:09Z",
     "value": [
       "Jakub Dobes",
       "Jacob Fowler"
@@ -18984,7 +19035,7 @@
     ]
   },
   "roster_OTT": {
-    "fetched": "2026-12-05T15:59:09Z",
+    "fetched": "2026-12-06T13:44:09Z",
     "value": [
       "Samuel Ersson",
       "Linus Ullmark"
@@ -19719,6 +19770,18 @@
       "book": "FD",
       "event_id": "b1ae067c63404367702432053e877779",
       "goalie": "Andrei Vasilevskiy"
+    },
+    "2472": {
+      "at": "2026-12-06T13:44:09Z",
+      "book": null,
+      "event_id": "e3fc5666497f17fd331bb57e617f154e",
+      "goalie": "Jakub Dobes"
+    },
+    "2473": {
+      "at": "2026-12-06T13:44:09Z",
+      "book": null,
+      "event_id": "e3fc5666497f17fd331bb57e617f154e",
+      "goalie": "Samuel Ersson"
     }
   },
   "shot_stats": {
@@ -20879,7 +20942,7 @@
     ]
   },
   "skaters_BUF": {
-    "fetched": "2026-12-06T13:23:10Z",
+    "fetched": "2026-12-06T13:44:09Z",
     "value": [
       8475722,
       8475842,
@@ -20962,7 +21025,7 @@
     ]
   },
   "skaters_CHI": {
-    "fetched": "2026-12-06T13:23:10Z",
+    "fetched": "2026-12-06T13:44:09Z",
     "value": [
       8474013,
       8474141,
@@ -21128,7 +21191,7 @@
     ]
   },
   "skaters_MTL": {
-    "fetched": "2026-12-06T13:23:10Z",
+    "fetched": "2026-12-06T13:44:09Z",
     "value": [
       8475184,
       8476479,
@@ -21272,7 +21335,7 @@
     ]
   },
   "skaters_SEA": {
-    "fetched": "2026-12-06T13:23:10Z",
+    "fetched": "2026-12-06T13:44:09Z",
     "value": [
       8474586,
       8476457,
