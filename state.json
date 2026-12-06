@@ -912,48 +912,8 @@
     }
   },
   "corrections_checked": "2026-12-05",
-  "credits_remaining": 19170,
+  "credits_remaining": 19168,
   "events": {
-    "0375b6f5d1e52ad15dad40ecb78c8fa1": {
-      "commence_time": "2026-12-04T00:15:00Z",
-      "h2h_sent": true,
-      "last_paid_check": "2026-12-03T22:07:12Z",
-      "lines": {
-        "draftkings": {
-          "Connor Hellebuyck": {
-            "over": -110,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA394771022%232391371742_13L42133Q1-1695742073Q20",
-            "point": 24.5,
-            "under": -120,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA394771022%232391371780_15L42133Q1731448625Q20"
-          },
-          "Linus Ullmark": {
-            "over": -130,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA394771163%232392659181_13L42133Q1-1695742073Q20",
-            "point": 24.5,
-            "under": -105,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA394771163%232392659182_15L42133Q1731448625Q20"
-          }
-        },
-        "fanduel": {
-          "Connor Hellebuyck": {
-            "over": -102,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630951444&selectionId=74843125",
-            "point": 24.5,
-            "under": -130,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630951444&selectionId=74843124"
-          },
-          "Linus Ullmark": {
-            "over": -130,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630864140&selectionId=74880127",
-            "point": 24.5,
-            "under": -102,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630864140&selectionId=74880126"
-          }
-        }
-      },
-      "matchup": "New Jersey Devils @ Ottawa Senators"
-    },
     "04739240b7624d53dc2a21983d7f536b": {
       "commence_time": "2026-12-06T00:20:00Z",
       "h2h_sent": true,
@@ -1080,46 +1040,6 @@
         }
       },
       "matchup": "San Jose Sharks @ New York Islanders"
-    },
-    "235055b9975e567062ba6e5a554560c6": {
-      "commence_time": "2026-12-04T00:15:00Z",
-      "h2h_sent": true,
-      "last_paid_check": "2026-12-03T18:14:13Z",
-      "lines": {
-        "draftkings": {
-          "Jacob Markstrom": {
-            "over": -130,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA394775680%232391386610_13L42133Q1-598579072Q20",
-            "point": 22.5,
-            "under": -105,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA394775680%232391386611_15L42133Q1874096526Q20"
-          },
-          "Sergei Bobrovsky": {
-            "over": -110,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA394775437%232392643137_13L42133Q1-54034395Q20",
-            "point": 26.5,
-            "under": -125,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA394775437%232392643138_15L42133Q11150106798Q20"
-          }
-        },
-        "fanduel": {
-          "Jacob Markstrom": {
-            "over": -122,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630894696&selectionId=74591079",
-            "point": 22.5,
-            "under": -108,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630894696&selectionId=74591081"
-          },
-          "Sergei Bobrovsky": {
-            "over": -130,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630866194&selectionId=74802629",
-            "point": 25.5,
-            "under": -102,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630866194&selectionId=74802631"
-          }
-        }
-      },
-      "matchup": "Florida Panthers @ Toronto Maple Leafs"
     },
     "255113db19ec8c1f5e1c45d16b7e2469": {
       "commence_time": "2026-12-06T22:10:00Z",
@@ -1326,53 +1246,6 @@
         }
       },
       "matchup": "Buffalo Sabres @ Vancouver Canucks"
-    },
-    "57b5563dd51547861c24c8e51ee66c8e": {
-      "commence_time": "2026-12-04T00:15:00Z",
-      "h2h_sent": true,
-      "last_paid_check": "2026-12-03T17:27:11Z",
-      "lines": {
-        "draftkings": {
-          "Daniil Tarasov": {
-            "over": -120,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA394801977%232392669445_13L42133Q1-1695742073Q20",
-            "point": 24.5,
-            "under": -110,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA394801977%232392669446_15L42133Q1731448625Q20"
-          },
-          "Scott Wedgewood": {
-            "over": -130,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA395064395%232392716483_13L42133Q1-598579072Q20",
-            "point": 22.5,
-            "under": -105,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA395064395%232392716484_15L42133Q1874096526Q20"
-          }
-        },
-        "fanduel": {
-          "Daniil Tarasov": {
-            "over": -108,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630865161&selectionId=74979849",
-            "point": 24.5,
-            "under": -122,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630865161&selectionId=74979848"
-          },
-          "Mackenzie Blackwood": {
-            "over": -114,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630876798&selectionId=74101473",
-            "point": 24.5,
-            "under": -114,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630876798&selectionId=74101476"
-          },
-          "Scott Wedgewood": {
-            "over": -114,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630888375&selectionId=74880670",
-            "point": 24.5,
-            "under": -114,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630888375&selectionId=74880668"
-          }
-        }
-      },
-      "matchup": "Colorado Avalanche @ Detroit Red Wings"
     },
     "58e8095f55f85cef7bb391345102317a": {
       "commence_time": "2026-12-07T01:10:00Z",
@@ -21659,7 +21532,7 @@
     ]
   },
   "skaters_UTA": {
-    "fetched": "2026-12-05T23:55:12Z",
+    "fetched": "2026-12-06T00:15:14Z",
     "value": [
       8475314,
       8476389,
@@ -21689,7 +21562,7 @@
     ]
   },
   "skaters_VAN": {
-    "fetched": "2026-12-05T23:55:12Z",
+    "fetched": "2026-12-06T00:15:14Z",
     "value": [
       8474568,
       8475848,
