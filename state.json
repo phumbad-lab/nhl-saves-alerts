@@ -931,7 +931,7 @@
     }
   },
   "corrections_checked": "2026-12-06",
-  "credits_remaining": 18790,
+  "credits_remaining": 18787,
   "events": {
     "04739240b7624d53dc2a21983d7f536b": {
       "commence_time": "2026-12-06T00:20:00Z",
@@ -1249,7 +1249,7 @@
     "58e8095f55f85cef7bb391345102317a": {
       "commence_time": "2026-12-07T01:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-06T17:18:11Z",
+      "last_paid_check": "2026-12-06T17:34:14Z",
       "lines": {
         "draftkings": {
           "Lukas Dostal": {
@@ -1513,7 +1513,7 @@
     "b844ec87c470bca9d95415c4a378cde7": {
       "commence_time": "2026-12-06T20:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-06T17:18:11Z",
+      "last_paid_check": "2026-12-06T17:34:14Z",
       "lines": {
         "draftkings": {
           "Sergei Murashov": {
@@ -1583,7 +1583,7 @@
     "cf6055f70698c0f9d6223f6a4dc1302e": {
       "commence_time": "2026-12-07T01:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-06T17:18:11Z",
+      "last_paid_check": "2026-12-06T17:34:14Z",
       "lines": {
         "draftkings": {
           "Joey Daccord": {
@@ -1594,7 +1594,7 @@
             "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA395562727%232395839705_15L42133Q1731448625Q20"
           },
           "Ukko-Pekka Luukkonen": {
-            "over": -110,
+            "over": -115,
             "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA395562409%232396094576_13L42133Q1-659212771Q20",
             "point": 21.5,
             "under": -120,
@@ -17064,6 +17064,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-06T17:34:14Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
