@@ -1,0 +1,26 @@
+name: Book probe (temporary)
+on: workflow_dispatch
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Pull saves lines from every US book (log only)
+        env:
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.request, datetime
+          key = os.environ["ODDS_API_KEY"]
+          base = "https://api.the-odds-api.com/v4/sports/icehockey_nhl"
+          def get(url):
+              with urllib.request.urlopen(url, timeout=30) as r:
+                  return json.loads(r.read()), r.headers.get("x-requests-remaining"), r.headers.get("x-requests-last")
+          events, rem, _ = get(f"{base}/events?apiKey={key}")
+          now = datetime.datetime.now(datetime.timezone.utc)
+          todo = [e for e in events if now < datetime.datetime.fromisoformat(e["commence_time"].replace("Z", "+00:00")) < now + datetime.timedelta(hours=12)]
+          print("credits before:", rem, "games:", len(todo))
+          for e in todo:
+              data, rem, last = get(f"{base}/events/{e['id']}/odds?apiKey={key}&regions=us,us2&markets=player_total_saves&oddsFormat=american")
+              print("PROBE_JSON " + json.dumps(data, separators=(",", ":")))
+              print("cost:", last, "remaining:", rem)
+          PY
