@@ -938,7 +938,7 @@
     }
   },
   "corrections_checked": "2026-12-06",
-  "credits_remaining": 18856,
+  "credits_remaining": 18855,
   "events": {
     "04739240b7624d53dc2a21983d7f536b": {
       "commence_time": "2026-12-06T00:20:00Z",
@@ -1069,8 +1069,19 @@
     },
     "255113db19ec8c1f5e1c45d16b7e2469": {
       "commence_time": "2026-12-06T22:10:00Z",
-      "last_paid_check": null,
-      "lines": {},
+      "h2h_sent": true,
+      "last_paid_check": "2026-12-06T13:46:11Z",
+      "lines": {
+        "fanduel": {
+          "Justus Annunen": {
+            "over": -112,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631721595&selectionId=75313419",
+            "point": 25.5,
+            "under": -118,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631721595&selectionId=75313420"
+          }
+        }
+      },
       "matchup": "Nashville Predators @ St Louis Blues"
     },
     "445739ead4aa8b65c0b90c9f6d47b0c6": {
@@ -14359,8 +14370,15 @@
     ]
   },
   "h2h_NSH-STL": {
-    "fetched": "2026-11-07T16:52:10Z",
+    "fetched": "2026-12-06T13:46:11Z",
     "value": [
+      [
+        "2026-11-07",
+        "STL",
+        "NSH",
+        25,
+        29
+      ],
       [
         "2026-10-17",
         "STL",
@@ -14381,13 +14399,6 @@
         "STL",
         32,
         20
-      ],
-      [
-        "2025-12-15",
-        "NSH",
-        "STL",
-        26,
-        22
       ]
     ]
   },
@@ -16875,7 +16886,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-06T13:45:16Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -19014,7 +19024,7 @@
     ]
   },
   "roster_NSH": {
-    "fetched": "2026-12-05T17:03:11Z",
+    "fetched": "2026-12-06T13:46:11Z",
     "value": [
       "Justus Annunen",
       "Juuse Saros"
@@ -19072,7 +19082,7 @@
     ]
   },
   "roster_STL": {
-    "fetched": "2026-12-04T16:55:14Z",
+    "fetched": "2026-12-06T13:46:11Z",
     "value": [
       "Jordan Binnington",
       "Joel Hofer"
@@ -19783,6 +19793,12 @@
       "book": null,
       "event_id": "e3fc5666497f17fd331bb57e617f154e",
       "goalie": "Samuel Ersson"
+    },
+    "2474": {
+      "at": "2026-12-06T13:46:11Z",
+      "book": null,
+      "event_id": "255113db19ec8c1f5e1c45d16b7e2469",
+      "goalie": "Justus Annunen"
     }
   },
   "shot_stats": {
