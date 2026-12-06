@@ -15,6 +15,7 @@
     },
     "04739240b7624d53dc2a21983d7f536b|Stuart Skinner": {
       "alt": {},
+      "done": true,
       "lines": {
         "DK": 24.5
       },
@@ -16796,7 +16797,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-06T02:43:10Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -16895,6 +16895,23 @@
         "toi": 24.3
       },
       "seen": "2026-11-29T02:57:10Z",
+      "status": "OUT"
+    },
+    "VAN:8478498": {
+      "alerted": false,
+      "out_at": "2026-12-06T02:45:15Z",
+      "player": {
+        "first": "Jake",
+        "gp": 110,
+        "id": 8478498,
+        "last": "DeBrusk",
+        "pos": "L",
+        "role": "shooter",
+        "shots": 287,
+        "sog": 2.6,
+        "toi": 16.9
+      },
+      "seen": "2026-12-06T02:45:15Z",
       "status": "OUT"
     },
     "VAN:8480078": {
@@ -18802,7 +18819,8 @@
       "e801bea2525f49ff468786f9e634ef23|Jake Allen",
       "67ab241d8f91e2f712554f3b544ebd0b|Devin Cooley",
       "6d3f9778321f30aca5cbf1682c7967f5|Joonas Korpisalo",
-      "b1ae067c63404367702432053e877779|Linus Ullmark"
+      "b1ae067c63404367702432053e877779|Linus Ullmark",
+      "04739240b7624d53dc2a21983d7f536b|Stuart Skinner"
     ]
   },
   "picks_channel": {
