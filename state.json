@@ -17058,6 +17058,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-06T17:04:11Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -19312,12 +19313,6 @@
     ]
   },
   "sent": {
-    "2312": {
-      "at": "2026-12-03T17:03:12Z",
-      "book": "DK",
-      "event_id": "74a492badcfb5a143c15071563f351b9",
-      "goalie": "Cam Talbot"
-    },
     "2315": {
       "at": "2026-12-03T17:08:14Z",
       "book": "DK",
