@@ -938,7 +938,7 @@
     }
   },
   "corrections_checked": "2026-12-06",
-  "credits_remaining": 18841,
+  "credits_remaining": 18840,
   "events": {
     "04739240b7624d53dc2a21983d7f536b": {
       "commence_time": "2026-12-06T00:20:00Z",
@@ -1585,7 +1585,7 @@
     "e3fc5666497f17fd331bb57e617f154e": {
       "commence_time": "2026-12-07T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-06T15:27:10Z",
+      "last_paid_check": "2026-12-06T15:42:10Z",
       "lines": {
         "fanduel": {
           "Jakub Dobes": {
