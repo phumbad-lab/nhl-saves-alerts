@@ -950,7 +950,7 @@
     }
   },
   "corrections_checked": "2026-12-06",
-  "credits_remaining": 18665,
+  "credits_remaining": 18663,
   "events": {
     "04739240b7624d53dc2a21983d7f536b": {
       "commence_time": "2026-12-06T00:20:00Z",
@@ -1288,7 +1288,7 @@
     "58e8095f55f85cef7bb391345102317a": {
       "commence_time": "2026-12-07T01:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-06T22:27:11Z",
+      "last_paid_check": "2026-12-06T22:42:12Z",
       "lines": {
         "draftkings": {
           "Lukas Dostal": {
@@ -1653,7 +1653,7 @@
     "cf6055f70698c0f9d6223f6a4dc1302e": {
       "commence_time": "2026-12-07T01:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-06T22:27:11Z",
+      "last_paid_check": "2026-12-06T22:42:12Z",
       "lines": {
         "draftkings": {
           "Joey Daccord": {
@@ -17140,6 +17140,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-06T22:42:12Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -19398,18 +19399,6 @@
     ]
   },
   "sent": {
-    "2349": {
-      "at": "2026-12-03T22:42:12Z",
-      "book": "FD",
-      "event_id": "dd28115fbbeed2d203efbb2758f54bbe",
-      "goalie": "Devon Levi"
-    },
-    "2350": {
-      "at": "2026-12-03T22:42:12Z",
-      "book": "FD",
-      "event_id": "dd28115fbbeed2d203efbb2758f54bbe",
-      "goalie": "Logan Thompson"
-    },
     "2351": {
       "at": "2026-12-03T22:53:16Z",
       "book": "FD",
