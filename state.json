@@ -16700,8 +16700,6 @@
     "CAR:8477940": {
       "alerted": true,
       "out_at": "2026-12-05T16:04:10Z",
-      "pending": "DTD",
-      "pending_since": "2026-12-06T13:51:09Z",
       "player": {
         "first": "Nikolaj",
         "gp": 105,
@@ -16714,13 +16712,11 @@
         "toi": 16.5
       },
       "seen": "2026-11-21T21:35:14Z",
-      "status": "OUT"
+      "status": "DTD"
     },
     "CAR:8480830": {
       "alerted": true,
       "out_at": "2026-12-05T16:04:10Z",
-      "pending": "DTD",
-      "pending_since": "2026-12-06T13:51:09Z",
       "player": {
         "first": "Andrei",
         "gp": 106,
@@ -16733,7 +16729,7 @@
         "toi": 17.1
       },
       "seen": "2026-12-03T16:33:12Z",
-      "status": "OUT"
+      "status": "DTD"
     },
     "CGY:8480860": {
       "alerted": true,
@@ -16927,8 +16923,6 @@
     "TBL:8476453": {
       "alerted": true,
       "out_at": "2026-12-05T17:09:12Z",
-      "pending": "DTD",
-      "pending_since": "2026-12-06T13:51:09Z",
       "player": {
         "first": "Nikita",
         "gp": 102,
@@ -16941,7 +16935,7 @@
         "toi": 20.4
       },
       "seen": "2026-11-29T02:15:17Z",
-      "status": "OUT"
+      "status": "DTD"
     },
     "TBL:8479542": {
       "alerted": true,
