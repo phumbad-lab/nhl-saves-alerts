@@ -945,7 +945,7 @@
     }
   },
   "corrections_checked": "2026-12-06",
-  "credits_remaining": 18671,
+  "credits_remaining": 18670,
   "events": {
     "04739240b7624d53dc2a21983d7f536b": {
       "commence_time": "2026-12-06T00:20:00Z",
@@ -17135,6 +17135,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-06T22:08:12Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -19389,12 +19390,6 @@
     ]
   },
   "sent": {
-    "2342": {
-      "at": "2026-12-03T22:07:12Z",
-      "book": "FD",
-      "event_id": "0375b6f5d1e52ad15dad40ecb78c8fa1",
-      "goalie": "Connor Hellebuyck"
-    },
     "2343": {
       "at": "2026-12-03T22:22:13Z",
       "book": "FD",
