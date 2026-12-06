@@ -276,7 +276,9 @@
       "text": "Wolf (CGY) - BUF@CGY 8:10PM\n\ud83d\udc49 in at DK \u0003https://sportsbook.draftkings.com/?outcomes=0QA394873333%232392702685_15L42133Q1458571637Q20\u0004u25.5\u0005\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.630873654&selectionId=74079383\u0004u24.5\u0005"
     },
     "b844ec87c470bca9d95415c4a378cde7|Sergei Murashov": {
-      "alt": {},
+      "alt": {
+        "FD": 23.5
+      },
       "lines": {
         "DK": 23.5
       },
@@ -941,7 +943,7 @@
     }
   },
   "corrections_checked": "2026-12-06",
-  "credits_remaining": 18776,
+  "credits_remaining": 18773,
   "events": {
     "04739240b7624d53dc2a21983d7f536b": {
       "commence_time": "2026-12-06T00:20:00Z",
@@ -1259,7 +1261,7 @@
     "58e8095f55f85cef7bb391345102317a": {
       "commence_time": "2026-12-07T01:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-06T17:50:19Z",
+      "last_paid_check": "2026-12-06T18:06:09Z",
       "lines": {
         "draftkings": {
           "Lukas Dostal": {
@@ -1523,7 +1525,7 @@
     "b844ec87c470bca9d95415c4a378cde7": {
       "commence_time": "2026-12-06T20:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-06T17:50:19Z",
+      "last_paid_check": "2026-12-06T18:06:09Z",
       "lines": {
         "draftkings": {
           "Sergei Murashov": {
@@ -1542,6 +1544,13 @@
           }
         },
         "fanduel": {
+          "Sergei Murashov": {
+            "over": -125,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631783144&selectionId=91004572",
+            "point": 23.5,
+            "under": -106,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631783144&selectionId=91004573"
+          },
           "Yaroslav Askarov": {
             "over": -102,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631781706&selectionId=77385758",
@@ -1602,7 +1611,7 @@
     "cf6055f70698c0f9d6223f6a4dc1302e": {
       "commence_time": "2026-12-07T01:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-06T17:50:19Z",
+      "last_paid_check": "2026-12-06T18:06:09Z",
       "lines": {
         "draftkings": {
           "Joey Daccord": {
@@ -19936,6 +19945,12 @@
       "book": "FD",
       "event_id": "b844ec87c470bca9d95415c4a378cde7",
       "goalie": "Yaroslav Askarov"
+    },
+    "2492": {
+      "at": "2026-12-06T18:06:09Z",
+      "book": "FD",
+      "event_id": "b844ec87c470bca9d95415c4a378cde7",
+      "goalie": "Sergei Murashov"
     }
   },
   "shot_stats": {
