@@ -17140,6 +17140,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-06T22:39:11Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -19398,12 +19399,6 @@
     ]
   },
   "sent": {
-    "2347": {
-      "at": "2026-12-03T22:38:12Z",
-      "book": "FD",
-      "event_id": "3c9c12dd09fa11bfd64e53f0d52dcb58",
-      "goalie": "Spencer Knight"
-    },
     "2348": {
       "at": "2026-12-03T22:41:10Z",
       "book": "FD",
