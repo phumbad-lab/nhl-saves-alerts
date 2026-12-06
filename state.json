@@ -17064,7 +17064,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-06T17:18:11Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -19319,18 +19318,6 @@
     ]
   },
   "sent": {
-    "2317": {
-      "at": "2026-12-03T17:19:11Z",
-      "book": null,
-      "event_id": "74a492badcfb5a143c15071563f351b9",
-      "goalie": "Jet Greaves"
-    },
-    "2318": {
-      "at": "2026-12-03T17:19:11Z",
-      "book": "DK",
-      "event_id": "74a492badcfb5a143c15071563f351b9",
-      "goalie": "Pyotr Kochetkov"
-    },
     "2319": {
       "at": "2026-12-03T17:27:11Z",
       "book": null,
