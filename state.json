@@ -16930,6 +16930,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-06T16:18:11Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -19184,18 +19185,6 @@
     ]
   },
   "sent": {
-    "2301": {
-      "at": "2026-12-03T16:17:12Z",
-      "book": null,
-      "event_id": "74a492badcfb5a143c15071563f351b9",
-      "goalie": "Cam Talbot"
-    },
-    "2302": {
-      "at": "2026-12-03T16:17:12Z",
-      "book": null,
-      "event_id": "74a492badcfb5a143c15071563f351b9",
-      "goalie": "Pyotr Kochetkov"
-    },
     "2303": {
       "at": "2026-12-03T16:22:17Z",
       "book": "DK",
