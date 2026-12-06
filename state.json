@@ -17104,6 +17104,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-06T19:41:11Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -19358,12 +19359,6 @@
     ]
   },
   "sent": {
-    "2330": {
-      "at": "2026-12-03T19:40:17Z",
-      "book": "FD",
-      "event_id": "be46d52cc91b6cd762b10638d00b664e",
-      "goalie": "Jesper Wallstedt"
-    },
     "2332": {
       "at": "2026-12-03T20:04:12Z",
       "book": null,
