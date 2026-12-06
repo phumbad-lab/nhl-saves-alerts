@@ -16898,7 +16898,7 @@
       "status": "OUT"
     },
     "VAN:8478498": {
-      "alerted": false,
+      "alerted": true,
       "out_at": "2026-12-06T02:45:15Z",
       "player": {
         "first": "Jake",
