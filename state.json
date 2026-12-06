@@ -17104,7 +17104,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-06T20:03:10Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -19359,12 +19358,6 @@
     ]
   },
   "sent": {
-    "2332": {
-      "at": "2026-12-03T20:04:12Z",
-      "book": null,
-      "event_id": "f4c392afa60ccead6063cc2a8f466541",
-      "goalie": "Casey DeSmith"
-    },
     "2333": {
       "at": "2026-12-03T20:06:20Z",
       "book": null,
