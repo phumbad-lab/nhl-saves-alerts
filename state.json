@@ -128,6 +128,16 @@
       "start": "2026-12-04T00:10:00Z",
       "text": "Wedgewood (COL) - COL@DET 7:10PM\n\ud83d\udc49 in at DK \u0003https://sportsbook.draftkings.com/?outcomes=0QA395064395%232392716483_13L42133Q1-598579072Q20\u0004o22.5\u0005\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.630888375&selectionId=74880670\u0004o24.5\u0005"
     },
+    "58e8095f55f85cef7bb391345102317a|Stuart Skinner": {
+      "alt": {},
+      "lines": {
+        "DK": 27.5
+      },
+      "mid": 509,
+      "side": "UNDER",
+      "start": "2026-12-07T01:10:00Z",
+      "text": "Skinner (WPG) - WPG@ANA 8:10PM\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA395679241%232395801518_15L42133Q1-941301704Q20\u0004u27.5\u0005"
+    },
     "67ab241d8f91e2f712554f3b544ebd0b|Devin Cooley": {
       "alt": {
         "DK": 23.5
@@ -190,45 +200,6 @@
       "side": "UNDER",
       "start": "2026-12-04T00:10:00Z",
       "text": "Greaves (CBJ) - CBJ@CAR 7:10PM\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA395060386%232392702841_15L42133Q1-245490255Q20\u0004u28.5\u0005"
-    },
-    "81a0c36038e6d89ebe4df0fcce190466|Jacob Fowler": {
-      "alt": {
-        "DK": 22.5
-      },
-      "done": true,
-      "lines": {
-        "FD": 22.5
-      },
-      "mid": 443,
-      "side": "UNDER",
-      "start": "2026-12-03T00:40:00Z",
-      "text": "Fowler (MTL) - TBL@MTL 7:40PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.630561448&selectionId=92532105\u0004u22.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA394496735%232391102430_15L42133Q1874096526Q20\u0004u22.5\u0005"
-    },
-    "8a7c76b3c978cbf6c99ae29602b9aae8|Joel Hofer": {
-      "alt": {
-        "DK": 23.5
-      },
-      "done": true,
-      "lines": {
-        "FD": 23.5
-      },
-      "mid": 442,
-      "side": "OVER",
-      "start": "2026-12-03T01:10:00Z",
-      "text": "Hofer (STL) - PIT@STL 8:10PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.630570814&selectionId=74882014\u0004o23.5\u0005"
-    },
-    "acc75cbc94e4d331aecc8fbaef409406|Karel Vejmelka": {
-      "alt": {
-        "FD": 21.5
-      },
-      "done": true,
-      "lines": {
-        "DK": 21.5
-      },
-      "mid": 445,
-      "side": "OVER",
-      "start": "2026-12-03T02:40:00Z",
-      "text": "Vejmelka (UTA) - WPG@UTA 9:40PM\n\ud83d\udc49 in at DK \u0003https://sportsbook.draftkings.com/?outcomes=0QA394395736%232389816367_13L42133Q1-659212771Q20\u0004o21.5\u0005\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.630594457&selectionId=75028426\u0004o21.5\u0005"
     },
     "b0d35d8982ac56723695d78784afab02|Ilya Sorokin": {
       "alt": {
@@ -938,7 +909,7 @@
     }
   },
   "corrections_checked": "2026-12-06",
-  "credits_remaining": 18830,
+  "credits_remaining": 18829,
   "events": {
     "04739240b7624d53dc2a21983d7f536b": {
       "commence_time": "2026-12-06T00:20:00Z",
@@ -1549,8 +1520,19 @@
     },
     "cf6055f70698c0f9d6223f6a4dc1302e": {
       "commence_time": "2026-12-07T01:10:00Z",
-      "last_paid_check": null,
-      "lines": {},
+      "h2h_sent": true,
+      "last_paid_check": "2026-12-06T16:31:13Z",
+      "lines": {
+        "draftkings": {
+          "Joey Daccord": {
+            "over": -115,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA395562727%232395839704_13L42133Q1-1695742073Q20",
+            "point": 24.5,
+            "under": -115,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA395562727%232395839705_15L42133Q1731448625Q20"
+          }
+        }
+      },
       "matchup": "Buffalo Sabres @ Seattle Kraken"
     },
     "e3f669dd03b3990212177a5202480869": {
@@ -7903,6 +7885,39 @@
         "BUF",
         25,
         30
+      ]
+    ]
+  },
+  "h2h_BUF-SEA": {
+    "fetched": "2026-12-06T16:31:13Z",
+    "value": [
+      [
+        "2026-03-28",
+        "SEA",
+        "BUF",
+        34,
+        36
+      ],
+      [
+        "2025-12-14",
+        "BUF",
+        "SEA",
+        23,
+        24
+      ],
+      [
+        "2025-01-20",
+        "BUF",
+        "SEA",
+        29,
+        34
+      ],
+      [
+        "2025-01-11",
+        "SEA",
+        "BUF",
+        29,
+        35
       ]
     ]
   },
@@ -18993,7 +19008,7 @@
     ]
   },
   "roster_BUF": {
-    "fetched": "2026-12-04T17:45:15Z",
+    "fetched": "2026-12-06T16:31:13Z",
     "value": [
       "Colten Ellis",
       "Ukko-Pekka Luukkonen",
@@ -19138,7 +19153,7 @@
     ]
   },
   "roster_SEA": {
-    "fetched": "2026-12-04T18:50:20Z",
+    "fetched": "2026-12-06T16:31:13Z",
     "value": [
       "Joey Daccord",
       "Philipp Grubauer",
@@ -19828,6 +19843,12 @@
       "book": null,
       "event_id": "58e8095f55f85cef7bb391345102317a",
       "goalie": "Stuart Skinner"
+    },
+    "2480": {
+      "at": "2026-12-06T16:31:13Z",
+      "book": null,
+      "event_id": "cf6055f70698c0f9d6223f6a4dc1302e",
+      "goalie": "Joey Daccord"
     }
   },
   "shot_stats": {
@@ -21705,6 +21726,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088365,
+  "tg_offset": 69088366,
   "watch": {}
 }
