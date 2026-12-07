@@ -851,7 +851,7 @@
     }
   },
   "corrections_checked": "2026-12-07",
-  "credits_remaining": 18563,
+  "credits_remaining": 18561,
   "events": {
     "04739240b7624d53dc2a21983d7f536b": {
       "commence_time": "2026-12-06T00:20:00Z",
@@ -1108,8 +1108,19 @@
     },
     "573d9b8ae3e2f618032243b97266ea81": {
       "commence_time": "2026-12-08T02:10:00Z",
-      "last_paid_check": null,
-      "lines": {},
+      "h2h_sent": true,
+      "last_paid_check": "2026-12-07T18:05:12Z",
+      "lines": {
+        "fanduel": {
+          "Leevi Merilainen": {
+            "over": 100,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631992788&selectionId=78174825",
+            "point": 23.5,
+            "under": -132,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631992788&selectionId=78174826"
+          }
+        }
+      },
       "matchup": "Washington Capitals @ Vancouver Canucks"
     },
     "58e8095f55f85cef7bb391345102317a": {
@@ -1487,7 +1498,7 @@
     "c45695f1811358f446d3279241687219": {
       "commence_time": "2026-12-07T18:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-07T18:04:12Z",
+      "last_paid_check": "2026-12-07T18:05:12Z",
       "lines": {
         "draftkings": {
           "Ilya Sorokin": {
@@ -5650,7 +5661,7 @@
     ]
   },
   "gl_8479345": {
-    "fetched": "2026-12-07T12:00:28Z",
+    "fetched": "2026-12-07T18:05:12Z",
     "value": [
       "2026-10-02",
       "2026-10-03",
@@ -5823,7 +5834,7 @@
     ]
   },
   "gl_8480078": {
-    "fetched": "2026-12-07T12:00:28Z",
+    "fetched": "2026-12-07T18:05:12Z",
     "value": [
       "2026-10-15",
       "2026-10-17",
@@ -6196,7 +6207,7 @@
     ]
   },
   "gl_8484798": {
-    "fetched": "2026-12-07T12:00:28Z",
+    "fetched": "2026-12-07T18:05:12Z",
     "value": [
       "2026-09-29",
       "2026-10-01",
@@ -16812,8 +16823,15 @@
     ]
   },
   "h2h_VAN-WSH": {
-    "fetched": "2026-12-01T15:40:21Z",
+    "fetched": "2026-12-07T18:05:12Z",
     "value": [
+      [
+        "2026-12-01",
+        "VAN",
+        "WSH",
+        22,
+        21
+      ],
       [
         "2026-01-21",
         "WSH",
@@ -16834,13 +16852,6 @@
         "VAN",
         33,
         25
-      ],
-      [
-        "2025-01-08",
-        "VAN",
-        "WSH",
-        31,
-        18
       ]
     ]
   },
@@ -17084,7 +17095,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-07T18:04:12Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -19309,7 +19319,7 @@
     ]
   },
   "roster_VAN": {
-    "fetched": "2026-12-05T17:25:13Z",
+    "fetched": "2026-12-07T18:05:12Z",
     "value": [
       "Thatcher Demko",
       "Kevin Lankinen",
@@ -19331,7 +19341,7 @@
     ]
   },
   "roster_WSH": {
-    "fetched": "2026-12-05T13:43:10Z",
+    "fetched": "2026-12-07T18:05:12Z",
     "value": [
       "Charlie Lindgren",
       "Clay Stevenson",
@@ -19866,6 +19876,12 @@
       "book": "DK",
       "event_id": "9d93c623423eec36efdac5ce24a6d018",
       "goalie": "Joonas Korpisalo"
+    },
+    "2516": {
+      "at": "2026-12-07T18:05:12Z",
+      "book": null,
+      "event_id": "573d9b8ae3e2f618032243b97266ea81",
+      "goalie": "Leevi Merilainen"
     }
   },
   "shot_stats": {
