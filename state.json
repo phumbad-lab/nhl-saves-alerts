@@ -967,7 +967,7 @@
     }
   },
   "corrections_checked": "2026-12-07",
-  "credits_remaining": 18611,
+  "credits_remaining": 18610,
   "events": {
     "04739240b7624d53dc2a21983d7f536b": {
       "commence_time": "2026-12-06T00:20:00Z",
@@ -1562,14 +1562,14 @@
     "c45695f1811358f446d3279241687219": {
       "commence_time": "2026-12-07T18:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-07T15:27:10Z",
+      "last_paid_check": "2026-12-07T15:42:12Z",
       "lines": {
         "fanduel": {
           "Ilya Sorokin": {
-            "over": -122,
+            "over": -112,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631967915&selectionId=75039652",
-            "point": 24.5,
-            "under": -108,
+            "point": 25.5,
+            "under": -118,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631967915&selectionId=75039651"
           }
         }
