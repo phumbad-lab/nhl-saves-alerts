@@ -851,7 +851,7 @@
     }
   },
   "corrections_checked": "2026-12-07",
-  "credits_remaining": 18567,
+  "credits_remaining": 18566,
   "events": {
     "04739240b7624d53dc2a21983d7f536b": {
       "commence_time": "2026-12-06T00:20:00Z",
@@ -1487,7 +1487,7 @@
     "c45695f1811358f446d3279241687219": {
       "commence_time": "2026-12-07T18:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-07T18:00:24Z",
+      "last_paid_check": "2026-12-07T18:01:10Z",
       "lines": {
         "draftkings": {
           "Ilya Sorokin": {
@@ -17084,7 +17084,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-07T18:00:24Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
