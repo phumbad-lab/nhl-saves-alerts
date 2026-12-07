@@ -17056,6 +17056,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-07T18:51:11Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -19312,12 +19313,6 @@
     ]
   },
   "sent": {
-    "2377": {
-      "at": "2026-12-04T18:50:20Z",
-      "book": null,
-      "event_id": "e3f669dd03b3990212177a5202480869",
-      "goalie": "Joey Daccord"
-    },
     "2378": {
       "at": "2026-12-04T19:22:12Z",
       "book": null,
