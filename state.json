@@ -1242,46 +1242,6 @@
       "lines": {},
       "matchup": "New York Rangers @ Carolina Hurricanes"
     },
-    "6c174497d0013941d3e252f8a10d9ddf": {
-      "commence_time": "2026-12-05T19:10:00Z",
-      "h2h_sent": true,
-      "last_paid_check": "2026-12-05T18:40:15Z",
-      "lines": {
-        "draftkings": {
-          "Cam Talbot": {
-            "over": -110,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA395551721%232394791721_13L42133Q1-389637312Q20",
-            "point": 25.5,
-            "under": -125,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA395551721%232394791722_15L42133Q1458571637Q20"
-          },
-          "Juuse Saros": {
-            "over": -115,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA395349615%232394922562_13L42133Q1-389637312Q20",
-            "point": 25.5,
-            "under": -115,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA395349615%232394922563_15L42133Q1458571637Q20"
-          }
-        },
-        "fanduel": {
-          "Cam Talbot": {
-            "over": -102,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631509152&selectionId=74101477",
-            "point": 25.5,
-            "under": -130,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631509152&selectionId=74101478"
-          },
-          "Juuse Saros": {
-            "over": -132,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631542522&selectionId=74973972",
-            "point": 23.5,
-            "under": 100,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631542522&selectionId=74973971"
-          }
-        }
-      },
-      "matchup": "Columbus Blue Jackets @ Nashville Predators"
-    },
     "6d3f9778321f30aca5cbf1682c7967f5": {
       "commence_time": "2026-12-06T00:10:00Z",
       "h2h_sent": true,
@@ -17075,6 +17035,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-07T19:10:15Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
