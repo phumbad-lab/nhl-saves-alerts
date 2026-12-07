@@ -967,7 +967,7 @@
     }
   },
   "corrections_checked": "2026-12-07",
-  "credits_remaining": 18609,
+  "credits_remaining": 18608,
   "events": {
     "04739240b7624d53dc2a21983d7f536b": {
       "commence_time": "2026-12-06T00:20:00Z",
@@ -1738,8 +1738,19 @@
     },
     "ff0a8c2b49b00276753ddd05aeb56f7e": {
       "commence_time": "2026-12-08T00:10:00Z",
-      "last_paid_check": null,
-      "lines": {},
+      "h2h_sent": true,
+      "last_paid_check": "2026-12-07T15:56:11Z",
+      "lines": {
+        "fanduel": {
+          "Andrei Vasilevskiy": {
+            "over": -130,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631971961&selectionId=74932792",
+            "point": 21.5,
+            "under": -102,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631971961&selectionId=74932793"
+          }
+        }
+      },
       "matchup": "Columbus Blue Jackets @ Tampa Bay Lightning"
     }
   },
@@ -9256,8 +9267,15 @@
     ]
   },
   "h2h_CBJ-TBL": {
-    "fetched": "2026-11-12T15:45:16Z",
+    "fetched": "2026-12-07T15:56:11Z",
     "value": [
+      [
+        "2026-11-12",
+        "TBL",
+        "CBJ",
+        28,
+        29
+      ],
       [
         "2026-03-10",
         "CBJ",
@@ -9278,13 +9296,6 @@
         "CBJ",
         24,
         31
-      ],
-      [
-        "2025-03-04",
-        "CBJ",
-        "TBL",
-        33,
-        40
       ]
     ]
   },
@@ -17118,7 +17129,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-07T15:53:18Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -19170,7 +19180,7 @@
     ]
   },
   "roster_CBJ": {
-    "fetched": "2026-12-05T17:03:11Z",
+    "fetched": "2026-12-07T15:56:11Z",
     "value": [
       "Jet Greaves",
       "Cam Talbot"
@@ -19322,7 +19332,7 @@
     ]
   },
   "roster_TBL": {
-    "fetched": "2026-12-05T15:59:09Z",
+    "fetched": "2026-12-07T15:56:11Z",
     "value": [
       "Dennis Hildeby",
       "Andrei Vasilevskiy"
@@ -19894,6 +19904,12 @@
       "book": null,
       "event_id": "9d93c623423eec36efdac5ce24a6d018",
       "goalie": "Connor Hellebuyck"
+    },
+    "2508": {
+      "at": "2026-12-07T15:56:11Z",
+      "book": null,
+      "event_id": "ff0a8c2b49b00276753ddd05aeb56f7e",
+      "goalie": "Andrei Vasilevskiy"
     }
   },
   "shot_stats": {
