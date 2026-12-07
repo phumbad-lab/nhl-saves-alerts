@@ -16984,6 +16984,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-07T21:19:11Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
