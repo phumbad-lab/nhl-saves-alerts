@@ -1526,46 +1526,6 @@
       "lines": {},
       "matchup": "Edmonton Oilers @ Minnesota Wild"
     },
-    "e801bea2525f49ff468786f9e634ef23": {
-      "commence_time": "2026-12-05T20:10:00Z",
-      "h2h_sent": true,
-      "last_paid_check": "2026-12-05T18:21:10Z",
-      "lines": {
-        "draftkings": {
-          "Arturs Silovs": {
-            "over": -125,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA395297403%232394943385_13L42133Q1-389637312Q20",
-            "point": 25.5,
-            "under": -110,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA395297403%232394943386_15L42133Q1458571637Q20"
-          },
-          "Jake Allen": {
-            "over": -110,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA395591983%232394943016_13L42133Q1-598579072Q20",
-            "point": 22.5,
-            "under": -120,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA395591983%232394943017_15L42133Q1874096526Q20"
-          }
-        },
-        "fanduel": {
-          "Arturs Silovs": {
-            "over": -106,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631532852&selectionId=74843679",
-            "point": 24.5,
-            "under": -125,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631532852&selectionId=74843680"
-          },
-          "Jake Allen": {
-            "over": -102,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631532870&selectionId=74675853",
-            "point": 22.5,
-            "under": -130,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631532870&selectionId=74675854"
-          }
-        }
-      },
-      "matchup": "New Jersey Devils @ Pittsburgh Penguins"
-    },
     "ea5e5a06ea138bf26a35bdc88a1e02a8": {
       "commence_time": "2026-12-09T00:00:00Z",
       "last_paid_check": null,
