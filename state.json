@@ -76,6 +76,16 @@
       "start": "2026-12-05T18:10:00Z",
       "text": "Gibson (DET) - DET@BOS 1:10PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.631426756&selectionId=76247482\u0004o21.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA395306894%232394718695_13L42133Q1-598579072Q20\u0004o22.5\u0005"
     },
+    "573d9b8ae3e2f618032243b97266ea81|Leevi Merilainen": {
+      "alt": {},
+      "lines": {
+        "FD": 23.5
+      },
+      "mid": 525,
+      "side": "OVER",
+      "start": "2026-12-08T02:10:00Z",
+      "text": "Merilainen (VAN) - WSH@VAN 9:10PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.631992788&selectionId=78174825\u0004o23.5\u0005"
+    },
     "5752b61ba32837f68f50dbf83aee464f|Leevi Merilainen": {
       "alt": {
         "DK": 24.5
@@ -21681,6 +21691,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088370,
+  "tg_offset": 69088371,
   "watch": {}
 }
