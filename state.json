@@ -67,6 +67,7 @@
       "alt": {
         "FD": 24.5
       },
+      "done": true,
       "lines": {
         "DK": 25.5
       },
@@ -429,6 +430,10 @@
     "21cd36d8c877a851efe2016178ff0bd1|Juuse Saros": {
       "d": "2026-11-13",
       "r": "L"
+    },
+    "255113db19ec8c1f5e1c45d16b7e2469|Justus Annunen": {
+      "d": "2026-12-06",
+      "r": "W"
     },
     "26c46faca681cd1f742dee05c5d7730b|Dan Vladar": {
       "d": "2026-11-08",
@@ -19142,7 +19147,8 @@
   "low_credit_warned": false,
   "night_graded": {
     "2026-12-06": [
-      "b844ec87c470bca9d95415c4a378cde7|Sergei Murashov"
+      "b844ec87c470bca9d95415c4a378cde7|Sergei Murashov",
+      "255113db19ec8c1f5e1c45d16b7e2469|Justus Annunen"
     ]
   },
   "picks_channel": {
