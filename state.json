@@ -849,7 +849,7 @@
     }
   },
   "corrections_checked": "2026-12-07",
-  "credits_remaining": 18604,
+  "credits_remaining": 18603,
   "events": {
     "04739240b7624d53dc2a21983d7f536b": {
       "commence_time": "2026-12-06T00:20:00Z",
@@ -1347,21 +1347,21 @@
     "9d93c623423eec36efdac5ce24a6d018": {
       "commence_time": "2026-12-08T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-07T16:05:17Z",
+      "last_paid_check": "2026-12-07T16:20:24Z",
       "lines": {
         "fanduel": {
           "Connor Hellebuyck": {
-            "over": -106,
+            "over": -102,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631969898&selectionId=74843125",
             "point": 23.5,
-            "under": -125,
+            "under": -130,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631969898&selectionId=74843124"
           },
           "Joonas Korpisalo": {
-            "over": -108,
+            "over": -128,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631973104&selectionId=74802630",
             "point": 24.5,
-            "under": -122,
+            "under": -104,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631973104&selectionId=74802628"
           }
         }
@@ -17027,6 +17027,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-07T16:20:24Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
