@@ -849,7 +849,7 @@
     }
   },
   "corrections_checked": "2026-12-07",
-  "credits_remaining": 18596,
+  "credits_remaining": 18595,
   "events": {
     "04739240b7624d53dc2a21983d7f536b": {
       "commence_time": "2026-12-06T00:20:00Z",
@@ -1451,8 +1451,17 @@
     "c45695f1811358f446d3279241687219": {
       "commence_time": "2026-12-07T18:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-07T16:44:16Z",
+      "last_paid_check": "2026-12-07T17:00:24Z",
       "lines": {
+        "draftkings": {
+          "Ilya Sorokin": {
+            "over": -110,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA395831096%232397593995_13L42133Q1-389637312Q20",
+            "point": 25.5,
+            "under": -120,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA395831096%232397593996_15L42133Q1458571637Q20"
+          }
+        },
         "fanduel": {
           "Ilya Sorokin": {
             "over": -128,
@@ -17060,7 +17069,7 @@
       "status": "OUT"
     },
     "TBL:8476453": {
-      "alerted": false,
+      "alerted": true,
       "out_at": "2026-12-07T16:54:16Z",
       "player": {
         "first": "Nikita",
@@ -19814,6 +19823,12 @@
       "book": "DK",
       "event_id": "ff0a8c2b49b00276753ddd05aeb56f7e",
       "goalie": "Andrei Vasilevskiy"
+    },
+    "2513": {
+      "at": "2026-12-07T17:00:24Z",
+      "book": "DK",
+      "event_id": "c45695f1811358f446d3279241687219",
+      "goalie": "Ilya Sorokin"
     }
   },
   "shot_stats": {
