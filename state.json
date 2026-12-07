@@ -1212,46 +1212,6 @@
       "lines": {},
       "matchup": "Washington Capitals @ Vancouver Canucks"
     },
-    "5752b61ba32837f68f50dbf83aee464f": {
-      "commence_time": "2026-12-05T02:10:00Z",
-      "h2h_sent": true,
-      "last_paid_check": "2026-12-04T19:57:14Z",
-      "lines": {
-        "draftkings": {
-          "Colten Ellis": {
-            "over": -115,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA395337868%232393796149_13L42133Q1-659212771Q20",
-            "point": 21.5,
-            "under": -115,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA395337868%232393796150_15L42133Q1888607062Q20"
-          },
-          "Leevi Merilainen": {
-            "over": -115,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA395055500%232393724486_13L42133Q1-1695742073Q20",
-            "point": 24.5,
-            "under": -115,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA395055500%232393724487_15L42133Q1731448625Q20"
-          }
-        },
-        "fanduel": {
-          "Colten Ellis": {
-            "over": 102,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631216325&selectionId=90265835",
-            "point": 22.5,
-            "under": -136,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631216325&selectionId=90265834"
-          },
-          "Leevi Merilainen": {
-            "over": -122,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631183741&selectionId=78174825",
-            "point": 24.5,
-            "under": -108,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631183741&selectionId=78174826"
-          }
-        }
-      },
-      "matchup": "Buffalo Sabres @ Vancouver Canucks"
-    },
     "58e8095f55f85cef7bb391345102317a": {
       "commence_time": "2026-12-07T01:10:00Z",
       "h2h_sent": true,
