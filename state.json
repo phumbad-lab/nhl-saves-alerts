@@ -1066,46 +1066,6 @@
       },
       "matchup": "Utah Mammoth @ Los Angeles Kings"
     },
-    "52ae2e941683c481406b9de58cd3baa3": {
-      "commence_time": "2026-12-05T18:10:00Z",
-      "h2h_sent": true,
-      "last_paid_check": "2026-12-05T15:13:10Z",
-      "lines": {
-        "draftkings": {
-          "Jeremy Swayman": {
-            "over": -135,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA395284430%232393619209_13L42133Q1-598579072Q20",
-            "point": 22.5,
-            "under": 100,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA395284430%232393619245_15L42133Q1874096526Q20"
-          },
-          "John Gibson": {
-            "over": 100,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA395306894%232394718695_13L42133Q1-598579072Q20",
-            "point": 22.5,
-            "under": -135,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA395306894%232394718696_15L42133Q1874096526Q20"
-          }
-        },
-        "fanduel": {
-          "Jeremy Swayman": {
-            "over": -130,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631426749&selectionId=74879760",
-            "point": 22.5,
-            "under": -102,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631426749&selectionId=74879759"
-          },
-          "John Gibson": {
-            "over": -130,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631426756&selectionId=76247482",
-            "point": 21.5,
-            "under": -102,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631426756&selectionId=76247481"
-          }
-        }
-      },
-      "matchup": "Detroit Red Wings @ Boston Bruins"
-    },
     "573d9b8ae3e2f618032243b97266ea81": {
       "commence_time": "2026-12-08T02:10:00Z",
       "h2h_sent": true,
@@ -1328,46 +1288,6 @@
         }
       },
       "matchup": "Colorado Avalanche @ New York Rangers"
-    },
-    "7ddbb0a2ef1564cbfd54e9ce2e535aab": {
-      "commence_time": "2026-12-05T18:10:00Z",
-      "h2h_sent": true,
-      "last_paid_check": "2026-12-05T16:33:16Z",
-      "lines": {
-        "draftkings": {
-          "Akira Schmid": {
-            "over": -105,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA395551614%232394794541_13L42133Q1-1895367418Q20",
-            "point": 23.5,
-            "under": -130,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA395551614%232394794542_15L42133Q184490156Q20"
-          },
-          "Jacob Fowler": {
-            "over": -120,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA395343850%232394725693_13L42133Q1-1695742073Q20",
-            "point": 24.5,
-            "under": -115,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA395343850%232394725694_15L42133Q1731448625Q20"
-          }
-        },
-        "fanduel": {
-          "Akira Schmid": {
-            "over": 100,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631473973&selectionId=82335730",
-            "point": 23.5,
-            "under": -132,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631473973&selectionId=82335729"
-          },
-          "Jacob Fowler": {
-            "over": -125,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631426898&selectionId=92532103",
-            "point": 24.5,
-            "under": -106,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631426898&selectionId=92532105"
-          }
-        }
-      },
-      "matchup": "Florida Panthers @ Montr\u00e9al Canadiens"
     },
     "9d93c623423eec36efdac5ce24a6d018": {
       "commence_time": "2026-12-08T00:10:00Z",
