@@ -849,7 +849,7 @@
     }
   },
   "corrections_checked": "2026-12-07",
-  "credits_remaining": 18600,
+  "credits_remaining": 18599,
   "events": {
     "04739240b7624d53dc2a21983d7f536b": {
       "commence_time": "2026-12-06T00:20:00Z",
@@ -1628,14 +1628,14 @@
     "ff0a8c2b49b00276753ddd05aeb56f7e": {
       "commence_time": "2026-12-08T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-07T16:26:13Z",
+      "last_paid_check": "2026-12-07T16:42:12Z",
       "lines": {
         "draftkings": {
           "Andrei Vasilevskiy": {
-            "over": -130,
+            "over": -125,
             "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA395884514%232396395193_13L42133Q1-659212771Q20",
             "point": 21.5,
-            "under": -105,
+            "under": -110,
             "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA395884514%232396395260_15L42133Q1888607062Q20"
           }
         },
@@ -17027,7 +17027,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-07T16:39:19Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -17063,6 +17062,8 @@
     "TBL:8476453": {
       "alerted": true,
       "out_at": "2026-12-05T17:09:12Z",
+      "pending": "OUT",
+      "pending_since": "2026-12-07T16:42:12Z",
       "player": {
         "first": "Nikita",
         "gp": 102,
