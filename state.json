@@ -335,7 +335,7 @@
       "text": "DeSmith (DAL) - DAL@SEA 10:10PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.630928743&selectionId=69574674\u0004u21.5\u0005"
     }
   },
-  "channel_recap_sent": "2026-12-06",
+  "channel_recap_sent": "2026-12-07",
   "channel_record": {
     "026d37181dd4ace0df7565d9b208ce7e|Dustin Wolf": {
       "d": "2026-10-30",
@@ -559,7 +559,7 @@
     },
     "58e8095f55f85cef7bb391345102317a|Lukas Dostal": {
       "d": "2026-12-06",
-      "r": "W"
+      "r": "L"
     },
     "58e8095f55f85cef7bb391345102317a|Stuart Skinner": {
       "d": "2026-12-06",
@@ -966,8 +966,8 @@
       "r": "W"
     }
   },
-  "corrections_checked": "2026-12-06",
-  "credits_remaining": 18622,
+  "corrections_checked": "2026-12-07",
+  "credits_remaining": 18616,
   "events": {
     "04739240b7624d53dc2a21983d7f536b": {
       "commence_time": "2026-12-06T00:20:00Z",
@@ -5240,7 +5240,7 @@
     ]
   },
   "gl_8475151": {
-    "fetched": "2026-12-04T22:12:18Z",
+    "fetched": "2026-12-07T12:00:28Z",
     "value": [
       "2026-09-30",
       "2026-10-03",
@@ -5384,7 +5384,7 @@
     ]
   },
   "gl_8477492": {
-    "fetched": "2026-12-05T21:52:09Z",
+    "fetched": "2026-12-07T12:00:28Z",
     "value": [
       "2026-09-30",
       "2026-10-03",
@@ -5662,7 +5662,7 @@
     ]
   },
   "gl_8479345": {
-    "fetched": "2026-12-05T18:39:10Z",
+    "fetched": "2026-12-07T12:00:28Z",
     "value": [
       "2026-10-02",
       "2026-10-03",
@@ -5724,7 +5724,7 @@
     ]
   },
   "gl_8479542": {
-    "fetched": "2026-12-05T23:54:09Z",
+    "fetched": "2026-12-07T12:00:28Z",
     "value": [
       "2026-10-01",
       "2026-10-03",
@@ -5835,7 +5835,7 @@
     ]
   },
   "gl_8480078": {
-    "fetched": "2026-12-05T19:28:10Z",
+    "fetched": "2026-12-07T12:00:28Z",
     "value": [
       "2026-10-15",
       "2026-10-17",
@@ -6021,7 +6021,7 @@
     ]
   },
   "gl_8481604": {
-    "fetched": "2026-12-05T21:52:09Z",
+    "fetched": "2026-12-07T12:00:28Z",
     "value": [
       "2026-09-29",
       "2026-10-01",
@@ -6208,7 +6208,7 @@
     ]
   },
   "gl_8484798": {
-    "fetched": "2026-12-05T19:28:10Z",
+    "fetched": "2026-12-07T12:00:28Z",
     "value": [
       "2026-09-29",
       "2026-10-01",
@@ -17063,6 +17063,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-07T12:00:28Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -17266,7 +17267,7 @@
     "WPG",
     "WSH"
   ],
-  "injury_update_sent": "2026-12-06",
+  "injury_update_sent": "2026-12-07",
   "keys_ANA": {
     "fetched": "2026-12-07T00:39:15Z",
     "value": [
@@ -19078,14 +19079,7 @@
     ]
   },
   "low_credit_warned": false,
-  "night_graded": {
-    "2026-12-06": [
-      "b844ec87c470bca9d95415c4a378cde7|Sergei Murashov",
-      "255113db19ec8c1f5e1c45d16b7e2469|Justus Annunen",
-      "58e8095f55f85cef7bb391345102317a|Lukas Dostal",
-      "58e8095f55f85cef7bb391345102317a|Stuart Skinner"
-    ]
-  },
+  "night_graded": {},
   "picks_channel": {
     "id": -1004494282683,
     "title": "TheSaveMan"
