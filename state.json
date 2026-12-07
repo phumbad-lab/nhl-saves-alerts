@@ -145,6 +145,7 @@
       "alt": {
         "FD": 21.5
       },
+      "done": true,
       "lines": {
         "DK": 21.5
       },
@@ -157,6 +158,7 @@
       "alt": {
         "FD": 26.5
       },
+      "done": true,
       "lines": {
         "DK": 27.5
       },
@@ -553,6 +555,14 @@
     },
     "57b5563dd51547861c24c8e51ee66c8e|Scott Wedgewood": {
       "d": "2026-12-03",
+      "r": "W"
+    },
+    "58e8095f55f85cef7bb391345102317a|Lukas Dostal": {
+      "d": "2026-12-06",
+      "r": "W"
+    },
+    "58e8095f55f85cef7bb391345102317a|Stuart Skinner": {
+      "d": "2026-12-06",
       "r": "W"
     },
     "5a2820b80e20b69258bd5eb25c18eb78|Brandon Bussi": {
@@ -19028,7 +19038,9 @@
   "night_graded": {
     "2026-12-06": [
       "b844ec87c470bca9d95415c4a378cde7|Sergei Murashov",
-      "255113db19ec8c1f5e1c45d16b7e2469|Justus Annunen"
+      "255113db19ec8c1f5e1c45d16b7e2469|Justus Annunen",
+      "58e8095f55f85cef7bb391345102317a|Lukas Dostal",
+      "58e8095f55f85cef7bb391345102317a|Stuart Skinner"
     ]
   },
   "picks_channel": {
