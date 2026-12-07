@@ -863,7 +863,7 @@
     }
   },
   "corrections_checked": "2026-12-07",
-  "credits_remaining": 18555,
+  "credits_remaining": 18554,
   "events": {
     "04739240b7624d53dc2a21983d7f536b": {
       "commence_time": "2026-12-06T00:20:00Z",
@@ -1081,7 +1081,7 @@
     "573d9b8ae3e2f618032243b97266ea81": {
       "commence_time": "2026-12-08T02:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-07T18:20:15Z",
+      "last_paid_check": "2026-12-07T18:36:12Z",
       "lines": {
         "draftkings": {
           "Leevi Merilainen": {
@@ -1094,10 +1094,10 @@
         },
         "fanduel": {
           "Leevi Merilainen": {
-            "over": -112,
+            "over": -125,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631992788&selectionId=78174825",
             "point": 23.5,
-            "under": -118,
+            "under": -106,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631992788&selectionId=78174826"
           }
         }
@@ -17056,6 +17056,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-07T18:36:12Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
