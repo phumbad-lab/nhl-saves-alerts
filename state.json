@@ -102,6 +102,18 @@
       "start": "2026-12-07T01:10:00Z",
       "text": "Skinner (WPG) - WPG@ANA 8:10PM\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA395679241%232395801518_15L42133Q1-941301704Q20\u0004u27.5\u0005"
     },
+    "5af846c4533434d95cd21fcf1cd0956d|Devin Cooley": {
+      "alt": {
+        "DK": 25.5
+      },
+      "lines": {
+        "FD": 24.5
+      },
+      "mid": 540,
+      "side": "OVER",
+      "start": "2026-12-09T01:10:00Z",
+      "text": "Cooley (CGY) - NSH@CGY 8:10PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.632277499&selectionId=89998349\u0004o24.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA396276094%232398591804_13L42133Q1-389637312Q20\u0004o25.5\u0005"
+    },
     "682ca3a3a3b46db5ab6ffa4da19bf056|Pyotr Kochetkov": {
       "alt": {
         "FD": 19.5
@@ -21698,6 +21710,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088378,
+  "tg_offset": 69088379,
   "watch": {}
 }
