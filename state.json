@@ -80,6 +80,7 @@
       "alt": {
         "DK": 24.5
       },
+      "done": true,
       "lines": {
         "FD": 23.5
       },
@@ -445,6 +446,10 @@
     "54a0d86217b79fbc969d6fca0e1564e8|Sergei Bobrovsky": {
       "d": "2026-11-10",
       "r": "W"
+    },
+    "573d9b8ae3e2f618032243b97266ea81|Leevi Merilainen": {
+      "d": "2026-12-07",
+      "r": "L"
     },
     "5752b61ba32837f68f50dbf83aee464f|Leevi Merilainen": {
       "d": "2026-12-04",
@@ -16709,6 +16714,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-08T04:43:11Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -18726,7 +18732,8 @@
   "low_credit_warned": false,
   "night_graded": {
     "2026-12-07": [
-      "9d93c623423eec36efdac5ce24a6d018|Joonas Korpisalo"
+      "9d93c623423eec36efdac5ce24a6d018|Joonas Korpisalo",
+      "573d9b8ae3e2f618032243b97266ea81|Leevi Merilainen"
     ]
   },
   "picks_channel": {
