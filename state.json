@@ -873,7 +873,7 @@
     }
   },
   "corrections_checked": "2026-12-08",
-  "credits_remaining": 18481,
+  "credits_remaining": 18480,
   "events": {
     "255113db19ec8c1f5e1c45d16b7e2469": {
       "commence_time": "2026-12-06T22:10:00Z",
@@ -1037,8 +1037,19 @@
     },
     "5af846c4533434d95cd21fcf1cd0956d": {
       "commence_time": "2026-12-09T01:10:00Z",
-      "last_paid_check": null,
-      "lines": {},
+      "h2h_sent": true,
+      "last_paid_check": "2026-12-08T15:01:13Z",
+      "lines": {
+        "fanduel": {
+          "Juuse Saros": {
+            "over": -128,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632240097&selectionId=74973972",
+            "point": 25.5,
+            "under": -104,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632240097&selectionId=74973971"
+          }
+        }
+      },
       "matchup": "Nashville Predators @ Calgary Flames"
     },
     "682ca3a3a3b46db5ab6ffa4da19bf056": {
@@ -9280,6 +9291,39 @@
       ]
     ]
   },
+  "h2h_CGY-NSH": {
+    "fetched": "2026-12-08T15:01:13Z",
+    "value": [
+      [
+        "2026-01-03",
+        "NSH",
+        "CGY",
+        36,
+        23
+      ],
+      [
+        "2025-12-02",
+        "CGY",
+        "NSH",
+        28,
+        28
+      ],
+      [
+        "2025-11-01",
+        "CGY",
+        "NSH",
+        35,
+        24
+      ],
+      [
+        "2025-01-04",
+        "NSH",
+        "CGY",
+        28,
+        32
+      ]
+    ]
+  },
   "h2h_CGY-NYR": {
     "fetched": "2026-11-28T11:29:10Z",
     "value": [
@@ -16829,6 +16873,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-08T15:01:13Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -18886,7 +18931,7 @@
     ]
   },
   "roster_CGY": {
-    "fetched": "2026-12-05T13:43:10Z",
+    "fetched": "2026-12-08T15:01:13Z",
     "value": [
       "Devin Cooley",
       "Dustin Wolf"
@@ -18966,7 +19011,7 @@
     ]
   },
   "roster_NSH": {
-    "fetched": "2026-12-06T13:46:11Z",
+    "fetched": "2026-12-08T15:01:13Z",
     "value": [
       "Justus Annunen",
       "Juuse Saros"
@@ -19579,6 +19624,12 @@
       "book": null,
       "event_id": "443f8097c737c5ca213de8f2bca0ff15",
       "goalie": "Jacob Fowler"
+    },
+    "2534": {
+      "at": "2026-12-08T15:01:13Z",
+      "book": null,
+      "event_id": "5af846c4533434d95cd21fcf1cd0956d",
+      "goalie": "Juuse Saros"
     }
   },
   "shot_stats": {
