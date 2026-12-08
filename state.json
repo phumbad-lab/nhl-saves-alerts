@@ -102,18 +102,17 @@
       "start": "2026-12-07T01:10:00Z",
       "text": "Skinner (WPG) - WPG@ANA 8:10PM\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA395679241%232395801518_15L42133Q1-941301704Q20\u0004u27.5\u0005"
     },
-    "67ab241d8f91e2f712554f3b544ebd0b|Devin Cooley": {
+    "682ca3a3a3b46db5ab6ffa4da19bf056|Pyotr Kochetkov": {
       "alt": {
-        "DK": 23.5
+        "FD": 19.5
       },
-      "done": true,
       "lines": {
-        "FD": 23.5
+        "DK": 19.5
       },
-      "mid": 482,
-      "side": "OVER",
-      "start": "2026-12-05T20:40:00Z",
-      "text": "Cooley (CGY) - WSH@CGY 3:40PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.631427120&selectionId=89998349\u0004o23.5\u0005"
+      "mid": 539,
+      "side": "UNDER",
+      "start": "2026-12-09T00:07:00Z",
+      "text": "Kochetkov (CAR) - NYR@CAR 7:07PM\n\ud83d\udc49 in at DK \u0003https://sportsbook.draftkings.com/?outcomes=0QA396107523%232398375822_15L42133Q1-767247327Q20\u0004u19.5\u0005\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.632283532&selectionId=75074343\u0004u19.5\u0005"
     },
     "6d3f9778321f30aca5cbf1682c7967f5|Joonas Korpisalo": {
       "alt": {
@@ -202,19 +201,6 @@
       "side": "UNDER",
       "start": "2026-12-09T01:08:00Z",
       "text": "Levi (EDM) - EDM@MIN 8:08PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.632318952&selectionId=74676066\u0004u25.5\u0005"
-    },
-    "e801bea2525f49ff468786f9e634ef23|Jake Allen": {
-      "alt": {
-        "DK": 22.5
-      },
-      "done": true,
-      "lines": {
-        "FD": 21.5
-      },
-      "mid": 489,
-      "side": "OVER",
-      "start": "2026-12-05T20:10:00Z",
-      "text": "Allen (NJD) - NJD@PIT 3:10PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.631532870&selectionId=74675853\u0004o21.5\u0005"
     },
     "ea5e5a06ea138bf26a35bdc88a1e02a8|Jeremy Swayman": {
       "alt": {
@@ -17126,6 +17112,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-08T22:19:12Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -21711,6 +21698,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088377,
+  "tg_offset": 69088378,
   "watch": {}
 }
