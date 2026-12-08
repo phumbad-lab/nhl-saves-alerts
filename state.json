@@ -16936,6 +16936,8 @@
     "CAR:8477940": {
       "alerted": true,
       "out_at": "2026-12-05T16:04:10Z",
+      "pending": "OUT",
+      "pending_since": "2026-12-08T22:26:12Z",
       "player": {
         "first": "Nikolaj",
         "gp": 105,
@@ -17124,7 +17126,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-08T22:22:12Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
