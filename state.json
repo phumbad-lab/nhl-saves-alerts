@@ -873,7 +873,7 @@
     }
   },
   "corrections_checked": "2026-12-08",
-  "credits_remaining": 18479,
+  "credits_remaining": 18478,
   "events": {
     "255113db19ec8c1f5e1c45d16b7e2469": {
       "commence_time": "2026-12-06T22:10:00Z",
@@ -935,14 +935,21 @@
     "51d55e7630fd75c1ff380a99dd23da3e": {
       "commence_time": "2026-12-09T01:09:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-08T14:39:10Z",
+      "last_paid_check": "2026-12-08T15:09:11Z",
       "lines": {
         "fanduel": {
+          "Joel Hofer": {
+            "over": -110,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632239843&selectionId=74882014",
+            "point": 25.5,
+            "under": -120,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632239843&selectionId=74882015"
+          },
           "Scott Wedgewood": {
-            "over": -130,
+            "over": -118,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632235332&selectionId=74880670",
             "point": 23.5,
-            "under": -102,
+            "under": -112,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632235332&selectionId=74880668"
           }
         }
@@ -16884,7 +16891,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-08T15:08:12Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -19647,6 +19653,12 @@
       "book": null,
       "event_id": "e511295228a2fac13688589fc8d92ba4",
       "goalie": "Jesper Wallstedt"
+    },
+    "2536": {
+      "at": "2026-12-08T15:09:11Z",
+      "book": null,
+      "event_id": "51d55e7630fd75c1ff380a99dd23da3e",
+      "goalie": "Joel Hofer"
     }
   },
   "shot_stats": {
