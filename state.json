@@ -16934,10 +16934,8 @@
       "status": "OUT"
     },
     "CAR:8477940": {
-      "alerted": true,
-      "out_at": "2026-12-05T16:04:10Z",
-      "pending": "OUT",
-      "pending_since": "2026-12-08T22:26:12Z",
+      "alerted": false,
+      "out_at": "2026-12-08T22:32:18Z",
       "player": {
         "first": "Nikolaj",
         "gp": 105,
@@ -16950,7 +16948,7 @@
         "toi": 16.5
       },
       "seen": "2026-11-21T21:35:14Z",
-      "status": "DTD"
+      "status": "OUT"
     },
     "CAR:8480830": {
       "alerted": true,
@@ -17126,6 +17124,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-08T22:32:18Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -21019,7 +21018,7 @@
     ]
   },
   "skaters_CAR": {
-    "fetched": "2026-12-06T11:00:21Z",
+    "fetched": "2026-12-08T22:32:18Z",
     "value": [
       8473533,
       8475235,
