@@ -883,7 +883,7 @@
     }
   },
   "corrections_checked": "2026-12-08",
-  "credits_remaining": 18366,
+  "credits_remaining": 18365,
   "events": {
     "1d1338a5a4c07d81b0447543512eebc0": {
       "commence_time": "2026-12-10T00:10:00Z",
@@ -1479,7 +1479,7 @@
     "e511295228a2fac13688589fc8d92ba4": {
       "commence_time": "2026-12-09T01:08:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-08T19:28:11Z",
+      "last_paid_check": "2026-12-08T19:43:15Z",
       "lines": {
         "draftkings": {
           "Jesper Wallstedt": {
@@ -1491,6 +1491,13 @@
           }
         },
         "fanduel": {
+          "Devon Levi": {
+            "over": -108,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632318952&selectionId=74676067",
+            "point": 25.5,
+            "under": -122,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632318952&selectionId=74676066"
+          },
           "Jesper Wallstedt": {
             "over": -118,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632240482&selectionId=78172460",
@@ -19423,12 +19430,6 @@
     ]
   },
   "sent": {
-    "2441": {
-      "at": "2026-12-05T19:43:10Z",
-      "book": "DK",
-      "event_id": "1b08f39f06abe1bee984e48e7724214d",
-      "goalie": "Jake Oettinger"
-    },
     "2442": {
       "at": "2026-12-05T20:05:19Z",
       "book": null,
@@ -19914,6 +19915,12 @@
       "book": null,
       "event_id": "5a63a7925601135e1eca6f91ec27cda6",
       "goalie": "Nikke Kokko"
+    },
+    "2565": {
+      "at": "2026-12-08T19:43:15Z",
+      "book": null,
+      "event_id": "e511295228a2fac13688589fc8d92ba4",
+      "goalie": "Devon Levi"
     }
   },
   "shot_stats": {
