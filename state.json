@@ -873,7 +873,7 @@
     }
   },
   "corrections_checked": "2026-12-08",
-  "credits_remaining": 18448,
+  "credits_remaining": 18446,
   "events": {
     "255113db19ec8c1f5e1c45d16b7e2469": {
       "commence_time": "2026-12-06T22:10:00Z",
@@ -1062,7 +1062,7 @@
     "682ca3a3a3b46db5ab6ffa4da19bf056": {
       "commence_time": "2026-12-09T00:07:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-08T15:56:12Z",
+      "last_paid_check": "2026-12-08T16:12:12Z",
       "lines": {
         "draftkings": {
           "Dylan Garand": {
@@ -1422,7 +1422,7 @@
     "ff2137dfd6aad32ac9b777e5ae5fafad": {
       "commence_time": "2026-12-09T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-08T15:57:12Z",
+      "last_paid_check": "2026-12-08T16:12:12Z",
       "lines": {
         "fanduel": {
           "Linus Ullmark": {
