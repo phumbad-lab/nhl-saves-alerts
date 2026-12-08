@@ -873,7 +873,7 @@
     }
   },
   "corrections_checked": "2026-12-08",
-  "credits_remaining": 18488,
+  "credits_remaining": 18487,
   "events": {
     "255113db19ec8c1f5e1c45d16b7e2469": {
       "commence_time": "2026-12-06T22:10:00Z",
@@ -1022,14 +1022,23 @@
     "682ca3a3a3b46db5ab6ffa4da19bf056": {
       "commence_time": "2026-12-09T00:07:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-08T13:04:10Z",
+      "last_paid_check": "2026-12-08T14:07:13Z",
       "lines": {
+        "draftkings": {
+          "Dylan Garand": {
+            "over": -120,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA396107273%232398402813_13L42133Q11884129982Q20",
+            "point": 27.5,
+            "under": -110,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA396107273%232398402814_15L42133Q1-941301704Q20"
+          }
+        },
         "fanduel": {
           "Dylan Garand": {
-            "over": -114,
+            "over": -130,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632198866&selectionId=96675312",
             "point": 27.5,
-            "under": -114,
+            "under": -102,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632198866&selectionId=96675313"
           }
         }
@@ -19479,6 +19488,12 @@
     "2529": {
       "at": "2026-12-08T13:04:10Z",
       "book": null,
+      "event_id": "682ca3a3a3b46db5ab6ffa4da19bf056",
+      "goalie": "Dylan Garand"
+    },
+    "2530": {
+      "at": "2026-12-08T14:07:13Z",
+      "book": "DK",
       "event_id": "682ca3a3a3b46db5ab6ffa4da19bf056",
       "goalie": "Dylan Garand"
     }
