@@ -859,7 +859,7 @@
     }
   },
   "corrections_checked": "2026-12-08",
-  "credits_remaining": 18434,
+  "credits_remaining": 18433,
   "events": {
     "255113db19ec8c1f5e1c45d16b7e2469": {
       "commence_time": "2026-12-06T22:10:00Z",
@@ -1040,7 +1040,7 @@
     "5af846c4533434d95cd21fcf1cd0956d": {
       "commence_time": "2026-12-09T01:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-08T16:18:12Z",
+      "last_paid_check": "2026-12-08T16:34:12Z",
       "lines": {
         "fanduel": {
           "Juuse Saros": {
@@ -16977,6 +16977,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-08T16:34:12Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -19231,12 +19232,6 @@
     ]
   },
   "sent": {
-    "2413": {
-      "at": "2026-12-05T16:33:16Z",
-      "book": "DK",
-      "event_id": "7ddbb0a2ef1564cbfd54e9ce2e535aab",
-      "goalie": "Akira Schmid"
-    },
     "2414": {
       "at": "2026-12-05T16:38:11Z",
       "book": null,
