@@ -863,7 +863,7 @@
     }
   },
   "corrections_checked": "2026-12-07",
-  "credits_remaining": 18518,
+  "credits_remaining": 18517,
   "events": {
     "1b08f39f06abe1bee984e48e7724214d": {
       "commence_time": "2026-12-06T03:15:00Z",
@@ -1040,7 +1040,7 @@
     "573d9b8ae3e2f618032243b97266ea81": {
       "commence_time": "2026-12-08T02:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-08T00:42:10Z",
+      "last_paid_check": "2026-12-08T00:57:10Z",
       "lines": {
         "draftkings": {
           "Leevi Merilainen": {
