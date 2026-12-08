@@ -873,7 +873,7 @@
     }
   },
   "corrections_checked": "2026-12-08",
-  "credits_remaining": 18485,
+  "credits_remaining": 18484,
   "events": {
     "255113db19ec8c1f5e1c45d16b7e2469": {
       "commence_time": "2026-12-06T22:10:00Z",
@@ -923,8 +923,19 @@
     },
     "51d55e7630fd75c1ff380a99dd23da3e": {
       "commence_time": "2026-12-09T01:09:00Z",
-      "last_paid_check": null,
-      "lines": {},
+      "h2h_sent": true,
+      "last_paid_check": "2026-12-08T14:39:10Z",
+      "lines": {
+        "fanduel": {
+          "Scott Wedgewood": {
+            "over": -130,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632235332&selectionId=74880670",
+            "point": 23.5,
+            "under": -102,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632235332&selectionId=74880668"
+          }
+        }
+      },
       "matchup": "Colorado Avalanche @ St Louis Blues"
     },
     "573d9b8ae3e2f618032243b97266ea81": {
@@ -10534,6 +10545,39 @@
       ]
     ]
   },
+  "h2h_COL-STL": {
+    "fetched": "2026-12-08T14:39:10Z",
+    "value": [
+      [
+        "2026-10-03",
+        "STL",
+        "COL",
+        26,
+        36
+      ],
+      [
+        "2026-04-07",
+        "COL",
+        "STL",
+        37,
+        19
+      ],
+      [
+        "2026-04-05",
+        "STL",
+        "COL",
+        29,
+        28
+      ],
+      [
+        "2025-12-31",
+        "STL",
+        "COL",
+        13,
+        43
+      ]
+    ]
+  },
   "h2h_COL-TBL": {
     "fetched": "2026-10-23T17:26:11Z",
     "value": [
@@ -18836,7 +18880,7 @@
     ]
   },
   "roster_COL": {
-    "fetched": "2026-12-07T15:27:10Z",
+    "fetched": "2026-12-08T14:39:10Z",
     "value": [
       "Mackenzie Blackwood",
       "Ilya Nabokov",
@@ -18960,7 +19004,7 @@
     ]
   },
   "roster_STL": {
-    "fetched": "2026-12-06T13:46:11Z",
+    "fetched": "2026-12-08T14:39:10Z",
     "value": [
       "Jordan Binnington",
       "Joel Hofer"
@@ -19497,6 +19541,12 @@
       "book": "DK",
       "event_id": "682ca3a3a3b46db5ab6ffa4da19bf056",
       "goalie": "Dylan Garand"
+    },
+    "2531": {
+      "at": "2026-12-08T14:39:10Z",
+      "book": null,
+      "event_id": "51d55e7630fd75c1ff380a99dd23da3e",
+      "goalie": "Scott Wedgewood"
     }
   },
   "shot_stats": {
