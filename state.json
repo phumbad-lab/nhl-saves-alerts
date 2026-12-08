@@ -883,7 +883,7 @@
     }
   },
   "corrections_checked": "2026-12-08",
-  "credits_remaining": 18391,
+  "credits_remaining": 18389,
   "events": {
     "255113db19ec8c1f5e1c45d16b7e2469": {
       "commence_time": "2026-12-06T22:10:00Z",
@@ -1120,15 +1120,22 @@
     "682ca3a3a3b46db5ab6ffa4da19bf056": {
       "commence_time": "2026-12-09T00:07:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-08T17:47:09Z",
+      "last_paid_check": "2026-12-08T18:02:10Z",
       "lines": {
         "draftkings": {
           "Dylan Garand": {
-            "over": -105,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA396107273%232398445213_13L42133Q1827957987Q20",
-            "point": 28.5,
-            "under": -125,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA396107273%232398445214_15L42133Q1-245490255Q20"
+            "over": -125,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA396107273%232398402813_13L42133Q11884129982Q20",
+            "point": 27.5,
+            "under": -105,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA396107273%232398402814_15L42133Q1-941301704Q20"
+          },
+          "Pyotr Kochetkov": {
+            "over": -115,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA396107523%232398375821_13L42133Q1980555505Q20",
+            "point": 19.5,
+            "under": -115,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA396107523%232398375822_15L42133Q1-767247327Q20"
           }
         },
         "fanduel": {
@@ -1138,6 +1145,13 @@
             "point": 27.5,
             "under": -102,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632198866&selectionId=96675313"
+          },
+          "Pyotr Kochetkov": {
+            "over": -130,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632283532&selectionId=75074342",
+            "point": 19.5,
+            "under": -102,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632283532&selectionId=75074343"
           }
         }
       },
@@ -1544,15 +1558,15 @@
     "ff2137dfd6aad32ac9b777e5ae5fafad": {
       "commence_time": "2026-12-09T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-08T17:47:09Z",
+      "last_paid_check": "2026-12-08T18:02:10Z",
       "lines": {
         "draftkings": {
           "Linus Ullmark": {
-            "over": -130,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA396109174%232398244910_13L42133Q1-598579072Q20",
-            "point": 22.5,
-            "under": -105,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA396109174%232398244911_15L42133Q1874096526Q20"
+            "over": -105,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA396109174%232398246622_13L42133Q1-1895367418Q20",
+            "point": 23.5,
+            "under": -130,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA396109174%232398246623_15L42133Q184490156Q20"
           }
         },
         "fanduel": {
@@ -5931,7 +5945,7 @@
     ]
   },
   "gl_8481604": {
-    "fetched": "2026-12-08T12:00:29Z",
+    "fetched": "2026-12-08T18:02:10Z",
     "value": [
       "2026-09-29",
       "2026-10-01",
@@ -19851,6 +19865,12 @@
       "book": null,
       "event_id": "5af846c4533434d95cd21fcf1cd0956d",
       "goalie": "Devin Cooley"
+    },
+    "2557": {
+      "at": "2026-12-08T18:02:10Z",
+      "book": null,
+      "event_id": "682ca3a3a3b46db5ab6ffa4da19bf056",
+      "goalie": "Pyotr Kochetkov"
     }
   },
   "shot_stats": {
