@@ -16935,6 +16935,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-08T15:36:19Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -19189,12 +19190,6 @@
     ]
   },
   "sent": {
-    "2406": {
-      "at": "2026-12-05T15:36:11Z",
-      "book": null,
-      "event_id": "61e8f0aa571c9388ce40cbe7af43b54b",
-      "goalie": "Brandon Bussi"
-    },
     "2407": {
       "at": "2026-12-05T15:46:15Z",
       "book": null,
