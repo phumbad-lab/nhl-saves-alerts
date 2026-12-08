@@ -879,7 +879,7 @@
     }
   },
   "corrections_checked": "2026-12-08",
-  "credits_remaining": 18329,
+  "credits_remaining": 18328,
   "events": {
     "1d1338a5a4c07d81b0447543512eebc0": {
       "commence_time": "2026-12-10T00:10:00Z",
@@ -1561,7 +1561,7 @@
     "ff2137dfd6aad32ac9b777e5ae5fafad": {
       "commence_time": "2026-12-09T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-08T22:54:19Z",
+      "last_paid_check": "2026-12-08T23:10:17Z",
       "lines": {
         "draftkings": {
           "Linus Ullmark": {
@@ -1574,10 +1574,10 @@
         },
         "fanduel": {
           "Linus Ullmark": {
-            "over": -114,
+            "over": -125,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632239322&selectionId=74880127",
             "point": 22.5,
-            "under": -114,
+            "under": -106,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632239322&selectionId=74880126"
           }
         }
@@ -17106,7 +17106,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-08T23:09:12Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
