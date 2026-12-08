@@ -239,7 +239,9 @@
       "text": "Ullmark (OTT) - ANA@OTT 7:10PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.632239322&selectionId=74880127\u0004o22.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA396109174%232398244910_13L42133Q1-598579072Q20\u0004o22.5\u0005"
     },
     "ff2137dfd6aad32ac9b777e5ae5fafad|Lukas Dostal": {
-      "alt": {},
+      "alt": {
+        "FD": 24.5
+      },
       "lines": {
         "DK": 25.5
       },
@@ -889,7 +891,7 @@
     }
   },
   "corrections_checked": "2026-12-08",
-  "credits_remaining": 18323,
+  "credits_remaining": 18322,
   "events": {
     "1d1338a5a4c07d81b0447543512eebc0": {
       "commence_time": "2026-12-10T00:10:00Z",
@@ -1571,31 +1573,38 @@
     "ff2137dfd6aad32ac9b777e5ae5fafad": {
       "commence_time": "2026-12-09T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-08T23:40:23Z",
+      "last_paid_check": "2026-12-08T23:50:20Z",
       "lines": {
         "draftkings": {
           "Linus Ullmark": {
-            "over": -105,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA396109174%232398246622_13L42133Q1-1895367418Q20",
-            "point": 23.5,
-            "under": -130,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA396109174%232398246623_15L42133Q184490156Q20"
+            "over": -135,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA396109174%232398244910_13L42133Q1-598579072Q20",
+            "point": 22.5,
+            "under": 100,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA396109174%232398244911_15L42133Q1874096526Q20"
           },
           "Lukas Dostal": {
-            "over": 100,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA396109304%232397617411_13L42133Q1-389637312Q20",
-            "point": 25.5,
-            "under": -135,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA396109304%232397617421_15L42133Q1458571637Q20"
+            "over": -110,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA396109304%232398126830_13L42133Q1-1695742073Q20",
+            "point": 24.5,
+            "under": -120,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA396109304%232398126831_15L42133Q1731448625Q20"
           }
         },
         "fanduel": {
           "Linus Ullmark": {
-            "over": -128,
+            "over": -125,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632239322&selectionId=74880127",
             "point": 22.5,
-            "under": -104,
+            "under": -106,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632239322&selectionId=74880126"
+          },
+          "Lukas Dostal": {
+            "over": -112,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632364436&selectionId=74979813",
+            "point": 24.5,
+            "under": -118,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632364436&selectionId=74979814"
           }
         }
       },
@@ -19360,12 +19369,6 @@
     ]
   },
   "sent": {
-    "2456": {
-      "at": "2026-12-05T23:50:14Z",
-      "book": null,
-      "event_id": "04739240b7624d53dc2a21983d7f536b",
-      "goalie": "Nico Daws"
-    },
     "2457": {
       "at": "2026-12-05T23:54:09Z",
       "book": null,
@@ -19819,6 +19822,12 @@
     "2578": {
       "at": "2026-12-08T23:40:23Z",
       "book": null,
+      "event_id": "ff2137dfd6aad32ac9b777e5ae5fafad",
+      "goalie": "Lukas Dostal"
+    },
+    "2580": {
+      "at": "2026-12-08T23:50:20Z",
+      "book": "FD",
       "event_id": "ff2137dfd6aad32ac9b777e5ae5fafad",
       "goalie": "Lukas Dostal"
     }
