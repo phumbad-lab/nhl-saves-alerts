@@ -871,7 +871,7 @@
     }
   },
   "corrections_checked": "2026-12-08",
-  "credits_remaining": 18418,
+  "credits_remaining": 18417,
   "events": {
     "255113db19ec8c1f5e1c45d16b7e2469": {
       "commence_time": "2026-12-06T22:10:00Z",
@@ -916,15 +916,15 @@
     "443f8097c737c5ca213de8f2bca0ff15": {
       "commence_time": "2026-12-09T00:09:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-08T16:46:11Z",
+      "last_paid_check": "2026-12-08T17:01:14Z",
       "lines": {
         "draftkings": {
           "Jacob Fowler": {
-            "over": -120,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA396108531%232398542534_13L42133Q1-598579072Q20",
-            "point": 22.5,
-            "under": -110,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA396108531%232398542535_15L42133Q1874096526Q20"
+            "over": -105,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA396108531%232398223165_13L42133Q1-1895367418Q20",
+            "point": 23.5,
+            "under": -130,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA396108531%232398223166_15L42133Q184490156Q20"
           }
         },
         "fanduel": {
@@ -19777,7 +19777,7 @@
   "shot_stats": {
     "adjusted": true,
     "avg_shots": 27.24,
-    "fetched": "2026-12-08T11:00:28Z",
+    "fetched": "2026-12-08T17:01:14Z",
     "raw": {
       "anaheimducks": {
         "sa": 25.54838,
@@ -19808,7 +19808,7 @@
         "sf": 30.96666
       },
       "columbusbluejackets": {
-        "sa": 28.39285,
+        "sa": 28.35714,
         "sf": 26.85714
       },
       "dallasstars": {
@@ -19881,7 +19881,7 @@
       },
       "tampabaylightning": {
         "sa": 24.37931,
-        "sf": 28.41379
+        "sf": 28.37931
       },
       "torontomapleleafs": {
         "sa": 29.09677,
@@ -20932,7 +20932,7 @@
     ]
   },
   "skaters_BUF": {
-    "fetched": "2026-12-08T11:00:28Z",
+    "fetched": "2026-12-08T17:01:14Z",
     "value": [
       8475722,
       8475842,
@@ -21211,7 +21211,7 @@
     ]
   },
   "skaters_NYI": {
-    "fetched": "2026-12-08T11:00:28Z",
+    "fetched": "2026-12-08T17:01:14Z",
     "value": [
       8475151,
       8475170,
@@ -21413,7 +21413,7 @@
     ]
   },
   "skaters_TBL": {
-    "fetched": "2026-12-08T11:00:28Z",
+    "fetched": "2026-12-08T17:01:14Z",
     "value": [
       8474151,
       8474590,
@@ -21475,7 +21475,7 @@
     ]
   },
   "skaters_UTA": {
-    "fetched": "2026-12-08T11:00:28Z",
+    "fetched": "2026-12-08T17:01:14Z",
     "value": [
       8475314,
       8476389,
@@ -21505,7 +21505,7 @@
     ]
   },
   "skaters_VAN": {
-    "fetched": "2026-12-08T11:00:28Z",
+    "fetched": "2026-12-08T17:01:14Z",
     "value": [
       8474568,
       8475848,
@@ -21589,7 +21589,7 @@
     ]
   },
   "skaters_WSH": {
-    "fetched": "2026-12-08T11:00:28Z",
+    "fetched": "2026-12-08T17:01:14Z",
     "value": [
       8471214,
       8476432,
