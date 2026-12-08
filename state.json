@@ -16950,24 +16950,6 @@
       "seen": "2026-11-21T21:35:14Z",
       "status": "OUT"
     },
-    "CAR:8480830": {
-      "alerted": true,
-      "missing_since": "2026-12-08T22:04:12Z",
-      "out_at": "2026-12-05T16:04:10Z",
-      "player": {
-        "first": "Andrei",
-        "gp": 106,
-        "id": 8480830,
-        "last": "Svechnikov",
-        "pos": "R",
-        "role": "shooter",
-        "shots": 278,
-        "sog": 2.6,
-        "toi": 17.1
-      },
-      "seen": "2026-12-03T16:33:12Z",
-      "status": "DTD"
-    },
     "CGY:8480860": {
       "alerted": true,
       "out_at": "2026-11-08T15:56:10Z",
@@ -17124,6 +17106,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-08T22:34:20Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
