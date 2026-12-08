@@ -170,6 +170,7 @@
       "alt": {
         "DK": 26.5
       },
+      "done": true,
       "lines": {
         "FD": 24.5
       },
@@ -644,6 +645,10 @@
     "9600ca13a787cb4772bf21e6e61bdf07|John Gibson": {
       "d": "2026-11-10",
       "r": "W"
+    },
+    "9d93c623423eec36efdac5ce24a6d018|Joonas Korpisalo": {
+      "d": "2026-12-07",
+      "r": "L"
     },
     "9df5283f800c7d4c2d0bd38b7c5f4846|Daniil Tarasov": {
       "d": "2026-11-14",
@@ -16784,6 +16789,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-08T02:49:10Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -18799,7 +18805,11 @@
     ]
   },
   "low_credit_warned": false,
-  "night_graded": {},
+  "night_graded": {
+    "2026-12-07": [
+      "9d93c623423eec36efdac5ce24a6d018|Joonas Korpisalo"
+    ]
+  },
   "picks_channel": {
     "id": -1004494282683,
     "title": "TheSaveMan"
