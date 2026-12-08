@@ -16817,6 +16817,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-08T00:43:15Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -19071,12 +19072,6 @@
     ]
   },
   "sent": {
-    "2389": {
-      "at": "2026-12-05T00:42:11Z",
-      "book": "DK",
-      "event_id": "cb7bf8f46cd3dc0e96887169dd05f2a4",
-      "goalie": "Drew Commesso"
-    },
     "2396": {
       "at": "2026-12-05T13:40:15Z",
       "book": null,
