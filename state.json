@@ -237,6 +237,16 @@
       "side": "OVER",
       "start": "2026-12-09T00:10:00Z",
       "text": "Ullmark (OTT) - ANA@OTT 7:10PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.632239322&selectionId=74880127\u0004o22.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA396109174%232398244910_13L42133Q1-598579072Q20\u0004o22.5\u0005"
+    },
+    "ff2137dfd6aad32ac9b777e5ae5fafad|Lukas Dostal": {
+      "alt": {},
+      "lines": {
+        "DK": 25.5
+      },
+      "mid": 541,
+      "side": "UNDER",
+      "start": "2026-12-09T00:10:00Z",
+      "text": "Dostal (ANA) - ANA@OTT 7:10PM\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA396109304%232397617421_15L42133Q1458571637Q20\u0004u25.5\u0005"
     }
   },
   "channel_recap_sent": "2026-12-08",
@@ -21691,6 +21701,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088379,
+  "tg_offset": 69088380,
   "watch": {}
 }
