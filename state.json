@@ -883,7 +883,7 @@
     }
   },
   "corrections_checked": "2026-12-08",
-  "credits_remaining": 18396,
+  "credits_remaining": 18394,
   "events": {
     "255113db19ec8c1f5e1c45d16b7e2469": {
       "commence_time": "2026-12-06T22:10:00Z",
@@ -1120,7 +1120,7 @@
     "682ca3a3a3b46db5ab6ffa4da19bf056": {
       "commence_time": "2026-12-09T00:07:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-08T17:31:12Z",
+      "last_paid_check": "2026-12-08T17:47:09Z",
       "lines": {
         "draftkings": {
           "Dylan Garand": {
@@ -1544,7 +1544,7 @@
     "ff2137dfd6aad32ac9b777e5ae5fafad": {
       "commence_time": "2026-12-09T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-08T17:31:12Z",
+      "last_paid_check": "2026-12-08T17:47:09Z",
       "lines": {
         "draftkings": {
           "Linus Ullmark": {
@@ -21066,7 +21066,7 @@
     ]
   },
   "skaters_CGY": {
-    "fetched": "2026-12-08T17:26:14Z",
+    "fetched": "2026-12-08T17:47:09Z",
     "value": [
       8474150,
       8476456,
@@ -21095,7 +21095,7 @@
     ]
   },
   "skaters_CHI": {
-    "fetched": "2026-12-08T17:26:14Z",
+    "fetched": "2026-12-08T17:47:09Z",
     "value": [
       8474013,
       8474141,
@@ -21125,7 +21125,7 @@
     ]
   },
   "skaters_COL": {
-    "fetched": "2026-12-08T17:26:14Z",
+    "fetched": "2026-12-08T17:47:09Z",
     "value": [
       8470613,
       8475172,
@@ -21262,7 +21262,7 @@
     ]
   },
   "skaters_MTL": {
-    "fetched": "2026-12-08T17:26:14Z",
+    "fetched": "2026-12-08T17:47:09Z",
     "value": [
       8475184,
       8476479,
@@ -21319,10 +21319,9 @@
     ]
   },
   "skaters_NYR": {
-    "fetched": "2026-12-08T17:26:14Z",
+    "fetched": "2026-12-08T17:47:09Z",
     "value": [
       8475765,
-      8476459,
       8476468,
       8477416,
       8477969,
@@ -21335,7 +21334,6 @@
       8480813,
       8481525,
       8481604,
-      8481743,
       8481789,
       8482073,
       8482109,
@@ -21407,7 +21405,7 @@
     ]
   },
   "skaters_SEA": {
-    "fetched": "2026-12-08T17:26:14Z",
+    "fetched": "2026-12-08T17:47:09Z",
     "value": [
       8474586,
       8476457,
