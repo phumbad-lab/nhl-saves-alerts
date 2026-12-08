@@ -217,6 +217,18 @@
       "side": "OVER",
       "start": "2026-12-05T20:10:00Z",
       "text": "Allen (NJD) - NJD@PIT 3:10PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.631532870&selectionId=74675853\u0004o21.5\u0005"
+    },
+    "ff2137dfd6aad32ac9b777e5ae5fafad|Linus Ullmark": {
+      "alt": {
+        "DK": 22.5
+      },
+      "lines": {
+        "FD": 22.5
+      },
+      "mid": 533,
+      "side": "OVER",
+      "start": "2026-12-09T00:10:00Z",
+      "text": "Ullmark (OTT) - ANA@OTT 7:10PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.632239322&selectionId=74880127\u0004o22.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA396109174%232398244910_13L42133Q1-598579072Q20\u0004o22.5\u0005"
     }
   },
   "channel_recap_sent": "2026-12-08",
@@ -16995,7 +17007,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-08T16:44:17Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -21634,6 +21645,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088372,
+  "tg_offset": 69088373,
   "watch": {}
 }
