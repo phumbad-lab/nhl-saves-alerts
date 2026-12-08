@@ -89,19 +89,6 @@
       "start": "2026-12-08T02:10:00Z",
       "text": "Merilainen (VAN) - WSH@VAN 9:10PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.631992788&selectionId=78174825\u0004o23.5\u0005"
     },
-    "5752b61ba32837f68f50dbf83aee464f|Leevi Merilainen": {
-      "alt": {
-        "DK": 24.5
-      },
-      "done": true,
-      "lines": {
-        "FD": 25.5
-      },
-      "mid": 476,
-      "side": "UNDER",
-      "start": "2026-12-05T02:10:00Z",
-      "text": "Merilainen (VAN) - BUF@VAN 9:10PM\n\ud83d\udc49 in at FD u25.5\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA395055500%232393724487_15L42133Q1731448625Q20\u0004u24.5\u0005"
-    },
     "58e8095f55f85cef7bb391345102317a|Lukas Dostal": {
       "alt": {
         "FD": 21.5
@@ -180,6 +167,18 @@
       "start": "2026-12-08T00:10:00Z",
       "text": "Korpisalo (NYR) - NJD@NYR 7:10PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.631973104&selectionId=74802630\u0004o24.5\u0005"
     },
+    "a9d633ad4335af2e4abfae217304bf20|Nico Daws": {
+      "alt": {
+        "DK": 21.5
+      },
+      "lines": {
+        "FD": 22.5
+      },
+      "mid": 532,
+      "side": "UNDER",
+      "start": "2026-12-09T00:10:00Z",
+      "text": "Daws (WPG) - PHI@WPG 7:10PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.632247836&selectionId=79796960\u0004u22.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA396316234%232398533398_15L42133Q1888607062Q20\u0004u21.5\u0005"
+    },
     "b1ae067c63404367702432053e877779|Linus Ullmark": {
       "alt": {
         "DK": 22.5
@@ -205,19 +204,6 @@
       "side": "OVER",
       "start": "2026-12-06T20:10:00Z",
       "text": "Murashov (PIT) - SJS@PIT 3:10PM\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA395559255%232395763789_13L42133Q1-1895367418Q20\u0004o23.5\u0005"
-    },
-    "cb7bf8f46cd3dc0e96887169dd05f2a4|Joel Hofer": {
-      "alt": {
-        "DK": 20.5
-      },
-      "done": true,
-      "lines": {
-        "FD": 21.5
-      },
-      "mid": 477,
-      "side": "UNDER",
-      "start": "2026-12-05T01:10:00Z",
-      "text": "Hofer (STL) - CHI@STL 8:10PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.631168356&selectionId=74882015\u0004u21.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA395054450%232392684234_15L42133Q1-1449474Q20\u0004u20.5\u0005"
     },
     "e801bea2525f49ff468786f9e634ef23|Jake Allen": {
       "alt": {
@@ -873,7 +859,7 @@
     }
   },
   "corrections_checked": "2026-12-08",
-  "credits_remaining": 18443,
+  "credits_remaining": 18442,
   "events": {
     "255113db19ec8c1f5e1c45d16b7e2469": {
       "commence_time": "2026-12-06T22:10:00Z",
@@ -1045,7 +1031,7 @@
     "5af846c4533434d95cd21fcf1cd0956d": {
       "commence_time": "2026-12-09T01:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-08T16:03:11Z",
+      "last_paid_check": "2026-12-08T16:18:12Z",
       "lines": {
         "fanduel": {
           "Juuse Saros": {
@@ -21614,6 +21600,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088371,
+  "tg_offset": 69088372,
   "watch": {}
 }
