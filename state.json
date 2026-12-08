@@ -873,7 +873,7 @@
     }
   },
   "corrections_checked": "2026-12-08",
-  "credits_remaining": 18487,
+  "credits_remaining": 18486,
   "events": {
     "255113db19ec8c1f5e1c45d16b7e2469": {
       "commence_time": "2026-12-06T22:10:00Z",
@@ -1022,23 +1022,23 @@
     "682ca3a3a3b46db5ab6ffa4da19bf056": {
       "commence_time": "2026-12-09T00:07:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-08T14:07:13Z",
+      "last_paid_check": "2026-12-08T14:23:11Z",
       "lines": {
         "draftkings": {
           "Dylan Garand": {
-            "over": -120,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA396107273%232398402813_13L42133Q11884129982Q20",
-            "point": 27.5,
-            "under": -110,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA396107273%232398402814_15L42133Q1-941301704Q20"
+            "over": -105,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA396107273%232398445213_13L42133Q1827957987Q20",
+            "point": 28.5,
+            "under": -130,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA396107273%232398445214_15L42133Q1-245490255Q20"
           }
         },
         "fanduel": {
           "Dylan Garand": {
-            "over": -130,
+            "over": -102,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632198866&selectionId=96675312",
-            "point": 27.5,
-            "under": -102,
+            "point": 28.5,
+            "under": -130,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632198866&selectionId=96675313"
           }
         }
