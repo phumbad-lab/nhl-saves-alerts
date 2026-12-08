@@ -218,6 +218,16 @@
       "start": "2026-12-05T20:10:00Z",
       "text": "Allen (NJD) - NJD@PIT 3:10PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.631532870&selectionId=74675853\u0004o21.5\u0005"
     },
+    "ea5e5a06ea138bf26a35bdc88a1e02a8|Jeremy Swayman": {
+      "alt": {},
+      "lines": {
+        "FD": 26.5
+      },
+      "mid": 534,
+      "side": "UNDER",
+      "start": "2026-12-09T00:08:00Z",
+      "text": "Swayman (BOS) - BOS@FLA 7:08PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.632267314&selectionId=74879759\u0004u26.5\u0005"
+    },
     "ff2137dfd6aad32ac9b777e5ae5fafad|Linus Ullmark": {
       "alt": {
         "DK": 22.5
@@ -19268,12 +19278,6 @@
     ]
   },
   "sent": {
-    "2419": {
-      "at": "2026-12-05T17:03:11Z",
-      "book": null,
-      "event_id": "6c174497d0013941d3e252f8a10d9ddf",
-      "goalie": "Cam Talbot"
-    },
     "2420": {
       "at": "2026-12-05T17:10:15Z",
       "book": null,
@@ -21652,6 +21656,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088373,
+  "tg_offset": 69088374,
   "watch": {}
 }
