@@ -873,7 +873,7 @@
     }
   },
   "corrections_checked": "2026-12-08",
-  "credits_remaining": 18480,
+  "credits_remaining": 18479,
   "events": {
     "255113db19ec8c1f5e1c45d16b7e2469": {
       "commence_time": "2026-12-06T22:10:00Z",
@@ -1278,8 +1278,19 @@
     },
     "e511295228a2fac13688589fc8d92ba4": {
       "commence_time": "2026-12-09T01:08:00Z",
-      "last_paid_check": null,
-      "lines": {},
+      "h2h_sent": true,
+      "last_paid_check": "2026-12-08T15:02:12Z",
+      "lines": {
+        "fanduel": {
+          "Jesper Wallstedt": {
+            "over": -128,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632240482&selectionId=78172460",
+            "point": 21.5,
+            "under": -104,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632240482&selectionId=78172459"
+          }
+        }
+      },
       "matchup": "Edmonton Oilers @ Minnesota Wild"
     },
     "ea5e5a06ea138bf26a35bdc88a1e02a8": {
@@ -11701,8 +11712,15 @@
     ]
   },
   "h2h_EDM-MIN": {
-    "fetched": "2026-10-20T18:57:11Z",
+    "fetched": "2026-12-08T15:02:12Z",
     "value": [
+      [
+        "2026-10-20",
+        "MIN",
+        "EDM",
+        30,
+        32
+      ],
       [
         "2026-01-31",
         "MIN",
@@ -11723,13 +11741,6 @@
         "EDM",
         24,
         33
-      ],
-      [
-        "2025-01-15",
-        "EDM",
-        "MIN",
-        36,
-        34
       ]
     ]
   },
@@ -18968,7 +18979,7 @@
     ]
   },
   "roster_EDM": {
-    "fetched": "2026-12-06T15:33:10Z",
+    "fetched": "2026-12-08T15:02:12Z",
     "value": [
       "Frederik Andersen",
       "Tristan Jarry",
@@ -18990,7 +19001,7 @@
     ]
   },
   "roster_MIN": {
-    "fetched": "2026-12-05T17:10:15Z",
+    "fetched": "2026-12-08T15:02:12Z",
     "value": [
       "Filip Gustavsson",
       "Jesper Wallstedt"
@@ -19630,6 +19641,12 @@
       "book": null,
       "event_id": "5af846c4533434d95cd21fcf1cd0956d",
       "goalie": "Juuse Saros"
+    },
+    "2535": {
+      "at": "2026-12-08T15:02:12Z",
+      "book": null,
+      "event_id": "e511295228a2fac13688589fc8d92ba4",
+      "goalie": "Jesper Wallstedt"
     }
   },
   "shot_stats": {
