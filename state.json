@@ -873,7 +873,7 @@
     }
   },
   "corrections_checked": "2026-12-08",
-  "credits_remaining": 18453,
+  "credits_remaining": 18452,
   "events": {
     "255113db19ec8c1f5e1c45d16b7e2469": {
       "commence_time": "2026-12-06T22:10:00Z",
@@ -1134,14 +1134,14 @@
     "a9d633ad4335af2e4abfae217304bf20": {
       "commence_time": "2026-12-09T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-08T15:46:10Z",
+      "last_paid_check": "2026-12-08T16:01:15Z",
       "lines": {
         "fanduel": {
           "Nico Daws": {
-            "over": -106,
+            "over": -102,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632247836&selectionId=79796961",
             "point": 22.5,
-            "under": -125,
+            "under": -130,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632247836&selectionId=79796960"
           }
         }
