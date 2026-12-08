@@ -17109,7 +17109,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-08T18:04:14Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -19364,24 +19363,6 @@
     ]
   },
   "sent": {
-    "2427": {
-      "at": "2026-12-05T18:05:17Z",
-      "book": "DK",
-      "event_id": "6c174497d0013941d3e252f8a10d9ddf",
-      "goalie": "Cam Talbot"
-    },
-    "2428": {
-      "at": "2026-12-05T18:05:17Z",
-      "book": null,
-      "event_id": "e801bea2525f49ff468786f9e634ef23",
-      "goalie": "Arturs Silovs"
-    },
-    "2429": {
-      "at": "2026-12-05T18:05:17Z",
-      "book": null,
-      "event_id": "e801bea2525f49ff468786f9e634ef23",
-      "goalie": "Jake Allen"
-    },
     "2431": {
       "at": "2026-12-05T18:21:10Z",
       "book": "DK",
