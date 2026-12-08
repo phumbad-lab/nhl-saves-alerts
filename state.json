@@ -17132,7 +17132,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-08T23:52:11Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -19370,12 +19369,6 @@
     ]
   },
   "sent": {
-    "2457": {
-      "at": "2026-12-05T23:54:09Z",
-      "book": null,
-      "event_id": "b1ae067c63404367702432053e877779",
-      "goalie": "Andrei Vasilevskiy"
-    },
     "2460": {
       "at": "2026-12-06T00:07:13Z",
       "book": null,
