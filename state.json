@@ -881,7 +881,7 @@
     }
   },
   "corrections_checked": "2026-12-08",
-  "credits_remaining": 18405,
+  "credits_remaining": 18404,
   "events": {
     "255113db19ec8c1f5e1c45d16b7e2469": {
       "commence_time": "2026-12-06T22:10:00Z",
@@ -1382,8 +1382,17 @@
     "e511295228a2fac13688589fc8d92ba4": {
       "commence_time": "2026-12-09T01:08:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-08T17:06:18Z",
+      "last_paid_check": "2026-12-08T17:22:10Z",
       "lines": {
+        "draftkings": {
+          "Jesper Wallstedt": {
+            "over": -130,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA396113815%232397643715_13L42133Q1-659212771Q20",
+            "point": 21.5,
+            "under": -105,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA396113815%232397643756_15L42133Q1888607062Q20"
+          }
+        },
         "fanduel": {
           "Jesper Wallstedt": {
             "over": -122,
@@ -17056,7 +17065,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-08T17:21:11Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -19826,6 +19834,12 @@
       "book": "DK",
       "event_id": "5af846c4533434d95cd21fcf1cd0956d",
       "goalie": "Juuse Saros"
+    },
+    "2554": {
+      "at": "2026-12-08T17:22:10Z",
+      "book": "DK",
+      "event_id": "e511295228a2fac13688589fc8d92ba4",
+      "goalie": "Jesper Wallstedt"
     }
   },
   "shot_stats": {
