@@ -883,7 +883,7 @@
     }
   },
   "corrections_checked": "2026-12-08",
-  "credits_remaining": 18400,
+  "credits_remaining": 18399,
   "events": {
     "255113db19ec8c1f5e1c45d16b7e2469": {
       "commence_time": "2026-12-06T22:10:00Z",
@@ -928,11 +928,11 @@
     "443f8097c737c5ca213de8f2bca0ff15": {
       "commence_time": "2026-12-09T00:09:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-08T17:17:11Z",
+      "last_paid_check": "2026-12-08T17:32:15Z",
       "lines": {
         "draftkings": {
           "Jacob Fowler": {
-            "over": -110,
+            "over": -105,
             "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA396108531%232398223165_13L42133Q1-1895367418Q20",
             "point": 23.5,
             "under": -125,
