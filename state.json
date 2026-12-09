@@ -115,7 +115,9 @@
       "text": "Knight (CHI) - CHI@PIT 7:40PM\n\ud83d\udc49 in at DK o25.5\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.632315602&selectionId=74973970\u0004o25.5\u0005"
     },
     "7d0518c089c23ed9ebc53e6595221fd4|Jake Oettinger": {
-      "alt": {},
+      "alt": {
+        "DK": 21.5
+      },
       "lines": {
         "FD": 21.5
       },
@@ -892,7 +894,7 @@
     }
   },
   "corrections_checked": "2026-12-09",
-  "credits_remaining": 18221,
+  "credits_remaining": 18220,
   "events": {
     "1d1338a5a4c07d81b0447543512eebc0": {
       "commence_time": "2026-12-10T00:10:00Z",
@@ -1210,8 +1212,24 @@
     "7d0518c089c23ed9ebc53e6595221fd4": {
       "commence_time": "2026-12-10T00:40:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-09T17:28:14Z",
+      "last_paid_check": "2026-12-09T17:44:12Z",
       "lines": {
+        "draftkings": {
+          "Jake Oettinger": {
+            "over": -120,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA396322934%232398549532_13L42133Q1-659212771Q20",
+            "point": 21.5,
+            "under": -110,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA396322934%232398549545_15L42133Q1888607062Q20"
+          },
+          "Sergei Bobrovsky": {
+            "over": -115,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA396453820%232399713792_13L42133Q1-1695742073Q20",
+            "point": 24.5,
+            "under": -115,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA396453820%232399713793_15L42133Q1731448625Q20"
+          }
+        },
         "fanduel": {
           "Jake Oettinger": {
             "over": -110,
@@ -17146,6 +17164,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-09T17:44:12Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -19766,6 +19785,18 @@
       "book": "DK",
       "event_id": "1d1338a5a4c07d81b0447543512eebc0",
       "goalie": "Daniil Tarasov"
+    },
+    "2603": {
+      "at": "2026-12-09T17:44:12Z",
+      "book": "DK",
+      "event_id": "7d0518c089c23ed9ebc53e6595221fd4",
+      "goalie": "Jake Oettinger"
+    },
+    "2604": {
+      "at": "2026-12-09T17:44:12Z",
+      "book": "DK",
+      "event_id": "7d0518c089c23ed9ebc53e6595221fd4",
+      "goalie": "Sergei Bobrovsky"
     }
   },
   "shot_stats": {
