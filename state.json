@@ -219,6 +219,7 @@
       "alt": {
         "DK": 26.5
       },
+      "done": true,
       "lines": {
         "FD": 26.5
       },
@@ -840,6 +841,10 @@
       "d": "2026-12-05",
       "r": "W"
     },
+    "ea5e5a06ea138bf26a35bdc88a1e02a8|Jeremy Swayman": {
+      "d": "2026-12-08",
+      "r": "L"
+    },
     "ec0cd2ebb977023698a5f16ca4de0e6c|Sebastian Cossa": {
       "d": "2026-11-03",
       "r": "L"
@@ -906,7 +911,7 @@
     }
   },
   "corrections_checked": "2026-12-08",
-  "credits_remaining": 18265,
+  "credits_remaining": 18264,
   "events": {
     "1d1338a5a4c07d81b0447543512eebc0": {
       "commence_time": "2026-12-10T00:10:00Z",
@@ -1037,7 +1042,7 @@
     "5a63a7925601135e1eca6f91ec27cda6": {
       "commence_time": "2026-12-09T03:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-09T02:47:10Z",
+      "last_paid_check": "2026-12-09T02:48:10Z",
       "lines": {
         "draftkings": {
           "Nikke Kokko": {
@@ -18989,7 +18994,8 @@
     "2026-12-08": [
       "a9d633ad4335af2e4abfae217304bf20|Nico Daws",
       "ff2137dfd6aad32ac9b777e5ae5fafad|Linus Ullmark",
-      "ff2137dfd6aad32ac9b777e5ae5fafad|Lukas Dostal"
+      "ff2137dfd6aad32ac9b777e5ae5fafad|Lukas Dostal",
+      "ea5e5a06ea138bf26a35bdc88a1e02a8|Jeremy Swayman"
     ]
   },
   "picks_channel": {
