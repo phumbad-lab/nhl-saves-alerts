@@ -891,7 +891,7 @@
     }
   },
   "corrections_checked": "2026-12-08",
-  "credits_remaining": 18305,
+  "credits_remaining": 18303,
   "events": {
     "1d1338a5a4c07d81b0447543512eebc0": {
       "commence_time": "2026-12-10T00:10:00Z",
@@ -19370,24 +19370,6 @@
     ]
   },
   "sent": {
-    "2460": {
-      "at": "2026-12-06T00:07:13Z",
-      "book": null,
-      "event_id": "04739240b7624d53dc2a21983d7f536b",
-      "goalie": "Carter Hart"
-    },
-    "2461": {
-      "at": "2026-12-06T00:07:13Z",
-      "book": "DK",
-      "event_id": "04739240b7624d53dc2a21983d7f536b",
-      "goalie": "Nico Daws"
-    },
-    "2462": {
-      "at": "2026-12-06T00:08:10Z",
-      "book": "FD",
-      "event_id": "b1ae067c63404367702432053e877779",
-      "goalie": "Andrei Vasilevskiy"
-    },
     "2472": {
       "at": "2026-12-06T13:44:09Z",
       "book": null,
