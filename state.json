@@ -231,6 +231,7 @@
       "alt": {
         "DK": 22.5
       },
+      "done": true,
       "lines": {
         "FD": 22.5
       },
@@ -243,6 +244,7 @@
       "alt": {
         "FD": 24.5
       },
+      "done": true,
       "lines": {
         "DK": 25.5
       },
@@ -892,6 +894,14 @@
     },
     "fe4c6dbd3b40768336356b2a02966544|Anthony Stolarz": {
       "d": "2026-11-12",
+      "r": "W"
+    },
+    "ff2137dfd6aad32ac9b777e5ae5fafad|Linus Ullmark": {
+      "d": "2026-12-08",
+      "r": "W"
+    },
+    "ff2137dfd6aad32ac9b777e5ae5fafad|Lukas Dostal": {
+      "d": "2026-12-08",
       "r": "W"
     }
   },
@@ -16977,7 +16987,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-09T02:37:11Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -18978,7 +18987,9 @@
   "low_credit_warned": false,
   "night_graded": {
     "2026-12-08": [
-      "a9d633ad4335af2e4abfae217304bf20|Nico Daws"
+      "a9d633ad4335af2e4abfae217304bf20|Nico Daws",
+      "ff2137dfd6aad32ac9b777e5ae5fafad|Linus Ullmark",
+      "ff2137dfd6aad32ac9b777e5ae5fafad|Lukas Dostal"
     ]
   },
   "picks_channel": {
