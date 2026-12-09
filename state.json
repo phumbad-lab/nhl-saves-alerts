@@ -17079,6 +17079,23 @@
       "seen": "2026-11-24T02:45:15Z",
       "status": "OUT"
     },
+    "NYI:8476917": {
+      "alerted": false,
+      "out_at": null,
+      "player": {
+        "first": "Adam",
+        "gp": 112,
+        "id": 8476917,
+        "last": "Pelech",
+        "pos": "D",
+        "role": "defense",
+        "shots": 162,
+        "sog": 1.4,
+        "toi": 20.7
+      },
+      "seen": "2026-12-09T15:59:12Z",
+      "status": "DTD"
+    },
     "NYR:8476459": {
       "alerted": true,
       "off_roster": true,
