@@ -118,6 +118,7 @@
       "alt": {
         "FD": 19.5
       },
+      "done": true,
       "lines": {
         "DK": 19.5
       },
@@ -537,6 +538,10 @@
       "d": "2026-12-05",
       "r": "L"
     },
+    "682ca3a3a3b46db5ab6ffa4da19bf056|Pyotr Kochetkov": {
+      "d": "2026-12-08",
+      "r": "W"
+    },
     "6ae369b96d70482d384c0894ff450c5c|Jesper Wallstedt": {
       "d": "2026-11-17",
       "r": "W"
@@ -911,7 +916,7 @@
     }
   },
   "corrections_checked": "2026-12-08",
-  "credits_remaining": 18263,
+  "credits_remaining": 18262,
   "events": {
     "1d1338a5a4c07d81b0447543512eebc0": {
       "commence_time": "2026-12-10T00:10:00Z",
@@ -1042,7 +1047,7 @@
     "5a63a7925601135e1eca6f91ec27cda6": {
       "commence_time": "2026-12-09T03:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-09T02:49:09Z",
+      "last_paid_check": "2026-12-09T02:50:22Z",
       "lines": {
         "draftkings": {
           "Nikke Kokko": {
@@ -16992,6 +16997,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-09T02:50:22Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -18995,7 +19001,8 @@
       "a9d633ad4335af2e4abfae217304bf20|Nico Daws",
       "ff2137dfd6aad32ac9b777e5ae5fafad|Linus Ullmark",
       "ff2137dfd6aad32ac9b777e5ae5fafad|Lukas Dostal",
-      "ea5e5a06ea138bf26a35bdc88a1e02a8|Jeremy Swayman"
+      "ea5e5a06ea138bf26a35bdc88a1e02a8|Jeremy Swayman",
+      "682ca3a3a3b46db5ab6ffa4da19bf056|Pyotr Kochetkov"
     ]
   },
   "picks_channel": {
