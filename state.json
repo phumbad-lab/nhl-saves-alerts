@@ -1365,32 +1365,6 @@
       "lines": {},
       "matchup": "Pittsburgh Penguins @ Florida Panthers"
     },
-    "c45695f1811358f446d3279241687219": {
-      "commence_time": "2026-12-07T18:15:00Z",
-      "h2h_sent": true,
-      "last_paid_check": "2026-12-07T18:09:10Z",
-      "lines": {
-        "draftkings": {
-          "Ilya Sorokin": {
-            "over": -120,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA395831096%232397593995_13L42133Q1-389637312Q20",
-            "point": 25.5,
-            "under": -115,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA395831096%232397593996_15L42133Q1458571637Q20"
-          }
-        },
-        "fanduel": {
-          "Ilya Sorokin": {
-            "over": -118,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631967915&selectionId=75039652",
-            "point": 25.5,
-            "under": -112,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631967915&selectionId=75039651"
-          }
-        }
-      },
-      "matchup": "Colorado Avalanche @ New York Islanders"
-    },
     "e511295228a2fac13688589fc8d92ba4": {
       "commence_time": "2026-12-09T01:08:00Z",
       "h2h_sent": true,
