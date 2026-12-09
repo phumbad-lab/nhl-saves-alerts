@@ -890,12 +890,12 @@
     }
   },
   "corrections_checked": "2026-12-09",
-  "credits_remaining": 18225,
+  "credits_remaining": 18224,
   "events": {
     "1d1338a5a4c07d81b0447543512eebc0": {
       "commence_time": "2026-12-10T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-09T16:55:20Z",
+      "last_paid_check": "2026-12-09T17:11:11Z",
       "lines": {
         "fanduel": {
           "Connor Hellebuyck": {
