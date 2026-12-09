@@ -891,7 +891,7 @@
     }
   },
   "corrections_checked": "2026-12-08",
-  "credits_remaining": 18286,
+  "credits_remaining": 18283,
   "events": {
     "1d1338a5a4c07d81b0447543512eebc0": {
       "commence_time": "2026-12-10T00:10:00Z",
@@ -1062,7 +1062,7 @@
     "5a63a7925601135e1eca6f91ec27cda6": {
       "commence_time": "2026-12-09T03:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-09T00:50:17Z",
+      "last_paid_check": "2026-12-09T01:06:10Z",
       "lines": {
         "draftkings": {
           "Nikke Kokko": {
