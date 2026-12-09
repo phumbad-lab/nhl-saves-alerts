@@ -896,6 +896,18 @@
   "corrections_checked": "2026-12-09",
   "credits_remaining": 18220,
   "events": {
+    "027ce7222f959cf0edd896132754de3b": {
+      "commence_time": "2026-12-11T00:10:00Z",
+      "last_paid_check": null,
+      "lines": {},
+      "matchup": "Edmonton Oilers @ Buffalo Sabres"
+    },
+    "1b64dc41da9a0ffa7652f67a674cf87d": {
+      "commence_time": "2026-12-11T00:10:00Z",
+      "last_paid_check": null,
+      "lines": {},
+      "matchup": "Minnesota Wild @ Columbus Blue Jackets"
+    },
     "1d1338a5a4c07d81b0447543512eebc0": {
       "commence_time": "2026-12-10T00:10:00Z",
       "h2h_sent": true,
@@ -1169,6 +1181,18 @@
       },
       "matchup": "New York Rangers @ Carolina Hurricanes"
     },
+    "6dacdae4979ae754c7a39c8bde25ff46": {
+      "commence_time": "2026-12-11T00:10:00Z",
+      "last_paid_check": null,
+      "lines": {},
+      "matchup": "Chicago Blackhawks @ Winnipeg Jets"
+    },
+    "75b087a69cf460a1ba455cafe487b7d9": {
+      "commence_time": "2026-12-11T00:10:00Z",
+      "last_paid_check": null,
+      "lines": {},
+      "matchup": "Vegas Golden Knights @ Ottawa Senators"
+    },
     "76e070f14b38ca2efb76f51e4b074571": {
       "commence_time": "2026-12-09T00:40:00Z",
       "h2h_sent": true,
@@ -1335,6 +1359,12 @@
       },
       "matchup": "Philadelphia Flyers @ Winnipeg Jets"
     },
+    "b62920451369fd2629189d8714720a53": {
+      "commence_time": "2026-12-11T00:10:00Z",
+      "last_paid_check": null,
+      "lines": {},
+      "matchup": "Pittsburgh Penguins @ Florida Panthers"
+    },
     "c45695f1811358f446d3279241687219": {
       "commence_time": "2026-12-07T18:15:00Z",
       "h2h_sent": true,
@@ -1440,6 +1470,24 @@
         }
       },
       "matchup": "Boston Bruins @ Florida Panthers"
+    },
+    "ef46f626f7ee0898f088da67257069b8": {
+      "commence_time": "2026-12-11T00:10:00Z",
+      "last_paid_check": null,
+      "lines": {},
+      "matchup": "Boston Bruins @ Tampa Bay Lightning"
+    },
+    "f5f6ac810876c8f95af2db0717fdce20": {
+      "commence_time": "2026-12-11T00:10:00Z",
+      "last_paid_check": null,
+      "lines": {},
+      "matchup": "Calgary Flames @ New York Islanders"
+    },
+    "fdc77c491b14b9cce2d565849c6b7bf9": {
+      "commence_time": "2026-12-11T00:10:00Z",
+      "last_paid_check": null,
+      "lines": {},
+      "matchup": "Anaheim Ducks @ Montr\u00e9al Canadiens"
     },
     "ff0a8c2b49b00276753ddd05aeb56f7e": {
       "commence_time": "2026-12-08T00:15:00Z",
@@ -17164,6 +17212,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-09T18:10:27Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
