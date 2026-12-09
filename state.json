@@ -126,6 +126,18 @@
       "start": "2026-12-10T00:40:00Z",
       "text": "Oettinger (DAL) - TOR@DAL 7:40PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.632577678&selectionId=74880669\u0004o21.5\u0005"
     },
+    "9d1fd3f54c81ab258ef6e2ffb752b346|Darcy Kuemper": {
+      "alt": {
+        "DK": 23.5
+      },
+      "lines": {
+        "FD": 22.5
+      },
+      "mid": 559,
+      "side": "OVER",
+      "start": "2026-12-10T02:40:00Z",
+      "text": "Kuemper (LAK) - SJS@LAK 9:40PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.632630856&selectionId=74879770\u0004o22.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA396342375%232399199295_13L42133Q1-1895367418Q20\u0004o23.5\u0005"
+    },
     "9d93c623423eec36efdac5ce24a6d018|Joonas Korpisalo": {
       "alt": {
         "DK": 26.5
@@ -17214,7 +17226,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-09T19:34:13Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -21726,6 +21737,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088383,
+  "tg_offset": 69088384,
   "watch": {}
 }
