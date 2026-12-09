@@ -17165,6 +17165,8 @@
     "TBL:8476453": {
       "alerted": true,
       "out_at": "2026-12-07T16:54:16Z",
+      "pending": "OUT",
+      "pending_since": "2026-12-09T17:35:14Z",
       "player": {
         "first": "Nikita",
         "gp": 102,
