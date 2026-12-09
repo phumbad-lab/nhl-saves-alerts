@@ -906,7 +906,7 @@
     }
   },
   "corrections_checked": "2026-12-09",
-  "credits_remaining": 18210,
+  "credits_remaining": 18209,
   "events": {
     "027ce7222f959cf0edd896132754de3b": {
       "commence_time": "2026-12-11T00:10:00Z",
@@ -1306,7 +1306,7 @@
     "9d1fd3f54c81ab258ef6e2ffb752b346": {
       "commence_time": "2026-12-10T02:40:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-09T20:43:11Z",
+      "last_paid_check": "2026-12-09T20:58:17Z",
       "lines": {
         "draftkings": {
           "Darcy Kuemper": {
@@ -17244,6 +17244,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-09T20:58:17Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
