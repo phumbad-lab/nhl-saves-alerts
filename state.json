@@ -17128,7 +17128,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-09T16:45:16Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -19366,24 +19365,6 @@
     ]
   },
   "sent": {
-    "2481": {
-      "at": "2026-12-06T16:46:12Z",
-      "book": null,
-      "event_id": "b844ec87c470bca9d95415c4a378cde7",
-      "goalie": "Sergei Murashov"
-    },
-    "2482": {
-      "at": "2026-12-06T16:46:12Z",
-      "book": null,
-      "event_id": "b844ec87c470bca9d95415c4a378cde7",
-      "goalie": "Yaroslav Askarov"
-    },
-    "2483": {
-      "at": "2026-12-06T16:46:12Z",
-      "book": null,
-      "event_id": "58e8095f55f85cef7bb391345102317a",
-      "goalie": "Lukas Dostal"
-    },
     "2484": {
       "at": "2026-12-06T16:47:10Z",
       "book": null,
