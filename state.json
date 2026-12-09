@@ -909,7 +909,7 @@
     }
   },
   "corrections_checked": "2026-12-09",
-  "credits_remaining": 18234,
+  "credits_remaining": 18233,
   "events": {
     "1d1338a5a4c07d81b0447543512eebc0": {
       "commence_time": "2026-12-10T00:10:00Z",
@@ -1203,8 +1203,19 @@
     },
     "7d0518c089c23ed9ebc53e6595221fd4": {
       "commence_time": "2026-12-10T00:40:00Z",
-      "last_paid_check": null,
-      "lines": {},
+      "h2h_sent": true,
+      "last_paid_check": "2026-12-09T15:55:13Z",
+      "lines": {
+        "fanduel": {
+          "Jake Oettinger": {
+            "over": -128,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632577678&selectionId=74880669",
+            "point": 21.5,
+            "under": -104,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632577678&selectionId=74880671"
+          }
+        }
+      },
       "matchup": "Toronto Maple Leafs @ Dallas Stars"
     },
     "9d1fd3f54c81ab258ef6e2ffb752b346": {
@@ -11205,6 +11216,39 @@
       ]
     ]
   },
+  "h2h_DAL-TOR": {
+    "fetched": "2026-12-09T15:55:13Z",
+    "value": [
+      [
+        "2026-04-13",
+        "DAL",
+        "TOR",
+        32,
+        27
+      ],
+      [
+        "2025-12-21",
+        "TOR",
+        "DAL",
+        28,
+        22
+      ],
+      [
+        "2025-01-14",
+        "DAL",
+        "TOR",
+        23,
+        28
+      ],
+      [
+        "2024-12-18",
+        "TOR",
+        "DAL",
+        19,
+        39
+      ]
+    ]
+  },
   "h2h_DAL-UTA": {
     "fetched": "2026-11-28T12:48:12Z",
     "value": [
@@ -19134,7 +19178,7 @@
     ]
   },
   "roster_DAL": {
-    "fetched": "2026-12-05T17:25:13Z",
+    "fetched": "2026-12-09T15:55:13Z",
     "value": [
       "Casey DeSmith",
       "Jake Oettinger"
@@ -19265,7 +19309,7 @@
     ]
   },
   "roster_TOR": {
-    "fetched": "2026-12-05T15:36:11Z",
+    "fetched": "2026-12-09T15:55:13Z",
     "value": [
       "Sergei Bobrovsky",
       "Anthony Stolarz"
@@ -19728,6 +19772,12 @@
       "book": null,
       "event_id": "1d1338a5a4c07d81b0447543512eebc0",
       "goalie": "Connor Hellebuyck"
+    },
+    "2595": {
+      "at": "2026-12-09T15:55:13Z",
+      "book": null,
+      "event_id": "7d0518c089c23ed9ebc53e6595221fd4",
+      "goalie": "Jake Oettinger"
     }
   },
   "shot_stats": {
