@@ -17244,6 +17244,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-09T21:25:14Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -19481,12 +19482,6 @@
     ]
   },
   "sent": {
-    "2495": {
-      "at": "2026-12-06T21:25:13Z",
-      "book": "FD",
-      "event_id": "255113db19ec8c1f5e1c45d16b7e2469",
-      "goalie": "Jordan Binnington"
-    },
     "2497": {
       "at": "2026-12-07T00:40:17Z",
       "book": "FD",
