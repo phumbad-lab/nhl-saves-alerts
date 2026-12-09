@@ -17061,7 +17061,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-09T13:45:23Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -19299,12 +19298,6 @@
     ]
   },
   "sent": {
-    "2474": {
-      "at": "2026-12-06T13:46:11Z",
-      "book": null,
-      "event_id": "255113db19ec8c1f5e1c45d16b7e2469",
-      "goalie": "Justus Annunen"
-    },
     "2475": {
       "at": "2026-12-06T15:33:10Z",
       "book": null,
