@@ -1,30 +1,14 @@
 {
   "channel_posts": {
-    "1b08f39f06abe1bee984e48e7724214d|Jake Oettinger": {
-      "alt": {
-        "DK": 20.5
-      },
-      "done": true,
+    "1d1338a5a4c07d81b0447543512eebc0|Daniil Tarasov": {
+      "alt": {},
       "lines": {
-        "FD": 20.5
+        "FD": 26.5
       },
-      "mid": 500,
+      "mid": 555,
       "side": "UNDER",
-      "start": "2026-12-06T03:10:00Z",
-      "text": "Oettinger (DAL) - DAL@VAN 10:10PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.631559592&selectionId=74880671\u0004u20.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA395401067%232395078943_15L42133Q1-1449474Q20\u0004u20.5\u0005"
-    },
-    "1b08f39f06abe1bee984e48e7724214d|Kevin Lankinen": {
-      "alt": {
-        "DK": 23.5
-      },
-      "done": true,
-      "lines": {
-        "FD": 22.5
-      },
-      "mid": 487,
-      "side": "OVER",
-      "start": "2026-12-06T03:10:00Z",
-      "text": "Lankinen (VAN) - DAL@VAN 10:10PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.631517475&selectionId=74923651\u0004o22.5\u0005"
+      "start": "2026-12-10T00:10:00Z",
+      "text": "Tarasov (DET) - DET@NJD 7:10PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.632579414&selectionId=74979848\u0004u26.5\u0005"
     },
     "255113db19ec8c1f5e1c45d16b7e2469|Justus Annunen": {
       "alt": {
@@ -38,19 +22,6 @@
       "side": "UNDER",
       "start": "2026-12-06T22:10:00Z",
       "text": "Annunen (NSH) - NSH@STL 5:10PM\n\ud83d\udc49 in at DK \u0003https://sportsbook.draftkings.com/?outcomes=0QA395559843%232395755025_15L42133Q1458571637Q20\u0004u25.5\u0005\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.631721595&selectionId=75313420\u0004u24.5\u0005"
-    },
-    "4c584428a1d2fa3d88888188f308bf85|Karel Vejmelka": {
-      "alt": {
-        "DK": 23.5
-      },
-      "done": true,
-      "lines": {
-        "FD": 23.5
-      },
-      "mid": 499,
-      "side": "OVER",
-      "start": "2026-12-06T03:10:00Z",
-      "text": "Vejmelka (UTA) - UTA@LAK 10:10PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.631569235&selectionId=75028426\u0004o23.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA395285220%232394534815_13L42133Q1-1895367418Q20\u0004o23.5\u0005"
     },
     "573d9b8ae3e2f618032243b97266ea81|Leevi Merilainen": {
       "alt": {
@@ -140,6 +111,16 @@
       "side": "OVER",
       "start": "2026-12-09T00:40:00Z",
       "text": "Knight (CHI) - CHI@PIT 7:40PM\n\ud83d\udc49 in at DK o25.5\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.632315602&selectionId=74973970\u0004o25.5\u0005"
+    },
+    "7d0518c089c23ed9ebc53e6595221fd4|Jake Oettinger": {
+      "alt": {},
+      "lines": {
+        "FD": 21.5
+      },
+      "mid": 556,
+      "side": "OVER",
+      "start": "2026-12-10T00:40:00Z",
+      "text": "Oettinger (DAL) - TOR@DAL 7:40PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.632577678&selectionId=74880669\u0004o21.5\u0005"
     },
     "9d93c623423eec36efdac5ce24a6d018|Joonas Korpisalo": {
       "alt": {
@@ -17140,7 +17121,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-09T16:33:10Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -21664,6 +21644,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088381,
+  "tg_offset": 69088383,
   "watch": {}
 }
