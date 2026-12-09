@@ -1,5 +1,17 @@
 {
   "channel_posts": {
+    "1d1338a5a4c07d81b0447543512eebc0|Connor Hellebuyck": {
+      "alt": {
+        "FD": 22.5
+      },
+      "lines": {
+        "DK": 22.5
+      },
+      "mid": 560,
+      "side": "OVER",
+      "start": "2026-12-10T00:10:00Z",
+      "text": "Hellebuyck (NJD) - DET@NJD 7:10PM\n\ud83d\udc49 in at DK \u0003https://sportsbook.draftkings.com/?outcomes=0QA396341803%232399226514_13L42133Q1-598579072Q20\u0004o22.5\u0005\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.632577333&selectionId=74843125\u0004o22.5\u0005"
+    },
     "1d1338a5a4c07d81b0447543512eebc0|Daniil Tarasov": {
       "alt": {
         "DK": 26.5
@@ -11,19 +23,6 @@
       "side": "UNDER",
       "start": "2026-12-10T00:10:00Z",
       "text": "Tarasov (DET) - DET@NJD 7:10PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.632579414&selectionId=74979848\u0004u26.5\u0005"
-    },
-    "255113db19ec8c1f5e1c45d16b7e2469|Justus Annunen": {
-      "alt": {
-        "FD": 24.5
-      },
-      "done": true,
-      "lines": {
-        "DK": 25.5
-      },
-      "mid": 511,
-      "side": "UNDER",
-      "start": "2026-12-06T22:10:00Z",
-      "text": "Annunen (NSH) - NSH@STL 5:10PM\n\ud83d\udc49 in at DK \u0003https://sportsbook.draftkings.com/?outcomes=0QA395559843%232395755025_15L42133Q1458571637Q20\u0004u25.5\u0005\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.631721595&selectionId=75313420\u0004u24.5\u0005"
     },
     "573d9b8ae3e2f618032243b97266ea81|Leevi Merilainen": {
       "alt": {
@@ -163,19 +162,6 @@
       "side": "UNDER",
       "start": "2026-12-09T00:10:00Z",
       "text": "Daws (WPG) - PHI@WPG 7:10PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.632247836&selectionId=79796960\u0004u22.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA396316234%232398533398_15L42133Q1888607062Q20\u0004u21.5\u0005"
-    },
-    "b844ec87c470bca9d95415c4a378cde7|Sergei Murashov": {
-      "alt": {
-        "FD": 23.5
-      },
-      "done": true,
-      "lines": {
-        "DK": 23.5
-      },
-      "mid": 512,
-      "side": "OVER",
-      "start": "2026-12-06T20:10:00Z",
-      "text": "Murashov (PIT) - SJS@PIT 3:10PM\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA395559255%232395763789_13L42133Q1-1895367418Q20\u0004o23.5\u0005"
     },
     "e511295228a2fac13688589fc8d92ba4|Devon Levi": {
       "alt": {
@@ -17268,7 +17254,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-09T23:21:11Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -21768,6 +21753,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088384,
+  "tg_offset": 69088385,
   "watch": {}
 }
