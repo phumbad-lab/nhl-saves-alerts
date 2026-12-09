@@ -960,6 +960,12 @@
       },
       "matchup": "Detroit Red Wings @ New Jersey Devils"
     },
+    "2710c71fe10ea21bfbc69e8c247a63fb": {
+      "commence_time": "2026-12-11T02:10:00Z",
+      "last_paid_check": null,
+      "lines": {},
+      "matchup": "St Louis Blues @ Utah Mammoth"
+    },
     "443f8097c737c5ca213de8f2bca0ff15": {
       "commence_time": "2026-12-09T00:09:00Z",
       "h2h_sent": true,
@@ -999,6 +1005,12 @@
         }
       },
       "matchup": "Vegas Golden Knights @ Montr\u00e9al Canadiens"
+    },
+    "456ee3d3fa53a44da6a036690af83fd9": {
+      "commence_time": "2026-12-11T02:10:00Z",
+      "last_paid_check": null,
+      "lines": {},
+      "matchup": "Nashville Predators @ Vancouver Canucks"
     },
     "51d55e7630fd75c1ff380a99dd23da3e": {
       "commence_time": "2026-12-09T01:09:00Z",
@@ -17226,7 +17238,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-09T20:08:11Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
