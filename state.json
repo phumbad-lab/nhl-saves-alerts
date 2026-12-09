@@ -17061,7 +17061,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-09T13:43:12Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -19299,18 +19298,6 @@
     ]
   },
   "sent": {
-    "2472": {
-      "at": "2026-12-06T13:44:09Z",
-      "book": null,
-      "event_id": "e3fc5666497f17fd331bb57e617f154e",
-      "goalie": "Jakub Dobes"
-    },
-    "2473": {
-      "at": "2026-12-06T13:44:09Z",
-      "book": null,
-      "event_id": "e3fc5666497f17fd331bb57e617f154e",
-      "goalie": "Samuel Ersson"
-    },
     "2474": {
       "at": "2026-12-06T13:46:11Z",
       "book": null,
