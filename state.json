@@ -105,6 +105,7 @@
       "alt": {
         "DK": 25.5
       },
+      "done": true,
       "lines": {
         "FD": 24.5
       },
@@ -483,6 +484,10 @@
     },
     "5abfa3c29e722130d055164350facd72|Connor Hellebuyck": {
       "d": "2026-11-08",
+      "r": "W"
+    },
+    "5af846c4533434d95cd21fcf1cd0956d|Devin Cooley": {
+      "d": "2026-12-08",
       "r": "W"
     },
     "5c712e15e1cd4b9283b4bf410fb334f4|Connor Hellebuyck": {
@@ -16980,6 +16985,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-09T03:44:12Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -18986,7 +18992,8 @@
       "ea5e5a06ea138bf26a35bdc88a1e02a8|Jeremy Swayman",
       "682ca3a3a3b46db5ab6ffa4da19bf056|Pyotr Kochetkov",
       "76e070f14b38ca2efb76f51e4b074571|Spencer Knight",
-      "e511295228a2fac13688589fc8d92ba4|Devon Levi"
+      "e511295228a2fac13688589fc8d92ba4|Devon Levi",
+      "5af846c4533434d95cd21fcf1cd0956d|Devin Cooley"
     ]
   },
   "picks_channel": {
