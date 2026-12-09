@@ -890,7 +890,7 @@
     }
   },
   "corrections_checked": "2026-12-09",
-  "credits_remaining": 18228,
+  "credits_remaining": 18227,
   "events": {
     "1d1338a5a4c07d81b0447543512eebc0": {
       "commence_time": "2026-12-10T00:10:00Z",
@@ -1192,7 +1192,7 @@
     "7d0518c089c23ed9ebc53e6595221fd4": {
       "commence_time": "2026-12-10T00:40:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-09T16:26:11Z",
+      "last_paid_check": "2026-12-09T16:41:12Z",
       "lines": {
         "fanduel": {
           "Jake Oettinger": {
@@ -1201,6 +1201,13 @@
             "point": 21.5,
             "under": -120,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632577678&selectionId=74880671"
+          },
+          "Sergei Bobrovsky": {
+            "over": -106,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632587201&selectionId=74802629",
+            "point": 24.5,
+            "under": -125,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632587201&selectionId=74802631"
           }
         }
       },
@@ -19766,6 +19773,12 @@
       "book": null,
       "event_id": "1d1338a5a4c07d81b0447543512eebc0",
       "goalie": "Daniil Tarasov"
+    },
+    "2600": {
+      "at": "2026-12-09T16:41:12Z",
+      "book": null,
+      "event_id": "7d0518c089c23ed9ebc53e6595221fd4",
+      "goalie": "Sergei Bobrovsky"
     }
   },
   "shot_stats": {
