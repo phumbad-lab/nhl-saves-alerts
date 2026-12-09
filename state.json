@@ -17164,7 +17164,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-09T18:03:11Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -19402,12 +19401,6 @@
     ]
   },
   "sent": {
-    "2492": {
-      "at": "2026-12-06T18:06:09Z",
-      "book": "FD",
-      "event_id": "b844ec87c470bca9d95415c4a378cde7",
-      "goalie": "Sergei Murashov"
-    },
     "2493": {
       "at": "2026-12-06T20:55:12Z",
       "book": "FD",
