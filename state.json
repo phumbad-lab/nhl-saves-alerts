@@ -168,6 +168,7 @@
       "alt": {
         "DK": 21.5
       },
+      "done": true,
       "lines": {
         "FD": 22.5
       },
@@ -684,6 +685,10 @@
     "a837b9f2f6922e8208a6ccbb1534bb85|Jake Oettinger": {
       "d": "2026-11-12",
       "r": "W"
+    },
+    "a9d633ad4335af2e4abfae217304bf20|Nico Daws": {
+      "d": "2026-12-08",
+      "r": "L"
     },
     "acc75cbc94e4d331aecc8fbaef409406|Karel Vejmelka": {
       "d": "2026-12-02",
@@ -16972,6 +16977,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-09T02:35:13Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -18970,7 +18976,11 @@
     ]
   },
   "low_credit_warned": false,
-  "night_graded": {},
+  "night_graded": {
+    "2026-12-08": [
+      "a9d633ad4335af2e4abfae217304bf20|Nico Daws"
+    ]
+  },
   "picks_channel": {
     "id": -1004494282683,
     "title": "TheSaveMan"
