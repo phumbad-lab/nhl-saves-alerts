@@ -909,12 +909,23 @@
     }
   },
   "corrections_checked": "2026-12-09",
-  "credits_remaining": 18235,
+  "credits_remaining": 18234,
   "events": {
     "1d1338a5a4c07d81b0447543512eebc0": {
       "commence_time": "2026-12-10T00:10:00Z",
-      "last_paid_check": null,
-      "lines": {},
+      "h2h_sent": true,
+      "last_paid_check": "2026-12-09T15:54:11Z",
+      "lines": {
+        "fanduel": {
+          "Connor Hellebuyck": {
+            "over": -130,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632577333&selectionId=74843125",
+            "point": 21.5,
+            "under": -102,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632577333&selectionId=74843124"
+          }
+        }
+      },
       "matchup": "Detroit Red Wings @ New Jersey Devils"
     },
     "443f8097c737c5ca213de8f2bca0ff15": {
@@ -11459,8 +11470,15 @@
     ]
   },
   "h2h_DET-NJD": {
-    "fetched": "2026-10-13T14:33:10Z",
+    "fetched": "2026-12-09T15:54:11Z",
     "value": [
+      [
+        "2026-10-13",
+        "NJD",
+        "DET",
+        37,
+        27
+      ],
       [
         "2026-04-11",
         "NJD",
@@ -11481,13 +11499,6 @@
         "NJD",
         35,
         20
-      ],
-      [
-        "2025-04-16",
-        "DET",
-        "NJD",
-        27,
-        30
       ]
     ]
   },
@@ -17061,7 +17072,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-09T15:53:12Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -19131,7 +19141,7 @@
     ]
   },
   "roster_DET": {
-    "fetched": "2026-12-05T13:40:15Z",
+    "fetched": "2026-12-09T15:54:11Z",
     "value": [
       "John Gibson",
       "Samuel Montembeault",
@@ -19175,7 +19185,7 @@
     ]
   },
   "roster_NJD": {
-    "fetched": "2026-12-07T15:35:15Z",
+    "fetched": "2026-12-09T15:54:11Z",
     "value": [
       "Jake Allen",
       "Connor Hellebuyck"
@@ -19712,6 +19722,12 @@
       "book": "FD",
       "event_id": "ff2137dfd6aad32ac9b777e5ae5fafad",
       "goalie": "Lukas Dostal"
+    },
+    "2594": {
+      "at": "2026-12-09T15:54:11Z",
+      "book": null,
+      "event_id": "1d1338a5a4c07d81b0447543512eebc0",
+      "goalie": "Connor Hellebuyck"
     }
   },
   "shot_stats": {
