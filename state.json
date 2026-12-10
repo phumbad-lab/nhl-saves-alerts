@@ -17736,6 +17736,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-10T22:46:13Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -20517,7 +20518,7 @@
   "shot_stats": {
     "adjusted": true,
     "avg_shots": 27.27,
-    "fetched": "2026-12-10T16:45:23Z",
+    "fetched": "2026-12-10T22:46:13Z",
     "raw": {
       "anaheimducks": {
         "sa": 25.625,
@@ -21785,7 +21786,7 @@
     ]
   },
   "skaters_COL": {
-    "fetched": "2026-12-10T16:45:23Z",
+    "fetched": "2026-12-10T22:46:13Z",
     "value": [
       8470613,
       8475172,
@@ -21977,7 +21978,7 @@
     ]
   },
   "skaters_NYR": {
-    "fetched": "2026-12-10T16:45:23Z",
+    "fetched": "2026-12-10T22:46:13Z",
     "value": [
       8475765,
       8476459,
