@@ -934,7 +934,7 @@
     }
   },
   "corrections_checked": "2026-12-10",
-  "credits_remaining": 18047,
+  "credits_remaining": 18046,
   "events": {
     "027ce7222f959cf0edd896132754de3b": {
       "commence_time": "2026-12-11T00:10:00Z",
@@ -1360,7 +1360,7 @@
     "75b087a69cf460a1ba455cafe487b7d9": {
       "commence_time": "2026-12-11T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-10T19:00:24Z",
+      "last_paid_check": "2026-12-10T19:16:13Z",
       "lines": {
         "draftkings": {
           "Linus Ullmark": {
