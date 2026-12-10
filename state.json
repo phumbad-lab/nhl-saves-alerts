@@ -922,7 +922,7 @@
     }
   },
   "corrections_checked": "2026-12-10",
-  "credits_remaining": 18086,
+  "credits_remaining": 18085,
   "events": {
     "027ce7222f959cf0edd896132754de3b": {
       "commence_time": "2026-12-11T00:10:00Z",
@@ -1092,7 +1092,7 @@
     "456ee3d3fa53a44da6a036690af83fd9": {
       "commence_time": "2026-12-11T02:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-10T17:23:10Z",
+      "last_paid_check": "2026-12-10T17:38:11Z",
       "lines": {
         "fanduel": {
           "Leevi Merilainen": {
