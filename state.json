@@ -982,7 +982,7 @@
     }
   },
   "corrections_checked": "2026-12-10",
-  "credits_remaining": 18012,
+  "credits_remaining": 18010,
   "events": {
     "027ce7222f959cf0edd896132754de3b": {
       "commence_time": "2026-12-11T00:10:00Z",
@@ -1153,7 +1153,7 @@
     "35dddd31c396b6cd5573b92259be43a0": {
       "commence_time": "2026-12-11T02:40:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-10T20:42:11Z",
+      "last_paid_check": "2026-12-10T20:57:17Z",
       "lines": {
         "draftkings": {
           "Joey Daccord": {
@@ -1173,10 +1173,10 @@
         },
         "fanduel": {
           "Joey Daccord": {
-            "over": -112,
+            "over": 100,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632920631&selectionId=74979817",
-            "point": 24.5,
-            "under": -118,
+            "point": 25.5,
+            "under": -132,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632920631&selectionId=74979816"
           }
         }
@@ -1232,7 +1232,7 @@
     "456ee3d3fa53a44da6a036690af83fd9": {
       "commence_time": "2026-12-11T02:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-10T20:42:11Z",
+      "last_paid_check": "2026-12-10T20:57:17Z",
       "lines": {
         "draftkings": {
           "Leevi Merilainen": {
@@ -21626,7 +21626,7 @@
     ]
   },
   "skaters_BOS": {
-    "fetched": "2026-12-10T20:37:11Z",
+    "fetched": "2026-12-10T20:57:17Z",
     "value": [
       8476374,
       8476854,
@@ -21654,7 +21654,7 @@
     ]
   },
   "skaters_BUF": {
-    "fetched": "2026-12-10T20:37:11Z",
+    "fetched": "2026-12-10T20:57:17Z",
     "value": [
       8475722,
       8475842,
@@ -21709,7 +21709,7 @@
     ]
   },
   "skaters_CGY": {
-    "fetched": "2026-12-10T20:37:11Z",
+    "fetched": "2026-12-10T20:57:17Z",
     "value": [
       8474150,
       8476456,
@@ -21738,7 +21738,7 @@
     ]
   },
   "skaters_CHI": {
-    "fetched": "2026-12-10T20:37:11Z",
+    "fetched": "2026-12-10T20:57:17Z",
     "value": [
       8474013,
       8474141,
@@ -21931,7 +21931,7 @@
     ]
   },
   "skaters_NYI": {
-    "fetched": "2026-12-10T20:37:11Z",
+    "fetched": "2026-12-10T20:57:17Z",
     "value": [
       8475151,
       8475170,
@@ -22048,7 +22048,7 @@
     ]
   },
   "skaters_SEA": {
-    "fetched": "2026-12-10T20:37:11Z",
+    "fetched": "2026-12-10T20:57:17Z",
     "value": [
       8474586,
       8476457,
@@ -22133,7 +22133,7 @@
     ]
   },
   "skaters_TBL": {
-    "fetched": "2026-12-10T20:37:11Z",
+    "fetched": "2026-12-10T20:57:17Z",
     "value": [
       8474151,
       8474590,
@@ -22195,7 +22195,7 @@
     ]
   },
   "skaters_UTA": {
-    "fetched": "2026-12-10T20:37:11Z",
+    "fetched": "2026-12-10T20:57:17Z",
     "value": [
       8475314,
       8476389,
@@ -22223,7 +22223,7 @@
     ]
   },
   "skaters_VAN": {
-    "fetched": "2026-12-10T20:37:11Z",
+    "fetched": "2026-12-10T20:57:17Z",
     "value": [
       8474568,
       8475848,
@@ -22307,7 +22307,7 @@
     ]
   },
   "skaters_WSH": {
-    "fetched": "2026-12-10T20:37:11Z",
+    "fetched": "2026-12-10T20:57:17Z",
     "value": [
       8471214,
       8476432,
