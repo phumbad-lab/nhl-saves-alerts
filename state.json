@@ -912,7 +912,7 @@
     }
   },
   "corrections_checked": "2026-12-10",
-  "credits_remaining": 18156,
+  "credits_remaining": 18155,
   "events": {
     "027ce7222f959cf0edd896132754de3b": {
       "commence_time": "2026-12-11T00:10:00Z",
@@ -1449,8 +1449,19 @@
     },
     "fdc77c491b14b9cce2d565849c6b7bf9": {
       "commence_time": "2026-12-11T00:10:00Z",
-      "last_paid_check": null,
-      "lines": {},
+      "h2h_sent": true,
+      "last_paid_check": "2026-12-10T13:37:12Z",
+      "lines": {
+        "fanduel": {
+          "Jacob Fowler": {
+            "over": -118,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632830203&selectionId=92532103",
+            "point": 23.5,
+            "under": -112,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632830203&selectionId=92532105"
+          }
+        }
+      },
       "matchup": "Anaheim Ducks @ Montr\u00e9al Canadiens"
     },
     "ff2137dfd6aad32ac9b777e5ae5fafad": {
@@ -6422,6 +6433,39 @@
         "MIN",
         29,
         40
+      ]
+    ]
+  },
+  "h2h_ANA-MTL": {
+    "fetched": "2026-12-10T13:37:12Z",
+    "value": [
+      [
+        "2026-03-15",
+        "ANA",
+        "MTL",
+        28,
+        30
+      ],
+      [
+        "2026-03-06",
+        "MTL",
+        "ANA",
+        28,
+        33
+      ],
+      [
+        "2025-02-02",
+        "MTL",
+        "ANA",
+        23,
+        22
+      ],
+      [
+        "2024-12-09",
+        "ANA",
+        "MTL",
+        29,
+        21
       ]
     ]
   },
@@ -17178,6 +17222,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-10T13:37:12Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -19182,7 +19227,7 @@
     "title": "TheSaveMan"
   },
   "roster_ANA": {
-    "fetched": "2026-12-08T14:56:11Z",
+    "fetched": "2026-12-10T13:37:12Z",
     "value": [
       "Lukas Dostal",
       "Ville Husso"
@@ -19284,7 +19329,7 @@
     ]
   },
   "roster_MTL": {
-    "fetched": "2026-12-08T14:57:12Z",
+    "fetched": "2026-12-10T13:37:12Z",
     "value": [
       "Jakub Dobes",
       "Jacob Fowler"
@@ -19780,6 +19825,12 @@
       "book": "FD",
       "event_id": "9d1fd3f54c81ab258ef6e2ffb752b346",
       "goalie": "Yaroslav Askarov"
+    },
+    "2617": {
+      "at": "2026-12-10T13:37:12Z",
+      "book": null,
+      "event_id": "fdc77c491b14b9cce2d565849c6b7bf9",
+      "goalie": "Jacob Fowler"
     }
   },
   "shot_stats": {
