@@ -1360,7 +1360,8 @@ def build_messages(event, new_pairs, current, m=None, sides=None, abbrevs=None, 
         VGK L5 For: 32LAK, 43TOR, 28@SEA, 28@VAN, 30ANA (2nd most 33.0)
         LAK L4 Against: 32@VGK, 30FLA, 25@SJS, 29@COL (9th most 29.0)
     A goalie already alerted who shows up at the other book gets one line:
-        Kuemper (LAK) 26.5 OVER · 10:10PM (FD added)"""
+        Kuemper (LAK) 26.5 OVER O/U · 10:10PM (FD added)
+        DK 25.5 OVER O/U(-125)          <- the other book's line too (owner Dec 10)"""
     sides, abbrevs = sides or {}, abbrevs or {}
     ab = {s: abbrevs.get(team_key(event[f"{s}_team"])) or nickname(event[f"{s}_team"])
           for s in ("away", "home")}
@@ -1410,6 +1411,14 @@ def build_messages(event, new_pairs, current, m=None, sides=None, abbrevs=None, 
         text = (f"{who_} {ln.get('point')}{tag}{' 🍀' if better else ''} · {when} "
                 f"({BOOK_SHORT.get(book, book)} added)" + (f" {reminder}" if reminder else "")
                 + (f" ({PLAY_TEXT[c]})" if (c := play_call(g, ln, side)) else ""))
+        # Owner Dec 10: the first book's line too, tag + linked O/U, so he doesn't scroll up to bet it
+        for ob in sorted(b for b in current if b != book):
+            oln = current.get(ob, {}).get(player) or {}
+            if oln.get("point") is None:
+                continue
+            otag = target_tag(g["saves"] if g else None, oln.get("point"),
+                              g["delta"] if g else None, side, ctx, oln)
+            text += f"\n{BOOK_SHORT.get(ob, ob)} {oln.get('point')}{otag}"
         msgs.append((text, player, book))
     return msgs
 
