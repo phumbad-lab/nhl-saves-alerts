@@ -1,5 +1,15 @@
 {
   "channel_posts": {
+    "027ce7222f959cf0edd896132754de3b|Colten Ellis": {
+      "alt": {},
+      "lines": {
+        "FD": 22.5
+      },
+      "mid": 567,
+      "side": "OVER",
+      "start": "2026-12-11T00:10:00Z",
+      "text": "Ellis (BUF) - EDM@BUF 7:10PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.632861245&selectionId=90265835\u0004o22.5\u0005"
+    },
     "1d1338a5a4c07d81b0447543512eebc0|Connor Hellebuyck": {
       "alt": {
         "FD": 22.5
@@ -38,32 +48,6 @@
       "side": "OVER",
       "start": "2026-12-08T02:10:00Z",
       "text": "Merilainen (VAN) - WSH@VAN 9:10PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.631992788&selectionId=78174825\u0004o23.5\u0005"
-    },
-    "58e8095f55f85cef7bb391345102317a|Lukas Dostal": {
-      "alt": {
-        "FD": 21.5
-      },
-      "done": true,
-      "lines": {
-        "DK": 21.5
-      },
-      "mid": 510,
-      "side": "OVER",
-      "start": "2026-12-07T01:10:00Z",
-      "text": "Dostal (ANA) - WPG@ANA 8:10PM\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA395561722%232394821596_13L42133Q1-659212771Q20\u0004o21.5\u0005"
-    },
-    "58e8095f55f85cef7bb391345102317a|Stuart Skinner": {
-      "alt": {
-        "FD": 26.5
-      },
-      "done": true,
-      "lines": {
-        "DK": 27.5
-      },
-      "mid": 509,
-      "side": "UNDER",
-      "start": "2026-12-07T01:10:00Z",
-      "text": "Skinner (WPG) - WPG@ANA 8:10PM\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA395679241%232395801518_15L42133Q1-941301704Q20\u0004u27.5\u0005"
     },
     "5a63a7925601135e1eca6f91ec27cda6|Nikke Kokko": {
       "alt": {},
@@ -17282,7 +17266,6 @@
     },
     "NYI:8476917": {
       "alerted": false,
-      "missing_since": "2026-12-10T15:45:17Z",
       "out_at": null,
       "player": {
         "first": "Adam",
@@ -17336,7 +17319,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-10T15:45:17Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -21860,6 +21842,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088385,
+  "tg_offset": 69088386,
   "watch": {}
 }
