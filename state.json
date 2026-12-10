@@ -898,7 +898,7 @@
     }
   },
   "corrections_checked": "2026-12-10",
-  "credits_remaining": 18112,
+  "credits_remaining": 18110,
   "events": {
     "027ce7222f959cf0edd896132754de3b": {
       "commence_time": "2026-12-11T00:10:00Z",
@@ -1521,7 +1521,7 @@
     "f5f6ac810876c8f95af2db0717fdce20": {
       "commence_time": "2026-12-11T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-10T16:29:15Z",
+      "last_paid_check": "2026-12-10T16:45:23Z",
       "lines": {
         "draftkings": {
           "Ilya Sorokin": {
@@ -1533,11 +1533,18 @@
           }
         },
         "fanduel": {
-          "Ilya Sorokin": {
-            "over": -102,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632843330&selectionId=75039652",
+          "Dustin Wolf": {
+            "over": -132,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632874025&selectionId=74079401",
             "point": 24.5,
-            "under": -130,
+            "under": 100,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632874025&selectionId=74079383"
+          },
+          "Ilya Sorokin": {
+            "over": -132,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632843330&selectionId=75039652",
+            "point": 23.5,
+            "under": 100,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632843330&selectionId=75039651"
           }
         }
@@ -1547,7 +1554,7 @@
     "fdc77c491b14b9cce2d565849c6b7bf9": {
       "commence_time": "2026-12-11T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-10T16:29:15Z",
+      "last_paid_check": "2026-12-10T16:45:23Z",
       "lines": {
         "draftkings": {
           "Jacob Fowler": {
@@ -19996,12 +20003,18 @@
       "book": "DK",
       "event_id": "75b087a69cf460a1ba455cafe487b7d9",
       "goalie": "Linus Ullmark"
+    },
+    "2632": {
+      "at": "2026-12-10T16:45:23Z",
+      "book": null,
+      "event_id": "f5f6ac810876c8f95af2db0717fdce20",
+      "goalie": "Dustin Wolf"
     }
   },
   "shot_stats": {
     "adjusted": true,
     "avg_shots": 27.27,
-    "fetched": "2026-12-10T10:44:46Z",
+    "fetched": "2026-12-10T16:45:23Z",
     "raw": {
       "anaheimducks": {
         "sa": 25.625,
@@ -20041,7 +20054,7 @@
       },
       "detroitredwings": {
         "sa": 25.33333,
-        "sf": 28.03333
+        "sf": 28.0
       },
       "edmontonoilers": {
         "sa": 26.90909,
@@ -20068,7 +20081,7 @@
         "sf": 27.12903
       },
       "newjerseydevils": {
-        "sa": 26.03125,
+        "sa": 26.0,
         "sf": 32.40625
       },
       "newyorkislanders": {
@@ -21271,7 +21284,7 @@
     ]
   },
   "skaters_COL": {
-    "fetched": "2026-12-10T10:44:46Z",
+    "fetched": "2026-12-10T16:45:23Z",
     "value": [
       8470613,
       8475172,
@@ -21463,9 +21476,8 @@
     ]
   },
   "skaters_NYR": {
-    "fetched": "2026-12-10T10:44:46Z",
+    "fetched": "2026-12-10T16:45:23Z",
     "value": [
-      8475413,
       8475765,
       8476459,
       8476468,
