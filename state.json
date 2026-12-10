@@ -17402,6 +17402,7 @@
   "injuries": {
     "ANA:8478873": {
       "alerted": false,
+      "missing_since": "2026-12-10T19:22:12Z",
       "out_at": "2026-12-10T19:21:11Z",
       "player": {
         "first": "Troy",
@@ -17589,6 +17590,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-10T19:22:12Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
