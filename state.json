@@ -920,7 +920,7 @@
     }
   },
   "corrections_checked": "2026-12-10",
-  "credits_remaining": 18094,
+  "credits_remaining": 18093,
   "events": {
     "027ce7222f959cf0edd896132754de3b": {
       "commence_time": "2026-12-11T00:10:00Z",
@@ -1073,8 +1073,19 @@
     },
     "456ee3d3fa53a44da6a036690af83fd9": {
       "commence_time": "2026-12-11T02:10:00Z",
-      "last_paid_check": null,
-      "lines": {},
+      "h2h_sent": true,
+      "last_paid_check": "2026-12-10T17:23:10Z",
+      "lines": {
+        "fanduel": {
+          "Leevi Merilainen": {
+            "over": -114,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632886364&selectionId=78174825",
+            "point": 23.5,
+            "under": -114,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632886364&selectionId=78174826"
+          }
+        }
+      },
       "matchup": "Nashville Predators @ Vancouver Canucks"
     },
     "51d55e7630fd75c1ff380a99dd23da3e": {
@@ -14999,6 +15010,39 @@
       ]
     ]
   },
+  "h2h_NSH-VAN": {
+    "fetched": "2026-12-10T17:23:10Z",
+    "value": [
+      [
+        "2026-03-12",
+        "NSH",
+        "VAN",
+        19,
+        27
+      ],
+      [
+        "2025-11-03",
+        "VAN",
+        "NSH",
+        36,
+        29
+      ],
+      [
+        "2025-10-23",
+        "VAN",
+        "NSH",
+        22,
+        35
+      ],
+      [
+        "2025-01-29",
+        "VAN",
+        "NSH",
+        22,
+        32
+      ]
+    ]
+  },
   "h2h_NSH-VGK": {
     "fetched": "2026-11-13T19:13:18Z",
     "value": [
@@ -17400,6 +17444,7 @@
     "NYR:8476459": {
       "activated": "2026-12-09T19:12:11Z",
       "alerted": true,
+      "missing_since": "2026-12-10T17:23:10Z",
       "off_roster": true,
       "out_at": "2026-12-08T20:39:10Z",
       "player": {
@@ -17435,7 +17480,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-10T17:22:16Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -19556,7 +19600,7 @@
     ]
   },
   "roster_NSH": {
-    "fetched": "2026-12-08T15:01:13Z",
+    "fetched": "2026-12-10T17:23:10Z",
     "value": [
       "Justus Annunen",
       "Juuse Saros"
@@ -19643,7 +19687,7 @@
     ]
   },
   "roster_VAN": {
-    "fetched": "2026-12-07T18:05:12Z",
+    "fetched": "2026-12-10T17:23:10Z",
     "value": [
       "Thatcher Demko",
       "Kevin Lankinen",
@@ -20110,6 +20154,12 @@
       "book": null,
       "event_id": "6dacdae4979ae754c7a39c8bde25ff46",
       "goalie": "Drew Commesso"
+    },
+    "2644": {
+      "at": "2026-12-10T17:23:10Z",
+      "book": null,
+      "event_id": "456ee3d3fa53a44da6a036690af83fd9",
+      "goalie": "Leevi Merilainen"
     }
   },
   "shot_stats": {
