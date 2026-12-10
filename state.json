@@ -892,7 +892,7 @@
     }
   },
   "corrections_checked": "2026-12-09",
-  "credits_remaining": 18190,
+  "credits_remaining": 18189,
   "events": {
     "027ce7222f959cf0edd896132754de3b": {
       "commence_time": "2026-12-11T00:10:00Z",
@@ -17174,7 +17174,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-10T00:39:12Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -19412,24 +19411,6 @@
     ]
   },
   "sent": {
-    "2497": {
-      "at": "2026-12-07T00:40:17Z",
-      "book": "FD",
-      "event_id": "58e8095f55f85cef7bb391345102317a",
-      "goalie": "Stuart Skinner"
-    },
-    "2498": {
-      "at": "2026-12-07T00:40:17Z",
-      "book": null,
-      "event_id": "cf6055f70698c0f9d6223f6a4dc1302e",
-      "goalie": "Nikke Kokko"
-    },
-    "2499": {
-      "at": "2026-12-07T00:40:17Z",
-      "book": "FD",
-      "event_id": "cf6055f70698c0f9d6223f6a4dc1302e",
-      "goalie": "Ukko-Pekka Luukkonen"
-    },
     "2506": {
       "at": "2026-12-07T15:27:10Z",
       "book": null,
