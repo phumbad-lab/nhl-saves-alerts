@@ -898,7 +898,7 @@
     }
   },
   "corrections_checked": "2026-12-10",
-  "credits_remaining": 18115,
+  "credits_remaining": 18114,
   "events": {
     "027ce7222f959cf0edd896132754de3b": {
       "commence_time": "2026-12-11T00:10:00Z",
@@ -929,7 +929,7 @@
     "1b64dc41da9a0ffa7652f67a674cf87d": {
       "commence_time": "2026-12-11T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-10T16:23:12Z",
+      "last_paid_check": "2026-12-10T16:39:17Z",
       "lines": {
         "fanduel": {
           "Jet Greaves": {
@@ -17345,6 +17345,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-10T16:39:17Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
