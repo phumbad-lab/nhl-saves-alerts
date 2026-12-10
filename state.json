@@ -12,6 +12,16 @@
       "start": "2026-12-11T00:10:00Z",
       "text": "Ellis (BUF) - EDM@BUF 7:10PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.632861245&selectionId=90265835\u0004o22.5\u0005"
     },
+    "1b64dc41da9a0ffa7652f67a674cf87d|Filip Gustavsson": {
+      "alt": {},
+      "lines": {
+        "FD": 24.5
+      },
+      "mid": 570,
+      "side": "UNDER",
+      "start": "2026-12-11T00:10:00Z",
+      "text": "Gustavsson (MIN) - MIN@CBJ 7:10PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.632875597&selectionId=74880673\u0004u24.5\u0005"
+    },
     "1d1338a5a4c07d81b0447543512eebc0|Connor Hellebuyck": {
       "alt": {
         "FD": 22.5
@@ -21914,6 +21924,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088388,
+  "tg_offset": 69088389,
   "watch": {}
 }
