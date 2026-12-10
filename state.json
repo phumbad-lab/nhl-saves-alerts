@@ -50,6 +50,16 @@
       "start": "2026-12-10T00:10:00Z",
       "text": "Tarasov (DET) - DET@NJD 7:10PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.632579414&selectionId=74979848\u0004u26.5\u0005"
     },
+    "2710c71fe10ea21bfbc69e8c247a63fb|Karel Vejmelka": {
+      "alt": {},
+      "lines": {
+        "FD": 20.5
+      },
+      "mid": 572,
+      "side": "OVER",
+      "start": "2026-12-11T02:10:00Z",
+      "text": "Vejmelka (UTA) - STL@UTA 9:10PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.632892372&selectionId=75028426\u0004o20.5\u0005"
+    },
     "573d9b8ae3e2f618032243b97266ea81|Leevi Merilainen": {
       "alt": {
         "DK": 24.5
@@ -17505,7 +17515,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-10T17:55:15Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -22094,6 +22103,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088389,
+  "tg_offset": 69088390,
   "watch": {}
 }
