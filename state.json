@@ -898,12 +898,12 @@
     }
   },
   "corrections_checked": "2026-12-10",
-  "credits_remaining": 18110,
+  "credits_remaining": 18108,
   "events": {
     "027ce7222f959cf0edd896132754de3b": {
       "commence_time": "2026-12-11T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-10T16:33:11Z",
+      "last_paid_check": "2026-12-10T16:48:12Z",
       "lines": {
         "draftkings": {
           "Colten Ellis": {
@@ -916,11 +916,18 @@
         },
         "fanduel": {
           "Colten Ellis": {
-            "over": -125,
+            "over": -120,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632861245&selectionId=90265835",
             "point": 22.5,
-            "under": -106,
+            "under": -110,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632861245&selectionId=90265834"
+          },
+          "Tristan Jarry": {
+            "over": -118,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632875941&selectionId=74843127",
+            "point": 23.5,
+            "under": -112,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632875941&selectionId=74843126"
           }
         }
       },
@@ -1197,14 +1204,14 @@
     "6dacdae4979ae754c7a39c8bde25ff46": {
       "commence_time": "2026-12-11T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-10T16:32:11Z",
+      "last_paid_check": "2026-12-10T16:48:12Z",
       "lines": {
         "draftkings": {
           "Nico Daws": {
-            "over": -115,
+            "over": -120,
             "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA396703078%232400431994_13L42133Q1-659212771Q20",
             "point": 21.5,
-            "under": -115,
+            "under": -110,
             "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA396703078%232400431995_15L42133Q1888607062Q20"
           }
         },
@@ -20008,6 +20015,12 @@
       "book": null,
       "event_id": "f5f6ac810876c8f95af2db0717fdce20",
       "goalie": "Dustin Wolf"
+    },
+    "2633": {
+      "at": "2026-12-10T16:48:12Z",
+      "book": null,
+      "event_id": "027ce7222f959cf0edd896132754de3b",
+      "goalie": "Tristan Jarry"
     }
   },
   "shot_stats": {
