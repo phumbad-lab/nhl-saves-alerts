@@ -17317,6 +17317,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-10T15:36:12Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -19554,12 +19555,6 @@
     ]
   },
   "sent": {
-    "2507": {
-      "at": "2026-12-07T15:35:15Z",
-      "book": null,
-      "event_id": "9d93c623423eec36efdac5ce24a6d018",
-      "goalie": "Connor Hellebuyck"
-    },
     "2508": {
       "at": "2026-12-07T15:56:11Z",
       "book": null,
