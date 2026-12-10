@@ -17400,7 +17400,6 @@
     "NYR:8476459": {
       "activated": "2026-12-09T19:12:11Z",
       "alerted": true,
-      "missing_since": "2026-12-10T17:21:11Z",
       "off_roster": true,
       "out_at": "2026-12-08T20:39:10Z",
       "player": {
@@ -17436,6 +17435,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-10T17:22:16Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
