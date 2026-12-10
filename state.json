@@ -17400,6 +17400,7 @@
     "NYR:8476459": {
       "activated": "2026-12-09T19:12:11Z",
       "alerted": true,
+      "missing_since": "2026-12-10T17:21:11Z",
       "off_roster": true,
       "out_at": "2026-12-08T20:39:10Z",
       "player": {
