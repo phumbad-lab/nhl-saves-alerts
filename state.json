@@ -912,12 +912,23 @@
     }
   },
   "corrections_checked": "2026-12-10",
-  "credits_remaining": 18141,
+  "credits_remaining": 18140,
   "events": {
     "027ce7222f959cf0edd896132754de3b": {
       "commence_time": "2026-12-11T00:10:00Z",
-      "last_paid_check": null,
-      "lines": {},
+      "h2h_sent": true,
+      "last_paid_check": "2026-12-10T15:32:11Z",
+      "lines": {
+        "fanduel": {
+          "Colten Ellis": {
+            "over": -130,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632861245&selectionId=90265835",
+            "point": 22.5,
+            "under": -102,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632861245&selectionId=90265834"
+          }
+        }
+      },
       "matchup": "Edmonton Oilers @ Buffalo Sabres"
     },
     "1b64dc41da9a0ffa7652f67a674cf87d": {
@@ -7742,8 +7753,15 @@
     ]
   },
   "h2h_BUF-EDM": {
-    "fetched": "2026-12-01T11:57:11Z",
+    "fetched": "2026-12-10T15:32:11Z",
     "value": [
+      [
+        "2026-12-01",
+        "BUF",
+        "EDM",
+        31,
+        22
+      ],
       [
         "2025-12-09",
         "BUF",
@@ -7764,13 +7782,6 @@
         "BUF",
         34,
         23
-      ],
-      [
-        "2025-01-25",
-        "BUF",
-        "EDM",
-        41,
-        34
       ]
     ]
   },
@@ -17306,7 +17317,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-10T15:31:11Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -19325,7 +19335,7 @@
     ]
   },
   "roster_BUF": {
-    "fetched": "2026-12-06T16:31:13Z",
+    "fetched": "2026-12-10T15:32:11Z",
     "value": [
       "Colten Ellis",
       "Ukko-Pekka Luukkonen",
@@ -19384,7 +19394,7 @@
     ]
   },
   "roster_EDM": {
-    "fetched": "2026-12-08T15:02:12Z",
+    "fetched": "2026-12-10T15:32:11Z",
     "value": [
       "Frederik Andersen",
       "Tristan Jarry",
@@ -19939,6 +19949,12 @@
       "book": null,
       "event_id": "6dacdae4979ae754c7a39c8bde25ff46",
       "goalie": "Nico Daws"
+    },
+    "2623": {
+      "at": "2026-12-10T15:32:11Z",
+      "book": null,
+      "event_id": "027ce7222f959cf0edd896132754de3b",
+      "goalie": "Colten Ellis"
     }
   },
   "shot_stats": {
