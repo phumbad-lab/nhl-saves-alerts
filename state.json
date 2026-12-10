@@ -251,6 +251,16 @@
       "start": "2026-12-11T00:10:00Z",
       "text": "Fowler (MTL) - ANA@MTL 7:10PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.632830203&selectionId=92532105\u0004u23.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA396658521%232400681857_15L42133Q184490156Q20\u0004u23.5\u0005"
     },
+    "fdc77c491b14b9cce2d565849c6b7bf9|Ville Husso": {
+      "alt": {},
+      "lines": {
+        "FD": 22.5
+      },
+      "mid": 577,
+      "side": "OVER",
+      "start": "2026-12-11T00:10:00Z",
+      "text": "Husso (ANA) - ANA@MTL 7:10PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.632920303&selectionId=74880559\u0004o22.5\u0005"
+    },
     "ff2137dfd6aad32ac9b777e5ae5fafad|Linus Ullmark": {
       "alt": {
         "DK": 22.5
@@ -22312,6 +22322,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088393,
+  "tg_offset": 69088394,
   "watch": {}
 }
