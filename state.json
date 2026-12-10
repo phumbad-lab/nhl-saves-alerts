@@ -922,7 +922,7 @@
     }
   },
   "corrections_checked": "2026-12-10",
-  "credits_remaining": 18085,
+  "credits_remaining": 18084,
   "events": {
     "027ce7222f959cf0edd896132754de3b": {
       "commence_time": "2026-12-11T00:10:00Z",
@@ -1488,7 +1488,7 @@
     "b62920451369fd2629189d8714720a53": {
       "commence_time": "2026-12-11T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-10T17:28:11Z",
+      "last_paid_check": "2026-12-10T17:43:17Z",
       "lines": {
         "draftkings": {
           "Jacob Markstrom": {
@@ -17514,6 +17514,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-10T17:43:17Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
