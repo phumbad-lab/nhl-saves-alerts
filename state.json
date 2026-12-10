@@ -912,7 +912,7 @@
     }
   },
   "corrections_checked": "2026-12-10",
-  "credits_remaining": 18150,
+  "credits_remaining": 18148,
   "events": {
     "027ce7222f959cf0edd896132754de3b": {
       "commence_time": "2026-12-11T00:10:00Z",
@@ -1444,7 +1444,7 @@
     "f5f6ac810876c8f95af2db0717fdce20": {
       "commence_time": "2026-12-11T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-10T14:40:23Z",
+      "last_paid_check": "2026-12-10T14:56:15Z",
       "lines": {
         "draftkings": {
           "Ilya Sorokin": {
@@ -1470,7 +1470,7 @@
     "fdc77c491b14b9cce2d565849c6b7bf9": {
       "commence_time": "2026-12-11T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-10T14:41:12Z",
+      "last_paid_check": "2026-12-10T14:56:15Z",
       "lines": {
         "draftkings": {
           "Jacob Fowler": {
@@ -1483,10 +1483,10 @@
         },
         "fanduel": {
           "Jacob Fowler": {
-            "over": -118,
+            "over": -114,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632830203&selectionId=92532103",
             "point": 23.5,
-            "under": -112,
+            "under": -114,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632830203&selectionId=92532105"
           }
         }
@@ -17284,7 +17284,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-10T14:55:14Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
