@@ -922,12 +922,12 @@
     }
   },
   "corrections_checked": "2026-12-10",
-  "credits_remaining": 18088,
+  "credits_remaining": 18086,
   "events": {
     "027ce7222f959cf0edd896132754de3b": {
       "commence_time": "2026-12-11T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-10T17:20:21Z",
+      "last_paid_check": "2026-12-10T17:36:12Z",
       "lines": {
         "draftkings": {
           "Colten Ellis": {
@@ -1262,14 +1262,21 @@
     "6dacdae4979ae754c7a39c8bde25ff46": {
       "commence_time": "2026-12-11T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-10T17:20:21Z",
+      "last_paid_check": "2026-12-10T17:36:12Z",
       "lines": {
         "draftkings": {
+          "Drew Commesso": {
+            "over": -125,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA396862481%232400834003_13L42133Q1-1695742073Q20",
+            "point": 24.5,
+            "under": -110,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA396862481%232400834004_15L42133Q1731448625Q20"
+          },
           "Nico Daws": {
-            "over": -120,
+            "over": -105,
             "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA396703078%232400431994_13L42133Q1-659212771Q20",
             "point": 21.5,
-            "under": -110,
+            "under": -125,
             "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA396703078%232400431995_15L42133Q1888607062Q20"
           }
         },
@@ -1282,10 +1289,10 @@
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632882081&selectionId=74315237"
           },
           "Nico Daws": {
-            "over": 100,
+            "over": -132,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632860454&selectionId=79796961",
-            "point": 21.5,
-            "under": -132,
+            "point": 20.5,
+            "under": 100,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632860454&selectionId=79796960"
           }
         }
@@ -17507,6 +17514,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-10T17:36:12Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -20205,6 +20213,12 @@
       "book": "DK",
       "event_id": "ef46f626f7ee0898f088da67257069b8",
       "goalie": "Michael DiPietro"
+    },
+    "2648": {
+      "at": "2026-12-10T17:36:12Z",
+      "book": "DK",
+      "event_id": "6dacdae4979ae754c7a39c8bde25ff46",
+      "goalie": "Drew Commesso"
     }
   },
   "shot_stats": {
