@@ -4,6 +4,7 @@
       "alt": {
         "FD": 22.5
       },
+      "done": true,
       "lines": {
         "DK": 22.5
       },
@@ -16,6 +17,7 @@
       "alt": {
         "DK": 26.5
       },
+      "done": true,
       "lines": {
         "FD": 26.5
       },
@@ -292,6 +294,14 @@
     },
     "1b08f39f06abe1bee984e48e7724214d|Kevin Lankinen": {
       "d": "2026-12-05",
+      "r": "W"
+    },
+    "1d1338a5a4c07d81b0447543512eebc0|Connor Hellebuyck": {
+      "d": "2026-12-09",
+      "r": "W"
+    },
+    "1d1338a5a4c07d81b0447543512eebc0|Daniil Tarasov": {
+      "d": "2026-12-09",
       "r": "W"
     },
     "1f21bf798afede04880e7a391f3990ed|Jake Oettinger": {
@@ -17134,7 +17144,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-10T02:35:14Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -19133,7 +19142,12 @@
     ]
   },
   "low_credit_warned": false,
-  "night_graded": {},
+  "night_graded": {
+    "2026-12-09": [
+      "1d1338a5a4c07d81b0447543512eebc0|Connor Hellebuyck",
+      "1d1338a5a4c07d81b0447543512eebc0|Daniil Tarasov"
+    ]
+  },
   "picks_channel": {
     "id": -1004494282683,
     "title": "TheSaveMan"
