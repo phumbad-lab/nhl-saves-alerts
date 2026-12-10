@@ -980,7 +980,7 @@
     }
   },
   "corrections_checked": "2026-12-10",
-  "credits_remaining": 18015,
+  "credits_remaining": 18014,
   "events": {
     "027ce7222f959cf0edd896132754de3b": {
       "commence_time": "2026-12-11T00:10:00Z",
@@ -1449,9 +1449,16 @@
     "75b087a69cf460a1ba455cafe487b7d9": {
       "commence_time": "2026-12-11T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-10T20:33:11Z",
+      "last_paid_check": "2026-12-10T20:48:12Z",
       "lines": {
         "draftkings": {
+          "Carter Hart": {
+            "over": -130,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA396662994%232400385908_13L42133Q1-598579072Q20",
+            "point": 22.5,
+            "under": -105,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA396662994%232400385909_15L42133Q1874096526Q20"
+          },
           "Linus Ullmark": {
             "over": -115,
             "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA396663227%232399950307_13L42133Q1-1895367418Q20",
@@ -20472,6 +20479,12 @@
       "book": "DK",
       "event_id": "35dddd31c396b6cd5573b92259be43a0",
       "goalie": "Joey Daccord"
+    },
+    "2668": {
+      "at": "2026-12-10T20:48:12Z",
+      "book": "DK",
+      "event_id": "75b087a69cf460a1ba455cafe487b7d9",
+      "goalie": "Carter Hart"
     }
   },
   "shot_stats": {
