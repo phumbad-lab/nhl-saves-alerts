@@ -922,7 +922,7 @@
     }
   },
   "corrections_checked": "2026-12-10",
-  "credits_remaining": 18083,
+  "credits_remaining": 18081,
   "events": {
     "027ce7222f959cf0edd896132754de3b": {
       "commence_time": "2026-12-11T00:10:00Z",
@@ -1601,15 +1601,15 @@
     "ef46f626f7ee0898f088da67257069b8": {
       "commence_time": "2026-12-11T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-10T17:31:11Z",
+      "last_paid_check": "2026-12-10T17:46:12Z",
       "lines": {
         "draftkings": {
           "Michael DiPietro": {
             "over": -110,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA396859143%232400822782_13L42133Q1-389637312Q20",
-            "point": 25.5,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA396859143%232400842183_13L42133Q1-1695742073Q20",
+            "point": 24.5,
             "under": -120,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA396859143%232400822783_15L42133Q1458571637Q20"
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA396859143%232400842184_15L42133Q1731448625Q20"
           }
         },
         "fanduel": {
@@ -1667,14 +1667,14 @@
     "fdc77c491b14b9cce2d565849c6b7bf9": {
       "commence_time": "2026-12-11T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-10T17:31:11Z",
+      "last_paid_check": "2026-12-10T17:46:12Z",
       "lines": {
         "draftkings": {
           "Jacob Fowler": {
-            "over": -120,
+            "over": -115,
             "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA396658521%232400681856_13L42133Q1-1895367418Q20",
             "point": 23.5,
-            "under": -110,
+            "under": -115,
             "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA396658521%232400681857_15L42133Q184490156Q20"
           }
         },
@@ -17514,6 +17514,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-10T17:46:12Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
