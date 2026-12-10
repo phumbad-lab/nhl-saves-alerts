@@ -17307,24 +17307,6 @@
       "seen": "2026-11-13T02:08:11Z",
       "status": "OUT"
     },
-    "MTL:8476875": {
-      "alerted": true,
-      "missing_since": "2026-12-10T16:33:11Z",
-      "out_at": "2026-11-15T19:00:20Z",
-      "player": {
-        "first": "Mike",
-        "gp": 87,
-        "id": 8476875,
-        "last": "Matheson",
-        "pos": "D",
-        "role": "defense",
-        "shots": 130,
-        "sog": 1.5,
-        "toi": 24.1
-      },
-      "seen": "2026-11-14T17:13:10Z",
-      "status": "OUT"
-    },
     "NYI:8475151": {
       "alerted": true,
       "out_at": "2026-11-24T20:09:11Z",
