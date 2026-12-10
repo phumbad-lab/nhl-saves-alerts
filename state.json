@@ -912,7 +912,7 @@
     }
   },
   "corrections_checked": "2026-12-10",
-  "credits_remaining": 18152,
+  "credits_remaining": 18151,
   "events": {
     "027ce7222f959cf0edd896132754de3b": {
       "commence_time": "2026-12-11T00:10:00Z",
@@ -1444,8 +1444,17 @@
     "f5f6ac810876c8f95af2db0717fdce20": {
       "commence_time": "2026-12-11T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-10T14:25:13Z",
+      "last_paid_check": "2026-12-10T14:40:23Z",
       "lines": {
+        "draftkings": {
+          "Ilya Sorokin": {
+            "over": -105,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA396574711%232400715978_13L42133Q1-1695742073Q20",
+            "point": 24.5,
+            "under": -125,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA396574711%232400715979_15L42133Q1731448625Q20"
+          }
+        },
         "fanduel": {
           "Ilya Sorokin": {
             "over": -102,
@@ -17275,6 +17284,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-10T14:40:23Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -19895,6 +19905,12 @@
       "book": "DK",
       "event_id": "fdc77c491b14b9cce2d565849c6b7bf9",
       "goalie": "Jacob Fowler"
+    },
+    "2620": {
+      "at": "2026-12-10T14:40:23Z",
+      "book": "DK",
+      "event_id": "f5f6ac810876c8f95af2db0717fdce20",
+      "goalie": "Ilya Sorokin"
     }
   },
   "shot_stats": {
