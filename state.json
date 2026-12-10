@@ -912,7 +912,7 @@
     }
   },
   "corrections_checked": "2026-12-10",
-  "credits_remaining": 18146,
+  "credits_remaining": 18144,
   "events": {
     "027ce7222f959cf0edd896132754de3b": {
       "commence_time": "2026-12-11T00:10:00Z",
@@ -1351,8 +1351,19 @@
     },
     "b62920451369fd2629189d8714720a53": {
       "commence_time": "2026-12-11T00:10:00Z",
-      "last_paid_check": null,
-      "lines": {},
+      "h2h_sent": true,
+      "last_paid_check": "2026-12-10T15:24:12Z",
+      "lines": {
+        "fanduel": {
+          "Jacob Markstrom": {
+            "over": -114,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632859097&selectionId=74591079",
+            "point": 22.5,
+            "under": -114,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632859097&selectionId=74591081"
+          }
+        }
+      },
       "matchup": "Pittsburgh Penguins @ Florida Panthers"
     },
     "e511295228a2fac13688589fc8d92ba4": {
@@ -12637,8 +12648,15 @@
     ]
   },
   "h2h_FLA-PIT": {
-    "fetched": "2026-10-22T15:56:12Z",
+    "fetched": "2026-12-10T15:24:12Z",
     "value": [
+      [
+        "2026-10-22",
+        "FLA",
+        "PIT",
+        26,
+        22
+      ],
       [
         "2026-04-05",
         "FLA",
@@ -12659,13 +12677,6 @@
         "FLA",
         17,
         37
-      ],
-      [
-        "2025-03-23",
-        "PIT",
-        "FLA",
-        27,
-        31
       ]
     ]
   },
@@ -17284,7 +17295,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-10T15:22:12Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -19370,7 +19380,7 @@
     ]
   },
   "roster_FLA": {
-    "fetched": "2026-12-08T15:43:10Z",
+    "fetched": "2026-12-10T15:24:12Z",
     "value": [
       "Jacob Markstrom",
       "Akira Schmid"
@@ -19442,7 +19452,7 @@
     ]
   },
   "roster_PIT": {
-    "fetched": "2026-12-08T16:05:14Z",
+    "fetched": "2026-12-10T15:24:12Z",
     "value": [
       "Sergei Murashov",
       "Arturs Silovs"
@@ -19911,6 +19921,12 @@
       "book": "DK",
       "event_id": "f5f6ac810876c8f95af2db0717fdce20",
       "goalie": "Ilya Sorokin"
+    },
+    "2621": {
+      "at": "2026-12-10T15:24:12Z",
+      "book": null,
+      "event_id": "b62920451369fd2629189d8714720a53",
+      "goalie": "Jacob Markstrom"
     }
   },
   "shot_stats": {
