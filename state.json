@@ -970,7 +970,7 @@
     }
   },
   "corrections_checked": "2026-12-10",
-  "credits_remaining": 18022,
+  "credits_remaining": 18020,
   "events": {
     "027ce7222f959cf0edd896132754de3b": {
       "commence_time": "2026-12-11T00:10:00Z",
@@ -1141,7 +1141,7 @@
     "35dddd31c396b6cd5573b92259be43a0": {
       "commence_time": "2026-12-11T02:40:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-10T20:11:12Z",
+      "last_paid_check": "2026-12-10T20:26:12Z",
       "lines": {
         "draftkings": {
           "Logan Thompson": {
@@ -1150,6 +1150,15 @@
             "point": 20.5,
             "under": -105,
             "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA396682410%232400930515_15L42133Q1-1449474Q20"
+          }
+        },
+        "fanduel": {
+          "Joey Daccord": {
+            "over": -112,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632920631&selectionId=74979817",
+            "point": 24.5,
+            "under": -118,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632920631&selectionId=74979816"
           }
         }
       },
@@ -1204,7 +1213,7 @@
     "456ee3d3fa53a44da6a036690af83fd9": {
       "commence_time": "2026-12-11T02:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-10T20:11:12Z",
+      "last_paid_check": "2026-12-10T20:26:12Z",
       "lines": {
         "draftkings": {
           "Leevi Merilainen": {
@@ -17674,6 +17683,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-10T20:26:12Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -20420,6 +20430,12 @@
       "book": null,
       "event_id": "fdc77c491b14b9cce2d565849c6b7bf9",
       "goalie": "Ville Husso"
+    },
+    "2664": {
+      "at": "2026-12-10T20:26:12Z",
+      "book": null,
+      "event_id": "35dddd31c396b6cd5573b92259be43a0",
+      "goalie": "Joey Daccord"
     }
   },
   "shot_stats": {
