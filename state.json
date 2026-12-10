@@ -896,19 +896,19 @@
     }
   },
   "corrections_checked": "2026-12-10",
-  "credits_remaining": 18136,
+  "credits_remaining": 18135,
   "events": {
     "027ce7222f959cf0edd896132754de3b": {
       "commence_time": "2026-12-11T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-10T15:32:11Z",
+      "last_paid_check": "2026-12-10T15:47:12Z",
       "lines": {
         "fanduel": {
           "Colten Ellis": {
-            "over": -130,
+            "over": -125,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632861245&selectionId=90265835",
             "point": 22.5,
-            "under": -102,
+            "under": -106,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632861245&selectionId=90265834"
           }
         }
@@ -17266,6 +17266,7 @@
     },
     "NYI:8476917": {
       "alerted": false,
+      "missing_since": "2026-12-10T15:47:12Z",
       "out_at": null,
       "player": {
         "first": "Adam",
@@ -17319,6 +17320,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-10T15:47:12Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
