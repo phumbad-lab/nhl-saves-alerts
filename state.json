@@ -898,7 +898,7 @@
     }
   },
   "corrections_checked": "2026-12-10",
-  "credits_remaining": 18119,
+  "credits_remaining": 18117,
   "events": {
     "027ce7222f959cf0edd896132754de3b": {
       "commence_time": "2026-12-11T00:10:00Z",
@@ -1521,7 +1521,7 @@
     "f5f6ac810876c8f95af2db0717fdce20": {
       "commence_time": "2026-12-11T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-10T16:14:11Z",
+      "last_paid_check": "2026-12-10T16:29:15Z",
       "lines": {
         "draftkings": {
           "Ilya Sorokin": {
@@ -1547,14 +1547,14 @@
     "fdc77c491b14b9cce2d565849c6b7bf9": {
       "commence_time": "2026-12-11T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-10T16:14:11Z",
+      "last_paid_check": "2026-12-10T16:29:15Z",
       "lines": {
         "draftkings": {
           "Jacob Fowler": {
-            "over": -115,
+            "over": -120,
             "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA396658521%232400681856_13L42133Q1-1895367418Q20",
             "point": 23.5,
-            "under": -120,
+            "under": -110,
             "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA396658521%232400681857_15L42133Q184490156Q20"
           }
         },
@@ -17274,6 +17274,7 @@
     },
     "MTL:8476875": {
       "alerted": true,
+      "missing_since": "2026-12-10T16:29:15Z",
       "out_at": "2026-11-15T19:00:20Z",
       "player": {
         "first": "Mike",
@@ -17344,6 +17345,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-10T16:29:15Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
