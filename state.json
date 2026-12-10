@@ -898,7 +898,7 @@
     }
   },
   "corrections_checked": "2026-12-10",
-  "credits_remaining": 18127,
+  "credits_remaining": 18126,
   "events": {
     "027ce7222f959cf0edd896132754de3b": {
       "commence_time": "2026-12-11T00:10:00Z",
@@ -1223,8 +1223,17 @@
     "75b087a69cf460a1ba455cafe487b7d9": {
       "commence_time": "2026-12-11T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-10T15:57:12Z",
+      "last_paid_check": "2026-12-10T16:13:10Z",
       "lines": {
+        "draftkings": {
+          "Linus Ullmark": {
+            "over": -120,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA396663227%232399950307_13L42133Q1-1895367418Q20",
+            "point": 23.5,
+            "under": -115,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA396663227%232399950344_15L42133Q184490156Q20"
+          }
+        },
         "fanduel": {
           "Linus Ullmark": {
             "over": -128,
@@ -19997,6 +20006,12 @@
       "book": null,
       "event_id": "1b64dc41da9a0ffa7652f67a674cf87d",
       "goalie": "Jet Greaves"
+    },
+    "2630": {
+      "at": "2026-12-10T16:13:10Z",
+      "book": "DK",
+      "event_id": "75b087a69cf460a1ba455cafe487b7d9",
+      "goalie": "Linus Ullmark"
     }
   },
   "shot_stats": {
