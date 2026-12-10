@@ -17736,6 +17736,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-10T22:04:17Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -21617,7 +21618,7 @@
     "version": 5
   },
   "skaters_ANA": {
-    "fetched": "2026-12-10T21:43:11Z",
+    "fetched": "2026-12-10T22:04:17Z",
     "value": [
       8473986,
       8475798,
