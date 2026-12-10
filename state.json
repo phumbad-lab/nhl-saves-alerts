@@ -50,6 +50,18 @@
       "start": "2026-12-10T00:10:00Z",
       "text": "Tarasov (DET) - DET@NJD 7:10PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.632579414&selectionId=74979848\u0004u26.5\u0005"
     },
+    "2710c71fe10ea21bfbc69e8c247a63fb|Joel Hofer": {
+      "alt": {
+        "FD": 25.5
+      },
+      "lines": {
+        "DK": 26.5
+      },
+      "mid": 575,
+      "side": "UNDER",
+      "start": "2026-12-11T02:10:00Z",
+      "text": "Hofer (STL) - STL@UTA 9:10PM\n\ud83d\udc49 in at DK \u0003https://sportsbook.draftkings.com/?outcomes=0QA396677393%232400009157_15L42133Q11150106798Q20\u0004u26.5\u0005\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.632904318&selectionId=74882015\u0004u25.5\u0005"
+    },
     "2710c71fe10ea21bfbc69e8c247a63fb|Karel Vejmelka": {
       "alt": {
         "DK": 21.5
@@ -61,6 +73,18 @@
       "side": "OVER",
       "start": "2026-12-11T02:10:00Z",
       "text": "Vejmelka (UTA) - STL@UTA 9:10PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.632892372&selectionId=75028426\u0004o20.5\u0005"
+    },
+    "456ee3d3fa53a44da6a036690af83fd9|Leevi Merilainen": {
+      "alt": {
+        "DK": 25.5
+      },
+      "lines": {
+        "FD": 23.5
+      },
+      "mid": 576,
+      "side": "OVER",
+      "start": "2026-12-11T02:10:00Z",
+      "text": "Merilainen (VAN) - NSH@VAN 9:10PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.632886364&selectionId=78174825\u0004o23.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA396678838%232400689329_13L42133Q1-389637312Q20\u0004o25.5\u0005"
     },
     "573d9b8ae3e2f618032243b97266ea81|Leevi Merilainen": {
       "alt": {
@@ -22246,6 +22270,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088391,
+  "tg_offset": 69088393,
   "watch": {}
 }
