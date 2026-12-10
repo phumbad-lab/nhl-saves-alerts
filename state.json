@@ -896,7 +896,7 @@
     }
   },
   "corrections_checked": "2026-12-10",
-  "credits_remaining": 18135,
+  "credits_remaining": 18134,
   "events": {
     "027ce7222f959cf0edd896132754de3b": {
       "commence_time": "2026-12-11T00:10:00Z",
@@ -1367,7 +1367,7 @@
     "b62920451369fd2629189d8714720a53": {
       "commence_time": "2026-12-11T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-10T15:40:16Z",
+      "last_paid_check": "2026-12-10T15:56:12Z",
       "lines": {
         "draftkings": {
           "Jacob Markstrom": {
@@ -17320,7 +17320,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-10T15:55:15Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -19558,12 +19557,6 @@
     ]
   },
   "sent": {
-    "2508": {
-      "at": "2026-12-07T15:56:11Z",
-      "book": null,
-      "event_id": "ff0a8c2b49b00276753ddd05aeb56f7e",
-      "goalie": "Andrei Vasilevskiy"
-    },
     "2509": {
       "at": "2026-12-07T16:05:17Z",
       "book": null,
