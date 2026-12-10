@@ -912,7 +912,7 @@
     }
   },
   "corrections_checked": "2026-12-10",
-  "credits_remaining": 18148,
+  "credits_remaining": 18146,
   "events": {
     "027ce7222f959cf0edd896132754de3b": {
       "commence_time": "2026-12-11T00:10:00Z",
@@ -1444,7 +1444,7 @@
     "f5f6ac810876c8f95af2db0717fdce20": {
       "commence_time": "2026-12-11T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-10T14:56:15Z",
+      "last_paid_check": "2026-12-10T15:12:12Z",
       "lines": {
         "draftkings": {
           "Ilya Sorokin": {
@@ -1470,7 +1470,7 @@
     "fdc77c491b14b9cce2d565849c6b7bf9": {
       "commence_time": "2026-12-11T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-10T14:56:15Z",
+      "last_paid_check": "2026-12-10T15:12:12Z",
       "lines": {
         "draftkings": {
           "Jacob Fowler": {
