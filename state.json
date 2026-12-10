@@ -932,7 +932,7 @@
     }
   },
   "corrections_checked": "2026-12-10",
-  "credits_remaining": 18076,
+  "credits_remaining": 18074,
   "events": {
     "027ce7222f959cf0edd896132754de3b": {
       "commence_time": "2026-12-11T00:10:00Z",
@@ -1629,7 +1629,7 @@
     "ef46f626f7ee0898f088da67257069b8": {
       "commence_time": "2026-12-11T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-10T17:46:12Z",
+      "last_paid_check": "2026-12-10T18:01:17Z",
       "lines": {
         "draftkings": {
           "Michael DiPietro": {
@@ -1695,7 +1695,7 @@
     "fdc77c491b14b9cce2d565849c6b7bf9": {
       "commence_time": "2026-12-11T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-10T17:46:12Z",
+      "last_paid_check": "2026-12-10T18:01:17Z",
       "lines": {
         "draftkings": {
           "Jacob Fowler": {
@@ -17522,6 +17522,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-10T18:01:17Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
