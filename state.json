@@ -912,7 +912,7 @@
     }
   },
   "corrections_checked": "2026-12-10",
-  "credits_remaining": 18137,
+  "credits_remaining": 18136,
   "events": {
     "027ce7222f959cf0edd896132754de3b": {
       "commence_time": "2026-12-11T00:10:00Z",
@@ -1191,8 +1191,17 @@
     "6dacdae4979ae754c7a39c8bde25ff46": {
       "commence_time": "2026-12-11T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-10T15:28:15Z",
+      "last_paid_check": "2026-12-10T15:44:12Z",
       "lines": {
+        "draftkings": {
+          "Nico Daws": {
+            "over": -115,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA396703078%232400431994_13L42133Q1-659212771Q20",
+            "point": 21.5,
+            "under": -115,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA396703078%232400431995_15L42133Q1888607062Q20"
+          }
+        },
         "fanduel": {
           "Nico Daws": {
             "over": -102,
@@ -19964,6 +19973,12 @@
       "book": "DK",
       "event_id": "b62920451369fd2629189d8714720a53",
       "goalie": "Jacob Markstrom"
+    },
+    "2625": {
+      "at": "2026-12-10T15:44:12Z",
+      "book": "DK",
+      "event_id": "6dacdae4979ae754c7a39c8bde25ff46",
+      "goalie": "Nico Daws"
     }
   },
   "shot_stats": {
