@@ -902,7 +902,7 @@
     }
   },
   "corrections_checked": "2026-12-09",
-  "credits_remaining": 18175,
+  "credits_remaining": 18174,
   "events": {
     "027ce7222f959cf0edd896132754de3b": {
       "commence_time": "2026-12-11T00:10:00Z",
@@ -1260,7 +1260,7 @@
       "matchup": "Toronto Maple Leafs @ Dallas Stars"
     },
     "9d1fd3f54c81ab258ef6e2ffb752b346": {
-      "commence_time": "2026-12-10T02:48:00Z",
+      "commence_time": "2026-12-10T02:55:00Z",
       "h2h_sent": true,
       "last_paid_check": "2026-12-09T23:01:12Z",
       "lines": {
@@ -17144,7 +17144,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-10T02:46:12Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
