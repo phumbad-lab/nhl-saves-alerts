@@ -17536,7 +17536,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-11T16:16:13Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -19774,12 +19773,6 @@
     ]
   },
   "sent": {
-    "2541": {
-      "at": "2026-12-08T16:17:11Z",
-      "book": "DK",
-      "event_id": "a9d633ad4335af2e4abfae217304bf20",
-      "goalie": "Nico Daws"
-    },
     "2543": {
       "at": "2026-12-08T16:30:21Z",
       "book": "DK",
