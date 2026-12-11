@@ -992,7 +992,7 @@
     }
   },
   "corrections_checked": "2026-12-11",
-  "credits_remaining": 17925,
+  "credits_remaining": 17923,
   "events": {
     "027ce7222f959cf0edd896132754de3b": {
       "commence_time": "2026-12-11T00:14:00Z",
@@ -1037,7 +1037,7 @@
     "07afdff9a3d27435fe0f66e6b6c563e5": {
       "commence_time": "2026-12-12T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-11T16:03:11Z",
+      "last_paid_check": "2026-12-11T16:18:16Z",
       "lines": {
         "draftkings": {
           "Daniil Tarasov": {
@@ -1489,7 +1489,7 @@
     "c2118d4a94590da00a033fa52ad00cf5": {
       "commence_time": "2026-12-12T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-11T16:03:11Z",
+      "last_paid_check": "2026-12-11T16:18:16Z",
       "lines": {
         "draftkings": {
           "Semyon Varlamov": {
@@ -17536,6 +17536,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-11T16:18:16Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
