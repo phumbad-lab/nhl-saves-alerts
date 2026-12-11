@@ -272,7 +272,7 @@
       "text": "Dostal (ANA) - ANA@OTT 7:10PM\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA396109304%232397617421_15L42133Q1458571637Q20\u0004u25.5\u0005"
     }
   },
-  "channel_recap_sent": "2026-12-10",
+  "channel_recap_sent": "2026-12-11",
   "channel_record": {
     "026d37181dd4ace0df7565d9b208ce7e|Dustin Wolf": {
       "d": "2026-10-30",
@@ -991,7 +991,7 @@
       "r": "W"
     }
   },
-  "corrections_checked": "2026-12-10",
+  "corrections_checked": "2026-12-11",
   "credits_remaining": 17946,
   "events": {
     "027ce7222f959cf0edd896132754de3b": {
@@ -5298,7 +5298,7 @@
     ]
   },
   "gl_8475151": {
-    "fetched": "2026-12-10T12:00:27Z",
+    "fetched": "2026-12-11T12:00:24Z",
     "value": [
       "2026-09-30",
       "2026-10-03",
@@ -6069,7 +6069,7 @@
     ]
   },
   "gl_8480860": {
-    "fetched": "2026-12-10T12:00:27Z",
+    "fetched": "2026-12-11T12:00:24Z",
     "value": [
       "2026-10-01",
       "2026-10-03",
@@ -6130,7 +6130,7 @@
     ]
   },
   "gl_8481604": {
-    "fetched": "2026-12-08T18:02:10Z",
+    "fetched": "2026-12-11T12:00:24Z",
     "value": [
       "2026-09-29",
       "2026-10-01",
@@ -17638,7 +17638,7 @@
     "WPG",
     "WSH"
   ],
-  "injury_update_sent": "2026-12-10",
+  "injury_update_sent": "2026-12-11",
   "keys_ANA": {
     "fetched": "2026-12-11T00:43:09Z",
     "value": [
@@ -19450,17 +19450,7 @@
     ]
   },
   "low_credit_warned": false,
-  "night_graded": {
-    "2026-12-10": [
-      "027ce7222f959cf0edd896132754de3b|Colten Ellis",
-      "1b64dc41da9a0ffa7652f67a674cf87d|Filip Gustavsson",
-      "fdc77c491b14b9cce2d565849c6b7bf9|Jacob Fowler",
-      "fdc77c491b14b9cce2d565849c6b7bf9|Ville Husso",
-      "f5f6ac810876c8f95af2db0717fdce20|Dustin Wolf",
-      "456ee3d3fa53a44da6a036690af83fd9|Leevi Merilainen",
-      "2710c71fe10ea21bfbc69e8c247a63fb|Karel Vejmelka"
-    ]
-  },
+  "night_graded": {},
   "picks_channel": {
     "id": -1004494282683,
     "title": "TheSaveMan"
