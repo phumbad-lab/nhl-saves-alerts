@@ -992,7 +992,7 @@
     }
   },
   "corrections_checked": "2026-12-11",
-  "credits_remaining": 17916,
+  "credits_remaining": 17914,
   "events": {
     "027ce7222f959cf0edd896132754de3b": {
       "commence_time": "2026-12-11T00:14:00Z",
@@ -1037,7 +1037,7 @@
     "07afdff9a3d27435fe0f66e6b6c563e5": {
       "commence_time": "2026-12-12T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-11T16:50:15Z",
+      "last_paid_check": "2026-12-11T17:05:15Z",
       "lines": {
         "draftkings": {
           "Daniil Tarasov": {
@@ -1046,6 +1046,15 @@
             "point": 21.5,
             "under": -105,
             "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA396871596%232401737148_15L42133Q1888607062Q20"
+          }
+        },
+        "fanduel": {
+          "Joonas Korpisalo": {
+            "over": -104,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633142634&selectionId=74802630",
+            "point": 25.5,
+            "under": -128,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633142634&selectionId=74802628"
           }
         }
       },
@@ -1495,9 +1504,16 @@
     "c2118d4a94590da00a033fa52ad00cf5": {
       "commence_time": "2026-12-12T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-11T16:50:15Z",
+      "last_paid_check": "2026-12-11T17:05:15Z",
       "lines": {
         "draftkings": {
+          "Brandon Bussi": {
+            "over": -110,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA397066802%232401814306_13L42133Q1-1959470774Q20",
+            "point": 20.5,
+            "under": -120,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA397066802%232401814307_15L42133Q1-1449474Q20"
+          },
           "Semyon Varlamov": {
             "over": -110,
             "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA396860514%232401687557_13L42133Q1827957987Q20",
@@ -20235,6 +20251,18 @@
       "book": null,
       "event_id": "4563ee054876f9ae7b70e88f7c86041f",
       "goalie": "Joseph Woll"
+    },
+    "2690": {
+      "at": "2026-12-11T17:05:15Z",
+      "book": null,
+      "event_id": "c2118d4a94590da00a033fa52ad00cf5",
+      "goalie": "Brandon Bussi"
+    },
+    "2691": {
+      "at": "2026-12-11T17:05:15Z",
+      "book": null,
+      "event_id": "07afdff9a3d27435fe0f66e6b6c563e5",
+      "goalie": "Joonas Korpisalo"
     }
   },
   "shot_stats": {
