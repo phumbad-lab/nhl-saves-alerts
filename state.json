@@ -1015,7 +1015,7 @@
     }
   },
   "corrections_checked": "2026-12-11",
-  "credits_remaining": 17895,
+  "credits_remaining": 17893,
   "events": {
     "027ce7222f959cf0edd896132754de3b": {
       "commence_time": "2026-12-11T00:14:00Z",
@@ -1066,7 +1066,7 @@
     "07afdff9a3d27435fe0f66e6b6c563e5": {
       "commence_time": "2026-12-12T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-11T18:54:11Z",
+      "last_paid_check": "2026-12-11T19:10:20Z",
       "lines": {
         "draftkings": {
           "Daniil Tarasov": {
@@ -1480,6 +1480,12 @@
       "lines": {},
       "matchup": "Pittsburgh Penguins @ Tampa Bay Lightning"
     },
+    "87338bd47177a7e0825e609914a42ca2": {
+      "commence_time": "2026-12-13T01:10:00Z",
+      "last_paid_check": null,
+      "lines": {},
+      "matchup": "St Louis Blues @ Dallas Stars"
+    },
     "9b364c91baaa73e1c8f6e30294dcaf0e": {
       "commence_time": "2026-12-13T00:10:00Z",
       "last_paid_check": null,
@@ -1581,7 +1587,7 @@
     "c2118d4a94590da00a033fa52ad00cf5": {
       "commence_time": "2026-12-12T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-11T18:54:11Z",
+      "last_paid_check": "2026-12-11T19:10:20Z",
       "lines": {
         "draftkings": {
           "Brandon Bussi": {
@@ -21511,7 +21517,7 @@
     ]
   },
   "skaters_CGY": {
-    "fetched": "2026-12-11T18:49:12Z",
+    "fetched": "2026-12-11T19:10:20Z",
     "value": [
       8474150,
       8476456,
@@ -21734,7 +21740,7 @@
     ]
   },
   "skaters_NYI": {
-    "fetched": "2026-12-11T18:49:12Z",
+    "fetched": "2026-12-11T19:10:20Z",
     "value": [
       8475151,
       8475170,
@@ -21763,7 +21769,7 @@
     ]
   },
   "skaters_NYR": {
-    "fetched": "2026-12-11T18:49:12Z",
+    "fetched": "2026-12-11T19:10:20Z",
     "value": [
       8475765,
       8476459,
