@@ -17692,7 +17692,7 @@
   ],
   "injury_update_sent": "2026-12-10",
   "keys_ANA": {
-    "fetched": "2026-12-10T12:42:12Z",
+    "fetched": "2026-12-11T00:43:09Z",
     "value": [
       {
         "first": "Cutter",
@@ -17752,7 +17752,7 @@
     ]
   },
   "keys_BOS": {
-    "fetched": "2026-12-10T12:42:12Z",
+    "fetched": "2026-12-11T00:43:09Z",
     "value": [
       {
         "first": "David",
@@ -17812,7 +17812,7 @@
     ]
   },
   "keys_BUF": {
-    "fetched": "2026-12-10T12:42:12Z",
+    "fetched": "2026-12-11T00:43:09Z",
     "value": [
       {
         "first": "Tage",
@@ -17861,7 +17861,7 @@
     ]
   },
   "keys_CAR": {
-    "fetched": "2026-12-10T12:42:12Z",
+    "fetched": "2026-12-11T00:43:09Z",
     "value": [
       {
         "first": "Seth",
@@ -17921,7 +17921,7 @@
     ]
   },
   "keys_CBJ": {
-    "fetched": "2026-12-10T12:42:12Z",
+    "fetched": "2026-12-11T00:43:09Z",
     "value": [
       {
         "first": "Zach",
@@ -17970,7 +17970,7 @@
     ]
   },
   "keys_CGY": {
-    "fetched": "2026-12-10T12:42:12Z",
+    "fetched": "2026-12-11T00:43:09Z",
     "value": [
       {
         "first": "Mikael",
@@ -18030,7 +18030,7 @@
     ]
   },
   "keys_CHI": {
-    "fetched": "2026-12-10T12:42:12Z",
+    "fetched": "2026-12-11T00:43:09Z",
     "value": [
       {
         "first": "Connor",
@@ -18090,7 +18090,7 @@
     ]
   },
   "keys_COL": {
-    "fetched": "2026-12-10T12:42:12Z",
+    "fetched": "2026-12-11T00:43:09Z",
     "value": [
       {
         "first": "Nathan",
@@ -18139,7 +18139,7 @@
     ]
   },
   "keys_DAL": {
-    "fetched": "2026-12-10T12:42:12Z",
+    "fetched": "2026-12-11T00:43:09Z",
     "value": [
       {
         "first": "Jason",
@@ -18199,7 +18199,7 @@
     ]
   },
   "keys_DET": {
-    "fetched": "2026-12-10T12:42:12Z",
+    "fetched": "2026-12-11T00:43:09Z",
     "value": [
       {
         "first": "Alex",
@@ -18208,7 +18208,7 @@
         "last": "DeBrincat",
         "pos": "R",
         "role": "shooter",
-        "shots": 389,
+        "shots": 388,
         "sog": 3.5,
         "toi": 18.8
       },
@@ -18259,7 +18259,7 @@
     ]
   },
   "keys_EDM": {
-    "fetched": "2026-12-10T12:42:12Z",
+    "fetched": "2026-12-11T00:43:09Z",
     "value": [
       {
         "first": "Connor",
@@ -18308,7 +18308,7 @@
     ]
   },
   "keys_FLA": {
-    "fetched": "2026-12-10T12:42:12Z",
+    "fetched": "2026-12-11T00:43:09Z",
     "value": [
       {
         "first": "Brady",
@@ -18368,7 +18368,7 @@
     ]
   },
   "keys_LAK": {
-    "fetched": "2026-12-10T12:42:12Z",
+    "fetched": "2026-12-11T00:43:09Z",
     "value": [
       {
         "first": "Adrian",
@@ -18428,7 +18428,7 @@
     ]
   },
   "keys_MIN": {
-    "fetched": "2026-12-10T12:42:12Z",
+    "fetched": "2026-12-11T00:43:09Z",
     "value": [
       {
         "first": "Matt",
@@ -18488,7 +18488,7 @@
     ]
   },
   "keys_MTL": {
-    "fetched": "2026-12-10T12:42:12Z",
+    "fetched": "2026-12-11T00:43:09Z",
     "value": [
       {
         "first": "Dylan",
@@ -18548,7 +18548,7 @@
     ]
   },
   "keys_NJD": {
-    "fetched": "2026-12-10T12:42:12Z",
+    "fetched": "2026-12-11T00:43:09Z",
     "value": [
       {
         "first": "Jack",
@@ -18597,7 +18597,7 @@
     ]
   },
   "keys_NSH": {
-    "fetched": "2026-12-10T12:42:12Z",
+    "fetched": "2026-12-11T00:43:09Z",
     "value": [
       {
         "first": "Filip",
@@ -18646,7 +18646,7 @@
     ]
   },
   "keys_NYI": {
-    "fetched": "2026-12-10T12:42:12Z",
+    "fetched": "2026-12-11T00:43:09Z",
     "value": [
       {
         "first": "Bo",
@@ -18695,7 +18695,7 @@
     ]
   },
   "keys_NYR": {
-    "fetched": "2026-12-10T12:42:12Z",
+    "fetched": "2026-12-11T00:43:09Z",
     "value": [
       {
         "first": "Pavel",
@@ -18755,7 +18755,7 @@
     ]
   },
   "keys_OTT": {
-    "fetched": "2026-12-10T12:42:12Z",
+    "fetched": "2026-12-11T00:43:09Z",
     "value": [
       {
         "first": "Dylan",
@@ -18815,7 +18815,7 @@
     ]
   },
   "keys_PHI": {
-    "fetched": "2026-12-10T12:42:12Z",
+    "fetched": "2026-12-11T00:43:09Z",
     "value": [
       {
         "first": "Owen",
@@ -18875,7 +18875,7 @@
     ]
   },
   "keys_PIT": {
-    "fetched": "2026-12-10T12:42:12Z",
+    "fetched": "2026-12-11T00:43:09Z",
     "value": [
       {
         "first": "Rickard",
@@ -18935,7 +18935,7 @@
     ]
   },
   "keys_SEA": {
-    "fetched": "2026-12-10T12:42:12Z",
+    "fetched": "2026-12-11T00:43:09Z",
     "value": [
       {
         "first": "Bobby",
@@ -18984,7 +18984,7 @@
     ]
   },
   "keys_SJS": {
-    "fetched": "2026-12-10T12:42:12Z",
+    "fetched": "2026-12-11T00:43:09Z",
     "value": [
       {
         "first": "Macklin",
@@ -19044,7 +19044,7 @@
     ]
   },
   "keys_STL": {
-    "fetched": "2026-12-10T12:42:12Z",
+    "fetched": "2026-12-11T00:43:09Z",
     "value": [
       {
         "first": "Dylan",
@@ -19104,7 +19104,7 @@
     ]
   },
   "keys_TBL": {
-    "fetched": "2026-12-10T12:42:12Z",
+    "fetched": "2026-12-11T00:43:09Z",
     "value": [
       {
         "first": "Brandon",
@@ -19164,7 +19164,7 @@
     ]
   },
   "keys_TOR": {
-    "fetched": "2026-12-10T12:42:12Z",
+    "fetched": "2026-12-11T00:43:09Z",
     "value": [
       {
         "first": "Auston",
@@ -19213,7 +19213,7 @@
     ]
   },
   "keys_UTA": {
-    "fetched": "2026-12-10T12:42:12Z",
+    "fetched": "2026-12-11T00:43:09Z",
     "value": [
       {
         "first": "Dylan",
@@ -19273,7 +19273,7 @@
     ]
   },
   "keys_VAN": {
-    "fetched": "2026-12-10T12:42:12Z",
+    "fetched": "2026-12-11T00:43:09Z",
     "value": [
       {
         "first": "Jake",
@@ -19333,7 +19333,7 @@
     ]
   },
   "keys_VGK": {
-    "fetched": "2026-12-10T12:42:12Z",
+    "fetched": "2026-12-11T00:43:09Z",
     "value": [
       {
         "first": "Jack",
@@ -19393,7 +19393,7 @@
     ]
   },
   "keys_WPG": {
-    "fetched": "2026-12-10T12:42:12Z",
+    "fetched": "2026-12-11T00:43:09Z",
     "value": [
       {
         "first": "Kyle",
@@ -19453,7 +19453,7 @@
     ]
   },
   "keys_WSH": {
-    "fetched": "2026-12-10T12:42:12Z",
+    "fetched": "2026-12-11T00:43:09Z",
     "value": [
       {
         "first": "Jakob",
