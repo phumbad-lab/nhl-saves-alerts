@@ -17526,6 +17526,8 @@
     "TBL:8476453": {
       "alerted": true,
       "out_at": "2026-12-09T17:43:11Z",
+      "pending": "DTD",
+      "pending_since": "2026-12-11T14:35:18Z",
       "player": {
         "first": "Nikita",
         "gp": 102,
@@ -17577,6 +17579,8 @@
     "VAN:8478498": {
       "alerted": true,
       "out_at": "2026-12-11T01:48:14Z",
+      "pending": "DTD",
+      "pending_since": "2026-12-11T14:35:18Z",
       "player": {
         "first": "Jake",
         "gp": 110,
