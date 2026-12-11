@@ -2171,6 +2171,11 @@ def process_replies(state, now):
             target = state["sent"].get(str((msg.get("reply_to_message") or {}).get("message_id")))
             watch_command(msg, words, rows, state, target, now)
             continue
+        if low in LATEST_WORDS:
+            rows = rows if rows is not None else load_picks()
+            for part in latest_lines(rows, state, now):
+                send_push(None, part, silent=True, reply_to=msg["message_id"])
+            continue
         if words and words[0].strip(".!:?") in SUMMARY_WORDS:
             rows = rows if rows is not None else load_picks()
             tg_reply(msg, plays_summary(rows, state, now, yesterday="yesterday" in words[1:]))
@@ -2841,6 +2846,116 @@ def handle_manual_lines(requests, events, state, stats, abbrevs, injuries, now):
         rec["lines"].setdefault(book, {})[player] = {"point": point, "over": None, "under": None, "manual": True}
         alert_new_lines(event, rec, {(book, player)}, known_before, matchup(event, stats), stats,
                         state, injuries, now)
+
+
+LATEST_WORDS = ("latest lines", "latest line", "latest", "lines")
+
+
+def latest_lines(rows, state, now):
+    """'latest lines' (owner Dec 11: "later in the day I go through each book and see where lines
+    have moved to along with prices to see if advantages have presented themselves"). Re-checks the
+    odds for every game today that hasn't started (1 credit each with lines) and lists every goalie
+    in puck-drop order:
+        CGY@PHI 7:10PM
+        Cooley (CGY) · 26.1 exp · 👉 in FD o23.5
+         FD 23.5 → 24.5  O-115 / U-115  OVER      <- first-alert line → now (just 'FD 24.5' if same)
+         DK 24.5  O-120 / U-110  NO EDGE           <- a book that posted later: its number now
+    O and U open the bet on the slip; the tag is at today's number. Owner-approved format: no
+    header line, no summary, no arrows/💲/🆕, no credits footer. Returns the message(s) to send."""
+    today = now.astimezone(LOCAL_TZ).date()
+    abbrevs = cached(state, "team_abbrevs", now, timedelta(days=1), load_abbrevs) or {}
+    events = sorted(((eid, rec) for eid, rec in state.get("events", {}).items()
+                     if parse_iso(rec["commence_time"]).astimezone(LOCAL_TZ).date() == today
+                     and parse_iso(rec["commence_time"]) > now),
+                    key=lambda x: (x[1]["commence_time"], x[1].get("matchup", "")))
+    head = f"📊 Latest lines · {now.astimezone(LOCAL_TZ).strftime('%-I:%M%p')}"
+    if not events:
+        return [head + "\n\nNo games left today."]
+    mine = [r for r in rows if r.get("date") == today.isoformat()]
+    blocks = []
+    for eid, rec in events:
+        ev = {"id": eid, "away_team": rec.get("away_team", ""), "home_team": rec.get("home_team", "")}
+        if not ev["away_team"] and " @ " in rec.get("matchup", ""):
+            ev["away_team"], ev["home_team"] = rec["matchup"].split(" @ ", 1)
+        ab = {sd: abbrevs.get(team_key(ev[f"{sd}_team"])) or nickname(ev[f"{sd}_team"]) for sd in ("away", "home")}
+        game = f"{ab['away']}@{ab['home']} {fmt_time(rec['commence_time'], now)}"
+        current = {}
+        if rec.get("lines"):
+            credits = state.get("credits_remaining")
+            if credits is None or credits >= MIN_CREDITS:
+                data, rem = api_get(f"/sports/{SPORT}/events/{eid}/odds", {
+                    "bookmakers": ",".join(BOOKS), "markets": MARKET,
+                    "oddsFormat": "american", "includeLinks": "true"})
+                if rem is not None:
+                    state["credits_remaining"] = rem
+                current = extract_lines(data)
+                for book, players in current.items():  # keep saved lines/links fresh (resend uses them)
+                    known = rec["lines"].get(book, {})
+                    for player, ln in players.items():
+                        if player in known:
+                            known[player] = ln
+                if current:
+                    rec["last_paid_check"] = iso(now)
+            else:
+                current = rec["lines"]
+        if not any(current.values()):
+            blocks.append(f"{game} · no lines yet")
+            continue
+        ev_rows = sorted((r for r in mine if r.get("event_id") == eid), key=lambda r: r.get("logged_at", ""))
+        goalies = []
+        for r in ev_rows:
+            if r["goalie"] not in goalies:
+                goalies.append(r["goalie"])
+        for book in sorted(current):
+            for g in current[book]:
+                if g not in goalies:
+                    goalies.append(g)
+        out = [game]
+        for g in goalies:
+            grows = [r for r in ev_rows if r["goalie"] == g]
+            team = next((r.get("team") for r in grows if r.get("team")), "")
+            side = "away" if team and team == ab["away"] else "home" if team and team == ab["home"] else None
+            exp = next((float(r["expected_saves"]) for r in grows if r.get("expected_saves")), None)
+            name = f"{last_name(g)} ({team})" if team else last_name(g)
+            bet = sorted((r for r in grows if r.get("taken") in ("OVER", "UNDER") and r.get("taken_line")),
+                         key=lambda r: r.get("taken_at", ""))
+            hdr = name + (f" · {exp:.1f} exp" if exp is not None else "")
+            if bet:
+                b0 = bet[0]
+                hdr += f" · 👉 in {b0['book']} {b0['taken'][0].lower()}{float(b0['taken_line']):g}"
+            out.append(hdr)
+            first = {}
+            for r in grows:
+                first.setdefault(r.get("book"), r.get("line"))
+            order = [bk for bk in first if bk]
+            for bk in list(BOOKS) + sorted(current):
+                if BOOK_SHORT.get(bk, bk) not in order:
+                    order.append(BOOK_SHORT.get(bk, bk))
+            for short in order:
+                full = next((k for k, v in BOOK_SHORT.items() if v == short), short)
+                ln = (current.get(full) or {}).get(g)
+                if not ln or ln.get("point") is None:
+                    out.append(f" {short} not up")
+                    continue
+                pt = float(ln["point"])
+                was = first.get(short)
+                num = f"{float(was):g} → {pt:g}" if was not in (None, "") and float(was) != pt else f"{pt:g}"
+                prices = (f"{link('O' + fmt_odds(ln.get('over')), ln.get('over_link'))} / "
+                          f"{link('U' + fmt_odds(ln.get('under')), ln.get('under_link'))}")
+                code = tag_code(exp, pt, side) if exp is not None else ""
+                out.append(f" {short} {num}  {prices}" + (f"  {TAG_LABELS[code]}" if code else ""))
+        blocks.append("\n".join(out))
+    # Telegram caps a message at 4096 characters (links count), so split between games
+    parts, cur = [], head
+    for blk in blocks:
+        trial = cur + "\n\n" + blk
+        if len(to_html(trial)) > 3900 and cur != head:
+            parts.append(cur)
+            cur = blk
+        else:
+            cur = trial
+    parts.append(cur)
+    return parts
 
 
 def refresh_lines(event, rec, state, now):
