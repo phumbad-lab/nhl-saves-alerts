@@ -982,7 +982,7 @@
     }
   },
   "corrections_checked": "2026-12-10",
-  "credits_remaining": 17960,
+  "credits_remaining": 17959,
   "events": {
     "027ce7222f959cf0edd896132754de3b": {
       "commence_time": "2026-12-11T00:14:00Z",
@@ -1205,7 +1205,7 @@
     "456ee3d3fa53a44da6a036690af83fd9": {
       "commence_time": "2026-12-11T02:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-11T00:50:18Z",
+      "last_paid_check": "2026-12-11T01:05:53Z",
       "lines": {
         "draftkings": {
           "Leevi Merilainen": {
@@ -17503,6 +17503,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-11T01:05:53Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -21821,7 +21822,7 @@
     ]
   },
   "skaters_SEA": {
-    "fetched": "2026-12-11T00:44:12Z",
+    "fetched": "2026-12-11T01:05:53Z",
     "value": [
       8474586,
       8476457,
@@ -21968,7 +21969,7 @@
     ]
   },
   "skaters_UTA": {
-    "fetched": "2026-12-11T00:44:12Z",
+    "fetched": "2026-12-11T01:05:53Z",
     "value": [
       8475314,
       8476389,
@@ -21996,7 +21997,7 @@
     ]
   },
   "skaters_VAN": {
-    "fetched": "2026-12-11T00:44:12Z",
+    "fetched": "2026-12-11T01:05:53Z",
     "value": [
       8474568,
       8475848,
@@ -22080,7 +22081,7 @@
     ]
   },
   "skaters_WSH": {
-    "fetched": "2026-12-11T00:44:12Z",
+    "fetched": "2026-12-11T01:05:53Z",
     "value": [
       8471214,
       8476432,
