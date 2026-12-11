@@ -17372,7 +17372,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-11T01:42:17Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -17442,6 +17441,8 @@
     "VAN:8478498": {
       "alerted": true,
       "out_at": "2026-12-07T18:52:10Z",
+      "pending": "OUT",
+      "pending_since": "2026-12-11T01:43:10Z",
       "player": {
         "first": "Jake",
         "gp": 110,
