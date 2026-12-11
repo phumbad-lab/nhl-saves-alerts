@@ -1015,7 +1015,7 @@
     }
   },
   "corrections_checked": "2026-12-11",
-  "credits_remaining": 17872,
+  "credits_remaining": 17870,
   "events": {
     "027ce7222f959cf0edd896132754de3b": {
       "commence_time": "2026-12-11T00:14:00Z",
@@ -1066,7 +1066,7 @@
     "07afdff9a3d27435fe0f66e6b6c563e5": {
       "commence_time": "2026-12-12T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-11T21:14:17Z",
+      "last_paid_check": "2026-12-11T21:30:19Z",
       "lines": {
         "draftkings": {
           "Daniil Tarasov": {
@@ -1085,6 +1085,13 @@
           }
         },
         "fanduel": {
+          "Daniil Tarasov": {
+            "over": -120,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633210047&selectionId=74979849",
+            "point": 21.5,
+            "under": -110,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633210047&selectionId=74979848"
+          },
           "Joonas Korpisalo": {
             "over": -104,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633142634&selectionId=74802630",
@@ -1639,7 +1646,7 @@
     "c2118d4a94590da00a033fa52ad00cf5": {
       "commence_time": "2026-12-12T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-11T21:14:17Z",
+      "last_paid_check": "2026-12-11T21:30:19Z",
       "lines": {
         "draftkings": {
           "Brandon Bussi": {
@@ -1655,6 +1662,22 @@
             "point": 28.5,
             "under": -120,
             "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA396860514%232401687558_15L42133Q1-245490255Q20"
+          }
+        },
+        "fanduel": {
+          "Brandon Bussi": {
+            "over": -122,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633209526&selectionId=89960228",
+            "point": 20.5,
+            "under": -108,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633209526&selectionId=89960227"
+          },
+          "Semyon Varlamov": {
+            "over": -114,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633209792&selectionId=74880666",
+            "point": 28.5,
+            "under": -114,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633209792&selectionId=74880667"
           }
         }
       },
@@ -20355,6 +20378,24 @@
       "book": "DK",
       "event_id": "095c22fcdc6cd93b03694aac1bb73274",
       "goalie": "Darcy Kuemper"
+    },
+    "2707": {
+      "at": "2026-12-11T21:30:19Z",
+      "book": "FD",
+      "event_id": "c2118d4a94590da00a033fa52ad00cf5",
+      "goalie": "Brandon Bussi"
+    },
+    "2708": {
+      "at": "2026-12-11T21:30:19Z",
+      "book": "FD",
+      "event_id": "c2118d4a94590da00a033fa52ad00cf5",
+      "goalie": "Semyon Varlamov"
+    },
+    "2709": {
+      "at": "2026-12-11T21:30:19Z",
+      "book": "FD",
+      "event_id": "07afdff9a3d27435fe0f66e6b6c563e5",
+      "goalie": "Daniil Tarasov"
     }
   },
   "shot_stats": {
