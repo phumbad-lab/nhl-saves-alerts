@@ -1015,7 +1015,7 @@
     }
   },
   "corrections_checked": "2026-12-11",
-  "credits_remaining": 17884,
+  "credits_remaining": 17883,
   "events": {
     "027ce7222f959cf0edd896132754de3b": {
       "commence_time": "2026-12-11T00:14:00Z",
@@ -1099,7 +1099,7 @@
     "095c22fcdc6cd93b03694aac1bb73274": {
       "commence_time": "2026-12-12T03:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-11T19:51:11Z",
+      "last_paid_check": "2026-12-11T20:06:16Z",
       "lines": {
         "draftkings": {
           "Alex Nedeljkovic": {
@@ -1117,6 +1117,13 @@
             "point": 24.5,
             "under": -120,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633179179&selectionId=75304746"
+          },
+          "Darcy Kuemper": {
+            "over": -120,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633190661&selectionId=74879770",
+            "point": 24.5,
+            "under": -110,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633190661&selectionId=74879771"
           }
         }
       },
@@ -17667,6 +17674,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-11T20:06:16Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -20311,6 +20319,12 @@
       "book": "DK",
       "event_id": "095c22fcdc6cd93b03694aac1bb73274",
       "goalie": "Alex Nedeljkovic"
+    },
+    "2705": {
+      "at": "2026-12-11T20:06:16Z",
+      "book": null,
+      "event_id": "095c22fcdc6cd93b03694aac1bb73274",
+      "goalie": "Darcy Kuemper"
     }
   },
   "shot_stats": {
