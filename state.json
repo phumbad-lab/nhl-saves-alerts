@@ -17507,6 +17507,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-11T15:09:15Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -19744,12 +19745,6 @@
     ]
   },
   "sent": {
-    "2536": {
-      "at": "2026-12-08T15:09:11Z",
-      "book": null,
-      "event_id": "51d55e7630fd75c1ff380a99dd23da3e",
-      "goalie": "Joel Hofer"
-    },
     "2537": {
       "at": "2026-12-08T15:30:27Z",
       "book": null,
