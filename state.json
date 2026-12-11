@@ -17585,10 +17585,8 @@
       "status": "OUT"
     },
     "CAR:8477940": {
-      "alerted": true,
-      "out_at": "2026-12-08T22:32:18Z",
-      "pending": "OUT",
-      "pending_since": "2026-12-11T22:07:11Z",
+      "alerted": false,
+      "out_at": "2026-12-11T22:12:18Z",
       "player": {
         "first": "Nikolaj",
         "gp": 105,
@@ -17601,7 +17599,7 @@
         "toi": 16.5
       },
       "seen": "2026-11-21T21:35:14Z",
-      "status": "DTD"
+      "status": "OUT"
     },
     "CGY:8480860": {
       "alerted": true,
@@ -21581,7 +21579,7 @@
     ]
   },
   "skaters_CAR": {
-    "fetched": "2026-12-08T23:55:14Z",
+    "fetched": "2026-12-11T22:12:18Z",
     "value": [
       8473533,
       8475235,
