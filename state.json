@@ -65,6 +65,16 @@
       "start": "2026-12-11T02:10:00Z",
       "text": "Vejmelka (UTA) - STL@UTA 9:10PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.632892372&selectionId=75028426\u0004o20.5\u0005"
     },
+    "4563ee054876f9ae7b70e88f7c86041f|Devin Cooley": {
+      "alt": {},
+      "lines": {
+        "FD": 23.5
+      },
+      "mid": 588,
+      "side": "OVER",
+      "start": "2026-12-12T00:10:00Z",
+      "text": "Cooley (CGY) - CGY@PHI 7:10PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.633148229&selectionId=89998349\u0004o23.5\u0005"
+    },
     "456ee3d3fa53a44da6a036690af83fd9|Leevi Merilainen": {
       "alt": {
         "DK": 25.5
@@ -77,19 +87,6 @@
       "side": "OVER",
       "start": "2026-12-11T02:10:00Z",
       "text": "Merilainen (VAN) - NSH@VAN 9:10PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.632886364&selectionId=78174825\u0004o23.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA396678838%232400689329_13L42133Q1-389637312Q20\u0004o25.5\u0005"
-    },
-    "573d9b8ae3e2f618032243b97266ea81|Leevi Merilainen": {
-      "alt": {
-        "DK": 24.5
-      },
-      "done": true,
-      "lines": {
-        "FD": 23.5
-      },
-      "mid": 525,
-      "side": "OVER",
-      "start": "2026-12-08T02:10:00Z",
-      "text": "Merilainen (VAN) - WSH@VAN 9:10PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.631992788&selectionId=78174825\u0004o23.5\u0005"
     },
     "5a63a7925601135e1eca6f91ec27cda6|Nikke Kokko": {
       "alt": {},
@@ -17567,7 +17564,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-11T17:20:16Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -19805,12 +19801,6 @@
     ]
   },
   "sent": {
-    "2554": {
-      "at": "2026-12-08T17:22:10Z",
-      "book": "DK",
-      "event_id": "e511295228a2fac13688589fc8d92ba4",
-      "goalie": "Jesper Wallstedt"
-    },
     "2555": {
       "at": "2026-12-08T17:31:12Z",
       "book": "DK",
@@ -22132,6 +22122,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088395,
+  "tg_offset": 69088396,
   "watch": {}
 }
