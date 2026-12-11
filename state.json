@@ -17722,6 +17722,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-11T23:51:15Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -19959,12 +19960,6 @@
     ]
   },
   "sent": {
-    "2580": {
-      "at": "2026-12-08T23:50:20Z",
-      "book": "FD",
-      "event_id": "ff2137dfd6aad32ac9b777e5ae5fafad",
-      "goalie": "Lukas Dostal"
-    },
     "2594": {
       "at": "2026-12-09T15:54:11Z",
       "book": null,
