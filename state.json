@@ -17374,6 +17374,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-11T04:46:16Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -20171,39 +20172,39 @@
   "shot_stats": {
     "adjusted": true,
     "avg_shots": 27.27,
-    "fetched": "2026-12-10T22:46:13Z",
+    "fetched": "2026-12-11T04:46:16Z",
     "raw": {
       "anaheimducks": {
-        "sa": 25.625,
-        "sf": 26.625
+        "sa": 25.54545,
+        "sf": 26.54545
       },
       "bostonbruins": {
-        "sa": 28.06896,
-        "sf": 27.27586
+        "sa": 28.3,
+        "sf": 27.36666
       },
       "buffalosabres": {
-        "sa": 27.76666,
-        "sf": 26.93333
+        "sa": 27.80645,
+        "sf": 26.90322
       },
       "calgaryflames": {
-        "sa": 29.53125,
-        "sf": 27.75
+        "sa": 29.87878,
+        "sf": 27.63636
       },
       "carolinahurricanes": {
         "sa": 22.4,
         "sf": 34.3
       },
       "chicagoblackhawks": {
-        "sa": 30.1875,
-        "sf": 22.40625
+        "sa": 30.27272,
+        "sf": 22.57575
       },
       "coloradoavalanche": {
         "sa": 26.67741,
         "sf": 31.41935
       },
       "columbusbluejackets": {
-        "sa": 28.35714,
-        "sf": 26.85714
+        "sa": 28.62068,
+        "sf": 26.68965
       },
       "dallasstars": {
         "sa": 23.9,
@@ -20214,24 +20215,24 @@
         "sf": 28.0
       },
       "edmontonoilers": {
-        "sa": 26.90909,
-        "sf": 25.42424
+        "sa": 26.88235,
+        "sf": 25.52941
       },
       "floridapanthers": {
-        "sa": 25.48387,
-        "sf": 28.80645
+        "sa": 25.46875,
+        "sf": 28.78125
       },
       "losangeleskings": {
         "sa": 27.82142,
         "sf": 27.42857
       },
       "minnesotawild": {
-        "sa": 25.75757,
-        "sf": 27.93939
+        "sa": 25.64705,
+        "sf": 28.17647
       },
       "montrealcanadiens": {
-        "sa": 26.75,
-        "sf": 27.9375
+        "sa": 26.66666,
+        "sf": 27.78787
       },
       "nashvillepredators": {
         "sa": 29.09677,
@@ -20242,24 +20243,24 @@
         "sf": 32.40625
       },
       "newyorkislanders": {
-        "sa": 29.1,
-        "sf": 26.1
+        "sa": 28.93548,
+        "sf": 26.58064
       },
       "newyorkrangers": {
         "sa": 28.12903,
         "sf": 25.87096
       },
       "ottawasenators": {
-        "sa": 26.57575,
-        "sf": 25.93939
+        "sa": 26.29411,
+        "sf": 25.67647
       },
       "philadelphiaflyers": {
         "sa": 27.0,
         "sf": 24.93939
       },
       "pittsburghpenguins": {
-        "sa": 27.54838,
-        "sf": 28.16129
+        "sa": 27.5625,
+        "sf": 28.0625
       },
       "sanjosesharks": {
         "sa": 30.2,
@@ -20274,8 +20275,8 @@
         "sf": 26.12903
       },
       "tampabaylightning": {
-        "sa": 24.37931,
-        "sf": 28.37931
+        "sa": 24.56666,
+        "sf": 28.6
       },
       "torontomapleleafs": {
         "sa": 28.84375,
@@ -20290,19 +20291,19 @@
         "sf": 22.36363
       },
       "vegasgoldenknights": {
-        "sa": 26.09375,
-        "sf": 29.15625
+        "sa": 25.81818,
+        "sf": 28.78787
       },
       "washingtoncapitals": {
         "sa": 26.32142,
         "sf": 28.78571
       },
       "winnipegjets": {
-        "sa": 28.69696,
-        "sf": 26.69696
+        "sa": 28.67647,
+        "sf": 26.88235
       }
     },
-    "save_pct": 0.8848,
+    "save_pct": 0.8849,
     "season": "20262027",
     "teams": {
       "anaheimducks": {
@@ -21439,7 +21440,7 @@
     ]
   },
   "skaters_COL": {
-    "fetched": "2026-12-10T22:46:13Z",
+    "fetched": "2026-12-11T04:46:16Z",
     "value": [
       8470613,
       8475172,
@@ -21631,7 +21632,7 @@
     ]
   },
   "skaters_NYR": {
-    "fetched": "2026-12-10T22:46:13Z",
+    "fetched": "2026-12-11T04:46:16Z",
     "value": [
       8475765,
       8476459,
