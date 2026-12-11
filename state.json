@@ -17439,10 +17439,8 @@
       "status": "OUT"
     },
     "VAN:8478498": {
-      "alerted": true,
-      "out_at": "2026-12-07T18:52:10Z",
-      "pending": "OUT",
-      "pending_since": "2026-12-11T01:43:10Z",
+      "alerted": false,
+      "out_at": "2026-12-11T01:48:14Z",
       "player": {
         "first": "Jake",
         "gp": 110,
@@ -17455,7 +17453,7 @@
         "toi": 16.9
       },
       "seen": "2026-12-06T02:45:15Z",
-      "status": "DTD"
+      "status": "OUT"
     },
     "VAN:8480078": {
       "alerted": true,
