@@ -17439,7 +17439,7 @@
       "status": "OUT"
     },
     "VAN:8478498": {
-      "alerted": false,
+      "alerted": true,
       "out_at": "2026-12-11T01:48:14Z",
       "player": {
         "first": "Jake",
