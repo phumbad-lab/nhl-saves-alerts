@@ -1015,7 +1015,7 @@
     }
   },
   "corrections_checked": "2026-12-11",
-  "credits_remaining": 17889,
+  "credits_remaining": 17887,
   "events": {
     "027ce7222f959cf0edd896132754de3b": {
       "commence_time": "2026-12-11T00:14:00Z",
@@ -1066,7 +1066,7 @@
     "07afdff9a3d27435fe0f66e6b6c563e5": {
       "commence_time": "2026-12-12T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-11T19:26:10Z",
+      "last_paid_check": "2026-12-11T19:41:16Z",
       "lines": {
         "draftkings": {
           "Daniil Tarasov": {
@@ -1607,7 +1607,7 @@
     "c2118d4a94590da00a033fa52ad00cf5": {
       "commence_time": "2026-12-12T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-11T19:26:10Z",
+      "last_paid_check": "2026-12-11T19:41:16Z",
       "lines": {
         "draftkings": {
           "Brandon Bussi": {
@@ -1618,10 +1618,10 @@
             "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA397066802%232401814307_15L42133Q1-1449474Q20"
           },
           "Semyon Varlamov": {
-            "over": -110,
+            "over": -115,
             "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA396860514%232401687557_13L42133Q1827957987Q20",
             "point": 28.5,
-            "under": -125,
+            "under": -120,
             "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA396860514%232401687558_15L42133Q1-245490255Q20"
           }
         }
