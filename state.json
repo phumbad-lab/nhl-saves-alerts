@@ -75,6 +75,18 @@
       "start": "2026-12-12T00:10:00Z",
       "text": "Cooley (CGY) - CGY@PHI 7:10PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.633148229&selectionId=89998349\u0004o23.5\u0005"
     },
+    "4563ee054876f9ae7b70e88f7c86041f|Joseph Woll": {
+      "alt": {
+        "DK": 21.5
+      },
+      "lines": {
+        "FD": 23.5
+      },
+      "mid": 589,
+      "side": "UNDER",
+      "start": "2026-12-12T00:10:00Z",
+      "text": "Woll (PHI) - CGY@PHI 7:10PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.633151822&selectionId=75454784\u0004u23.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA396854925%232401520979_15L42133Q1888607062Q20\u0004u21.5\u0005"
+    },
     "456ee3d3fa53a44da6a036690af83fd9|Leevi Merilainen": {
       "alt": {
         "DK": 25.5
@@ -17571,7 +17583,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-11T17:42:17Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -22124,6 +22135,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088396,
+  "tg_offset": 69088397,
   "watch": {}
 }
