@@ -4,6 +4,7 @@
       "alt": {
         "DK": 22.5
       },
+      "done": true,
       "lines": {
         "FD": 22.5
       },
@@ -269,6 +270,10 @@
   "channel_record": {
     "026d37181dd4ace0df7565d9b208ce7e|Dustin Wolf": {
       "d": "2026-10-30",
+      "r": "W"
+    },
+    "027ce7222f959cf0edd896132754de3b|Colten Ellis": {
+      "d": "2026-12-10",
       "r": "W"
     },
     "0375b6f5d1e52ad15dad40ecb78c8fa1|Connor Hellebuyck": {
@@ -19353,7 +19358,11 @@
     ]
   },
   "low_credit_warned": false,
-  "night_graded": {},
+  "night_graded": {
+    "2026-12-10": [
+      "027ce7222f959cf0edd896132754de3b|Colten Ellis"
+    ]
+  },
   "picks_channel": {
     "id": -1004494282683,
     "title": "TheSaveMan"
