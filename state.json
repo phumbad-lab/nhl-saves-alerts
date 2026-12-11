@@ -17,6 +17,7 @@
       "alt": {
         "DK": 23.5
       },
+      "done": true,
       "lines": {
         "FD": 24.5
       },
@@ -346,6 +347,10 @@
     },
     "1b08f39f06abe1bee984e48e7724214d|Kevin Lankinen": {
       "d": "2026-12-05",
+      "r": "W"
+    },
+    "1b64dc41da9a0ffa7652f67a674cf87d|Filip Gustavsson": {
+      "d": "2026-12-10",
       "r": "W"
     },
     "1d1338a5a4c07d81b0447543512eebc0|Connor Hellebuyck": {
@@ -17377,7 +17382,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-11T02:41:11Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -19361,7 +19365,8 @@
   "low_credit_warned": false,
   "night_graded": {
     "2026-12-10": [
-      "027ce7222f959cf0edd896132754de3b|Colten Ellis"
+      "027ce7222f959cf0edd896132754de3b|Colten Ellis",
+      "1b64dc41da9a0ffa7652f67a674cf87d|Filip Gustavsson"
     ]
   },
   "picks_channel": {
