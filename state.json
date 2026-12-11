@@ -56,6 +56,7 @@
       "alt": {
         "DK": 21.5
       },
+      "done": true,
       "lines": {
         "FD": 20.5
       },
@@ -391,6 +392,10 @@
     },
     "26c46faca681cd1f742dee05c5d7730b|Dan Vladar": {
       "d": "2026-11-08",
+      "r": "W"
+    },
+    "2710c71fe10ea21bfbc69e8c247a63fb|Karel Vejmelka": {
+      "d": "2026-12-10",
       "r": "W"
     },
     "2c807988a077495f0a1349ddd3ab6936|Sebastian Cossa": {
@@ -19374,7 +19379,8 @@
       "fdc77c491b14b9cce2d565849c6b7bf9|Jacob Fowler",
       "fdc77c491b14b9cce2d565849c6b7bf9|Ville Husso",
       "f5f6ac810876c8f95af2db0717fdce20|Dustin Wolf",
-      "456ee3d3fa53a44da6a036690af83fd9|Leevi Merilainen"
+      "456ee3d3fa53a44da6a036690af83fd9|Leevi Merilainen",
+      "2710c71fe10ea21bfbc69e8c247a63fb|Karel Vejmelka"
     ]
   },
   "picks_channel": {
