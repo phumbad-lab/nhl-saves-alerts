@@ -1394,6 +1394,18 @@
       },
       "matchup": "Nashville Predators @ Vancouver Canucks"
     },
+    "5f054b2711b045e762f56ce49f345520": {
+      "commence_time": "2026-12-13T03:10:00Z",
+      "last_paid_check": null,
+      "lines": {},
+      "matchup": "Vancouver Canucks @ Los Angeles Kings"
+    },
+    "651812cd9f87fb995b4d36ecb9475ec6": {
+      "commence_time": "2026-12-13T03:10:00Z",
+      "last_paid_check": null,
+      "lines": {},
+      "matchup": "Nashville Predators @ Seattle Kraken"
+    },
     "6dacdae4979ae754c7a39c8bde25ff46": {
       "commence_time": "2026-12-11T00:14:00Z",
       "h2h_sent": true,
@@ -17687,7 +17699,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-11T21:09:11Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
