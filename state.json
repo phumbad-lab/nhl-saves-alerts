@@ -992,7 +992,7 @@
     }
   },
   "corrections_checked": "2026-12-11",
-  "credits_remaining": 17943,
+  "credits_remaining": 17942,
   "events": {
     "027ce7222f959cf0edd896132754de3b": {
       "commence_time": "2026-12-11T00:14:00Z",
@@ -1036,8 +1036,19 @@
     },
     "07afdff9a3d27435fe0f66e6b6c563e5": {
       "commence_time": "2026-12-12T00:10:00Z",
-      "last_paid_check": null,
-      "lines": {},
+      "h2h_sent": true,
+      "last_paid_check": "2026-12-11T14:14:11Z",
+      "lines": {
+        "draftkings": {
+          "Daniil Tarasov": {
+            "over": -125,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA396871596%232401686608_13L42133Q1-598579072Q20",
+            "point": 22.5,
+            "under": -110,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA396871596%232401686609_15L42133Q1874096526Q20"
+          }
+        }
+      },
       "matchup": "New York Rangers @ Detroit Red Wings"
     },
     "095c22fcdc6cd93b03694aac1bb73274": {
@@ -11916,6 +11927,39 @@
       ]
     ]
   },
+  "h2h_DET-NYR": {
+    "fetched": "2026-12-11T14:14:11Z",
+    "value": [
+      [
+        "2026-10-02",
+        "NYR",
+        "DET",
+        21,
+        22
+      ],
+      [
+        "2026-04-04",
+        "DET",
+        "NYR",
+        33,
+        20
+      ],
+      [
+        "2025-11-16",
+        "DET",
+        "NYR",
+        42,
+        19
+      ],
+      [
+        "2025-11-07",
+        "NYR",
+        "DET",
+        26,
+        33
+      ]
+    ]
+  },
   "h2h_DET-PHI": {
     "fetched": "2026-10-15T18:37:10Z",
     "value": [
@@ -17452,7 +17496,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-11T14:12:17Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -19522,7 +19565,7 @@
     ]
   },
   "roster_DET": {
-    "fetched": "2026-12-09T15:54:11Z",
+    "fetched": "2026-12-11T14:14:11Z",
     "value": [
       "John Gibson",
       "Samuel Montembeault",
@@ -19587,7 +19630,7 @@
     ]
   },
   "roster_NYR": {
-    "fetched": "2026-12-08T13:04:10Z",
+    "fetched": "2026-12-11T14:14:11Z",
     "value": [
       "Dylan Garand",
       "Joonas Korpisalo",
@@ -20223,6 +20266,12 @@
       "book": null,
       "event_id": "456ee3d3fa53a44da6a036690af83fd9",
       "goalie": "Juuse Saros"
+    },
+    "2687": {
+      "at": "2026-12-11T14:14:11Z",
+      "book": null,
+      "event_id": "07afdff9a3d27435fe0f66e6b6c563e5",
+      "goalie": "Daniil Tarasov"
     }
   },
   "shot_stats": {
