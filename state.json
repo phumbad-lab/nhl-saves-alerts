@@ -989,7 +989,7 @@
     }
   },
   "corrections_checked": "2026-12-11",
-  "credits_remaining": 17911,
+  "credits_remaining": 17908,
   "events": {
     "027ce7222f959cf0edd896132754de3b": {
       "commence_time": "2026-12-11T00:14:00Z",
@@ -1034,15 +1034,15 @@
     "07afdff9a3d27435fe0f66e6b6c563e5": {
       "commence_time": "2026-12-12T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-11T17:20:16Z",
+      "last_paid_check": "2026-12-11T17:36:12Z",
       "lines": {
         "draftkings": {
           "Daniil Tarasov": {
-            "over": 100,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA396871596%232401686608_13L42133Q1-598579072Q20",
-            "point": 22.5,
-            "under": -130,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA396871596%232401686609_15L42133Q1874096526Q20"
+            "over": -130,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA396871596%232401737147_13L42133Q1-659212771Q20",
+            "point": 21.5,
+            "under": -105,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA396871596%232401737148_15L42133Q1888607062Q20"
           }
         },
         "fanduel": {
@@ -1232,15 +1232,15 @@
     "4563ee054876f9ae7b70e88f7c86041f": {
       "commence_time": "2026-12-12T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-11T17:20:16Z",
+      "last_paid_check": "2026-12-11T17:36:12Z",
       "lines": {
         "draftkings": {
           "Joseph Woll": {
-            "over": -105,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA396854925%232400808039_13L42133Q1-598579072Q20",
-            "point": 22.5,
-            "under": -130,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA396854925%232400808049_15L42133Q1874096526Q20"
+            "over": -135,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA396854925%232401520978_13L42133Q1-659212771Q20",
+            "point": 21.5,
+            "under": 100,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA396854925%232401520979_15L42133Q1888607062Q20"
           }
         },
         "fanduel": {
@@ -1250,6 +1250,13 @@
             "point": 23.5,
             "under": -102,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633148229&selectionId=89998348"
+          },
+          "Joseph Woll": {
+            "over": -120,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633151822&selectionId=75454783",
+            "point": 23.5,
+            "under": -110,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633151822&selectionId=75454784"
           }
         }
       },
@@ -1510,7 +1517,7 @@
     "c2118d4a94590da00a033fa52ad00cf5": {
       "commence_time": "2026-12-12T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-11T17:20:16Z",
+      "last_paid_check": "2026-12-11T17:36:12Z",
       "lines": {
         "draftkings": {
           "Brandon Bussi": {
@@ -19801,12 +19808,6 @@
     ]
   },
   "sent": {
-    "2556": {
-      "at": "2026-12-08T17:36:10Z",
-      "book": null,
-      "event_id": "5af846c4533434d95cd21fcf1cd0956d",
-      "goalie": "Devin Cooley"
-    },
     "2557": {
       "at": "2026-12-08T18:02:10Z",
       "book": null,
@@ -20238,6 +20239,12 @@
       "book": null,
       "event_id": "4563ee054876f9ae7b70e88f7c86041f",
       "goalie": "Devin Cooley"
+    },
+    "2694": {
+      "at": "2026-12-11T17:36:12Z",
+      "book": "FD",
+      "event_id": "4563ee054876f9ae7b70e88f7c86041f",
+      "goalie": "Joseph Woll"
     }
   },
   "shot_stats": {
