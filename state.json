@@ -17658,10 +17658,8 @@
       "status": "OUT"
     },
     "TBL:8476453": {
-      "alerted": true,
-      "out_at": "2026-12-09T17:43:11Z",
-      "pending": "OUT",
-      "pending_since": "2026-12-11T18:20:17Z",
+      "alerted": false,
+      "out_at": "2026-12-11T18:26:11Z",
       "player": {
         "first": "Nikita",
         "gp": 102,
@@ -17674,7 +17672,7 @@
         "toi": 20.4
       },
       "seen": "2026-11-29T02:15:17Z",
-      "status": "DTD"
+      "status": "OUT"
     },
     "TBL:8479542": {
       "alerted": true,
@@ -22184,6 +22182,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088400,
+  "tg_offset": 69088401,
   "watch": {}
 }

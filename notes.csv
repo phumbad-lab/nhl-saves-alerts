@@ -42,3 +42,4 @@ noted_at,date,goalie,team,game,tag,line,expected_saves,note,event_id
 2026-11-13T03:12:10Z,2026-11-12,Akira Schmid,FLA,Wings @ Panthers,FADE,23.5,23.7,had 24 it’s a win,f269492a367221a7a50738844eda8469
 2026-12-08T19:52:12Z,2026-12-08,Devon Levi,EDM,Oilers @ Wild,FADE,25.5,25.3,25y,e511295228a2fac13688589fc8d92ba4
 2026-12-11T18:25:16Z,2026-12-11,Joseph Woll,PHI,Flames @ Flyers,FADE,22.5,23.1,took woll u as phi has been very tight  and H/r,4563ee054876f9ae7b70e88f7c86041f
+2026-12-11T18:26:11Z,2026-12-11,Joonas Korpisalo,NYR,Rangers @ Wings,FADE,25.5,25.2,took Joonas because wings have been shooting and not scoring,07afdff9a3d27435fe0f66e6b6c563e5
