@@ -220,6 +220,7 @@
       "alt": {
         "DK": 23.5
       },
+      "done": true,
       "lines": {
         "FD": 23.5
       },
@@ -232,6 +233,7 @@
       "alt": {
         "DK": 23.5
       },
+      "done": true,
       "lines": {
         "FD": 22.5
       },
@@ -951,6 +953,14 @@
     },
     "fa8413d05f6c8b2d8f68cc0d17551fa9|Sergei Murashov": {
       "d": "2026-10-31",
+      "r": "L"
+    },
+    "fdc77c491b14b9cce2d565849c6b7bf9|Jacob Fowler": {
+      "d": "2026-12-10",
+      "r": "W"
+    },
+    "fdc77c491b14b9cce2d565849c6b7bf9|Ville Husso": {
+      "d": "2026-12-10",
       "r": "L"
     },
     "fe4c6dbd3b40768336356b2a02966544|Anthony Stolarz": {
@@ -17382,6 +17392,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-11T02:43:11Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -19366,7 +19377,9 @@
   "night_graded": {
     "2026-12-10": [
       "027ce7222f959cf0edd896132754de3b|Colten Ellis",
-      "1b64dc41da9a0ffa7652f67a674cf87d|Filip Gustavsson"
+      "1b64dc41da9a0ffa7652f67a674cf87d|Filip Gustavsson",
+      "fdc77c491b14b9cce2d565849c6b7bf9|Jacob Fowler",
+      "fdc77c491b14b9cce2d565849c6b7bf9|Ville Husso"
     ]
   },
   "picks_channel": {
