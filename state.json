@@ -68,6 +68,7 @@
       "alt": {
         "DK": 25.5
       },
+      "done": true,
       "lines": {
         "FD": 23.5
       },
@@ -462,6 +463,10 @@
     },
     "43b2e285559dbe2bb5ddc1665bccddf2|Devon Levi": {
       "d": "2026-11-21",
+      "r": "L"
+    },
+    "456ee3d3fa53a44da6a036690af83fd9|Leevi Merilainen": {
+      "d": "2026-12-10",
       "r": "L"
     },
     "46dec80debcc79de4c248a0edd4f8d74|Joseph Woll": {
@@ -19369,7 +19374,8 @@
       "1b64dc41da9a0ffa7652f67a674cf87d|Filip Gustavsson",
       "fdc77c491b14b9cce2d565849c6b7bf9|Jacob Fowler",
       "fdc77c491b14b9cce2d565849c6b7bf9|Ville Husso",
-      "f5f6ac810876c8f95af2db0717fdce20|Dustin Wolf"
+      "f5f6ac810876c8f95af2db0717fdce20|Dustin Wolf",
+      "456ee3d3fa53a44da6a036690af83fd9|Leevi Merilainen"
     ]
   },
   "picks_channel": {
