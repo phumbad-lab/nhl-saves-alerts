@@ -17507,6 +17507,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-11T15:43:12Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -19744,12 +19745,6 @@
     ]
   },
   "sent": {
-    "2538": {
-      "at": "2026-12-08T15:43:10Z",
-      "book": null,
-      "event_id": "ea5e5a06ea138bf26a35bdc88a1e02a8",
-      "goalie": "Jacob Markstrom"
-    },
     "2539": {
       "at": "2026-12-08T16:05:14Z",
       "book": null,
