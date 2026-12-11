@@ -17722,7 +17722,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-11T21:56:14Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -19960,12 +19959,6 @@
     ]
   },
   "sent": {
-    "2573": {
-      "at": "2026-12-08T22:02:11Z",
-      "book": "DK",
-      "event_id": "e511295228a2fac13688589fc8d92ba4",
-      "goalie": "Devon Levi"
-    },
     "2578": {
       "at": "2026-12-08T23:40:23Z",
       "book": null,
