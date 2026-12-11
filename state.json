@@ -17552,24 +17552,6 @@
       "seen": "2026-11-28T21:48:11Z",
       "status": "OUT"
     },
-    "UTA:8477951": {
-      "alerted": true,
-      "missing_since": "2026-12-11T00:15:16Z",
-      "out_at": "2026-11-14T18:58:12Z",
-      "player": {
-        "first": "Nick",
-        "gp": 101,
-        "id": 8477951,
-        "last": "Schmaltz",
-        "pos": "C",
-        "role": "shooter",
-        "shots": 254,
-        "sog": 2.5,
-        "toi": 19.2
-      },
-      "seen": "2026-11-12T04:46:11Z",
-      "status": "OUT"
-    },
     "UTA:8479410": {
       "alerted": true,
       "out_at": "2026-11-30T18:42:16Z",
