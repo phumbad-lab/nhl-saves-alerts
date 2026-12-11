@@ -1013,7 +1013,7 @@
     }
   },
   "corrections_checked": "2026-12-11",
-  "credits_remaining": 17905,
+  "credits_remaining": 17902,
   "events": {
     "027ce7222f959cf0edd896132754de3b": {
       "commence_time": "2026-12-11T00:14:00Z",
@@ -1058,7 +1058,7 @@
     "07afdff9a3d27435fe0f66e6b6c563e5": {
       "commence_time": "2026-12-12T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-11T17:52:12Z",
+      "last_paid_check": "2026-12-11T18:08:15Z",
       "lines": {
         "draftkings": {
           "Daniil Tarasov": {
@@ -1263,7 +1263,7 @@
     "4563ee054876f9ae7b70e88f7c86041f": {
       "commence_time": "2026-12-12T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-11T17:52:12Z",
+      "last_paid_check": "2026-12-11T18:08:15Z",
       "lines": {
         "draftkings": {
           "Joseph Woll": {
@@ -1548,7 +1548,7 @@
     "c2118d4a94590da00a033fa52ad00cf5": {
       "commence_time": "2026-12-12T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-11T17:52:12Z",
+      "last_paid_check": "2026-12-11T18:08:15Z",
       "lines": {
         "draftkings": {
           "Brandon Bussi": {
@@ -21484,7 +21484,7 @@
     ]
   },
   "skaters_CGY": {
-    "fetched": "2026-12-11T17:48:12Z",
+    "fetched": "2026-12-11T18:08:15Z",
     "value": [
       8474150,
       8476456,
@@ -21707,7 +21707,7 @@
     ]
   },
   "skaters_NYI": {
-    "fetched": "2026-12-11T17:48:12Z",
+    "fetched": "2026-12-11T18:08:15Z",
     "value": [
       8475151,
       8475170,
@@ -21736,7 +21736,7 @@
     ]
   },
   "skaters_NYR": {
-    "fetched": "2026-12-11T17:48:12Z",
+    "fetched": "2026-12-11T18:08:15Z",
     "value": [
       8475765,
       8476459,
@@ -22148,6 +22148,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088398,
+  "tg_offset": 69088399,
   "watch": {}
 }
