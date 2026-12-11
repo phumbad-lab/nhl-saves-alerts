@@ -17650,6 +17650,8 @@
     "TBL:8476453": {
       "alerted": true,
       "out_at": "2026-12-09T17:43:11Z",
+      "pending": "OUT",
+      "pending_since": "2026-12-11T18:20:17Z",
       "player": {
         "first": "Nikita",
         "gp": 102,
@@ -19869,12 +19871,6 @@
     ]
   },
   "sent": {
-    "2560": {
-      "at": "2026-12-08T18:20:17Z",
-      "book": "DK",
-      "event_id": "443f8097c737c5ca213de8f2bca0ff15",
-      "goalie": "Adin Hill"
-    },
     "2561": {
       "at": "2026-12-08T19:08:09Z",
       "book": null,
