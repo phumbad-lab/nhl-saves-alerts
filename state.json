@@ -13,6 +13,18 @@
       "start": "2026-12-11T00:10:00Z",
       "text": "Ellis (BUF) - EDM@BUF 7:10PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.632861245&selectionId=90265835\u0004o22.5\u0005"
     },
+    "07afdff9a3d27435fe0f66e6b6c563e5|Joonas Korpisalo": {
+      "alt": {
+        "FD": 25.5
+      },
+      "lines": {
+        "DK": 24.5
+      },
+      "mid": 590,
+      "side": "OVER",
+      "start": "2026-12-12T00:10:00Z",
+      "text": "Korpisalo (NYR) - NYR@DET 7:10PM\n\ud83d\udc49 in at DK \u0003https://sportsbook.draftkings.com/?outcomes=0QA396861287%232400830121_13L42133Q1-1695742073Q20\u0004o24.5\u0005\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.633142634&selectionId=74802630\u0004o25.5\u0005"
+    },
     "1b64dc41da9a0ffa7652f67a674cf87d|Filip Gustavsson": {
       "alt": {
         "DK": 23.5
@@ -22148,6 +22160,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088397,
+  "tg_offset": 69088398,
   "watch": {}
 }
