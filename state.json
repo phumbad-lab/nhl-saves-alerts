@@ -17,6 +17,7 @@
       "alt": {
         "FD": 25.5
       },
+      "done": true,
       "lines": {
         "DK": 24.5
       },
@@ -321,6 +322,10 @@
     },
     "069bea369487ef0cd3017c9ceea68817|Leevi Merilainen": {
       "d": "2026-11-13",
+      "r": "W"
+    },
+    "07afdff9a3d27435fe0f66e6b6c563e5|Joonas Korpisalo": {
+      "d": "2026-12-11",
       "r": "W"
     },
     "08840057371e7c21d1357486985e47c3|Alex Nedeljkovic": {
@@ -17652,6 +17657,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-12T02:46:16Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -19653,7 +19659,8 @@
   "night_graded": {
     "2026-12-11": [
       "4563ee054876f9ae7b70e88f7c86041f|Devin Cooley",
-      "4563ee054876f9ae7b70e88f7c86041f|Joseph Woll"
+      "4563ee054876f9ae7b70e88f7c86041f|Joseph Woll",
+      "07afdff9a3d27435fe0f66e6b6c563e5|Joonas Korpisalo"
     ]
   },
   "picks_channel": {
