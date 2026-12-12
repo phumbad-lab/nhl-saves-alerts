@@ -957,7 +957,7 @@
     }
   },
   "corrections_checked": "2026-12-12",
-  "credits_remaining": 17712,
+  "credits_remaining": 17711,
   "events": {
     "027ce7222f959cf0edd896132754de3b": {
       "commence_time": "2026-12-11T00:14:00Z",
@@ -1485,8 +1485,19 @@
     },
     "841609ac3b663bebe3c992a14ad278a8": {
       "commence_time": "2026-12-12T20:40:00Z",
-      "last_paid_check": null,
-      "lines": {},
+      "h2h_sent": true,
+      "last_paid_check": "2026-12-12T18:39:09Z",
+      "lines": {
+        "draftkings": {
+          "Sergei Murashov": {
+            "over": -125,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA397318403%232402919341_13L42133Q1-1695742073Q20",
+            "point": 24.5,
+            "under": -110,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA397318403%232402919342_15L42133Q1731448625Q20"
+          }
+        }
+      },
       "matchup": "Pittsburgh Penguins @ Tampa Bay Lightning"
     },
     "87338bd47177a7e0825e609914a42ca2": {
@@ -5634,7 +5645,7 @@
     ]
   },
   "gl_8476453": {
-    "fetched": "2026-12-12T12:00:22Z",
+    "fetched": "2026-12-12T18:39:09Z",
     "value": [
       "2026-10-01",
       "2026-10-03",
@@ -6118,7 +6129,7 @@
     ]
   },
   "gl_8479542": {
-    "fetched": "2026-12-12T12:00:22Z",
+    "fetched": "2026-12-12T18:39:09Z",
     "value": [
       "2026-10-01",
       "2026-10-03",
@@ -16689,6 +16700,39 @@
       ]
     ]
   },
+  "h2h_PIT-TBL": {
+    "fetched": "2026-12-12T18:39:09Z",
+    "value": [
+      [
+        "2026-04-02",
+        "PIT",
+        "TBL",
+        24,
+        33
+      ],
+      [
+        "2026-01-13",
+        "TBL",
+        "PIT",
+        31,
+        27
+      ],
+      [
+        "2025-12-04",
+        "PIT",
+        "TBL",
+        31,
+        40
+      ],
+      [
+        "2025-03-25",
+        "PIT",
+        "TBL",
+        15,
+        27
+      ]
+    ]
+  },
   "h2h_PIT-TOR": {
     "fetched": "2026-11-28T12:27:12Z",
     "value": [
@@ -20092,7 +20136,7 @@
     ]
   },
   "roster_PIT": {
-    "fetched": "2026-12-10T15:24:12Z",
+    "fetched": "2026-12-12T18:39:09Z",
     "value": [
       "Sergei Murashov",
       "Arturs Silovs"
@@ -20121,7 +20165,7 @@
     ]
   },
   "roster_TBL": {
-    "fetched": "2026-12-10T17:16:11Z",
+    "fetched": "2026-12-12T18:39:09Z",
     "value": [
       "Dennis Hildeby",
       "Andrei Vasilevskiy"
@@ -20651,6 +20695,12 @@
       "book": null,
       "event_id": "87338bd47177a7e0825e609914a42ca2",
       "goalie": "Joel Hofer"
+    },
+    "2747": {
+      "at": "2026-12-12T18:39:09Z",
+      "book": null,
+      "event_id": "841609ac3b663bebe3c992a14ad278a8",
+      "goalie": "Sergei Murashov"
     }
   },
   "shot_stats": {
