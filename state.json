@@ -957,7 +957,7 @@
     }
   },
   "corrections_checked": "2026-12-12",
-  "credits_remaining": 17702,
+  "credits_remaining": 17701,
   "events": {
     "027ce7222f959cf0edd896132754de3b": {
       "commence_time": "2026-12-11T00:14:00Z",
@@ -1497,7 +1497,7 @@
     "841609ac3b663bebe3c992a14ad278a8": {
       "commence_time": "2026-12-12T20:40:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-12T18:39:09Z",
+      "last_paid_check": "2026-12-12T18:54:10Z",
       "lines": {
         "draftkings": {
           "Sergei Murashov": {
