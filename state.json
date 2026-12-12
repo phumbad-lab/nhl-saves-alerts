@@ -51,6 +51,16 @@
       "start": "2026-12-11T00:10:00Z",
       "text": "Gustavsson (MIN) - MIN@CBJ 7:10PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.632875597&selectionId=74880673\u0004u24.5\u0005"
     },
+    "1b921c60ae6a78a7f450f633028c2b4d|Ukko-Pekka Luukkonen": {
+      "alt": {},
+      "lines": {
+        "DK": 24.5
+      },
+      "mid": 600,
+      "side": "UNDER",
+      "start": "2026-12-13T00:10:00Z",
+      "text": "Luukkonen (BUF) - ANA@BUF 7:10PM\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA397146827%232402542353_15L42133Q1731448625Q20\u0004u24.5\u0005"
+    },
     "1d1338a5a4c07d81b0447543512eebc0|Connor Hellebuyck": {
       "alt": {
         "FD": 22.5
@@ -22424,6 +22434,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088406,
+  "tg_offset": 69088407,
   "watch": {}
 }
