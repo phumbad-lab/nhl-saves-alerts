@@ -166,6 +166,18 @@
       "start": "2026-12-10T00:40:00Z",
       "text": "Oettinger (DAL) - TOR@DAL 7:40PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.632577678&selectionId=74880669\u0004o21.5\u0005"
     },
+    "87338bd47177a7e0825e609914a42ca2|Joel Hofer": {
+      "alt": {
+        "FD": 24.5
+      },
+      "lines": {
+        "DK": 25.5
+      },
+      "mid": 608,
+      "side": "UNDER",
+      "start": "2026-12-13T01:10:00Z",
+      "text": "Hofer (STL) - STL@DAL 8:10PM\n\ud83d\udc49 in at DK \u0003https://sportsbook.draftkings.com/?outcomes=0QA397163190%232402537432_15L42133Q1458571637Q20\u0004u25.5\u0005\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.633512644&selectionId=74882015\u0004u24.5\u0005"
+    },
     "9b364c91baaa73e1c8f6e30294dcaf0e|Devon Levi": {
       "alt": {
         "FD": 23.5
@@ -195,6 +207,7 @@
       "alt": {
         "FD": 23.5
       },
+      "done": true,
       "lines": {
         "DK": 26.5
       },
@@ -751,6 +764,10 @@
     "9df5283f800c7d4c2d0bd38b7c5f4846|Daniil Tarasov": {
       "d": "2026-11-14",
       "r": "W"
+    },
+    "a3066dd507a75c9412afe7c8c369591b|Nico Daws": {
+      "d": "2026-12-12",
+      "r": "L"
     },
     "a3c2f39dce2dbf9e8cb78acce24cd379|Yaroslav Askarov": {
       "d": "2026-11-04",
@@ -18233,6 +18250,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-12T23:17:14Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -20217,7 +20235,8 @@
   "night_graded": {
     "2026-12-12": [
       "cd4d6c252dcada028532b63ea337796f|Connor Hellebuyck",
-      "cd4d6c252dcada028532b63ea337796f|Jeremy Swayman"
+      "cd4d6c252dcada028532b63ea337796f|Jeremy Swayman",
+      "a3066dd507a75c9412afe7c8c369591b|Nico Daws"
     ]
   },
   "picks_channel": {
@@ -22922,6 +22941,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088412,
+  "tg_offset": 69088413,
   "watch": {}
 }
