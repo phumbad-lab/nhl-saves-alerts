@@ -973,7 +973,7 @@
     }
   },
   "corrections_checked": "2026-12-12",
-  "credits_remaining": 17659,
+  "credits_remaining": 17658,
   "events": {
     "027ce7222f959cf0edd896132754de3b": {
       "commence_time": "2026-12-11T00:14:00Z",
@@ -1560,7 +1560,7 @@
     "841609ac3b663bebe3c992a14ad278a8": {
       "commence_time": "2026-12-12T20:40:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-12T19:55:13Z",
+      "last_paid_check": "2026-12-12T20:10:16Z",
       "lines": {
         "draftkings": {
           "Sergei Murashov": {
@@ -1572,11 +1572,18 @@
           }
         },
         "fanduel": {
+          "Andrei Vasilevskiy": {
+            "over": -104,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633518758&selectionId=74932792",
+            "point": 21.5,
+            "under": -128,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633518758&selectionId=74932793"
+          },
           "Sergei Murashov": {
-            "over": -106,
+            "over": -114,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633515262&selectionId=91004572",
             "point": 23.5,
-            "under": -125,
+            "under": -114,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633515262&selectionId=91004573"
           }
         }
@@ -18169,6 +18176,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-12T20:10:16Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -20951,6 +20959,12 @@
       "book": "FD",
       "event_id": "841609ac3b663bebe3c992a14ad278a8",
       "goalie": "Sergei Murashov"
+    },
+    "2766": {
+      "at": "2026-12-12T20:10:16Z",
+      "book": null,
+      "event_id": "841609ac3b663bebe3c992a14ad278a8",
+      "goalie": "Andrei Vasilevskiy"
     }
   },
   "shot_stats": {
