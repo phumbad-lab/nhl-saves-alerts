@@ -18119,7 +18119,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-12T19:33:11Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -18236,24 +18235,6 @@
       },
       "seen": "2026-12-01T23:37:10Z",
       "status": "OUT"
-    },
-    "VGK:8476881": {
-      "alerted": false,
-      "missing_since": "2026-12-12T19:04:10Z",
-      "out_at": null,
-      "player": {
-        "first": "Tomas",
-        "gp": 115,
-        "id": 8476881,
-        "last": "Hertl",
-        "pos": "C",
-        "role": "shooter",
-        "shots": 280,
-        "sog": 2.4,
-        "toi": 16.6
-      },
-      "seen": "2026-12-11T03:08:10Z",
-      "status": "DTD"
     },
     "WSH:8479345": {
       "alerted": true,
