@@ -18169,6 +18169,7 @@
     },
     "VGK:8476881": {
       "alerted": false,
+      "missing_since": "2026-12-12T19:04:10Z",
       "out_at": null,
       "player": {
         "first": "Tomas",
