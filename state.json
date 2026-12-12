@@ -141,6 +141,18 @@
       "start": "2026-12-11T02:10:00Z",
       "text": "Merilainen (VAN) - NSH@VAN 9:10PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.632886364&selectionId=78174825\u0004o23.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA396678838%232400689329_13L42133Q1-389637312Q20\u0004o25.5\u0005"
     },
+    "651812cd9f87fb995b4d36ecb9475ec6|Juuse Saros": {
+      "alt": {
+        "DK": 22.5
+      },
+      "lines": {
+        "FD": 23.5
+      },
+      "mid": 606,
+      "side": "UNDER",
+      "start": "2026-12-13T03:10:00Z",
+      "text": "Saros (NSH) - NSH@SEA 10:10PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.633525555&selectionId=74973971\u0004u23.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA397167409%232402537525_15L42133Q1874096526Q20\u0004u22.5\u0005"
+    },
     "7d0518c089c23ed9ebc53e6595221fd4|Jake Oettinger": {
       "alt": {
         "DK": 21.5
@@ -978,7 +990,7 @@
     }
   },
   "corrections_checked": "2026-12-12",
-  "credits_remaining": 17636,
+  "credits_remaining": 17635,
   "events": {
     "027ce7222f959cf0edd896132754de3b": {
       "commence_time": "2026-12-11T00:14:00Z",
@@ -22906,6 +22918,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088409,
+  "tg_offset": 69088410,
   "watch": {}
 }
