@@ -957,7 +957,7 @@
     }
   },
   "corrections_checked": "2026-12-12",
-  "credits_remaining": 17754,
+  "credits_remaining": 17753,
   "events": {
     "027ce7222f959cf0edd896132754de3b": {
       "commence_time": "2026-12-11T00:14:00Z",
@@ -1651,14 +1651,14 @@
     "cd4d6c252dcada028532b63ea337796f": {
       "commence_time": "2026-12-12T18:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-12T17:56:15Z",
+      "last_paid_check": "2026-12-12T17:57:10Z",
       "lines": {
         "draftkings": {
           "Connor Hellebuyck": {
             "over": -130,
             "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA397113790%232402472482_13L42133Q1-598579072Q20",
             "point": 22.5,
-            "under": -105,
+            "under": 100,
             "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA397113790%232402472485_15L42133Q1874096526Q20"
           },
           "Jeremy Swayman": {
@@ -17860,7 +17860,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-12T17:56:15Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -22436,6 +22435,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088407,
+  "tg_offset": 69088408,
   "watch": {}
 }
