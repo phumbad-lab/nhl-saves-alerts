@@ -52,7 +52,9 @@
       "text": "Gustavsson (MIN) - MIN@CBJ 7:10PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.632875597&selectionId=74880673\u0004u24.5\u0005"
     },
     "1b921c60ae6a78a7f450f633028c2b4d|Ukko-Pekka Luukkonen": {
-      "alt": {},
+      "alt": {
+        "FD": 22.5
+      },
       "lines": {
         "DK": 24.5
       },
@@ -153,7 +155,9 @@
       "text": "Oettinger (DAL) - TOR@DAL 7:40PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.632577678&selectionId=74880669\u0004o21.5\u0005"
     },
     "9b364c91baaa73e1c8f6e30294dcaf0e|Devon Levi": {
-      "alt": {},
+      "alt": {
+        "FD": 23.5
+      },
       "lines": {
         "DK": 24.5
       },
@@ -176,7 +180,9 @@
       "text": "Kuemper (LAK) - SJS@LAK 9:40PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.632630856&selectionId=74879770\u0004o22.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA396342375%232399199295_13L42133Q1-1895367418Q20\u0004o23.5\u0005"
     },
     "a3066dd507a75c9412afe7c8c369591b|Nico Daws": {
-      "alt": {},
+      "alt": {
+        "FD": 23.5
+      },
       "lines": {
         "DK": 26.5
       },
@@ -967,7 +973,7 @@
     }
   },
   "corrections_checked": "2026-12-12",
-  "credits_remaining": 17680,
+  "credits_remaining": 17674,
   "events": {
     "027ce7222f959cf0edd896132754de3b": {
       "commence_time": "2026-12-11T00:14:00Z",
@@ -1012,7 +1018,7 @@
     "02990df1da855144ec73b4ac0382ee9e": {
       "commence_time": "2026-12-13T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-12T19:17:11Z",
+      "last_paid_check": "2026-12-12T19:32:11Z",
       "lines": {
         "draftkings": {
           "Jacob Markstrom": {
@@ -1031,6 +1037,13 @@
           }
         },
         "fanduel": {
+          "Jacob Markstrom": {
+            "over": -132,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633510753&selectionId=74591079",
+            "point": 22.5,
+            "under": 100,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633510753&selectionId=74591081"
+          },
           "John Gibson": {
             "over": -125,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633407239&selectionId=76247482",
@@ -1165,15 +1178,24 @@
     "1b921c60ae6a78a7f450f633028c2b4d": {
       "commence_time": "2026-12-13T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-12T19:17:11Z",
+      "last_paid_check": "2026-12-12T19:32:11Z",
       "lines": {
         "draftkings": {
           "Ukko-Pekka Luukkonen": {
             "over": -120,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA397146827%232402542352_13L42133Q1-1695742073Q20",
-            "point": 24.5,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA397146827%232402127120_13L42133Q1-1895367418Q20",
+            "point": 23.5,
             "under": -110,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA397146827%232402542353_15L42133Q1731448625Q20"
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA397146827%232402127143_15L42133Q184490156Q20"
+          }
+        },
+        "fanduel": {
+          "Ukko-Pekka Luukkonen": {
+            "over": 100,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633509100&selectionId=77455874",
+            "point": 22.5,
+            "under": -132,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633509100&selectionId=77455873"
           }
         }
       },
@@ -1539,7 +1561,7 @@
     "87338bd47177a7e0825e609914a42ca2": {
       "commence_time": "2026-12-13T01:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-12T19:17:11Z",
+      "last_paid_check": "2026-12-12T19:32:11Z",
       "lines": {
         "draftkings": {
           "Jake Oettinger": {
@@ -1563,7 +1585,7 @@
     "9b364c91baaa73e1c8f6e30294dcaf0e": {
       "commence_time": "2026-12-13T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-12T19:17:11Z",
+      "last_paid_check": "2026-12-12T19:32:11Z",
       "lines": {
         "draftkings": {
           "Devon Levi": {
@@ -1580,6 +1602,22 @@
             "under": -110,
             "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA397161351%232402891958_15L42133Q1874096526Q20"
           }
+        },
+        "fanduel": {
+          "Devon Levi": {
+            "over": -118,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633510227&selectionId=74676067",
+            "point": 23.5,
+            "under": -112,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633510227&selectionId=74676066"
+          },
+          "Linus Ullmark": {
+            "over": -114,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633510221&selectionId=74880127",
+            "point": 22.5,
+            "under": -114,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633510221&selectionId=74880126"
+          }
         }
       },
       "matchup": "Edmonton Oilers @ Ottawa Senators"
@@ -1587,7 +1625,7 @@
     "a3066dd507a75c9412afe7c8c369591b": {
       "commence_time": "2026-12-12T20:40:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-12T19:17:11Z",
+      "last_paid_check": "2026-12-12T19:32:11Z",
       "lines": {
         "draftkings": {
           "Jesper Wallstedt": {
@@ -1598,11 +1636,11 @@
             "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA397138050%232402062033_15L42133Q1874096526Q20"
           },
           "Nico Daws": {
-            "over": -105,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA397138839%232402883336_13L42133Q1-54034395Q20",
-            "point": 26.5,
-            "under": -130,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA397138839%232402883337_15L42133Q11150106798Q20"
+            "over": -110,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA397138839%232402063947_13L42133Q1-389637312Q20",
+            "point": 25.5,
+            "under": -125,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA397138839%232402063948_15L42133Q1458571637Q20"
           }
         },
         "fanduel": {
@@ -1612,6 +1650,13 @@
             "point": 22.5,
             "under": -128,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633405504&selectionId=78172459"
+          },
+          "Nico Daws": {
+            "over": -130,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633507926&selectionId=79796961",
+            "point": 23.5,
+            "under": -102,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633507926&selectionId=79796960"
           }
         }
       },
@@ -1723,7 +1768,7 @@
     "c6256585fbe453140d5f7901e7df4030": {
       "commence_time": "2026-12-13T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-12T19:17:11Z",
+      "last_paid_check": "2026-12-12T19:32:11Z",
       "lines": {
         "draftkings": {
           "Spencer Knight": {
@@ -18065,7 +18110,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-12T19:31:10Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -20794,6 +20838,36 @@
       "book": null,
       "event_id": "5f054b2711b045e762f56ce49f345520",
       "goalie": "Kevin Lankinen"
+    },
+    "2753": {
+      "at": "2026-12-12T19:32:11Z",
+      "book": "FD",
+      "event_id": "a3066dd507a75c9412afe7c8c369591b",
+      "goalie": "Nico Daws"
+    },
+    "2754": {
+      "at": "2026-12-12T19:32:11Z",
+      "book": "FD",
+      "event_id": "1b921c60ae6a78a7f450f633028c2b4d",
+      "goalie": "Ukko-Pekka Luukkonen"
+    },
+    "2755": {
+      "at": "2026-12-12T19:32:11Z",
+      "book": "FD",
+      "event_id": "02990df1da855144ec73b4ac0382ee9e",
+      "goalie": "Jacob Markstrom"
+    },
+    "2756": {
+      "at": "2026-12-12T19:32:11Z",
+      "book": "FD",
+      "event_id": "9b364c91baaa73e1c8f6e30294dcaf0e",
+      "goalie": "Devon Levi"
+    },
+    "2757": {
+      "at": "2026-12-12T19:32:11Z",
+      "book": "FD",
+      "event_id": "9b364c91baaa73e1c8f6e30294dcaf0e",
+      "goalie": "Linus Ullmark"
     }
   },
   "shot_stats": {
