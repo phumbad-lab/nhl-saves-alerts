@@ -957,7 +957,7 @@
     }
   },
   "corrections_checked": "2026-12-12",
-  "credits_remaining": 17728,
+  "credits_remaining": 17727,
   "events": {
     "027ce7222f959cf0edd896132754de3b": {
       "commence_time": "2026-12-11T00:14:00Z",
@@ -1377,7 +1377,7 @@
     "5f054b2711b045e762f56ce49f345520": {
       "commence_time": "2026-12-13T03:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-12T17:58:11Z",
+      "last_paid_check": "2026-12-12T18:14:10Z",
       "lines": {
         "draftkings": {
           "Anton Forsberg": {
