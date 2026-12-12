@@ -1030,7 +1030,7 @@
     }
   },
   "corrections_checked": "2026-12-12",
-  "credits_remaining": 17842,
+  "credits_remaining": 17841,
   "events": {
     "027ce7222f959cf0edd896132754de3b": {
       "commence_time": "2026-12-11T00:14:00Z",
@@ -1520,8 +1520,17 @@
     "a3066dd507a75c9412afe7c8c369591b": {
       "commence_time": "2026-12-12T20:40:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-12T14:27:09Z",
+      "last_paid_check": "2026-12-12T14:42:10Z",
       "lines": {
+        "draftkings": {
+          "Jesper Wallstedt": {
+            "over": -105,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA397138050%232402062032_13L42133Q1-598579072Q20",
+            "point": 22.5,
+            "under": -130,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA397138050%232402062033_15L42133Q1874096526Q20"
+          }
+        },
         "fanduel": {
           "Jesper Wallstedt": {
             "over": -102,
@@ -20402,6 +20411,12 @@
       "book": null,
       "event_id": "02990df1da855144ec73b4ac0382ee9e",
       "goalie": "John Gibson"
+    },
+    "2724": {
+      "at": "2026-12-12T14:42:10Z",
+      "book": "DK",
+      "event_id": "a3066dd507a75c9412afe7c8c369591b",
+      "goalie": "Jesper Wallstedt"
     }
   },
   "shot_stats": {
