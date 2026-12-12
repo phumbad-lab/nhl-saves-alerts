@@ -1030,7 +1030,7 @@
     }
   },
   "corrections_checked": "2026-12-12",
-  "credits_remaining": 17843,
+  "credits_remaining": 17842,
   "events": {
     "027ce7222f959cf0edd896132754de3b": {
       "commence_time": "2026-12-11T00:14:00Z",
@@ -1074,8 +1074,19 @@
     },
     "02990df1da855144ec73b4ac0382ee9e": {
       "commence_time": "2026-12-13T00:10:00Z",
-      "last_paid_check": null,
-      "lines": {},
+      "h2h_sent": true,
+      "last_paid_check": "2026-12-12T14:33:10Z",
+      "lines": {
+        "fanduel": {
+          "John Gibson": {
+            "over": -125,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633407239&selectionId=76247482",
+            "point": 23.5,
+            "under": -106,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633407239&selectionId=76247481"
+          }
+        }
+      },
       "matchup": "Florida Panthers @ Detroit Red Wings"
     },
     "07afdff9a3d27435fe0f66e6b6c563e5": {
@@ -11977,8 +11988,15 @@
     ]
   },
   "h2h_DET-FLA": {
-    "fetched": "2026-11-12T15:54:13Z",
+    "fetched": "2026-12-12T14:33:10Z",
     "value": [
+      [
+        "2026-11-12",
+        "DET",
+        "FLA",
+        28,
+        29
+      ],
       [
         "2026-11-02",
         "DET",
@@ -11999,13 +12017,6 @@
         "FLA",
         28,
         28
-      ],
-      [
-        "2026-03-06",
-        "FLA",
-        "DET",
-        23,
-        29
       ]
     ]
   },
@@ -17710,7 +17721,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-12T14:32:16Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -19780,7 +19790,7 @@
     ]
   },
   "roster_DET": {
-    "fetched": "2026-12-11T14:14:11Z",
+    "fetched": "2026-12-12T14:33:10Z",
     "value": [
       "John Gibson",
       "Samuel Montembeault",
@@ -19796,7 +19806,7 @@
     ]
   },
   "roster_FLA": {
-    "fetched": "2026-12-10T15:24:12Z",
+    "fetched": "2026-12-12T14:33:10Z",
     "value": [
       "Jacob Markstrom",
       "Akira Schmid"
@@ -20385,6 +20395,12 @@
       "book": null,
       "event_id": "a3066dd507a75c9412afe7c8c369591b",
       "goalie": "Jesper Wallstedt"
+    },
+    "2723": {
+      "at": "2026-12-12T14:33:10Z",
+      "book": null,
+      "event_id": "02990df1da855144ec73b4ac0382ee9e",
+      "goalie": "John Gibson"
     }
   },
   "shot_stats": {
