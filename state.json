@@ -967,7 +967,7 @@
     }
   },
   "corrections_checked": "2026-12-12",
-  "credits_remaining": 17681,
+  "credits_remaining": 17680,
   "events": {
     "027ce7222f959cf0edd896132754de3b": {
       "commence_time": "2026-12-11T00:14:00Z",
@@ -1393,15 +1393,24 @@
     "5f054b2711b045e762f56ce49f345520": {
       "commence_time": "2026-12-13T03:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-12T19:16:10Z",
+      "last_paid_check": "2026-12-12T19:31:10Z",
       "lines": {
         "draftkings": {
           "Anton Forsberg": {
-            "over": -115,
+            "over": -120,
             "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA397193649%232402886788_13L42133Q1-1959470774Q20",
             "point": 20.5,
-            "under": -115,
+            "under": -110,
             "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA397193649%232402886789_15L42133Q1-1449474Q20"
+          }
+        },
+        "fanduel": {
+          "Kevin Lankinen": {
+            "over": -102,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633509676&selectionId=74923651",
+            "point": 25.5,
+            "under": -130,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633509676&selectionId=74923650"
           }
         }
       },
@@ -6267,7 +6276,7 @@
     ]
   },
   "gl_8480078": {
-    "fetched": "2026-12-12T12:00:22Z",
+    "fetched": "2026-12-12T19:31:10Z",
     "value": [
       "2026-10-15",
       "2026-10-17",
@@ -6640,7 +6649,7 @@
     ]
   },
   "gl_8484798": {
-    "fetched": "2026-12-12T12:00:22Z",
+    "fetched": "2026-12-12T19:31:10Z",
     "value": [
       "2026-09-29",
       "2026-10-01",
@@ -18056,6 +18065,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-12T19:31:10Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -20778,6 +20788,12 @@
       "book": null,
       "event_id": "651812cd9f87fb995b4d36ecb9475ec6",
       "goalie": "Philipp Grubauer"
+    },
+    "2752": {
+      "at": "2026-12-12T19:31:10Z",
+      "book": null,
+      "event_id": "5f054b2711b045e762f56ce49f345520",
+      "goalie": "Kevin Lankinen"
     }
   },
   "shot_stats": {
