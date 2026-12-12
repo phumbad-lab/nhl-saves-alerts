@@ -17935,6 +17935,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-12T18:22:11Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -20172,12 +20173,6 @@
     ]
   },
   "sent": {
-    "2605": {
-      "at": "2026-12-09T18:22:11Z",
-      "book": null,
-      "event_id": "9d1fd3f54c81ab258ef6e2ffb752b346",
-      "goalie": "Yaroslav Askarov"
-    },
     "2606": {
       "at": "2026-12-09T19:24:11Z",
       "book": null,
