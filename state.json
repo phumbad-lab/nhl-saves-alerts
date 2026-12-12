@@ -175,6 +175,16 @@
       "start": "2026-12-10T02:40:00Z",
       "text": "Kuemper (LAK) - SJS@LAK 9:40PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.632630856&selectionId=74879770\u0004o22.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA396342375%232399199295_13L42133Q1-1895367418Q20\u0004o23.5\u0005"
     },
+    "a3066dd507a75c9412afe7c8c369591b|Nico Daws": {
+      "alt": {},
+      "lines": {
+        "DK": 26.5
+      },
+      "mid": 601,
+      "side": "UNDER",
+      "start": "2026-12-12T20:40:00Z",
+      "text": "Daws (WPG) - WPG@MIN 3:40PM\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA397138839%232402883337_15L42133Q11150106798Q20\u0004u26.5\u0005"
+    },
     "cd4d6c252dcada028532b63ea337796f|Connor Hellebuyck": {
       "alt": {},
       "lines": {
@@ -18040,7 +18050,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-12T18:55:13Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -22646,6 +22655,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088408,
+  "tg_offset": 69088409,
   "watch": {}
 }
