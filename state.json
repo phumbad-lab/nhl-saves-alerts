@@ -957,7 +957,7 @@
     }
   },
   "corrections_checked": "2026-12-12",
-  "credits_remaining": 17710,
+  "credits_remaining": 17704,
   "events": {
     "027ce7222f959cf0edd896132754de3b": {
       "commence_time": "2026-12-11T00:14:00Z",
@@ -1002,7 +1002,7 @@
     "02990df1da855144ec73b4ac0382ee9e": {
       "commence_time": "2026-12-13T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-12T18:31:10Z",
+      "last_paid_check": "2026-12-12T18:46:12Z",
       "lines": {
         "draftkings": {
           "Jacob Markstrom": {
@@ -1155,7 +1155,7 @@
     "1b921c60ae6a78a7f450f633028c2b4d": {
       "commence_time": "2026-12-13T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-12T18:31:10Z",
+      "last_paid_check": "2026-12-12T18:46:12Z",
       "lines": {
         "draftkings": {
           "Ukko-Pekka Luukkonen": {
@@ -1503,7 +1503,7 @@
     "87338bd47177a7e0825e609914a42ca2": {
       "commence_time": "2026-12-13T01:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-12T18:31:10Z",
+      "last_paid_check": "2026-12-12T18:46:12Z",
       "lines": {
         "draftkings": {
           "Jake Oettinger": {
@@ -1527,7 +1527,7 @@
     "9b364c91baaa73e1c8f6e30294dcaf0e": {
       "commence_time": "2026-12-13T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-12T18:31:10Z",
+      "last_paid_check": "2026-12-12T18:46:12Z",
       "lines": {
         "draftkings": {
           "Devon Levi": {
@@ -1551,30 +1551,30 @@
     "a3066dd507a75c9412afe7c8c369591b": {
       "commence_time": "2026-12-12T20:40:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-12T18:31:10Z",
+      "last_paid_check": "2026-12-12T18:46:12Z",
       "lines": {
         "draftkings": {
           "Jesper Wallstedt": {
-            "over": -110,
+            "over": -115,
             "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA397138050%232402062032_13L42133Q1-598579072Q20",
             "point": 22.5,
-            "under": -125,
+            "under": -120,
             "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA397138050%232402062033_15L42133Q1874096526Q20"
           },
           "Nico Daws": {
-            "over": -110,
+            "over": -105,
             "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA397138839%232402883336_13L42133Q1-54034395Q20",
             "point": 26.5,
-            "under": -120,
+            "under": -130,
             "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA397138839%232402883337_15L42133Q11150106798Q20"
           }
         },
         "fanduel": {
           "Jesper Wallstedt": {
-            "over": -106,
+            "over": -108,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633405504&selectionId=78172460",
             "point": 22.5,
-            "under": -125,
+            "under": -122,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633405504&selectionId=78172459"
           }
         }
@@ -1687,7 +1687,7 @@
     "c6256585fbe453140d5f7901e7df4030": {
       "commence_time": "2026-12-13T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-12T18:31:10Z",
+      "last_paid_check": "2026-12-12T18:46:12Z",
       "lines": {
         "draftkings": {
           "Spencer Knight": {
@@ -17945,6 +17945,7 @@
     },
     "MIN:8478864": {
       "alerted": false,
+      "missing_since": "2026-12-12T18:46:12Z",
       "out_at": "2026-12-12T18:44:15Z",
       "player": {
         "first": "Kirill",
@@ -17996,6 +17997,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-12T18:46:12Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
