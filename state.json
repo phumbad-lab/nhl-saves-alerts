@@ -973,7 +973,7 @@
     }
   },
   "corrections_checked": "2026-12-12",
-  "credits_remaining": 17670,
+  "credits_remaining": 17665,
   "events": {
     "027ce7222f959cf0edd896132754de3b": {
       "commence_time": "2026-12-11T00:14:00Z",
@@ -1178,7 +1178,7 @@
     "1b921c60ae6a78a7f450f633028c2b4d": {
       "commence_time": "2026-12-13T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-12T19:32:11Z",
+      "last_paid_check": "2026-12-12T19:48:15Z",
       "lines": {
         "draftkings": {
           "Ukko-Pekka Luukkonen": {
@@ -1454,7 +1454,7 @@
     "651812cd9f87fb995b4d36ecb9475ec6": {
       "commence_time": "2026-12-13T03:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-12T19:33:11Z",
+      "last_paid_check": "2026-12-12T19:48:15Z",
       "lines": {
         "draftkings": {
           "Philipp Grubauer": {
@@ -1463,6 +1463,15 @@
             "point": 24.5,
             "under": -110,
             "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA397167408%232402927393_15L42133Q1731448625Q20"
+          }
+        },
+        "fanduel": {
+          "Philipp Grubauer": {
+            "over": -122,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633514796&selectionId=74802625",
+            "point": 23.5,
+            "under": -108,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633514796&selectionId=74802624"
           }
         }
       },
@@ -1568,7 +1577,7 @@
     "87338bd47177a7e0825e609914a42ca2": {
       "commence_time": "2026-12-13T01:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-12T19:32:11Z",
+      "last_paid_check": "2026-12-12T19:48:15Z",
       "lines": {
         "draftkings": {
           "Jake Oettinger": {
@@ -1584,6 +1593,22 @@
             "point": 25.5,
             "under": -110,
             "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA397163190%232402537432_15L42133Q1458571637Q20"
+          }
+        },
+        "fanduel": {
+          "Jake Oettinger": {
+            "over": -125,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633512634&selectionId=74880669",
+            "point": 21.5,
+            "under": -106,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633512634&selectionId=74880671"
+          },
+          "Joel Hofer": {
+            "over": -125,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633512644&selectionId=74882014",
+            "point": 24.5,
+            "under": -106,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633512644&selectionId=74882015"
           }
         }
       },
@@ -1672,14 +1697,14 @@
     "b4047c12d26cd05e2b535cbad982602a": {
       "commence_time": "2026-12-13T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-12T19:33:11Z",
+      "last_paid_check": "2026-12-12T19:48:15Z",
       "lines": {
         "draftkings": {
           "Anthony Stolarz": {
-            "over": -120,
+            "over": -105,
             "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA397150692%232402888646_13L42133Q1-389637312Q20",
             "point": 25.5,
-            "under": -110,
+            "under": -125,
             "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA397150692%232402888647_15L42133Q1458571637Q20"
           }
         },
@@ -1784,7 +1809,7 @@
     "c6256585fbe453140d5f7901e7df4030": {
       "commence_time": "2026-12-13T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-12T19:32:11Z",
+      "last_paid_check": "2026-12-12T19:48:15Z",
       "lines": {
         "draftkings": {
           "Spencer Knight": {
@@ -1793,6 +1818,15 @@
             "point": 26.5,
             "under": -115,
             "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA397157587%232402773721_15L42133Q11150106798Q20"
+          }
+        },
+        "fanduel": {
+          "Spencer Knight": {
+            "over": -110,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633511985&selectionId=74973970",
+            "point": 25.5,
+            "under": -120,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633511985&selectionId=74973969"
           }
         }
       },
@@ -18126,6 +18160,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-12T19:48:15Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -20878,6 +20913,30 @@
       "book": "FD",
       "event_id": "5f054b2711b045e762f56ce49f345520",
       "goalie": "Anton Forsberg"
+    },
+    "2761": {
+      "at": "2026-12-12T19:48:15Z",
+      "book": "FD",
+      "event_id": "c6256585fbe453140d5f7901e7df4030",
+      "goalie": "Spencer Knight"
+    },
+    "2762": {
+      "at": "2026-12-12T19:48:15Z",
+      "book": "FD",
+      "event_id": "87338bd47177a7e0825e609914a42ca2",
+      "goalie": "Jake Oettinger"
+    },
+    "2763": {
+      "at": "2026-12-12T19:48:15Z",
+      "book": "FD",
+      "event_id": "87338bd47177a7e0825e609914a42ca2",
+      "goalie": "Joel Hofer"
+    },
+    "2764": {
+      "at": "2026-12-12T19:48:15Z",
+      "book": "FD",
+      "event_id": "651812cd9f87fb995b4d36ecb9475ec6",
+      "goalie": "Philipp Grubauer"
     }
   },
   "shot_stats": {
