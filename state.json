@@ -17595,8 +17595,6 @@
     "CAR:8477940": {
       "alerted": true,
       "out_at": "2026-12-11T22:12:18Z",
-      "pending": "DTD",
-      "pending_since": "2026-12-12T14:57:09Z",
       "player": {
         "first": "Nikolaj",
         "gp": 105,
@@ -17609,7 +17607,7 @@
         "toi": 16.5
       },
       "seen": "2026-11-21T21:35:14Z",
-      "status": "OUT"
+      "status": "DTD"
     },
     "CGY:8480860": {
       "alerted": true,
@@ -17732,6 +17730,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-12T15:02:17Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
