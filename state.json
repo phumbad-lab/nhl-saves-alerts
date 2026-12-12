@@ -957,7 +957,7 @@
     }
   },
   "corrections_checked": "2026-12-12",
-  "credits_remaining": 17711,
+  "credits_remaining": 17710,
   "events": {
     "027ce7222f959cf0edd896132754de3b": {
       "commence_time": "2026-12-11T00:14:00Z",
@@ -1377,7 +1377,7 @@
     "5f054b2711b045e762f56ce49f345520": {
       "commence_time": "2026-12-13T03:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-12T18:29:10Z",
+      "last_paid_check": "2026-12-12T18:44:15Z",
       "lines": {
         "draftkings": {
           "Anton Forsberg": {
@@ -17943,6 +17943,23 @@
       "seen": "2026-11-13T02:08:11Z",
       "status": "OUT"
     },
+    "MIN:8478864": {
+      "alerted": false,
+      "out_at": "2026-12-12T18:44:15Z",
+      "player": {
+        "first": "Kirill",
+        "gp": 112,
+        "id": 8478864,
+        "last": "Kaprizov",
+        "pos": "L",
+        "role": "shooter",
+        "shots": 359,
+        "sog": 3.2,
+        "toi": 22.0
+      },
+      "seen": "2026-12-12T18:44:15Z",
+      "status": "OUT"
+    },
     "NYI:8475151": {
       "alerted": true,
       "out_at": "2026-11-24T20:09:11Z",
@@ -17979,7 +17996,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-12T18:40:16Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -22084,7 +22100,7 @@
     ]
   },
   "skaters_MIN": {
-    "fetched": "2026-12-03T19:30:20Z",
+    "fetched": "2026-12-12T18:44:15Z",
     "value": [
       8473422,
       8474567,
@@ -22099,6 +22115,7 @@
       8478493,
       8478508,
       8478864,
+      8479580,
       8480800,
       8481477,
       8481553,
