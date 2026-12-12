@@ -935,7 +935,7 @@
     }
   },
   "corrections_checked": "2026-12-12",
-  "credits_remaining": 17785,
+  "credits_remaining": 17779,
   "events": {
     "027ce7222f959cf0edd896132754de3b": {
       "commence_time": "2026-12-11T00:14:00Z",
@@ -980,8 +980,24 @@
     "02990df1da855144ec73b4ac0382ee9e": {
       "commence_time": "2026-12-13T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-12T17:15:15Z",
+      "last_paid_check": "2026-12-12T17:30:18Z",
       "lines": {
+        "draftkings": {
+          "Jacob Markstrom": {
+            "over": -130,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA397170610%232402566122_13L42133Q1-1895367418Q20",
+            "point": 23.5,
+            "under": -105,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA397170610%232402566123_15L42133Q184490156Q20"
+          },
+          "John Gibson": {
+            "over": -105,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA397170368%232402856599_13L42133Q1-1695742073Q20",
+            "point": 24.5,
+            "under": -130,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA397170368%232402856600_15L42133Q1731448625Q20"
+          }
+        },
         "fanduel": {
           "John Gibson": {
             "over": -125,
@@ -1116,8 +1132,19 @@
     },
     "1b921c60ae6a78a7f450f633028c2b4d": {
       "commence_time": "2026-12-13T00:10:00Z",
-      "last_paid_check": null,
-      "lines": {},
+      "h2h_sent": true,
+      "last_paid_check": "2026-12-12T17:30:18Z",
+      "lines": {
+        "draftkings": {
+          "Ukko-Pekka Luukkonen": {
+            "over": -120,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA397146827%232402542352_13L42133Q1-1695742073Q20",
+            "point": 24.5,
+            "under": -110,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA397146827%232402542353_15L42133Q1731448625Q20"
+          }
+        }
+      },
       "matchup": "Anaheim Ducks @ Buffalo Sabres"
     },
     "2487a8e959551ef4e5f6ebdffddcf493": {
@@ -1426,7 +1453,7 @@
     "87338bd47177a7e0825e609914a42ca2": {
       "commence_time": "2026-12-13T01:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-12T17:15:15Z",
+      "last_paid_check": "2026-12-12T17:30:18Z",
       "lines": {
         "draftkings": {
           "Jake Oettinger": {
@@ -1443,7 +1470,7 @@
     "9b364c91baaa73e1c8f6e30294dcaf0e": {
       "commence_time": "2026-12-13T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-12T17:15:15Z",
+      "last_paid_check": "2026-12-12T17:30:18Z",
       "lines": {
         "draftkings": {
           "Devon Levi": {
@@ -1467,7 +1494,7 @@
     "a3066dd507a75c9412afe7c8c369591b": {
       "commence_time": "2026-12-12T20:40:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-12T17:15:15Z",
+      "last_paid_check": "2026-12-12T17:30:18Z",
       "lines": {
         "draftkings": {
           "Jesper Wallstedt": {
@@ -1585,7 +1612,7 @@
     "c6256585fbe453140d5f7901e7df4030": {
       "commence_time": "2026-12-13T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-12T17:15:15Z",
+      "last_paid_check": "2026-12-12T17:30:18Z",
       "lines": {
         "draftkings": {
           "Spencer Knight": {
@@ -6593,8 +6620,15 @@
     ]
   },
   "h2h_ANA-BUF": {
-    "fetched": "2026-10-29T18:46:11Z",
+    "fetched": "2026-12-12T17:30:18Z",
     "value": [
+      [
+        "2026-10-29",
+        "BUF",
+        "ANA",
+        31,
+        35
+      ],
       [
         "2026-03-22",
         "BUF",
@@ -6615,13 +6649,6 @@
         "BUF",
         18,
         37
-      ],
-      [
-        "2024-11-22",
-        "BUF",
-        "ANA",
-        32,
-        24
       ]
     ]
   },
@@ -19808,7 +19835,7 @@
     "title": "TheSaveMan"
   },
   "roster_ANA": {
-    "fetched": "2026-12-10T13:37:12Z",
+    "fetched": "2026-12-12T17:30:18Z",
     "value": [
       "Lukas Dostal",
       "Ville Husso"
@@ -19822,7 +19849,7 @@
     ]
   },
   "roster_BUF": {
-    "fetched": "2026-12-10T15:32:11Z",
+    "fetched": "2026-12-12T17:30:18Z",
     "value": [
       "Colten Ellis",
       "Ukko-Pekka Luukkonen",
@@ -20490,6 +20517,24 @@
       "book": null,
       "event_id": "87338bd47177a7e0825e609914a42ca2",
       "goalie": "Jake Oettinger"
+    },
+    "2735": {
+      "at": "2026-12-12T17:30:18Z",
+      "book": null,
+      "event_id": "1b921c60ae6a78a7f450f633028c2b4d",
+      "goalie": "Ukko-Pekka Luukkonen"
+    },
+    "2736": {
+      "at": "2026-12-12T17:30:18Z",
+      "book": null,
+      "event_id": "02990df1da855144ec73b4ac0382ee9e",
+      "goalie": "Jacob Markstrom"
+    },
+    "2737": {
+      "at": "2026-12-12T17:30:18Z",
+      "book": "DK",
+      "event_id": "02990df1da855144ec73b4ac0382ee9e",
+      "goalie": "John Gibson"
     }
   },
   "shot_stats": {
