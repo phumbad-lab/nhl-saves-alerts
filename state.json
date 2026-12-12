@@ -973,7 +973,7 @@
     }
   },
   "corrections_checked": "2026-12-12",
-  "credits_remaining": 17655,
+  "credits_remaining": 17654,
   "events": {
     "027ce7222f959cf0edd896132754de3b": {
       "commence_time": "2026-12-11T00:14:00Z",
@@ -1560,7 +1560,7 @@
     "841609ac3b663bebe3c992a14ad278a8": {
       "commence_time": "2026-12-12T20:40:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-12T20:13:09Z",
+      "last_paid_check": "2026-12-12T20:14:15Z",
       "lines": {
         "draftkings": {
           "Sergei Murashov": {
@@ -18176,6 +18176,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-12T20:14:15Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
