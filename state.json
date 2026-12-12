@@ -957,7 +957,7 @@
     }
   },
   "corrections_checked": "2026-12-12",
-  "credits_remaining": 17779,
+  "credits_remaining": 17777,
   "events": {
     "027ce7222f959cf0edd896132754de3b": {
       "commence_time": "2026-12-11T00:14:00Z",
@@ -1178,7 +1178,7 @@
     "25ac7d975297fc5f07966b2e275c18df": {
       "commence_time": "2026-12-12T18:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-12T17:25:13Z",
+      "last_paid_check": "2026-12-12T17:40:15Z",
       "lines": {
         "draftkings": {
           "Cam Talbot": {
@@ -1198,10 +1198,10 @@
         },
         "fanduel": {
           "Jakub Dobes": {
-            "over": -106,
+            "over": -108,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633392307&selectionId=78840903",
             "point": 23.5,
-            "under": -125,
+            "under": -122,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633392307&selectionId=78840902"
           }
         }
@@ -1651,15 +1651,22 @@
     "cd4d6c252dcada028532b63ea337796f": {
       "commence_time": "2026-12-12T18:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-12T17:25:13Z",
+      "last_paid_check": "2026-12-12T17:40:15Z",
       "lines": {
         "draftkings": {
           "Connor Hellebuyck": {
-            "over": -115,
+            "over": 100,
             "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA397113790%232402472580_13L42133Q1-1895367418Q20",
             "point": 23.5,
-            "under": -120,
+            "under": -130,
             "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA397113790%232402472581_15L42133Q184490156Q20"
+          },
+          "Jeremy Swayman": {
+            "over": -120,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA397113654%232402861976_13L42133Q1-389637312Q20",
+            "point": 25.5,
+            "under": -110,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA397113654%232402861977_15L42133Q1458571637Q20"
           }
         }
       },
@@ -20558,6 +20565,12 @@
       "book": "DK",
       "event_id": "02990df1da855144ec73b4ac0382ee9e",
       "goalie": "John Gibson"
+    },
+    "2741": {
+      "at": "2026-12-12T17:40:15Z",
+      "book": null,
+      "event_id": "cd4d6c252dcada028532b63ea337796f",
+      "goalie": "Jeremy Swayman"
     }
   },
   "shot_stats": {
