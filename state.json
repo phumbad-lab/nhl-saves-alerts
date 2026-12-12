@@ -17595,6 +17595,8 @@
     "CAR:8477940": {
       "alerted": true,
       "out_at": "2026-12-11T22:12:18Z",
+      "pending": "DTD",
+      "pending_since": "2026-12-12T14:57:09Z",
       "player": {
         "first": "Nikolaj",
         "gp": 105,
