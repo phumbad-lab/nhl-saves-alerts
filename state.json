@@ -935,7 +935,7 @@
     }
   },
   "corrections_checked": "2026-12-12",
-  "credits_remaining": 17818,
+  "credits_remaining": 17817,
   "events": {
     "027ce7222f959cf0edd896132754de3b": {
       "commence_time": "2026-12-11T00:14:00Z",
@@ -1571,14 +1571,14 @@
     "cd4d6c252dcada028532b63ea337796f": {
       "commence_time": "2026-12-12T18:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-12T16:02:11Z",
+      "last_paid_check": "2026-12-12T16:18:10Z",
       "lines": {
         "draftkings": {
           "Connor Hellebuyck": {
-            "over": -120,
+            "over": -115,
             "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA397113790%232402472580_13L42133Q1-1895367418Q20",
             "point": 23.5,
-            "under": -110,
+            "under": -120,
             "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA397113790%232402472581_15L42133Q184490156Q20"
           }
         }
