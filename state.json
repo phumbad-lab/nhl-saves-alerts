@@ -973,7 +973,7 @@
     }
   },
   "corrections_checked": "2026-12-12",
-  "credits_remaining": 17671,
+  "credits_remaining": 17670,
   "events": {
     "027ce7222f959cf0edd896132754de3b": {
       "commence_time": "2026-12-11T00:14:00Z",
@@ -1415,7 +1415,7 @@
     "5f054b2711b045e762f56ce49f345520": {
       "commence_time": "2026-12-13T03:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-12T19:31:10Z",
+      "last_paid_check": "2026-12-12T19:46:10Z",
       "lines": {
         "draftkings": {
           "Anton Forsberg": {
@@ -1427,6 +1427,13 @@
           }
         },
         "fanduel": {
+          "Anton Forsberg": {
+            "over": -106,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633514093&selectionId=75038726",
+            "point": 21.5,
+            "under": -125,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633514093&selectionId=75038727"
+          },
           "Kevin Lankinen": {
             "over": -102,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633509676&selectionId=74923651",
@@ -20865,6 +20872,12 @@
       "book": "FD",
       "event_id": "b4047c12d26cd05e2b535cbad982602a",
       "goalie": "Anthony Stolarz"
+    },
+    "2760": {
+      "at": "2026-12-12T19:46:10Z",
+      "book": "FD",
+      "event_id": "5f054b2711b045e762f56ce49f345520",
+      "goalie": "Anton Forsberg"
     }
   },
   "shot_stats": {
