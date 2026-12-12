@@ -1030,7 +1030,7 @@
     }
   },
   "corrections_checked": "2026-12-12",
-  "credits_remaining": 17839,
+  "credits_remaining": 17838,
   "events": {
     "027ce7222f959cf0edd896132754de3b": {
       "commence_time": "2026-12-11T00:14:00Z",
@@ -1520,7 +1520,7 @@
     "a3066dd507a75c9412afe7c8c369591b": {
       "commence_time": "2026-12-12T20:40:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-12T14:42:10Z",
+      "last_paid_check": "2026-12-12T14:58:09Z",
       "lines": {
         "draftkings": {
           "Jesper Wallstedt": {
