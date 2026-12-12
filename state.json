@@ -973,7 +973,7 @@
     }
   },
   "corrections_checked": "2026-12-12",
-  "credits_remaining": 17649,
+  "credits_remaining": 17645,
   "events": {
     "027ce7222f959cf0edd896132754de3b": {
       "commence_time": "2026-12-11T00:14:00Z",
@@ -1178,7 +1178,7 @@
     "1b921c60ae6a78a7f450f633028c2b4d": {
       "commence_time": "2026-12-13T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-12T20:04:11Z",
+      "last_paid_check": "2026-12-12T20:20:16Z",
       "lines": {
         "draftkings": {
           "Ukko-Pekka Luukkonen": {
@@ -1191,10 +1191,10 @@
         },
         "fanduel": {
           "Ukko-Pekka Luukkonen": {
-            "over": -112,
+            "over": -130,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633509100&selectionId=77455874",
             "point": 22.5,
-            "under": -118,
+            "under": -102,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633509100&selectionId=77455873"
           }
         }
@@ -1461,9 +1461,16 @@
     "651812cd9f87fb995b4d36ecb9475ec6": {
       "commence_time": "2026-12-13T03:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-12T20:04:11Z",
+      "last_paid_check": "2026-12-12T20:20:16Z",
       "lines": {
         "draftkings": {
+          "Juuse Saros": {
+            "over": -115,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA397167409%232402234580_13L42133Q1-1895367418Q20",
+            "point": 23.5,
+            "under": -115,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA397167409%232402234650_15L42133Q184490156Q20"
+          },
           "Philipp Grubauer": {
             "over": -125,
             "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA397167408%232402927392_13L42133Q1-1695742073Q20",
@@ -1727,7 +1734,7 @@
     "b4047c12d26cd05e2b535cbad982602a": {
       "commence_time": "2026-12-13T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-12T20:04:11Z",
+      "last_paid_check": "2026-12-12T20:20:16Z",
       "lines": {
         "draftkings": {
           "Anthony Stolarz": {
@@ -1839,7 +1846,7 @@
     "c6256585fbe453140d5f7901e7df4030": {
       "commence_time": "2026-12-13T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-12T20:04:11Z",
+      "last_paid_check": "2026-12-12T20:20:16Z",
       "lines": {
         "draftkings": {
           "Spencer Knight": {
@@ -18190,6 +18197,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-12T20:20:16Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -20990,6 +20998,12 @@
       "book": "DK",
       "event_id": "841609ac3b663bebe3c992a14ad278a8",
       "goalie": "Andrei Vasilevskiy"
+    },
+    "2769": {
+      "at": "2026-12-12T20:20:16Z",
+      "book": null,
+      "event_id": "651812cd9f87fb995b4d36ecb9475ec6",
+      "goalie": "Juuse Saros"
     }
   },
   "shot_stats": {
