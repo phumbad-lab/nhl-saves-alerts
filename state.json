@@ -935,7 +935,7 @@
     }
   },
   "corrections_checked": "2026-12-12",
-  "credits_remaining": 17787,
+  "credits_remaining": 17785,
   "events": {
     "027ce7222f959cf0edd896132754de3b": {
       "commence_time": "2026-12-11T00:14:00Z",
@@ -1129,7 +1129,7 @@
     "25ac7d975297fc5f07966b2e275c18df": {
       "commence_time": "2026-12-12T18:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-12T17:15:15Z",
+      "last_paid_check": "2026-12-12T17:25:13Z",
       "lines": {
         "draftkings": {
           "Cam Talbot": {
@@ -1149,10 +1149,10 @@
         },
         "fanduel": {
           "Jakub Dobes": {
-            "over": -114,
+            "over": -106,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633392307&selectionId=78840903",
             "point": 23.5,
-            "under": -114,
+            "under": -125,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633392307&selectionId=78840902"
           }
         }
@@ -1602,7 +1602,7 @@
     "cd4d6c252dcada028532b63ea337796f": {
       "commence_time": "2026-12-12T18:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-12T17:15:15Z",
+      "last_paid_check": "2026-12-12T17:25:13Z",
       "lines": {
         "draftkings": {
           "Connor Hellebuyck": {
@@ -17804,7 +17804,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-12T17:23:15Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
