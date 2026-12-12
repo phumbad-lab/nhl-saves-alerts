@@ -1413,6 +1413,12 @@
       "lines": {},
       "matchup": "Vancouver Canucks @ Los Angeles Kings"
     },
+    "6074c2820bced8cf7d8d9bc4e218cbdc": {
+      "commence_time": "2026-12-13T18:10:00Z",
+      "last_paid_check": null,
+      "lines": {},
+      "matchup": "Boston Bruins @ Carolina Hurricanes"
+    },
     "651812cd9f87fb995b4d36ecb9475ec6": {
       "commence_time": "2026-12-13T03:10:00Z",
       "last_paid_check": null,
@@ -17774,6 +17780,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-12T15:55:17Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -20011,12 +20018,6 @@
     ]
   },
   "sent": {
-    "2595": {
-      "at": "2026-12-09T15:55:13Z",
-      "book": null,
-      "event_id": "7d0518c089c23ed9ebc53e6595221fd4",
-      "goalie": "Jake Oettinger"
-    },
     "2596": {
       "at": "2026-12-09T16:09:12Z",
       "book": null,
