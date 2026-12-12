@@ -957,7 +957,7 @@
     }
   },
   "corrections_checked": "2026-12-12",
-  "credits_remaining": 17743,
+  "credits_remaining": 17741,
   "events": {
     "027ce7222f959cf0edd896132754de3b": {
       "commence_time": "2026-12-11T00:14:00Z",
@@ -1559,8 +1559,19 @@
     },
     "b4047c12d26cd05e2b535cbad982602a": {
       "commence_time": "2026-12-13T00:10:00Z",
-      "last_paid_check": null,
-      "lines": {},
+      "h2h_sent": true,
+      "last_paid_check": "2026-12-12T18:01:14Z",
+      "lines": {
+        "draftkings": {
+          "Anthony Stolarz": {
+            "over": -120,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA397150692%232402888646_13L42133Q1-389637312Q20",
+            "point": 25.5,
+            "under": -110,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA397150692%232402888647_15L42133Q1458571637Q20"
+          }
+        }
+      },
       "matchup": "Vegas Golden Knights @ Toronto Maple Leafs"
     },
     "b62920451369fd2629189d8714720a53": {
@@ -1669,7 +1680,7 @@
     "cd4d6c252dcada028532b63ea337796f": {
       "commence_time": "2026-12-12T18:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-12T18:00:20Z",
+      "last_paid_check": "2026-12-12T18:01:14Z",
       "lines": {
         "draftkings": {
           "Connor Hellebuyck": {
@@ -17458,8 +17469,15 @@
     ]
   },
   "h2h_TOR-VGK": {
-    "fetched": "2026-10-08T19:00:22Z",
+    "fetched": "2026-12-12T18:01:14Z",
     "value": [
+      [
+        "2026-10-08",
+        "TOR",
+        "VGK",
+        24,
+        43
+      ],
       [
         "2026-01-23",
         "VGK",
@@ -17480,13 +17498,6 @@
         "VGK",
         31,
         25
-      ],
-      [
-        "2024-11-20",
-        "VGK",
-        "TOR",
-        31,
-        26
       ]
     ]
   },
@@ -20104,7 +20115,7 @@
     ]
   },
   "roster_TOR": {
-    "fetched": "2026-12-09T15:55:13Z",
+    "fetched": "2026-12-12T18:01:14Z",
     "value": [
       "Sergei Bobrovsky",
       "Anthony Stolarz"
@@ -20126,7 +20137,7 @@
     ]
   },
   "roster_VGK": {
-    "fetched": "2026-12-10T15:57:12Z",
+    "fetched": "2026-12-12T18:01:14Z",
     "value": [
       "Carter Hart",
       "Adin Hill"
@@ -20621,6 +20632,12 @@
       "book": null,
       "event_id": "a3066dd507a75c9412afe7c8c369591b",
       "goalie": "Nico Daws"
+    },
+    "2745": {
+      "at": "2026-12-12T18:01:14Z",
+      "book": null,
+      "event_id": "b4047c12d26cd05e2b535cbad982602a",
+      "goalie": "Anthony Stolarz"
     }
   },
   "shot_stats": {
