@@ -957,7 +957,7 @@
     }
   },
   "corrections_checked": "2026-12-12",
-  "credits_remaining": 17753,
+  "credits_remaining": 17751,
   "events": {
     "027ce7222f959cf0edd896132754de3b": {
       "commence_time": "2026-12-11T00:14:00Z",
@@ -1370,8 +1370,19 @@
     },
     "5f054b2711b045e762f56ce49f345520": {
       "commence_time": "2026-12-13T03:10:00Z",
-      "last_paid_check": null,
-      "lines": {},
+      "h2h_sent": true,
+      "last_paid_check": "2026-12-12T17:58:11Z",
+      "lines": {
+        "draftkings": {
+          "Anton Forsberg": {
+            "over": -110,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA397193649%232402886788_13L42133Q1-1959470774Q20",
+            "point": 20.5,
+            "under": -125,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA397193649%232402886789_15L42133Q1-1449474Q20"
+          }
+        }
+      },
       "matchup": "Vancouver Canucks @ Los Angeles Kings"
     },
     "6074c2820bced8cf7d8d9bc4e218cbdc": {
@@ -1651,7 +1662,7 @@
     "cd4d6c252dcada028532b63ea337796f": {
       "commence_time": "2026-12-12T18:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-12T17:57:10Z",
+      "last_paid_check": "2026-12-12T17:58:11Z",
       "lines": {
         "draftkings": {
           "Connor Hellebuyck": {
@@ -13842,6 +13853,39 @@
       ]
     ]
   },
+  "h2h_LAK-VAN": {
+    "fetched": "2026-12-12T17:58:11Z",
+    "value": [
+      [
+        "2026-04-14",
+        "LAK",
+        "VAN",
+        34,
+        25
+      ],
+      [
+        "2026-04-09",
+        "VAN",
+        "LAK",
+        25,
+        26
+      ],
+      [
+        "2026-03-26",
+        "LAK",
+        "VAN",
+        38,
+        19
+      ],
+      [
+        "2025-11-29",
+        "VAN",
+        "LAK",
+        20,
+        23
+      ]
+    ]
+  },
   "h2h_LAK-VGK": {
     "fetched": "2026-12-01T18:56:12Z",
     "value": [
@@ -17860,6 +17904,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-12T17:58:11Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -19952,7 +19997,7 @@
     ]
   },
   "roster_LAK": {
-    "fetched": "2026-12-11T19:19:17Z",
+    "fetched": "2026-12-12T17:58:11Z",
     "value": [
       "Anton Forsberg",
       "Darcy Kuemper"
@@ -20067,7 +20112,7 @@
     ]
   },
   "roster_VAN": {
-    "fetched": "2026-12-10T17:23:10Z",
+    "fetched": "2026-12-12T17:58:11Z",
     "value": [
       "Thatcher Demko",
       "Kevin Lankinen",
@@ -20558,6 +20603,12 @@
       "book": null,
       "event_id": "cd4d6c252dcada028532b63ea337796f",
       "goalie": "Jeremy Swayman"
+    },
+    "2743": {
+      "at": "2026-12-12T17:58:11Z",
+      "book": null,
+      "event_id": "5f054b2711b045e762f56ce49f345520",
+      "goalie": "Anton Forsberg"
     }
   },
   "shot_stats": {
