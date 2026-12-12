@@ -203,6 +203,18 @@
       "start": "2026-12-12T20:40:00Z",
       "text": "Daws (WPG) - WPG@MIN 3:40PM\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA397138839%232402883337_15L42133Q11150106798Q20\u0004u26.5\u0005"
     },
+    "b4047c12d26cd05e2b535cbad982602a|Anthony Stolarz": {
+      "alt": {
+        "FD": 24.5
+      },
+      "lines": {
+        "DK": 24.5
+      },
+      "mid": 607,
+      "side": "OVER",
+      "start": "2026-12-13T00:10:00Z",
+      "text": "Stolarz (TOR) - VGK@TOR 7:10PM\n\ud83d\udc49 in at DK \u0003https://sportsbook.draftkings.com/?outcomes=0QA397150692%232403187892_13L42133Q1-1695742073Q20\u0004o24.5\u0005\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.633511328&selectionId=74842534\u0004o24.5\u0005"
+    },
     "cd4d6c252dcada028532b63ea337796f|Connor Hellebuyck": {
       "alt": {},
       "done": true,
@@ -22910,6 +22922,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088411,
+  "tg_offset": 69088412,
   "watch": {}
 }

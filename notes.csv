@@ -43,3 +43,4 @@ noted_at,date,goalie,team,game,tag,line,expected_saves,note,event_id
 2026-12-08T19:52:12Z,2026-12-08,Devon Levi,EDM,Oilers @ Wild,FADE,25.5,25.3,25y,e511295228a2fac13688589fc8d92ba4
 2026-12-11T18:25:16Z,2026-12-11,Joseph Woll,PHI,Flames @ Flyers,FADE,22.5,23.1,took woll u as phi has been very tight  and H/r,4563ee054876f9ae7b70e88f7c86041f
 2026-12-11T18:26:11Z,2026-12-11,Joonas Korpisalo,NYR,Rangers @ Wings,FADE,25.5,25.2,took Joonas because wings have been shooting and not scoring,07afdff9a3d27435fe0f66e6b6c563e5
+2026-12-12T23:16:10Z,2026-12-12,Anthony Stolarz,TOR,Knights @ Leafs,UNDER,25.5,23.9,h2h history and tor at home,b4047c12d26cd05e2b535cbad982602a
