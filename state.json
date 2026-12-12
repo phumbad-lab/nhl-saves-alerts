@@ -1288,6 +1288,12 @@
       },
       "matchup": "Washington Capitals @ Seattle Kraken"
     },
+    "40386ec9a74f06ef333feb616ce2e470": {
+      "commence_time": "2026-12-14T00:10:00Z",
+      "last_paid_check": null,
+      "lines": {},
+      "matchup": "Anaheim Ducks @ Toronto Maple Leafs"
+    },
     "4563ee054876f9ae7b70e88f7c86041f": {
       "commence_time": "2026-12-12T00:10:00Z",
       "h2h_sent": true,
@@ -17922,7 +17928,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-12T18:09:15Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
