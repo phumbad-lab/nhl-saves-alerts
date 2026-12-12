@@ -1030,7 +1030,7 @@
     }
   },
   "corrections_checked": "2026-12-12",
-  "credits_remaining": 17838,
+  "credits_remaining": 17836,
   "events": {
     "027ce7222f959cf0edd896132754de3b": {
       "commence_time": "2026-12-11T00:14:00Z",
@@ -1075,7 +1075,7 @@
     "02990df1da855144ec73b4ac0382ee9e": {
       "commence_time": "2026-12-13T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-12T14:48:10Z",
+      "last_paid_check": "2026-12-12T15:03:11Z",
       "lines": {
         "fanduel": {
           "John Gibson": {
@@ -1224,15 +1224,15 @@
     "25ac7d975297fc5f07966b2e275c18df": {
       "commence_time": "2026-12-12T18:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-12T14:48:10Z",
+      "last_paid_check": "2026-12-12T15:03:11Z",
       "lines": {
         "draftkings": {
           "Jakub Dobes": {
-            "over": -130,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA397119651%232402481914_13L42133Q1-598579072Q20",
-            "point": 22.5,
-            "under": -105,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA397119651%232402481915_15L42133Q1874096526Q20"
+            "over": -115,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA397119651%232401962635_13L42133Q1-1895367418Q20",
+            "point": 23.5,
+            "under": -115,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA397119651%232401962642_15L42133Q184490156Q20"
           }
         },
         "fanduel": {
