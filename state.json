@@ -957,7 +957,7 @@
     }
   },
   "corrections_checked": "2026-12-12",
-  "credits_remaining": 17731,
+  "credits_remaining": 17729,
   "events": {
     "027ce7222f959cf0edd896132754de3b": {
       "commence_time": "2026-12-11T00:14:00Z",
@@ -1680,7 +1680,7 @@
     "cd4d6c252dcada028532b63ea337796f": {
       "commence_time": "2026-12-12T18:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-12T18:07:10Z",
+      "last_paid_check": "2026-12-12T18:08:09Z",
       "lines": {
         "draftkings": {
           "Connor Hellebuyck": {
@@ -17922,7 +17922,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-12T18:05:22Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
