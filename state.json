@@ -81,6 +81,7 @@
       "alt": {
         "DK": 23.5
       },
+      "done": true,
       "lines": {
         "FD": 23.5
       },
@@ -93,6 +94,7 @@
       "alt": {
         "DK": 21.5
       },
+      "done": true,
       "lines": {
         "FD": 23.5
       },
@@ -491,6 +493,14 @@
     },
     "43b2e285559dbe2bb5ddc1665bccddf2|Devon Levi": {
       "d": "2026-11-21",
+      "r": "L"
+    },
+    "4563ee054876f9ae7b70e88f7c86041f|Devin Cooley": {
+      "d": "2026-12-11",
+      "r": "W"
+    },
+    "4563ee054876f9ae7b70e88f7c86041f|Joseph Woll": {
+      "d": "2026-12-11",
       "r": "L"
     },
     "456ee3d3fa53a44da6a036690af83fd9|Leevi Merilainen": {
@@ -19641,7 +19651,12 @@
     ]
   },
   "low_credit_warned": false,
-  "night_graded": {},
+  "night_graded": {
+    "2026-12-11": [
+      "4563ee054876f9ae7b70e88f7c86041f|Devin Cooley",
+      "4563ee054876f9ae7b70e88f7c86041f|Joseph Woll"
+    ]
+  },
   "picks_channel": {
     "id": -1004494282683,
     "title": "TheSaveMan"
