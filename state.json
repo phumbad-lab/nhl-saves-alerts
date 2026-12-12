@@ -18250,7 +18250,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-12T23:17:14Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -22941,6 +22940,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088414,
+  "tg_offset": 69088415,
   "watch": {}
 }
