@@ -78,6 +78,16 @@
       "start": "2026-12-11T02:10:00Z",
       "text": "Vejmelka (UTA) - STL@UTA 9:10PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.632892372&selectionId=75028426\u0004o20.5\u0005"
     },
+    "40386ec9a74f06ef333feb616ce2e470|Sergei Bobrovsky": {
+      "alt": {},
+      "lines": {
+        "DK": 25.5
+      },
+      "mid": 620,
+      "side": "UNDER",
+      "start": "2026-12-14T00:10:00Z",
+      "text": "Bobrovsky (TOR) - ANA@TOR 7:10PM\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA397295610%232402825803_15L42133Q1458571637Q20\u0004u25.5\u0005"
+    },
     "4563ee054876f9ae7b70e88f7c86041f|Devin Cooley": {
       "alt": {
         "DK": 23.5
@@ -18159,7 +18169,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-13T16:40:17Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -22863,6 +22872,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088421,
+  "tg_offset": 69088422,
   "watch": {}
 }
