@@ -131,6 +131,7 @@
       "alt": {
         "DK": 19.5
       },
+      "done": true,
       "lines": {
         "FD": 19.5
       },
@@ -580,6 +581,10 @@
     "5f16cb74336431221c132f05c0e31d04|Lukas Dostal": {
       "d": "2026-10-27",
       "r": "L"
+    },
+    "6074c2820bced8cf7d8d9bc4e218cbdc|Pyotr Kochetkov": {
+      "d": "2026-12-13",
+      "r": "W"
     },
     "624643d0e1445dfdb95d86127440548a|Jakub Dobes": {
       "d": "2026-11-14",
@@ -18234,7 +18239,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-13T20:35:14Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -20216,7 +20220,11 @@
     ]
   },
   "low_credit_warned": false,
-  "night_graded": {},
+  "night_graded": {
+    "2026-12-13": [
+      "6074c2820bced8cf7d8d9bc4e218cbdc|Pyotr Kochetkov"
+    ]
+  },
   "picks_channel": {
     "id": -1004494282683,
     "title": "TheSaveMan"
