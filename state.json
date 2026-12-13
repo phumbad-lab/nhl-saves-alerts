@@ -1027,7 +1027,7 @@
     }
   },
   "corrections_checked": "2026-12-13",
-  "credits_remaining": 17331,
+  "credits_remaining": 17328,
   "events": {
     "02990df1da855144ec73b4ac0382ee9e": {
       "commence_time": "2026-12-13T00:10:00Z",
@@ -18169,6 +18169,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-13T16:46:13Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -20388,12 +20389,6 @@
     ]
   },
   "sent": {
-    "2632": {
-      "at": "2026-12-10T16:45:23Z",
-      "book": null,
-      "event_id": "f5f6ac810876c8f95af2db0717fdce20",
-      "goalie": "Dustin Wolf"
-    },
     "2633": {
       "at": "2026-12-10T16:48:12Z",
       "book": null,
