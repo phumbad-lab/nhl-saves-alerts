@@ -55,6 +55,7 @@
       "alt": {
         "FD": 22.5
       },
+      "done": true,
       "lines": {
         "DK": 24.5
       },
@@ -367,6 +368,10 @@
     },
     "1b64dc41da9a0ffa7652f67a674cf87d|Filip Gustavsson": {
       "d": "2026-12-10",
+      "r": "W"
+    },
+    "1b921c60ae6a78a7f450f633028c2b4d|Ukko-Pekka Luukkonen": {
+      "d": "2026-12-12",
       "r": "W"
     },
     "1d1338a5a4c07d81b0447543512eebc0|Connor Hellebuyck": {
@@ -17945,6 +17950,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-13T02:34:11Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -19930,7 +19936,8 @@
     "2026-12-12": [
       "cd4d6c252dcada028532b63ea337796f|Connor Hellebuyck",
       "cd4d6c252dcada028532b63ea337796f|Jeremy Swayman",
-      "a3066dd507a75c9412afe7c8c369591b|Nico Daws"
+      "a3066dd507a75c9412afe7c8c369591b|Nico Daws",
+      "1b921c60ae6a78a7f450f633028c2b4d|Ukko-Pekka Luukkonen"
     ]
   },
   "picks_channel": {
