@@ -17,6 +17,7 @@
       "alt": {
         "FD": 23.5
       },
+      "done": true,
       "lines": {
         "DK": 24.5
       },
@@ -17915,7 +17916,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-13T02:56:11Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -19903,7 +19903,8 @@
       "cd4d6c252dcada028532b63ea337796f|Jeremy Swayman",
       "a3066dd507a75c9412afe7c8c369591b|Nico Daws",
       "1b921c60ae6a78a7f450f633028c2b4d|Ukko-Pekka Luukkonen",
-      "9b364c91baaa73e1c8f6e30294dcaf0e|Devon Levi"
+      "9b364c91baaa73e1c8f6e30294dcaf0e|Devon Levi",
+      "02990df1da855144ec73b4ac0382ee9e|John Gibson"
     ]
   },
   "picks_channel": {
