@@ -1027,7 +1027,7 @@
     }
   },
   "corrections_checked": "2026-12-13",
-  "credits_remaining": 17326,
+  "credits_remaining": 17322,
   "events": {
     "02990df1da855144ec73b4ac0382ee9e": {
       "commence_time": "2026-12-13T00:10:00Z",
@@ -1251,7 +1251,7 @@
     "276ad6717232798cfd35865859193bef": {
       "commence_time": "2026-12-14T01:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-13T16:44:15Z",
+      "last_paid_check": "2026-12-13T17:00:26Z",
       "lines": {
         "draftkings": {
           "Dennis Hildeby": {
@@ -1262,11 +1262,11 @@
             "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA397296128%232403726978_15L42133Q1888607062Q20"
           },
           "Jordan Binnington": {
-            "over": -125,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA397296044%232404007303_13L42133Q1-1895367418Q20",
-            "point": 23.5,
-            "under": -105,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA397296044%232404007304_15L42133Q184490156Q20"
+            "over": -105,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA397296044%232404006682_13L42133Q1-1695742073Q20",
+            "point": 24.5,
+            "under": -130,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA397296044%232404006683_15L42133Q1731448625Q20"
           }
         },
         "fanduel": {
@@ -20396,12 +20396,6 @@
     ]
   },
   "sent": {
-    "2636": {
-      "at": "2026-12-10T17:00:26Z",
-      "book": "DK",
-      "event_id": "f5f6ac810876c8f95af2db0717fdce20",
-      "goalie": "Dustin Wolf"
-    },
     "2642": {
       "at": "2026-12-10T17:16:11Z",
       "book": null,
@@ -20988,7 +20982,7 @@
   "shot_stats": {
     "adjusted": true,
     "avg_shots": 27.28,
-    "fetched": "2026-12-13T11:00:22Z",
+    "fetched": "2026-12-13T17:00:26Z",
     "raw": {
       "anaheimducks": {
         "sa": 25.70588,
@@ -21052,7 +21046,7 @@
       },
       "nashvillepredators": {
         "sa": 28.96969,
-        "sf": 27.24242
+        "sf": 27.27272
       },
       "newjerseydevils": {
         "sa": 25.81818,
@@ -21083,7 +21077,7 @@
         "sf": 28.19444
       },
       "seattlekraken": {
-        "sa": 30.2258,
+        "sa": 30.25806,
         "sf": 23.93548
       },
       "stlouisblues": {
@@ -22144,7 +22138,7 @@
     ]
   },
   "skaters_BUF": {
-    "fetched": "2026-12-13T11:00:22Z",
+    "fetched": "2026-12-13T17:00:26Z",
     "value": [
       8475722,
       8475842,
@@ -22198,7 +22192,7 @@
     ]
   },
   "skaters_CGY": {
-    "fetched": "2026-12-13T11:00:22Z",
+    "fetched": "2026-12-13T17:00:26Z",
     "value": [
       8474150,
       8476456,
@@ -22227,7 +22221,7 @@
     ]
   },
   "skaters_CHI": {
-    "fetched": "2026-12-13T11:00:22Z",
+    "fetched": "2026-12-13T17:00:26Z",
     "value": [
       8474013,
       8474141,
@@ -22240,7 +22234,6 @@
       8481524,
       8481568,
       8482062,
-      8482067,
       8482172,
       8482176,
       8482807,
@@ -22257,7 +22250,7 @@
     ]
   },
   "skaters_COL": {
-    "fetched": "2026-12-13T11:00:22Z",
+    "fetched": "2026-12-13T17:00:26Z",
     "value": [
       8470613,
       8475172,
@@ -22279,7 +22272,6 @@
       8482742,
       8482768,
       8484258,
-      8484497,
       8486171
     ]
   },
@@ -22366,13 +22358,12 @@
     ]
   },
   "skaters_MIN": {
-    "fetched": "2026-12-13T11:00:22Z",
+    "fetched": "2026-12-13T17:00:26Z",
     "value": [
       8473422,
       8474567,
       8474716,
       8475220,
-      8475752,
       8476399,
       8476463,
       8476874,
@@ -22422,7 +22413,7 @@
     ]
   },
   "skaters_NYI": {
-    "fetched": "2026-12-13T11:00:22Z",
+    "fetched": "2026-12-13T17:00:26Z",
     "value": [
       8475151,
       8475170,
@@ -22540,7 +22531,7 @@
     ]
   },
   "skaters_SEA": {
-    "fetched": "2026-12-13T11:00:22Z",
+    "fetched": "2026-12-13T17:00:26Z",
     "value": [
       8474586,
       8476457,
@@ -22686,7 +22677,7 @@
     ]
   },
   "skaters_UTA": {
-    "fetched": "2026-12-13T11:00:22Z",
+    "fetched": "2026-12-13T17:00:26Z",
     "value": [
       8475314,
       8476389,
@@ -22714,7 +22705,7 @@
     ]
   },
   "skaters_VAN": {
-    "fetched": "2026-12-13T11:00:22Z",
+    "fetched": "2026-12-13T17:00:26Z",
     "value": [
       8474568,
       8475848,
@@ -22740,8 +22731,7 @@
       8484240,
       8484406,
       8484798,
-      8484901,
-      8485385
+      8484901
     ]
   },
   "skaters_VGK": {
@@ -22798,7 +22788,7 @@
     ]
   },
   "skaters_WSH": {
-    "fetched": "2026-12-13T11:00:22Z",
+    "fetched": "2026-12-13T17:00:26Z",
     "value": [
       8471214,
       8476432,
