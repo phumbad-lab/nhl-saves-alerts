@@ -1027,7 +1027,7 @@
     }
   },
   "corrections_checked": "2026-12-13",
-  "credits_remaining": 17286,
+  "credits_remaining": 17284,
   "events": {
     "02990df1da855144ec73b4ac0382ee9e": {
       "commence_time": "2026-12-13T00:10:00Z",
@@ -1251,7 +1251,7 @@
     "276ad6717232798cfd35865859193bef": {
       "commence_time": "2026-12-14T01:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-13T19:26:10Z",
+      "last_paid_check": "2026-12-13T19:42:10Z",
       "lines": {
         "draftkings": {
           "Dennis Hildeby": {
@@ -1284,7 +1284,7 @@
     "40386ec9a74f06ef333feb616ce2e470": {
       "commence_time": "2026-12-14T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-13T19:26:10Z",
+      "last_paid_check": "2026-12-13T19:42:10Z",
       "lines": {
         "draftkings": {
           "Lukas Dostal": {
@@ -18228,6 +18228,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-13T19:42:10Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -20447,18 +20448,6 @@
     ]
   },
   "sent": {
-    "2659": {
-      "at": "2026-12-10T19:41:11Z",
-      "book": "DK",
-      "event_id": "456ee3d3fa53a44da6a036690af83fd9",
-      "goalie": "Leevi Merilainen"
-    },
-    "2660": {
-      "at": "2026-12-10T19:41:11Z",
-      "book": "DK",
-      "event_id": "2710c71fe10ea21bfbc69e8c247a63fb",
-      "goalie": "Joel Hofer"
-    },
     "2663": {
       "at": "2026-12-10T20:21:12Z",
       "book": null,
