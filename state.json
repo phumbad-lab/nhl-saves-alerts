@@ -182,6 +182,18 @@
       "start": "2026-12-13T00:10:00Z",
       "text": "Stolarz (TOR) - VGK@TOR 7:10PM\n\ud83d\udc49 in at DK \u0003https://sportsbook.draftkings.com/?outcomes=0QA397150692%232403187892_13L42133Q1-1695742073Q20\u0004o24.5\u0005\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.633511328&selectionId=74842534\u0004o24.5\u0005"
     },
+    "c35f76b7aad73245afb8028e7cd16eac|Dylan Garand": {
+      "alt": {
+        "DK": 24.5
+      },
+      "lines": {
+        "FD": 22.5
+      },
+      "mid": 618,
+      "side": "OVER",
+      "start": "2026-12-13T23:10:00Z",
+      "text": "Garand (NYR) - CBJ@NYR 6:10PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.633717588&selectionId=96675312\u0004o22.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA397337389%232403022078_13L42133Q1-1695742073Q20\u0004o24.5\u0005"
+    },
     "cd4d6c252dcada028532b63ea337796f|Connor Hellebuyck": {
       "alt": {},
       "done": true,
@@ -17991,6 +18003,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-13T15:52:12Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -22658,6 +22671,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088419,
+  "tg_offset": 69088420,
   "watch": {}
 }
