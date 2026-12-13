@@ -1005,7 +1005,7 @@
     }
   },
   "corrections_checked": "2026-12-13",
-  "credits_remaining": 17342,
+  "credits_remaining": 17341,
   "events": {
     "02990df1da855144ec73b4ac0382ee9e": {
       "commence_time": "2026-12-13T00:10:00Z",
@@ -1320,8 +1320,19 @@
     },
     "6074c2820bced8cf7d8d9bc4e218cbdc": {
       "commence_time": "2026-12-13T18:10:00Z",
-      "last_paid_check": null,
-      "lines": {},
+      "h2h_sent": true,
+      "last_paid_check": "2026-12-13T15:55:12Z",
+      "lines": {
+        "fanduel": {
+          "Pyotr Kochetkov": {
+            "over": -128,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633718139&selectionId=75074342",
+            "point": 19.5,
+            "under": -104,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633718139&selectionId=75074343"
+          }
+        }
+      },
       "matchup": "Boston Bruins @ Carolina Hurricanes"
     },
     "651812cd9f87fb995b4d36ecb9475ec6": {
@@ -7303,8 +7314,15 @@
     ]
   },
   "h2h_BOS-CAR": {
-    "fetched": "2026-10-27T15:59:12Z",
+    "fetched": "2026-12-13T15:55:12Z",
     "value": [
+      [
+        "2026-10-27",
+        "BOS",
+        "CAR",
+        16,
+        30
+      ],
       [
         "2026-04-07",
         "BOS",
@@ -7325,13 +7343,6 @@
         "BOS",
         29,
         22
-      ],
-      [
-        "2025-04-05",
-        "CAR",
-        "BOS",
-        40,
-        27
       ]
     ]
   },
@@ -19997,7 +20008,7 @@
     ]
   },
   "roster_BOS": {
-    "fetched": "2026-12-12T16:02:11Z",
+    "fetched": "2026-12-13T15:55:12Z",
     "value": [
       "Michael DiPietro",
       "Jeremy Swayman"
@@ -20012,7 +20023,7 @@
     ]
   },
   "roster_CAR": {
-    "fetched": "2026-12-11T14:17:10Z",
+    "fetched": "2026-12-13T15:55:12Z",
     "value": [
       "Brandon Bussi",
       "Pyotr Kochetkov"
@@ -20791,6 +20802,12 @@
       "book": null,
       "event_id": "c35f76b7aad73245afb8028e7cd16eac",
       "goalie": "Dylan Garand"
+    },
+    "2809": {
+      "at": "2026-12-13T15:55:12Z",
+      "book": null,
+      "event_id": "6074c2820bced8cf7d8d9bc4e218cbdc",
+      "goalie": "Pyotr Kochetkov"
     }
   },
   "shot_stats": {
