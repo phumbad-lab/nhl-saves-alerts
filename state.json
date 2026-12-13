@@ -223,6 +223,7 @@
       "alt": {
         "FD": 24.5
       },
+      "done": true,
       "lines": {
         "DK": 24.5
       },
@@ -824,6 +825,10 @@
       "d": "2026-12-01",
       "r": "W"
     },
+    "b4047c12d26cd05e2b535cbad982602a|Anthony Stolarz": {
+      "d": "2026-12-12",
+      "r": "W"
+    },
     "b41e3393a8af7e5ec563d7c3022020ad|Dustin Wolf": {
       "d": "2026-12-03",
       "r": "W"
@@ -1030,7 +1035,7 @@
     }
   },
   "corrections_checked": "2026-12-12",
-  "credits_remaining": 17506,
+  "credits_remaining": 17505,
   "events": {
     "02990df1da855144ec73b4ac0382ee9e": {
       "commence_time": "2026-12-13T00:10:00Z",
@@ -19905,7 +19910,8 @@
       "a3066dd507a75c9412afe7c8c369591b|Nico Daws",
       "1b921c60ae6a78a7f450f633028c2b4d|Ukko-Pekka Luukkonen",
       "9b364c91baaa73e1c8f6e30294dcaf0e|Devon Levi",
-      "02990df1da855144ec73b4ac0382ee9e|John Gibson"
+      "02990df1da855144ec73b4ac0382ee9e|John Gibson",
+      "b4047c12d26cd05e2b535cbad982602a|Anthony Stolarz"
     ]
   },
   "picks_channel": {
