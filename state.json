@@ -1035,7 +1035,7 @@
     }
   },
   "corrections_checked": "2026-12-12",
-  "credits_remaining": 17505,
+  "credits_remaining": 17504,
   "events": {
     "02990df1da855144ec73b4ac0382ee9e": {
       "commence_time": "2026-12-13T00:10:00Z",
@@ -17921,7 +17921,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-13T03:08:10Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -22499,7 +22498,7 @@
     ]
   },
   "skaters_VAN": {
-    "fetched": "2026-12-13T02:50:22Z",
+    "fetched": "2026-12-13T03:11:10Z",
     "value": [
       8474568,
       8475848,
