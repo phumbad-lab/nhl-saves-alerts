@@ -1005,7 +1005,7 @@
     }
   },
   "corrections_checked": "2026-12-13",
-  "credits_remaining": 17339,
+  "credits_remaining": 17338,
   "events": {
     "02990df1da855144ec73b4ac0382ee9e": {
       "commence_time": "2026-12-13T00:10:00Z",
@@ -1228,8 +1228,19 @@
     },
     "276ad6717232798cfd35865859193bef": {
       "commence_time": "2026-12-14T01:10:00Z",
-      "last_paid_check": null,
-      "lines": {},
+      "h2h_sent": true,
+      "last_paid_check": "2026-12-13T16:12:14Z",
+      "lines": {
+        "fanduel": {
+          "Jordan Binnington": {
+            "over": -108,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633722649&selectionId=74801977",
+            "point": 23.5,
+            "under": -122,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633722649&selectionId=74801976"
+          }
+        }
+      },
       "matchup": "Tampa Bay Lightning @ St Louis Blues"
     },
     "40386ec9a74f06ef333feb616ce2e470": {
@@ -17189,6 +17200,39 @@
       ]
     ]
   },
+  "h2h_STL-TBL": {
+    "fetched": "2026-12-13T16:12:14Z",
+    "value": [
+      [
+        "2026-01-16",
+        "TBL",
+        "STL",
+        36,
+        21
+      ],
+      [
+        "2025-12-22",
+        "STL",
+        "TBL",
+        24,
+        17
+      ],
+      [
+        "2024-12-19",
+        "STL",
+        "TBL",
+        32,
+        18
+      ],
+      [
+        "2024-11-05",
+        "TBL",
+        "STL",
+        23,
+        23
+      ]
+    ]
+  },
   "h2h_STL-UTA": {
     "fetched": "2026-12-10T17:53:12Z",
     "value": [
@@ -20186,14 +20230,14 @@
     ]
   },
   "roster_STL": {
-    "fetched": "2026-12-12T16:41:10Z",
+    "fetched": "2026-12-13T16:12:14Z",
     "value": [
       "Jordan Binnington",
       "Joel Hofer"
     ]
   },
   "roster_TBL": {
-    "fetched": "2026-12-12T18:39:09Z",
+    "fetched": "2026-12-13T16:12:14Z",
     "value": [
       "Dennis Hildeby",
       "Andrei Vasilevskiy"
@@ -20807,6 +20851,12 @@
       "book": "DK",
       "event_id": "6074c2820bced8cf7d8d9bc4e218cbdc",
       "goalie": "Pyotr Kochetkov"
+    },
+    "2811": {
+      "at": "2026-12-13T16:12:14Z",
+      "book": null,
+      "event_id": "276ad6717232798cfd35865859193bef",
+      "goalie": "Jordan Binnington"
     }
   },
   "shot_stats": {
