@@ -18014,7 +18014,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-13T15:56:10Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -20234,12 +20233,6 @@
     ]
   },
   "sent": {
-    "2627": {
-      "at": "2026-12-10T15:57:12Z",
-      "book": null,
-      "event_id": "75b087a69cf460a1ba455cafe487b7d9",
-      "goalie": "Linus Ullmark"
-    },
     "2628": {
       "at": "2026-12-10T16:03:11Z",
       "book": "DK",
