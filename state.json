@@ -17989,24 +17989,6 @@
       "seen": "2026-12-05T00:14:12Z",
       "status": "OUT"
     },
-    "CAR:8477940": {
-      "alerted": true,
-      "missing_since": "2026-12-13T16:05:16Z",
-      "out_at": "2026-12-11T22:12:18Z",
-      "player": {
-        "first": "Nikolaj",
-        "gp": 105,
-        "id": 8477940,
-        "last": "Ehlers",
-        "pos": "L",
-        "role": "shooter",
-        "shots": 260,
-        "sog": 2.5,
-        "toi": 16.5
-      },
-      "seen": "2026-11-21T21:35:14Z",
-      "status": "DTD"
-    },
     "CGY:8480860": {
       "alerted": true,
       "out_at": "2026-11-08T15:56:10Z",
