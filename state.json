@@ -172,6 +172,7 @@
       "alt": {
         "FD": 24.5
       },
+      "done": true,
       "lines": {
         "DK": 25.5
       },
@@ -727,6 +728,10 @@
     },
     "8689e63a36a8d62c4eba2fc402bb4f0c|Lukas Dostal": {
       "d": "2026-11-19",
+      "r": "L"
+    },
+    "87338bd47177a7e0825e609914a42ca2|Joel Hofer": {
+      "d": "2026-12-12",
       "r": "L"
     },
     "875368ed11228a45263f84f54223e264|Pyotr Kochetkov": {
@@ -17921,6 +17926,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-13T03:45:19Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -19910,7 +19916,8 @@
       "1b921c60ae6a78a7f450f633028c2b4d|Ukko-Pekka Luukkonen",
       "9b364c91baaa73e1c8f6e30294dcaf0e|Devon Levi",
       "02990df1da855144ec73b4ac0382ee9e|John Gibson",
-      "b4047c12d26cd05e2b535cbad982602a|Anthony Stolarz"
+      "b4047c12d26cd05e2b535cbad982602a|Anthony Stolarz",
+      "87338bd47177a7e0825e609914a42ca2|Joel Hofer"
     ]
   },
   "picks_channel": {
