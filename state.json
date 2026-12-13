@@ -1027,7 +1027,7 @@
     }
   },
   "corrections_checked": "2026-12-13",
-  "credits_remaining": 17288,
+  "credits_remaining": 17286,
   "events": {
     "02990df1da855144ec73b4ac0382ee9e": {
       "commence_time": "2026-12-13T00:10:00Z",
@@ -1251,7 +1251,7 @@
     "276ad6717232798cfd35865859193bef": {
       "commence_time": "2026-12-14T01:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-13T19:10:14Z",
+      "last_paid_check": "2026-12-13T19:26:10Z",
       "lines": {
         "draftkings": {
           "Dennis Hildeby": {
@@ -1284,7 +1284,7 @@
     "40386ec9a74f06ef333feb616ce2e470": {
       "commence_time": "2026-12-14T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-13T19:10:14Z",
+      "last_paid_check": "2026-12-13T19:26:10Z",
       "lines": {
         "draftkings": {
           "Lukas Dostal": {
@@ -18228,7 +18228,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-13T19:25:13Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
