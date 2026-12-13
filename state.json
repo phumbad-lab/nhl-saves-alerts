@@ -1559,7 +1559,7 @@
       "matchup": "St Louis Blues @ Dallas Stars"
     },
     "9b364c91baaa73e1c8f6e30294dcaf0e": {
-      "commence_time": "2026-12-13T00:15:00Z",
+      "commence_time": "2026-12-13T00:17:00Z",
       "h2h_sent": true,
       "last_paid_check": "2026-12-12T23:10:15Z",
       "lines": {
@@ -17972,7 +17972,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-13T00:13:16Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
