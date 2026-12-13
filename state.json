@@ -127,6 +127,18 @@
       "start": "2026-12-11T02:10:00Z",
       "text": "Merilainen (VAN) - NSH@VAN 9:10PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.632886364&selectionId=78174825\u0004o23.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA396678838%232400689329_13L42133Q1-389637312Q20\u0004o25.5\u0005"
     },
+    "6074c2820bced8cf7d8d9bc4e218cbdc|Pyotr Kochetkov": {
+      "alt": {
+        "DK": 19.5
+      },
+      "lines": {
+        "FD": 19.5
+      },
+      "mid": 621,
+      "side": "UNDER",
+      "start": "2026-12-13T18:10:00Z",
+      "text": "Kochetkov (CAR) - BOS@CAR 1:10PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.633718139&selectionId=75074343\u0004u19.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA397294654%232403723754_15L42133Q1-767247327Q20\u0004u19.5\u0005"
+    },
     "651812cd9f87fb995b4d36ecb9475ec6|Juuse Saros": {
       "alt": {
         "DK": 22.5
@@ -22826,6 +22838,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088423,
+  "tg_offset": 69088424,
   "watch": {}
 }
