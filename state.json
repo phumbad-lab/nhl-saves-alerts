@@ -65,32 +65,6 @@
       "start": "2026-12-13T00:10:00Z",
       "text": "Luukkonen (BUF) - ANA@BUF 7:10PM\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA397146827%232402542353_15L42133Q1731448625Q20\u0004u24.5\u0005"
     },
-    "1d1338a5a4c07d81b0447543512eebc0|Connor Hellebuyck": {
-      "alt": {
-        "FD": 22.5
-      },
-      "done": true,
-      "lines": {
-        "DK": 22.5
-      },
-      "mid": 560,
-      "side": "OVER",
-      "start": "2026-12-10T00:10:00Z",
-      "text": "Hellebuyck (NJD) - DET@NJD 7:10PM\n\ud83d\udc49 in at DK \u0003https://sportsbook.draftkings.com/?outcomes=0QA396341803%232399226514_13L42133Q1-598579072Q20\u0004o22.5\u0005\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.632577333&selectionId=74843125\u0004o22.5\u0005"
-    },
-    "1d1338a5a4c07d81b0447543512eebc0|Daniil Tarasov": {
-      "alt": {
-        "DK": 26.5
-      },
-      "done": true,
-      "lines": {
-        "FD": 26.5
-      },
-      "mid": 555,
-      "side": "UNDER",
-      "start": "2026-12-10T00:10:00Z",
-      "text": "Tarasov (DET) - DET@NJD 7:10PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.632579414&selectionId=74979848\u0004u26.5\u0005"
-    },
     "2710c71fe10ea21bfbc69e8c247a63fb|Karel Vejmelka": {
       "alt": {
         "DK": 21.5
@@ -156,19 +130,6 @@
       "start": "2026-12-13T03:10:00Z",
       "text": "Saros (NSH) - NSH@SEA 10:10PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.633525555&selectionId=74973971\u0004u23.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA397167409%232402537525_15L42133Q1874096526Q20\u0004u22.5\u0005"
     },
-    "7d0518c089c23ed9ebc53e6595221fd4|Jake Oettinger": {
-      "alt": {
-        "DK": 21.5
-      },
-      "done": true,
-      "lines": {
-        "FD": 21.5
-      },
-      "mid": 556,
-      "side": "OVER",
-      "start": "2026-12-10T00:40:00Z",
-      "text": "Oettinger (DAL) - TOR@DAL 7:40PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.632577678&selectionId=74880669\u0004o21.5\u0005"
-    },
     "87338bd47177a7e0825e609914a42ca2|Joel Hofer": {
       "alt": {
         "FD": 24.5
@@ -194,19 +155,6 @@
       "side": "UNDER",
       "start": "2026-12-13T00:10:00Z",
       "text": "Levi (EDM) - EDM@OTT 7:10PM\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA397161747%232402206969_15L42133Q1731448625Q20\u0004u24.5\u0005"
-    },
-    "9d1fd3f54c81ab258ef6e2ffb752b346|Darcy Kuemper": {
-      "alt": {
-        "DK": 23.5
-      },
-      "done": true,
-      "lines": {
-        "FD": 22.5
-      },
-      "mid": 559,
-      "side": "OVER",
-      "start": "2026-12-10T02:40:00Z",
-      "text": "Kuemper (LAK) - SJS@LAK 9:40PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.632630856&selectionId=74879770\u0004o22.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA396342375%232399199295_13L42133Q1-1895367418Q20\u0004o23.5\u0005"
     },
     "a3066dd507a75c9412afe7c8c369591b|Nico Daws": {
       "alt": {
@@ -18023,7 +17971,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-13T14:09:16Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -22733,6 +22680,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088416,
+  "tg_offset": 69088419,
   "watch": {}
 }
