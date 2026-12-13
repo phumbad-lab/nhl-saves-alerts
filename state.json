@@ -18169,7 +18169,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-13T16:46:13Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -20389,12 +20388,6 @@
     ]
   },
   "sent": {
-    "2633": {
-      "at": "2026-12-10T16:48:12Z",
-      "book": null,
-      "event_id": "027ce7222f959cf0edd896132754de3b",
-      "goalie": "Tristan Jarry"
-    },
     "2634": {
       "at": "2026-12-10T16:55:14Z",
       "book": null,
