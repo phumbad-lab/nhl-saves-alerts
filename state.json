@@ -18006,6 +18006,7 @@
     },
     "BOS:8476854": {
       "alerted": false,
+      "missing_since": "2026-12-13T17:11:10Z",
       "out_at": "2026-12-13T17:10:17Z",
       "player": {
         "first": "Hampus",
@@ -18193,6 +18194,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-13T17:11:10Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
