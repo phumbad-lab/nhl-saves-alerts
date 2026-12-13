@@ -1019,7 +1019,7 @@
     }
   },
   "corrections_checked": "2026-12-12",
-  "credits_remaining": 17536,
+  "credits_remaining": 17535,
   "events": {
     "02990df1da855144ec73b4ac0382ee9e": {
       "commence_time": "2026-12-13T00:10:00Z",
@@ -1184,8 +1184,17 @@
     "2487a8e959551ef4e5f6ebdffddcf493": {
       "commence_time": "2026-12-13T02:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-13T01:43:16Z",
+      "last_paid_check": "2026-12-13T01:44:11Z",
       "lines": {
+        "draftkings": {
+          "Logan Thompson": {
+            "over": -115,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA397141933%232403367802_13L42133Q1-54034395Q20",
+            "point": 26.5,
+            "under": -120,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA397141933%232403367803_15L42133Q11150106798Q20"
+          }
+        },
         "fanduel": {
           "Logan Thompson": {
             "over": -125,
@@ -18016,7 +18025,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-13T01:43:16Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -20851,6 +20859,12 @@
     "2790": {
       "at": "2026-12-13T01:40:17Z",
       "book": null,
+      "event_id": "2487a8e959551ef4e5f6ebdffddcf493",
+      "goalie": "Logan Thompson"
+    },
+    "2791": {
+      "at": "2026-12-13T01:44:11Z",
+      "book": "DK",
       "event_id": "2487a8e959551ef4e5f6ebdffddcf493",
       "goalie": "Logan Thompson"
     }
