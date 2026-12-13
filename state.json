@@ -17971,7 +17971,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-13T14:24:14Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -20191,12 +20190,6 @@
     ]
   },
   "sent": {
-    "2618": {
-      "at": "2026-12-10T14:25:13Z",
-      "book": null,
-      "event_id": "f5f6ac810876c8f95af2db0717fdce20",
-      "goalie": "Ilya Sorokin"
-    },
     "2619": {
       "at": "2026-12-10T14:26:11Z",
       "book": "DK",
