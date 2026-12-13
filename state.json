@@ -1019,48 +1019,8 @@
     }
   },
   "corrections_checked": "2026-12-12",
-  "credits_remaining": 17556,
+  "credits_remaining": 17553,
   "events": {
-    "027ce7222f959cf0edd896132754de3b": {
-      "commence_time": "2026-12-11T00:14:00Z",
-      "h2h_sent": true,
-      "last_paid_check": "2026-12-10T19:10:17Z",
-      "lines": {
-        "draftkings": {
-          "Colten Ellis": {
-            "over": -130,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA396844694%232400772840_13L42133Q1-598579072Q20",
-            "point": 22.5,
-            "under": -105,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA396844694%232400772841_15L42133Q1874096526Q20"
-          },
-          "Tristan Jarry": {
-            "over": -130,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA396880829%232400906260_13L42133Q1-1895367418Q20",
-            "point": 23.5,
-            "under": -105,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA396880829%232400906261_15L42133Q184490156Q20"
-          }
-        },
-        "fanduel": {
-          "Colten Ellis": {
-            "over": -125,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632861245&selectionId=90265835",
-            "point": 22.5,
-            "under": -106,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632861245&selectionId=90265834"
-          },
-          "Tristan Jarry": {
-            "over": -112,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632875941&selectionId=74843127",
-            "point": 23.5,
-            "under": -118,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632875941&selectionId=74843126"
-          }
-        }
-      },
-      "matchup": "Edmonton Oilers @ Buffalo Sabres"
-    },
     "02990df1da855144ec73b4ac0382ee9e": {
       "commence_time": "2026-12-13T00:10:00Z",
       "h2h_sent": true,
@@ -1517,46 +1477,6 @@
         }
       },
       "matchup": "Nashville Predators @ Seattle Kraken"
-    },
-    "6dacdae4979ae754c7a39c8bde25ff46": {
-      "commence_time": "2026-12-11T00:14:00Z",
-      "h2h_sent": true,
-      "last_paid_check": "2026-12-10T17:36:12Z",
-      "lines": {
-        "draftkings": {
-          "Drew Commesso": {
-            "over": -125,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA396862481%232400834003_13L42133Q1-1695742073Q20",
-            "point": 24.5,
-            "under": -110,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA396862481%232400834004_15L42133Q1731448625Q20"
-          },
-          "Nico Daws": {
-            "over": -105,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA396703078%232400431994_13L42133Q1-659212771Q20",
-            "point": 21.5,
-            "under": -125,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA396703078%232400431995_15L42133Q1888607062Q20"
-          }
-        },
-        "fanduel": {
-          "Drew Commesso": {
-            "over": -120,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632882081&selectionId=74315236",
-            "point": 24.5,
-            "under": -110,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632882081&selectionId=74315237"
-          },
-          "Nico Daws": {
-            "over": -132,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632860454&selectionId=79796961",
-            "point": 20.5,
-            "under": 100,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632860454&selectionId=79796960"
-          }
-        }
-      },
-      "matchup": "Chicago Blackhawks @ Winnipeg Jets"
     },
     "841609ac3b663bebe3c992a14ad278a8": {
       "commence_time": "2026-12-12T20:40:00Z",
