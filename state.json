@@ -18199,6 +18199,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-13T17:24:11Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -20418,12 +20419,6 @@
     ]
   },
   "sent": {
-    "2644": {
-      "at": "2026-12-10T17:23:10Z",
-      "book": null,
-      "event_id": "456ee3d3fa53a44da6a036690af83fd9",
-      "goalie": "Leevi Merilainen"
-    },
     "2645": {
       "at": "2026-12-10T17:26:10Z",
       "book": "DK",
