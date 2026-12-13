@@ -1027,7 +1027,7 @@
     }
   },
   "corrections_checked": "2026-12-13",
-  "credits_remaining": 17298,
+  "credits_remaining": 17297,
   "events": {
     "02990df1da855144ec73b4ac0382ee9e": {
       "commence_time": "2026-12-13T00:10:00Z",
@@ -18196,6 +18196,23 @@
       },
       "seen": "2026-12-03T23:41:10Z",
       "status": "OUT"
+    },
+    "PHI:8478439": {
+      "alerted": false,
+      "out_at": null,
+      "player": {
+        "first": "Travis",
+        "gp": 101,
+        "id": 8478439,
+        "last": "Konecny",
+        "pos": "R",
+        "role": "shooter",
+        "shots": 222,
+        "sog": 2.2,
+        "toi": 18.7
+      },
+      "seen": "2026-12-13T18:08:10Z",
+      "status": "DTD"
     },
     "SEA:8477955": {
       "alerted": true,
