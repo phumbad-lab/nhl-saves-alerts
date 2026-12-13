@@ -18023,6 +18023,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-13T13:37:13Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -20242,12 +20243,6 @@
     ]
   },
   "sent": {
-    "2617": {
-      "at": "2026-12-10T13:37:12Z",
-      "book": null,
-      "event_id": "fdc77c491b14b9cce2d565849c6b7bf9",
-      "goalie": "Jacob Fowler"
-    },
     "2618": {
       "at": "2026-12-10T14:25:13Z",
       "book": null,
