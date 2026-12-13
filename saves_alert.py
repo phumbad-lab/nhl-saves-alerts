@@ -2364,7 +2364,7 @@ def channel_post_text(state, first, goalie, lines, side, alt=None):
 def channel_sync(state, rows, now):
     """After you log bets: post each new goalie's play to the picks channel (once per goalie per
     game, only before puck drop), with both books: 'DK u23.5 · FD not yet' (owner Oct 18).
-    'out' before puck drop takes the post down."""
+    'out' before puck drop: the post stays and gets a 'cashed out' reply (owner Dec 13)."""
     ch = state.get("picks_channel")
     if not ch:
         return
@@ -2375,7 +2375,9 @@ def channel_sync(state, rows, now):
     for event_id, goalie in sorted(taken):
         key = f"{event_id}|{goalie}"
         if key in posts:
-            continue
+            if not posts[key].get("cashed"):
+                continue
+            posts.pop(key)  # cashed out, then back in before puck drop: post the play again
         if paused:  # logged while paused: never posted, even after you resume
             start = next(r["commence_time"] for r in rows if r["event_id"] == event_id)
             posts[key] = {"mid": None, "skipped": True, "done": True, "start": start}
@@ -2409,8 +2411,15 @@ def channel_sync(state, rows, now):
         event_id, goalie = key.split("|", 1)
         if post.get("mid") and parse_iso(post["start"]) > now and not any(
                 r["event_id"] == event_id and r["goalie"] == goalie and r.get("taken") for r in rows):
-            tg_call("deleteMessage", {"chat_id": ch["id"], "message_id": post["mid"]})  # you took it back
-            posts.pop(key)
+            # Owner Dec 13 (DiPietro u29.5): "if someone took it and I cashed out they won't know".
+            # The post stays and gets a reply, like a cash-out after puck drop (was: post deleted).
+            if not post.get("cashed"):
+                r = next((r for r in rows if r["event_id"] == event_id and r["goalie"] == goalie), {})
+                name = f"{last_name(goalie)} ({r['team']})" if r.get("team") else last_name(goalie)
+                s_ = (post.get("side") or "U")[0].lower()
+                plays = " · ".join(f"{b} {s_}{float(pt):g}" for b, pt in (post.get("lines") or {}).items())
+                if send_push("", f"{name} {plays}: cashed out", chat_id=ch["id"], reply_to=post["mid"]):
+                    post.update(cashed=True, done=True)
     cutoff = iso(now - timedelta(days=3))
     state["channel_posts"] = {k: v for k, v in posts.items() if v["start"] > cutoff}
 

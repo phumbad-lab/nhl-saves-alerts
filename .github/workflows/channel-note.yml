@@ -1,0 +1,12 @@
+name: One-off channel note (temporary)
+on: workflow_dispatch
+jobs:
+  note:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+        run: |
+          curl -sS -X POST "https://api.telegram.org/bot${TOKEN}/sendMessage" \
+            --data-urlencode "chat_id=-1004494282683" \
+            --data-urlencode "text=DiPietro (BOS) FD u29.5: cashed out" | python3 -c "import json,sys; d=json.load(sys.stdin); print('ok' if d.get('ok') else d)"
