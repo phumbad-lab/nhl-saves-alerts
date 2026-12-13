@@ -285,7 +285,7 @@
       "text": "Husso (ANA) - ANA@MTL 7:10PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.632920303&selectionId=74880559\u0004o22.5\u0005"
     }
   },
-  "channel_recap_sent": "2026-12-12",
+  "channel_recap_sent": "2026-12-13",
   "channel_record": {
     "026d37181dd4ace0df7565d9b208ce7e|Dustin Wolf": {
       "d": "2026-10-30",
@@ -1044,8 +1044,8 @@
       "r": "W"
     }
   },
-  "corrections_checked": "2026-12-12",
-  "credits_remaining": 17501,
+  "corrections_checked": "2026-12-13",
+  "credits_remaining": 17423,
   "events": {
     "02990df1da855144ec73b4ac0382ee9e": {
       "commence_time": "2026-12-13T00:10:00Z",
@@ -5606,7 +5606,7 @@
     ]
   },
   "gl_8476453": {
-    "fetched": "2026-12-12T18:39:09Z",
+    "fetched": "2026-12-13T12:00:22Z",
     "value": [
       "2026-10-01",
       "2026-10-03",
@@ -5820,7 +5820,7 @@
     ]
   },
   "gl_8477956": {
-    "fetched": "2026-12-12T12:00:22Z",
+    "fetched": "2026-12-13T12:00:22Z",
     "value": [
       "2026-09-29",
       "2026-10-02",
@@ -6002,7 +6002,7 @@
     ]
   },
   "gl_8478873": {
-    "fetched": "2026-12-12T23:40:19Z",
+    "fetched": "2026-12-13T12:00:22Z",
     "value": [
       "2026-11-11",
       "2026-11-14",
@@ -6090,7 +6090,7 @@
     ]
   },
   "gl_8479542": {
-    "fetched": "2026-12-12T18:39:09Z",
+    "fetched": "2026-12-13T12:00:22Z",
     "value": [
       "2026-10-01",
       "2026-10-03",
@@ -6387,7 +6387,7 @@
     ]
   },
   "gl_8481604": {
-    "fetched": "2026-12-11T12:00:24Z",
+    "fetched": "2026-12-13T12:00:22Z",
     "value": [
       "2026-09-29",
       "2026-10-01",
@@ -18193,7 +18193,7 @@
     "WPG",
     "WSH"
   ],
-  "injury_update_sent": "2026-12-12",
+  "injury_update_sent": "2026-12-13",
   "keys_ANA": {
     "fetched": "2026-12-13T00:44:15Z",
     "value": [
@@ -20005,19 +20005,7 @@
     ]
   },
   "low_credit_warned": false,
-  "night_graded": {
-    "2026-12-12": [
-      "cd4d6c252dcada028532b63ea337796f|Connor Hellebuyck",
-      "cd4d6c252dcada028532b63ea337796f|Jeremy Swayman",
-      "a3066dd507a75c9412afe7c8c369591b|Nico Daws",
-      "1b921c60ae6a78a7f450f633028c2b4d|Ukko-Pekka Luukkonen",
-      "9b364c91baaa73e1c8f6e30294dcaf0e|Devon Levi",
-      "02990df1da855144ec73b4ac0382ee9e|John Gibson",
-      "b4047c12d26cd05e2b535cbad982602a|Anthony Stolarz",
-      "87338bd47177a7e0825e609914a42ca2|Joel Hofer",
-      "651812cd9f87fb995b4d36ecb9475ec6|Juuse Saros"
-    ]
-  },
+  "night_graded": {},
   "picks_channel": {
     "id": -1004494282683,
     "title": "TheSaveMan"
