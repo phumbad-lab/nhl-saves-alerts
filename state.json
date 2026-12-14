@@ -985,7 +985,7 @@
     }
   },
   "corrections_checked": "2026-12-14",
-  "credits_remaining": 17133,
+  "credits_remaining": 17132,
   "events": {
     "02990df1da855144ec73b4ac0382ee9e": {
       "commence_time": "2026-12-13T00:10:00Z",
@@ -1635,7 +1635,7 @@
     "c4649c4ee56efffa22f0aad2beac71dc": {
       "commence_time": "2026-12-15T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-14T18:41:11Z",
+      "last_paid_check": "2026-12-14T18:56:13Z",
       "lines": {
         "draftkings": {
           "Akira Schmid": {
@@ -18215,7 +18215,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-14T18:55:14Z",
       "out_at": "2026-12-14T11:03:15Z",
       "player": {
         "first": "Jared",
