@@ -963,7 +963,7 @@
     }
   },
   "corrections_checked": "2026-12-14",
-  "credits_remaining": 17150,
+  "credits_remaining": 17149,
   "events": {
     "02990df1da855144ec73b4ac0382ee9e": {
       "commence_time": "2026-12-13T00:10:00Z",
@@ -1473,14 +1473,14 @@
     "ab2c2eacc35e29d9a522b0a69d0a8f3b": {
       "commence_time": "2026-12-14T19:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-14T17:19:13Z",
+      "last_paid_check": "2026-12-14T17:35:20Z",
       "lines": {
         "draftkings": {
           "Samuel Ersson": {
-            "over": -130,
+            "over": -115,
             "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA397774034%232405354544_13L42133Q1-598579072Q20",
             "point": 22.5,
-            "under": -105,
+            "under": -115,
             "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA397774034%232405354545_15L42133Q1874096526Q20"
           }
         },
