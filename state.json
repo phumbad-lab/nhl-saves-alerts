@@ -80,6 +80,7 @@
     },
     "40386ec9a74f06ef333feb616ce2e470|Sergei Bobrovsky": {
       "alt": {},
+      "done": true,
       "lines": {
         "DK": 25.5
       },
@@ -461,6 +462,10 @@
     },
     "3ec4c9abb60e5bf086a0460336248b16|Ukko-Pekka Luukkonen": {
       "d": "2026-10-31",
+      "r": "L"
+    },
+    "40386ec9a74f06ef333feb616ce2e470|Sergei Bobrovsky": {
+      "d": "2026-12-13",
       "r": "L"
     },
     "43376208ec2111794696249fe50f5e84|Yaroslav Askarov": {
@@ -20128,7 +20133,8 @@
   "night_graded": {
     "2026-12-13": [
       "6074c2820bced8cf7d8d9bc4e218cbdc|Pyotr Kochetkov",
-      "c35f76b7aad73245afb8028e7cd16eac|Dylan Garand"
+      "c35f76b7aad73245afb8028e7cd16eac|Dylan Garand",
+      "40386ec9a74f06ef333feb616ce2e470|Sergei Bobrovsky"
     ]
   },
   "picks_channel": {
