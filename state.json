@@ -157,6 +157,7 @@
       "alt": {
         "FD": 23.5
       },
+      "done": true,
       "lines": {
         "DK": 24.5
       },
@@ -752,6 +753,10 @@
     "a9d633ad4335af2e4abfae217304bf20|Nico Daws": {
       "d": "2026-12-08",
       "r": "L"
+    },
+    "ab2c2eacc35e29d9a522b0a69d0a8f3b|Colten Ellis": {
+      "d": "2026-12-14",
+      "r": "W"
     },
     "acc75cbc94e4d331aecc8fbaef409406|Karel Vejmelka": {
       "d": "2026-12-02",
@@ -20283,7 +20288,11 @@
     ]
   },
   "low_credit_warned": false,
-  "night_graded": {},
+  "night_graded": {
+    "2026-12-14": [
+      "ab2c2eacc35e29d9a522b0a69d0a8f3b|Colten Ellis"
+    ]
+  },
   "picks_channel": {
     "id": -1004494282683,
     "title": "TheSaveMan"
