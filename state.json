@@ -18136,6 +18136,23 @@
       "seen": "2026-12-13T18:08:10Z",
       "status": "DTD"
     },
+    "SEA:8477955": {
+      "alerted": false,
+      "out_at": "2026-12-14T11:03:15Z",
+      "player": {
+        "first": "Jared",
+        "gp": 63,
+        "id": 8477955,
+        "last": "McCann",
+        "pos": "L",
+        "role": "shooter",
+        "shots": 145,
+        "sog": 2.3,
+        "toi": 16.4
+      },
+      "seen": "2026-12-14T11:03:15Z",
+      "status": "OUT"
+    },
     "TBL:8476453": {
       "alerted": true,
       "out_at": "2026-12-11T18:26:11Z",
@@ -22343,7 +22360,7 @@
     ]
   },
   "skaters_SEA": {
-    "fetched": "2026-12-13T23:01:14Z",
+    "fetched": "2026-12-14T11:03:15Z",
     "value": [
       8474586,
       8476457,
