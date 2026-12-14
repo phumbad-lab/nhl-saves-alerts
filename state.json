@@ -963,7 +963,7 @@
     }
   },
   "corrections_checked": "2026-12-14",
-  "credits_remaining": 17149,
+  "credits_remaining": 17148,
   "events": {
     "02990df1da855144ec73b4ac0382ee9e": {
       "commence_time": "2026-12-13T00:10:00Z",
@@ -1538,8 +1538,19 @@
     },
     "bd20d3f4bacbceffcebb8afae3e454b3": {
       "commence_time": "2026-12-15T02:10:00Z",
-      "last_paid_check": null,
-      "lines": {},
+      "h2h_sent": true,
+      "last_paid_check": "2026-12-14T17:37:10Z",
+      "lines": {
+        "draftkings": {
+          "Scott Wedgewood": {
+            "over": -120,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA397587919%232405374326_13L42133Q1-1895367418Q20",
+            "point": 23.5,
+            "under": -115,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA397587919%232405374327_15L42133Q184490156Q20"
+          }
+        }
+      },
       "matchup": "Utah Mammoth @ Colorado Avalanche"
     },
     "c35f76b7aad73245afb8028e7cd16eac": {
@@ -11607,8 +11618,15 @@
     ]
   },
   "h2h_COL-UTA": {
-    "fetched": "2026-11-18T19:00:21Z",
+    "fetched": "2026-12-14T17:37:10Z",
     "value": [
+      [
+        "2026-11-18",
+        "COL",
+        "UTA",
+        31,
+        29
+      ],
       [
         "2026-02-25",
         "COL",
@@ -11629,13 +11647,6 @@
         "UTA",
         33,
         33
-      ],
-      [
-        "2025-10-09",
-        "UTA",
-        "COL",
-        33,
-        27
       ]
     ]
   },
@@ -18182,7 +18193,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-14T17:34:12Z",
       "out_at": "2026-12-14T11:03:15Z",
       "player": {
         "first": "Jared",
@@ -20220,7 +20230,7 @@
     ]
   },
   "roster_COL": {
-    "fetched": "2026-12-13T01:40:17Z",
+    "fetched": "2026-12-14T17:37:10Z",
     "value": [
       "Mackenzie Blackwood",
       "Ilya Nabokov",
@@ -20365,7 +20375,7 @@
     ]
   },
   "roster_UTA": {
-    "fetched": "2026-12-12T15:42:10Z",
+    "fetched": "2026-12-14T17:37:10Z",
     "value": [
       "Sebastian Cossa",
       "Karel Vejmelka"
@@ -20402,12 +20412,6 @@
     ]
   },
   "sent": {
-    "2694": {
-      "at": "2026-12-11T17:36:12Z",
-      "book": "FD",
-      "event_id": "4563ee054876f9ae7b70e88f7c86041f",
-      "goalie": "Joseph Woll"
-    },
     "2696": {
       "at": "2026-12-11T17:52:12Z",
       "book": "DK",
@@ -20857,6 +20861,12 @@
       "book": "FD",
       "event_id": "ab2c2eacc35e29d9a522b0a69d0a8f3b",
       "goalie": "Samuel Ersson"
+    },
+    "2846": {
+      "at": "2026-12-14T17:37:10Z",
+      "book": null,
+      "event_id": "bd20d3f4bacbceffcebb8afae3e454b3",
+      "goalie": "Scott Wedgewood"
     }
   },
   "shot_stats": {
