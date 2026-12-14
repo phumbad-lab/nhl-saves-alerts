@@ -1840,6 +1840,12 @@
         }
       },
       "matchup": "Edmonton Oilers @ Montr\u00e9al Canadiens"
+    },
+    "e3dbd05d08eea9108e6d86a0fc7a3846": {
+      "commence_time": "2026-12-16T02:10:00Z",
+      "last_paid_check": null,
+      "lines": {},
+      "matchup": "New York Islanders @ Utah Mammoth"
     }
   },
   "game_log": {
@@ -18352,6 +18358,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-14T20:10:16Z",
       "out_at": "2026-12-14T11:03:15Z",
       "player": {
         "first": "Jared",
