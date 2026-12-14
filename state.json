@@ -18244,6 +18244,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-14T19:37:15Z",
       "out_at": "2026-12-14T11:03:15Z",
       "player": {
         "first": "Jared",
@@ -18260,8 +18261,7 @@
       "status": "OUT"
     },
     "SJS:8475726": {
-      "alerted": false,
-      "missing_since": "2026-12-14T19:33:09Z",
+      "alerted": true,
       "out_at": "2026-12-14T19:31:10Z",
       "player": {
         "first": "Tyler",
