@@ -18137,8 +18137,7 @@
       "status": "DTD"
     },
     "SEA:8477955": {
-      "alerted": false,
-      "missing_since": "2026-12-14T11:09:17Z",
+      "alerted": true,
       "out_at": "2026-12-14T11:03:15Z",
       "player": {
         "first": "Jared",
