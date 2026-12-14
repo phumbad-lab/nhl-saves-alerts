@@ -209,6 +209,7 @@
       "alt": {
         "DK": 24.5
       },
+      "done": true,
       "lines": {
         "FD": 22.5
       },
@@ -853,6 +854,10 @@
     "c0de79c9c801e5fc0d1bb3873b10a164|Dylan Garand": {
       "d": "2026-11-09",
       "r": "W"
+    },
+    "c35f76b7aad73245afb8028e7cd16eac|Dylan Garand": {
+      "d": "2026-12-13",
+      "r": "L"
     },
     "c3f43b11aaf8ba26496727f557330d72|Stuart Skinner": {
       "d": "2026-11-14",
@@ -18139,7 +18144,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-14T01:51:09Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -20123,7 +20127,8 @@
   "low_credit_warned": false,
   "night_graded": {
     "2026-12-13": [
-      "6074c2820bced8cf7d8d9bc4e218cbdc|Pyotr Kochetkov"
+      "6074c2820bced8cf7d8d9bc4e218cbdc|Pyotr Kochetkov",
+      "c35f76b7aad73245afb8028e7cd16eac|Dylan Garand"
     ]
   },
   "picks_channel": {
