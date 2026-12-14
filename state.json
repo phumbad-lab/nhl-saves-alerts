@@ -1,18 +1,5 @@
 {
   "channel_posts": {
-    "027ce7222f959cf0edd896132754de3b|Colten Ellis": {
-      "alt": {
-        "DK": 22.5
-      },
-      "done": true,
-      "lines": {
-        "FD": 22.5
-      },
-      "mid": 567,
-      "side": "OVER",
-      "start": "2026-12-11T00:10:00Z",
-      "text": "Ellis (BUF) - EDM@BUF 7:10PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.632861245&selectionId=90265835\u0004o22.5\u0005"
-    },
     "02990df1da855144ec73b4ac0382ee9e|John Gibson": {
       "alt": {
         "FD": 23.5
@@ -39,19 +26,6 @@
       "start": "2026-12-12T00:10:00Z",
       "text": "Korpisalo (NYR) - NYR@DET 7:10PM\n\ud83d\udc49 in at DK \u0003https://sportsbook.draftkings.com/?outcomes=0QA396861287%232400830121_13L42133Q1-1695742073Q20\u0004o24.5\u0005\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.633142634&selectionId=74802630\u0004o25.5\u0005"
     },
-    "1b64dc41da9a0ffa7652f67a674cf87d|Filip Gustavsson": {
-      "alt": {
-        "DK": 23.5
-      },
-      "done": true,
-      "lines": {
-        "FD": 24.5
-      },
-      "mid": 570,
-      "side": "UNDER",
-      "start": "2026-12-11T00:10:00Z",
-      "text": "Gustavsson (MIN) - MIN@CBJ 7:10PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.632875597&selectionId=74880673\u0004u24.5\u0005"
-    },
     "1b921c60ae6a78a7f450f633028c2b4d|Ukko-Pekka Luukkonen": {
       "alt": {
         "FD": 22.5
@@ -64,19 +38,6 @@
       "side": "UNDER",
       "start": "2026-12-13T00:10:00Z",
       "text": "Luukkonen (BUF) - ANA@BUF 7:10PM\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA397146827%232402542353_15L42133Q1731448625Q20\u0004u24.5\u0005"
-    },
-    "2710c71fe10ea21bfbc69e8c247a63fb|Karel Vejmelka": {
-      "alt": {
-        "DK": 21.5
-      },
-      "done": true,
-      "lines": {
-        "FD": 20.5
-      },
-      "mid": 572,
-      "side": "OVER",
-      "start": "2026-12-11T02:10:00Z",
-      "text": "Vejmelka (UTA) - STL@UTA 9:10PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.632892372&selectionId=75028426\u0004o20.5\u0005"
     },
     "40386ec9a74f06ef333feb616ce2e470|Sergei Bobrovsky": {
       "alt": {},
@@ -114,19 +75,6 @@
       "side": "UNDER",
       "start": "2026-12-12T00:10:00Z",
       "text": "Woll (PHI) - CGY@PHI 7:10PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.633151822&selectionId=75454784\u0004u23.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA396854925%232401520979_15L42133Q1888607062Q20\u0004u21.5\u0005"
-    },
-    "456ee3d3fa53a44da6a036690af83fd9|Leevi Merilainen": {
-      "alt": {
-        "DK": 25.5
-      },
-      "done": true,
-      "lines": {
-        "FD": 23.5
-      },
-      "mid": 576,
-      "side": "OVER",
-      "start": "2026-12-11T02:10:00Z",
-      "text": "Merilainen (VAN) - NSH@VAN 9:10PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.632886364&selectionId=78174825\u0004o23.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA396678838%232400689329_13L42133Q1-389637312Q20\u0004o25.5\u0005"
     },
     "6074c2820bced8cf7d8d9bc4e218cbdc|Pyotr Kochetkov": {
       "alt": {
@@ -219,6 +167,16 @@
       "start": "2026-12-13T23:10:00Z",
       "text": "Garand (NYR) - CBJ@NYR 6:10PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.633717588&selectionId=96675312\u0004o22.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA397337389%232403022078_13L42133Q1-1695742073Q20\u0004o24.5\u0005"
     },
+    "c7ed911153c1c0493da9e34be3a3e19e|Jakub Dobes": {
+      "alt": {},
+      "lines": {
+        "FD": 21.5
+      },
+      "mid": 629,
+      "side": "OVER",
+      "start": "2026-12-15T00:40:00Z",
+      "text": "Dobes (MTL) - EDM@MTL 7:40PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.633950384&selectionId=78840903\u0004o21.5\u0005"
+    },
     "cd4d6c252dcada028532b63ea337796f|Connor Hellebuyck": {
       "alt": {},
       "done": true,
@@ -229,45 +187,6 @@
       "side": "UNDER",
       "start": "2026-12-12T18:10:00Z",
       "text": "Hellebuyck (NJD) - NJD@BOS 1:10PM\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA397113790%232402472581_15L42133Q184490156Q20\u0004u23.5\u0005"
-    },
-    "f5f6ac810876c8f95af2db0717fdce20|Dustin Wolf": {
-      "alt": {
-        "FD": 24.5
-      },
-      "done": true,
-      "lines": {
-        "DK": 25.5
-      },
-      "mid": 569,
-      "side": "UNDER",
-      "start": "2026-12-11T00:10:00Z",
-      "text": "Wolf (CGY) - CGY@NYI 7:10PM\n\ud83d\udc49 in at DK \u0003https://sportsbook.draftkings.com/?outcomes=0QA396702343%232400247641_15L42133Q1458571637Q20\u0004u25.5\u0005\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.632874025&selectionId=74079383\u0004u24.5\u0005"
-    },
-    "fdc77c491b14b9cce2d565849c6b7bf9|Jacob Fowler": {
-      "alt": {
-        "DK": 23.5
-      },
-      "done": true,
-      "lines": {
-        "FD": 23.5
-      },
-      "mid": 574,
-      "side": "UNDER",
-      "start": "2026-12-11T00:10:00Z",
-      "text": "Fowler (MTL) - ANA@MTL 7:10PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.632830203&selectionId=92532105\u0004u23.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA396658521%232400681857_15L42133Q184490156Q20\u0004u23.5\u0005"
-    },
-    "fdc77c491b14b9cce2d565849c6b7bf9|Ville Husso": {
-      "alt": {
-        "DK": 23.5
-      },
-      "done": true,
-      "lines": {
-        "FD": 22.5
-      },
-      "mid": 577,
-      "side": "OVER",
-      "start": "2026-12-11T00:10:00Z",
-      "text": "Husso (ANA) - ANA@MTL 7:10PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.632920303&selectionId=74880559\u0004o22.5\u0005"
     }
   },
   "channel_recap_sent": "2026-12-14",
@@ -18216,24 +18135,6 @@
       "seen": "2026-12-03T23:41:10Z",
       "status": "OUT"
     },
-    "PHI:8478439": {
-      "alerted": false,
-      "missing_since": "2026-12-14T15:43:11Z",
-      "out_at": null,
-      "player": {
-        "first": "Travis",
-        "gp": 101,
-        "id": 8478439,
-        "last": "Konecny",
-        "pos": "R",
-        "role": "shooter",
-        "shots": 222,
-        "sog": 2.2,
-        "toi": 18.7
-      },
-      "seen": "2026-12-13T18:08:10Z",
-      "status": "DTD"
-    },
     "SEA:8477955": {
       "alerted": true,
       "missing_since": "2026-12-14T16:10:16Z",
@@ -22774,6 +22675,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088425,
+  "tg_offset": 69088426,
   "watch": {}
 }
