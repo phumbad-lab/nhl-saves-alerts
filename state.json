@@ -1032,7 +1032,7 @@
     }
   },
   "corrections_checked": "2026-12-13",
-  "credits_remaining": 17178,
+  "credits_remaining": 17177,
   "events": {
     "02990df1da855144ec73b4ac0382ee9e": {
       "commence_time": "2026-12-13T00:10:00Z",
@@ -18139,6 +18139,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-14T01:00:27Z",
       "out_at": "2026-12-02T11:01:10Z",
       "player": {
         "first": "Jared",
@@ -22449,7 +22450,7 @@
     ]
   },
   "skaters_TBL": {
-    "fetched": "2026-12-14T00:40:15Z",
+    "fetched": "2026-12-14T01:00:27Z",
     "value": [
       8474151,
       8474590,
