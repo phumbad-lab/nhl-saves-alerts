@@ -141,6 +141,18 @@
       "start": "2026-12-12T20:40:00Z",
       "text": "Daws (WPG) - WPG@MIN 3:40PM\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA397138839%232402883337_15L42133Q11150106798Q20\u0004u26.5\u0005"
     },
+    "ab2c2eacc35e29d9a522b0a69d0a8f3b|Colten Ellis": {
+      "alt": {
+        "FD": 23.5
+      },
+      "lines": {
+        "DK": 24.5
+      },
+      "mid": 632,
+      "side": "UNDER",
+      "start": "2026-12-14T19:10:00Z",
+      "text": "Ellis (BUF) - BUF@OTT 2:10PM\n\ud83d\udc49 in at DK \u0003https://sportsbook.draftkings.com/?outcomes=0QA397585132%232405277528_15L42133Q1731448625Q20\u0004u24.5\u0005\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.633989827&selectionId=90265834\u0004u23.5\u0005"
+    },
     "b4047c12d26cd05e2b535cbad982602a|Anthony Stolarz": {
       "alt": {
         "FD": 24.5
@@ -18203,7 +18215,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-14T18:40:16Z",
       "out_at": "2026-12-14T11:03:15Z",
       "player": {
         "first": "Jared",
@@ -22753,6 +22764,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088427,
+  "tg_offset": 69088428,
   "watch": {}
 }
