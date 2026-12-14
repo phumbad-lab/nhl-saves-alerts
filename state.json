@@ -18352,6 +18352,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-14T20:07:10Z",
       "out_at": "2026-12-14T11:03:15Z",
       "player": {
         "first": "Jared",
@@ -20588,12 +20589,6 @@
     ]
   },
   "sent": {
-    "2705": {
-      "at": "2026-12-11T20:06:16Z",
-      "book": null,
-      "event_id": "095c22fcdc6cd93b03694aac1bb73274",
-      "goalie": "Darcy Kuemper"
-    },
     "2706": {
       "at": "2026-12-11T20:22:11Z",
       "book": "DK",
