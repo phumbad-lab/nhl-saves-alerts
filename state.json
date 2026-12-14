@@ -973,7 +973,7 @@
     }
   },
   "corrections_checked": "2026-12-14",
-  "credits_remaining": 17146,
+  "credits_remaining": 17145,
   "events": {
     "02990df1da855144ec73b4ac0382ee9e": {
       "commence_time": "2026-12-13T00:10:00Z",
@@ -1549,7 +1549,7 @@
     "bd20d3f4bacbceffcebb8afae3e454b3": {
       "commence_time": "2026-12-15T02:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-14T17:37:10Z",
+      "last_paid_check": "2026-12-14T17:52:12Z",
       "lines": {
         "draftkings": {
           "Scott Wedgewood": {
@@ -20430,12 +20430,6 @@
     ]
   },
   "sent": {
-    "2696": {
-      "at": "2026-12-11T17:52:12Z",
-      "book": "DK",
-      "event_id": "07afdff9a3d27435fe0f66e6b6c563e5",
-      "goalie": "Joonas Korpisalo"
-    },
     "2700": {
       "at": "2026-12-11T18:24:11Z",
       "book": "DK",
