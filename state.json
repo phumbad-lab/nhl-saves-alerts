@@ -17935,8 +17935,6 @@
     "BOS:8476854": {
       "alerted": true,
       "out_at": "2026-12-13T17:10:17Z",
-      "pending": "DTD",
-      "pending_since": "2026-12-14T15:00:21Z",
       "player": {
         "first": "Hampus",
         "gp": 98,
@@ -17949,7 +17947,7 @@
         "toi": 21.2
       },
       "seen": "2026-12-13T17:10:17Z",
-      "status": "OUT"
+      "status": "DTD"
     },
     "BOS:8477956": {
       "alerted": true,
@@ -18140,6 +18138,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-14T15:06:19Z",
       "out_at": "2026-12-14T11:03:15Z",
       "player": {
         "first": "Jared",
@@ -18158,6 +18157,8 @@
     "TBL:8476453": {
       "alerted": true,
       "out_at": "2026-12-11T18:26:11Z",
+      "pending": "DTD",
+      "pending_since": "2026-12-14T15:06:19Z",
       "player": {
         "first": "Nikita",
         "gp": 102,
@@ -21951,7 +21952,7 @@
     ]
   },
   "skaters_BUF": {
-    "fetched": "2026-12-14T14:45:16Z",
+    "fetched": "2026-12-14T15:06:19Z",
     "value": [
       8475722,
       8475842,
@@ -22063,7 +22064,7 @@
     ]
   },
   "skaters_COL": {
-    "fetched": "2026-12-14T14:45:16Z",
+    "fetched": "2026-12-14T15:06:19Z",
     "value": [
       8470613,
       8475172,
@@ -22490,7 +22491,7 @@
     ]
   },
   "skaters_UTA": {
-    "fetched": "2026-12-14T14:45:16Z",
+    "fetched": "2026-12-14T15:06:19Z",
     "value": [
       8475314,
       8476389,
@@ -22518,7 +22519,7 @@
     ]
   },
   "skaters_VAN": {
-    "fetched": "2026-12-14T14:45:16Z",
+    "fetched": "2026-12-14T15:06:19Z",
     "value": [
       8474568,
       8475848,
