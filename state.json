@@ -963,7 +963,7 @@
     }
   },
   "corrections_checked": "2026-12-14",
-  "credits_remaining": 17159,
+  "credits_remaining": 17158,
   "events": {
     "02990df1da855144ec73b4ac0382ee9e": {
       "commence_time": "2026-12-13T00:10:00Z",
@@ -1631,7 +1631,7 @@
     "c7ed911153c1c0493da9e34be3a3e19e": {
       "commence_time": "2026-12-15T00:40:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-14T16:17:11Z",
+      "last_paid_check": "2026-12-14T16:32:12Z",
       "lines": {
         "draftkings": {
           "Jakub Dobes": {
@@ -1647,7 +1647,7 @@
             "over": -128,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633950384&selectionId=78840903",
             "point": 21.5,
-            "under": -104,
+            "under": -102,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633950384&selectionId=78840902"
           }
         }
@@ -18148,6 +18148,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-14T16:32:12Z",
       "out_at": "2026-12-14T11:03:15Z",
       "player": {
         "first": "Jared",
