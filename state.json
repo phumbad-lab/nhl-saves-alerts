@@ -18165,6 +18165,7 @@
     },
     "PHI:8478439": {
       "alerted": false,
+      "missing_since": "2026-12-14T15:43:11Z",
       "out_at": null,
       "player": {
         "first": "Travis",
@@ -18182,7 +18183,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-14T15:42:11Z",
       "out_at": "2026-12-14T11:03:15Z",
       "player": {
         "first": "Jared",
