@@ -167,6 +167,16 @@
       "start": "2026-12-13T23:10:00Z",
       "text": "Garand (NYR) - CBJ@NYR 6:10PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.633717588&selectionId=96675312\u0004o22.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA397337389%232403022078_13L42133Q1-1695742073Q20\u0004o24.5\u0005"
     },
+    "c4649c4ee56efffa22f0aad2beac71dc|Akira Schmid": {
+      "alt": {},
+      "lines": {
+        "DK": 22.5
+      },
+      "mid": 631,
+      "side": "OVER",
+      "start": "2026-12-15T00:10:00Z",
+      "text": "Schmid (FLA) - FLA@PHI 7:10PM\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA397742579%232405194864_13L42133Q1-598579072Q20\u0004o22.5\u0005"
+    },
     "c7ed911153c1c0493da9e34be3a3e19e|Jakub Dobes": {
       "alt": {
         "DK": 22.5
@@ -18200,7 +18210,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-14T17:40:17Z",
       "out_at": "2026-12-14T11:03:15Z",
       "player": {
         "first": "Jared",
@@ -22756,6 +22765,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088426,
+  "tg_offset": 69088427,
   "watch": {}
 }
