@@ -17935,6 +17935,8 @@
     "BOS:8476854": {
       "alerted": true,
       "out_at": "2026-12-13T17:10:17Z",
+      "pending": "DTD",
+      "pending_since": "2026-12-14T15:00:21Z",
       "player": {
         "first": "Hampus",
         "gp": 98,
