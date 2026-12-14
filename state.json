@@ -180,7 +180,9 @@
       "text": "Garand (NYR) - CBJ@NYR 6:10PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.633717588&selectionId=96675312\u0004o22.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA397337389%232403022078_13L42133Q1-1695742073Q20\u0004o24.5\u0005"
     },
     "c4649c4ee56efffa22f0aad2beac71dc|Akira Schmid": {
-      "alt": {},
+      "alt": {
+        "FD": 22.5
+      },
       "lines": {
         "DK": 22.5
       },
@@ -985,7 +987,7 @@
     }
   },
   "corrections_checked": "2026-12-14",
-  "credits_remaining": 17117,
+  "credits_remaining": 17116,
   "events": {
     "02990df1da855144ec73b4ac0382ee9e": {
       "commence_time": "2026-12-13T00:10:00Z",
@@ -1710,7 +1712,7 @@
     "c4649c4ee56efffa22f0aad2beac71dc": {
       "commence_time": "2026-12-15T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-14T19:27:16Z",
+      "last_paid_check": "2026-12-14T19:43:11Z",
       "lines": {
         "draftkings": {
           "Akira Schmid": {
@@ -1729,6 +1731,13 @@
           }
         },
         "fanduel": {
+          "Akira Schmid": {
+            "over": -114,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634006200&selectionId=82335730",
+            "point": 22.5,
+            "under": -114,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634006200&selectionId=82335729"
+          },
           "Joseph Woll": {
             "over": -132,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633946320&selectionId=75454783",
@@ -18331,6 +18340,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-14T19:43:11Z",
       "out_at": "2026-12-14T11:03:15Z",
       "player": {
         "first": "Jared",
@@ -18348,7 +18358,6 @@
     },
     "SJS:8475726": {
       "alerted": true,
-      "missing_since": "2026-12-14T19:38:10Z",
       "out_at": "2026-12-14T19:31:10Z",
       "player": {
         "first": "Tyler",
@@ -21041,6 +21050,12 @@
       "book": "DK",
       "event_id": "7ba233f382e63016355e276684b26426",
       "goalie": "Kevin Lankinen"
+    },
+    "2857": {
+      "at": "2026-12-14T19:43:11Z",
+      "book": "FD",
+      "event_id": "c4649c4ee56efffa22f0aad2beac71dc",
+      "goalie": "Akira Schmid"
     }
   },
   "shot_stats": {
