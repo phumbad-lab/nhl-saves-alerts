@@ -270,7 +270,7 @@
       "text": "Husso (ANA) - ANA@MTL 7:10PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.632920303&selectionId=74880559\u0004o22.5\u0005"
     }
   },
-  "channel_recap_sent": "2026-12-13",
+  "channel_recap_sent": "2026-12-14",
   "channel_record": {
     "026d37181dd4ace0df7565d9b208ce7e|Dustin Wolf": {
       "d": "2026-10-30",
@@ -1041,7 +1041,7 @@
       "r": "W"
     }
   },
-  "corrections_checked": "2026-12-13",
+  "corrections_checked": "2026-12-14",
   "credits_remaining": 17176,
   "events": {
     "02990df1da855144ec73b4ac0382ee9e": {
@@ -5731,7 +5731,7 @@
     ]
   },
   "gl_8477492": {
-    "fetched": "2026-12-13T01:40:17Z",
+    "fetched": "2026-12-14T12:00:26Z",
     "value": [
       "2026-09-30",
       "2026-10-03",
@@ -5978,7 +5978,7 @@
     ]
   },
   "gl_8478498": {
-    "fetched": "2026-12-07T20:52:12Z",
+    "fetched": "2026-12-14T12:00:26Z",
     "value": [
       "2026-09-29",
       "2026-10-01",
@@ -6089,7 +6089,7 @@
     ]
   },
   "gl_8479410": {
-    "fetched": "2026-12-12T23:40:19Z",
+    "fetched": "2026-12-14T12:00:26Z",
     "value": [
       "2026-10-01",
       "2026-10-03",
@@ -6233,7 +6233,7 @@
     ]
   },
   "gl_8480078": {
-    "fetched": "2026-12-12T19:31:10Z",
+    "fetched": "2026-12-14T12:00:26Z",
     "value": [
       "2026-10-15",
       "2026-10-17",
@@ -6282,7 +6282,7 @@
     ]
   },
   "gl_8480807": {
-    "fetched": "2026-12-12T23:40:19Z",
+    "fetched": "2026-12-14T12:00:26Z",
     "value": [
       "2026-10-01",
       "2026-10-03",
@@ -6606,7 +6606,7 @@
     ]
   },
   "gl_8484798": {
-    "fetched": "2026-12-12T19:31:10Z",
+    "fetched": "2026-12-14T12:00:26Z",
     "value": [
       "2026-09-29",
       "2026-10-01",
@@ -18307,7 +18307,7 @@
     "WPG",
     "WSH"
   ],
-  "injury_update_sent": "2026-12-13",
+  "injury_update_sent": "2026-12-14",
   "keys_ANA": {
     "fetched": "2026-12-14T00:46:12Z",
     "value": [
@@ -20119,13 +20119,7 @@
     ]
   },
   "low_credit_warned": false,
-  "night_graded": {
-    "2026-12-13": [
-      "6074c2820bced8cf7d8d9bc4e218cbdc|Pyotr Kochetkov",
-      "c35f76b7aad73245afb8028e7cd16eac|Dylan Garand",
-      "40386ec9a74f06ef333feb616ce2e470|Sergei Bobrovsky"
-    ]
-  },
+  "night_graded": {},
   "picks_channel": {
     "id": -1004494282683,
     "title": "TheSaveMan"
