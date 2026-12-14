@@ -973,7 +973,7 @@
     }
   },
   "corrections_checked": "2026-12-14",
-  "credits_remaining": 17142,
+  "credits_remaining": 17141,
   "events": {
     "02990df1da855144ec73b4ac0382ee9e": {
       "commence_time": "2026-12-13T00:10:00Z",
@@ -1603,7 +1603,7 @@
     "c4649c4ee56efffa22f0aad2beac71dc": {
       "commence_time": "2026-12-15T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-14T17:56:10Z",
+      "last_paid_check": "2026-12-14T18:11:10Z",
       "lines": {
         "draftkings": {
           "Akira Schmid": {
@@ -22018,7 +22018,7 @@
     ]
   },
   "skaters_BUF": {
-    "fetched": "2026-12-14T17:50:17Z",
+    "fetched": "2026-12-14T18:11:10Z",
     "value": [
       8475722,
       8475842,
@@ -22130,7 +22130,7 @@
     ]
   },
   "skaters_COL": {
-    "fetched": "2026-12-14T17:50:17Z",
+    "fetched": "2026-12-14T18:11:10Z",
     "value": [
       8470613,
       8475172,
@@ -22557,7 +22557,7 @@
     ]
   },
   "skaters_UTA": {
-    "fetched": "2026-12-14T17:50:17Z",
+    "fetched": "2026-12-14T18:11:10Z",
     "value": [
       8475314,
       8476389,
@@ -22585,7 +22585,7 @@
     ]
   },
   "skaters_VAN": {
-    "fetched": "2026-12-14T17:50:17Z",
+    "fetched": "2026-12-14T18:11:10Z",
     "value": [
       8474568,
       8475848,
