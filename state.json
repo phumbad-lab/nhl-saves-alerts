@@ -1084,46 +1084,6 @@
       },
       "matchup": "Florida Panthers @ Detroit Red Wings"
     },
-    "095c22fcdc6cd93b03694aac1bb73274": {
-      "commence_time": "2026-12-12T03:18:00Z",
-      "h2h_sent": true,
-      "last_paid_check": "2026-12-11T23:45:15Z",
-      "lines": {
-        "draftkings": {
-          "Alex Nedeljkovic": {
-            "over": -105,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA397101705%232401887941_13L42133Q1-389637312Q20",
-            "point": 25.5,
-            "under": -125,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA397101705%232401887942_15L42133Q1458571637Q20"
-          },
-          "Darcy Kuemper": {
-            "over": -120,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA396862004%232401928506_13L42133Q1-1695742073Q20",
-            "point": 24.5,
-            "under": -115,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA396862004%232401928507_15L42133Q1731448625Q20"
-          }
-        },
-        "fanduel": {
-          "Alex Nedeljkovic": {
-            "over": -112,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633179179&selectionId=75304747",
-            "point": 24.5,
-            "under": -118,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633179179&selectionId=75304746"
-          },
-          "Darcy Kuemper": {
-            "over": -118,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633190661&selectionId=74879770",
-            "point": 24.5,
-            "under": -112,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633190661&selectionId=74879771"
-          }
-        }
-      },
-      "matchup": "Los Angeles Kings @ San Jose Sharks"
-    },
     "1b921c60ae6a78a7f450f633028c2b4d": {
       "commence_time": "2026-12-13T00:15:00Z",
       "h2h_sent": true,
