@@ -18510,6 +18510,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-15T20:37:16Z",
       "out_at": "2026-12-14T11:03:15Z",
       "player": {
         "first": "Jared",
@@ -20748,12 +20749,6 @@
     ]
   },
   "sent": {
-    "2770": {
-      "at": "2026-12-12T20:36:15Z",
-      "book": "FD",
-      "event_id": "651812cd9f87fb995b4d36ecb9475ec6",
-      "goalie": "Juuse Saros"
-    },
     "2785": {
       "at": "2026-12-12T23:40:19Z",
       "book": null,
