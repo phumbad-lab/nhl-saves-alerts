@@ -85,6 +85,18 @@
       "start": "2026-12-14T00:10:00Z",
       "text": "Bobrovsky (TOR) - ANA@TOR 7:10PM\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA397295610%232402825803_15L42133Q1458571637Q20\u0004u25.5\u0005"
     },
+    "604c77befce2ad3d059baeb4e53a3f6a|Pyotr Kochetkov": {
+      "alt": {
+        "DK": 20.5
+      },
+      "lines": {
+        "FD": 21.5
+      },
+      "mid": 653,
+      "side": "UNDER",
+      "start": "2026-12-16T00:10:00Z",
+      "text": "Kochetkov (CAR) - CAR@CBJ 7:10PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.634272858&selectionId=75074343\u0004u21.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA397823316%232406057296_15L42133Q1-1449474Q20\u0004u20.5\u0005"
+    },
     "6074c2820bced8cf7d8d9bc4e218cbdc|Pyotr Kochetkov": {
       "alt": {
         "DK": 19.5
@@ -23055,6 +23067,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088441,
+  "tg_offset": 69088442,
   "watch": {}
 }
