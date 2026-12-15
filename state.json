@@ -997,12 +997,23 @@
     }
   },
   "corrections_checked": "2026-12-15",
-  "credits_remaining": 17058,
+  "credits_remaining": 17057,
   "events": {
     "130069486e99bdf2dc3c88b92df01ba3": {
       "commence_time": "2026-12-16T01:10:00Z",
-      "last_paid_check": null,
-      "lines": {},
+      "h2h_sent": true,
+      "last_paid_check": "2026-12-15T13:49:10Z",
+      "lines": {
+        "fanduel": {
+          "Jesper Wallstedt": {
+            "over": 100,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634195748&selectionId=78172460",
+            "point": 23.5,
+            "under": -132,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634195748&selectionId=78172459"
+          }
+        }
+      },
       "matchup": "Toronto Maple Leafs @ Minnesota Wild"
     },
     "163f3d9c74e7bf5c3fdb08bbd93ce315": {
@@ -14186,8 +14197,15 @@
     ]
   },
   "h2h_MIN-TOR": {
-    "fetched": "2026-11-12T15:50:16Z",
+    "fetched": "2026-12-15T13:49:10Z",
     "value": [
+      [
+        "2026-11-12",
+        "MIN",
+        "TOR",
+        26,
+        28
+      ],
       [
         "2026-03-15",
         "TOR",
@@ -14207,13 +14225,6 @@
         "MIN",
         "TOR",
         25,
-        33
-      ],
-      [
-        "2024-11-03",
-        "TOR",
-        "MIN",
-        28,
         33
       ]
     ]
@@ -20121,7 +20132,7 @@
     ]
   },
   "roster_MIN": {
-    "fetched": "2026-12-12T14:27:09Z",
+    "fetched": "2026-12-15T13:49:10Z",
     "value": [
       "Filip Gustavsson",
       "Jesper Wallstedt"
@@ -20214,8 +20225,9 @@
     ]
   },
   "roster_TOR": {
-    "fetched": "2026-12-13T16:13:10Z",
+    "fetched": "2026-12-15T13:49:10Z",
     "value": [
+      "Artur Akhtyamov",
       "Sergei Bobrovsky",
       "Anthony Stolarz"
     ]
@@ -20713,6 +20725,12 @@
       "book": null,
       "event_id": "30aea35d6ace20c82f0fea822bb8f3c6",
       "goalie": "Jacob Markstrom"
+    },
+    "2874": {
+      "at": "2026-12-15T13:49:10Z",
+      "book": null,
+      "event_id": "130069486e99bdf2dc3c88b92df01ba3",
+      "goalie": "Jesper Wallstedt"
     }
   },
   "shot_stats": {
