@@ -18117,6 +18117,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-15T14:35:13Z",
       "out_at": "2026-12-14T11:03:15Z",
       "player": {
         "first": "Jared",
@@ -18135,8 +18136,6 @@
     "SJS:8475726": {
       "alerted": true,
       "out_at": "2026-12-14T19:31:10Z",
-      "pending": "DTD",
-      "pending_since": "2026-12-15T14:34:11Z",
       "player": {
         "first": "Tyler",
         "gp": 115,
