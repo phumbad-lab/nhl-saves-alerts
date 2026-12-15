@@ -1365,46 +1365,6 @@
       },
       "matchup": "Carolina Hurricanes @ Columbus Blue Jackets"
     },
-    "6074c2820bced8cf7d8d9bc4e218cbdc": {
-      "commence_time": "2026-12-13T18:10:00Z",
-      "h2h_sent": true,
-      "last_paid_check": "2026-12-13T17:51:14Z",
-      "lines": {
-        "draftkings": {
-          "Michael DiPietro": {
-            "over": -125,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA397294522%232403987968_13L42133Q1827957987Q20",
-            "point": 28.5,
-            "under": -110,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA397294522%232403987969_15L42133Q1-245490255Q20"
-          },
-          "Pyotr Kochetkov": {
-            "over": -105,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA397294654%232403723753_13L42133Q1980555505Q20",
-            "point": 19.5,
-            "under": -130,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA397294654%232403723754_15L42133Q1-767247327Q20"
-          }
-        },
-        "fanduel": {
-          "Michael DiPietro": {
-            "over": -110,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633723049&selectionId=103992256",
-            "point": 29.5,
-            "under": -120,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633723049&selectionId=103992255"
-          },
-          "Pyotr Kochetkov": {
-            "over": -102,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633718139&selectionId=75074342",
-            "point": 19.5,
-            "under": -130,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633718139&selectionId=75074343"
-          }
-        }
-      },
-      "matchup": "Boston Bruins @ Carolina Hurricanes"
-    },
     "6a4e48c120817203a59cedb74fbf37ff": {
       "commence_time": "2026-12-16T00:40:00Z",
       "h2h_sent": true,
