@@ -18135,6 +18135,8 @@
     "SJS:8475726": {
       "alerted": true,
       "out_at": "2026-12-14T19:31:10Z",
+      "pending": "DTD",
+      "pending_since": "2026-12-15T14:34:11Z",
       "player": {
         "first": "Tyler",
         "gp": 115,
@@ -20354,12 +20356,6 @@
     ]
   },
   "sent": {
-    "2723": {
-      "at": "2026-12-12T14:33:10Z",
-      "book": null,
-      "event_id": "02990df1da855144ec73b4ac0382ee9e",
-      "goalie": "John Gibson"
-    },
     "2724": {
       "at": "2026-12-12T14:42:10Z",
       "book": "DK",
