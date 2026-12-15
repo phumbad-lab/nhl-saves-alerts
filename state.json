@@ -13,6 +13,18 @@
       "start": "2026-12-13T00:10:00Z",
       "text": "Gibson (DET) - FLA@DET 7:10PM\n\ud83d\udc49 in at DK \u0003https://sportsbook.draftkings.com/?outcomes=0QA397170368%232402856600_15L42133Q1731448625Q20\u0004u24.5\u0005\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.633407239&selectionId=76247481\u0004u23.5\u0005"
     },
+    "130069486e99bdf2dc3c88b92df01ba3|Anthony Stolarz": {
+      "alt": {
+        "FD": 25.5
+      },
+      "lines": {
+        "DK": 24.5
+      },
+      "mid": 650,
+      "side": "OVER",
+      "start": "2026-12-16T01:10:00Z",
+      "text": "Stolarz (TOR) - TOR@MIN 8:10PM\n\ud83d\udc49 in at DK \u0003https://sportsbook.draftkings.com/?outcomes=0QA397889482%232406551418_13L42133Q1-1695742073Q20\u0004o24.5\u0005\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.634251274&selectionId=74842534\u0004o25.5\u0005"
+    },
     "130069486e99bdf2dc3c88b92df01ba3|Jesper Wallstedt": {
       "alt": {
         "DK": 22.5
@@ -228,17 +240,6 @@
       "side": "OVER",
       "start": "2026-12-15T00:40:00Z",
       "text": "Dobes (MTL) - EDM@MTL 7:40PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.633950384&selectionId=78840903\u0004o21.5\u0005"
-    },
-    "cd4d6c252dcada028532b63ea337796f|Connor Hellebuyck": {
-      "alt": {},
-      "done": true,
-      "lines": {
-        "DK": 23.5
-      },
-      "mid": 597,
-      "side": "UNDER",
-      "start": "2026-12-12T18:10:00Z",
-      "text": "Hellebuyck (NJD) - NJD@BOS 1:10PM\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA397113790%232402472581_15L42133Q184490156Q20\u0004u23.5\u0005"
     },
     "e3dbd05d08eea9108e6d86a0fc7a3846|Sebastian Cossa": {
       "alt": {},
@@ -23071,6 +23072,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088438,
+  "tg_offset": 69088439,
   "watch": {}
 }
