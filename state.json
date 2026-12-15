@@ -1019,7 +1019,7 @@
     }
   },
   "corrections_checked": "2026-12-15",
-  "credits_remaining": 17029,
+  "credits_remaining": 17028,
   "events": {
     "130069486e99bdf2dc3c88b92df01ba3": {
       "commence_time": "2026-12-16T01:10:00Z",
@@ -1050,14 +1050,14 @@
     "163f3d9c74e7bf5c3fdb08bbd93ce315": {
       "commence_time": "2026-12-16T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-15T15:47:09Z",
+      "last_paid_check": "2026-12-15T16:02:11Z",
       "lines": {
         "fanduel": {
           "Connor Hellebuyck": {
-            "over": -102,
+            "over": -118,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634231631&selectionId=74843125",
             "point": 21.5,
-            "under": -130,
+            "under": -112,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634231631&selectionId=74843124"
           }
         }
@@ -18212,7 +18212,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-15T16:01:16Z",
       "out_at": "2026-12-14T11:03:15Z",
       "player": {
         "first": "Jared",
@@ -18248,6 +18247,8 @@
     "TBL:8476453": {
       "alerted": true,
       "out_at": "2026-12-11T18:26:11Z",
+      "pending": "OUT",
+      "pending_since": "2026-12-15T16:02:11Z",
       "player": {
         "first": "Nikita",
         "gp": 102,
@@ -20451,12 +20452,6 @@
     ]
   },
   "sent": {
-    "2726": {
-      "at": "2026-12-12T16:02:11Z",
-      "book": null,
-      "event_id": "cd4d6c252dcada028532b63ea337796f",
-      "goalie": "Connor Hellebuyck"
-    },
     "2728": {
       "at": "2026-12-12T16:14:11Z",
       "book": null,
