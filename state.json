@@ -37,6 +37,18 @@
       "start": "2026-12-16T01:10:00Z",
       "text": "Wallstedt (MIN) - TOR@MIN 8:10PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.634195748&selectionId=78172459\u0004u23.5\u0005"
     },
+    "163f3d9c74e7bf5c3fdb08bbd93ce315|Joonas Korpisalo": {
+      "alt": {
+        "FD": 27.5
+      },
+      "lines": {
+        "DK": 28.5
+      },
+      "mid": 652,
+      "side": "UNDER",
+      "start": "2026-12-16T00:10:00Z",
+      "text": "Korpisalo (NYR) - NYR@NJD 7:10PM\n\ud83d\udc49 in at DK \u0003https://sportsbook.draftkings.com/?outcomes=0QA398003557%232406467423_15L42133Q1-245490255Q20\u0004u28.5\u0005\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.634250991&selectionId=74802628\u0004u27.5\u0005"
+    },
     "18590d9ee1c5a859dfbbdd91312f400b|Ukko-Pekka Luukkonen": {
       "alt": {
         "DK": 23.5
@@ -23084,6 +23096,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088440,
+  "tg_offset": 69088441,
   "watch": {}
 }
