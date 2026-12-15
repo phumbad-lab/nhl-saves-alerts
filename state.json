@@ -197,6 +197,18 @@
       "start": "2026-12-16T02:40:00Z",
       "text": "Oettinger (DAL) - WSH@DAL 9:40PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.634257791&selectionId=74880669\u0004o21.5\u0005"
     },
+    "9374d22f89ae34b8218d8c85399c96bf|Andrei Vasilevskiy": {
+      "alt": {
+        "DK": 22.5
+      },
+      "lines": {
+        "FD": 23.5
+      },
+      "mid": 657,
+      "side": "UNDER",
+      "start": "2026-12-16T00:10:00Z",
+      "text": "Vasilevskiy (TBL) - TBL@PIT 7:10PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.634348417&selectionId=74932793\u0004u23.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA397834054%232405658358_15L42133Q1874096526Q20\u0004u22.5\u0005"
+    },
     "9b364c91baaa73e1c8f6e30294dcaf0e|Devon Levi": {
       "alt": {
         "FD": 23.5
@@ -209,19 +221,6 @@
       "side": "UNDER",
       "start": "2026-12-13T00:10:00Z",
       "text": "Levi (EDM) - EDM@OTT 7:10PM\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA397161747%232402206969_15L42133Q1731448625Q20\u0004u24.5\u0005"
-    },
-    "a3066dd507a75c9412afe7c8c369591b|Nico Daws": {
-      "alt": {
-        "FD": 23.5
-      },
-      "done": true,
-      "lines": {
-        "DK": 26.5
-      },
-      "mid": 601,
-      "side": "UNDER",
-      "start": "2026-12-12T20:40:00Z",
-      "text": "Daws (WPG) - WPG@MIN 3:40PM\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA397138839%232402883337_15L42133Q11150106798Q20\u0004u26.5\u0005"
     },
     "ab2c2eacc35e29d9a522b0a69d0a8f3b|Colten Ellis": {
       "alt": {
@@ -23077,6 +23076,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088445,
+  "tg_offset": 69088446,
   "watch": {}
 }
