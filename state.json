@@ -1003,32 +1003,6 @@
       "lines": {},
       "matchup": "Winnipeg Jets @ St Louis Blues"
     },
-    "2487a8e959551ef4e5f6ebdffddcf493": {
-      "commence_time": "2026-12-13T02:10:00Z",
-      "h2h_sent": true,
-      "last_paid_check": "2026-12-13T02:09:12Z",
-      "lines": {
-        "draftkings": {
-          "Logan Thompson": {
-            "over": -115,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA397141933%232403367802_13L42133Q1-54034395Q20",
-            "point": 26.5,
-            "under": -120,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA397141933%232403367803_15L42133Q11150106798Q20"
-          }
-        },
-        "fanduel": {
-          "Logan Thompson": {
-            "over": -130,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633574339&selectionId=75074479",
-            "point": 25.5,
-            "under": -102,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633574339&selectionId=75074478"
-          }
-        }
-      },
-      "matchup": "Washington Capitals @ Colorado Avalanche"
-    },
     "276ad6717232798cfd35865859193bef": {
       "commence_time": "2026-12-14T01:10:00Z",
       "h2h_sent": true,
@@ -18022,6 +17996,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-15T02:10:15Z",
       "out_at": "2026-12-14T11:03:15Z",
       "player": {
         "first": "Jared",
