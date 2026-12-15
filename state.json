@@ -169,6 +169,7 @@
       "alt": {
         "FD": 22.5
       },
+      "done": true,
       "lines": {
         "DK": 22.5
       },
@@ -801,6 +802,10 @@
     },
     "c3f43b11aaf8ba26496727f557330d72|Stuart Skinner": {
       "d": "2026-11-14",
+      "r": "L"
+    },
+    "c4649c4ee56efffa22f0aad2beac71dc|Akira Schmid": {
+      "d": "2026-12-14",
       "r": "L"
     },
     "c4ac537963707b247ad9e4eab06c15de|Carter Hart": {
@@ -17996,7 +18001,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-15T02:56:15Z",
       "out_at": "2026-12-14T11:03:15Z",
       "player": {
         "first": "Jared",
@@ -19997,7 +20001,8 @@
   "low_credit_warned": false,
   "night_graded": {
     "2026-12-14": [
-      "ab2c2eacc35e29d9a522b0a69d0a8f3b|Colten Ellis"
+      "ab2c2eacc35e29d9a522b0a69d0a8f3b|Colten Ellis",
+      "c4649c4ee56efffa22f0aad2beac71dc|Akira Schmid"
     ]
   },
   "picks_channel": {
