@@ -99,6 +99,18 @@
       "start": "2026-12-13T03:10:00Z",
       "text": "Saros (NSH) - NSH@SEA 10:10PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.633525555&selectionId=74973971\u0004u23.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA397167409%232402537525_15L42133Q1874096526Q20\u0004u22.5\u0005"
     },
+    "7420ee046067516712007d7236f11e93|Juuse Saros": {
+      "alt": {
+        "FD": 21.5
+      },
+      "lines": {
+        "DK": 20.5
+      },
+      "mid": 651,
+      "side": "OVER",
+      "start": "2026-12-16T01:10:00Z",
+      "text": "Saros (NSH) - SEA@NSH 8:10PM\n\ud83d\udc49 in at DK \u0003https://sportsbook.draftkings.com/?outcomes=0QA397827590%232405631749_13L42133Q1-1959470774Q20\u0004o20.5\u0005\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.634246259&selectionId=74973972\u0004o21.5\u0005"
+    },
     "7ba233f382e63016355e276684b26426|Yaroslav Askarov": {
       "alt": {
         "FD": 21.5
@@ -23072,6 +23084,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088439,
+  "tg_offset": 69088440,
   "watch": {}
 }
