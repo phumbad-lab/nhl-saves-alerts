@@ -18411,6 +18411,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-15T18:01:18Z",
       "out_at": "2026-12-14T11:03:15Z",
       "player": {
         "first": "Jared",
@@ -20649,12 +20650,6 @@
     ]
   },
   "sent": {
-    "2745": {
-      "at": "2026-12-12T18:01:14Z",
-      "book": null,
-      "event_id": "b4047c12d26cd05e2b535cbad982602a",
-      "goalie": "Anthony Stolarz"
-    },
     "2746": {
       "at": "2026-12-12T18:16:10Z",
       "book": null,
