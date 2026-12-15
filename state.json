@@ -1106,7 +1106,7 @@
     }
   },
   "corrections_checked": "2026-12-15",
-  "credits_remaining": 16913,
+  "credits_remaining": 16911,
   "events": {
     "130069486e99bdf2dc3c88b92df01ba3": {
       "commence_time": "2026-12-16T01:10:00Z",
@@ -1557,7 +1557,7 @@
     "87892bead4d633eba4f3d36524f1e420": {
       "commence_time": "2026-12-16T02:40:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-15T20:07:12Z",
+      "last_paid_check": "2026-12-15T20:23:11Z",
       "lines": {
         "draftkings": {
           "Jake Oettinger": {
@@ -1583,7 +1583,7 @@
     "9374d22f89ae34b8218d8c85399c96bf": {
       "commence_time": "2026-12-16T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-15T20:07:12Z",
+      "last_paid_check": "2026-12-15T20:23:11Z",
       "lines": {
         "draftkings": {
           "Arturs Silovs": {
@@ -1596,10 +1596,10 @@
         },
         "fanduel": {
           "Arturs Silovs": {
-            "over": -112,
+            "over": -128,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634233600&selectionId=74843679",
             "point": 22.5,
-            "under": -118,
+            "under": -104,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634233600&selectionId=74843680"
           }
         }
@@ -18626,6 +18626,23 @@
       },
       "seen": "2026-12-01T23:37:10Z",
       "status": "OUT"
+    },
+    "VGK:8478109": {
+      "alerted": false,
+      "out_at": null,
+      "player": {
+        "first": "Victor",
+        "gp": 21,
+        "id": 8478109,
+        "last": "Olofsson",
+        "pos": "L",
+        "role": "shooter",
+        "shots": 47,
+        "sog": 2.2,
+        "toi": 15.8
+      },
+      "seen": "2026-12-15T20:23:11Z",
+      "status": "DTD"
     },
     "WSH:8479345": {
       "alerted": true,
