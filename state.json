@@ -1293,46 +1293,6 @@
       },
       "matchup": "Vancouver Canucks @ San Jose Sharks"
     },
-    "87338bd47177a7e0825e609914a42ca2": {
-      "commence_time": "2026-12-13T01:15:00Z",
-      "h2h_sent": true,
-      "last_paid_check": "2026-12-13T00:55:15Z",
-      "lines": {
-        "draftkings": {
-          "Jake Oettinger": {
-            "over": -130,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA397163291%232402213427_13L42133Q1-659212771Q20",
-            "point": 21.5,
-            "under": -105,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA397163291%232402213466_15L42133Q1888607062Q20"
-          },
-          "Joel Hofer": {
-            "over": -115,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA397163190%232402537431_13L42133Q1-389637312Q20",
-            "point": 25.5,
-            "under": -120,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA397163190%232402537432_15L42133Q1458571637Q20"
-          }
-        },
-        "fanduel": {
-          "Jake Oettinger": {
-            "over": -112,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633512634&selectionId=74880669",
-            "point": 21.5,
-            "under": -118,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633512634&selectionId=74880671"
-          },
-          "Joel Hofer": {
-            "over": -114,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633512644&selectionId=74882014",
-            "point": 24.5,
-            "under": -114,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633512644&selectionId=74882015"
-          }
-        }
-      },
-      "matchup": "St Louis Blues @ Dallas Stars"
-    },
     "87892bead4d633eba4f3d36524f1e420": {
       "commence_time": "2026-12-16T02:40:00Z",
       "last_paid_check": null,
@@ -18062,6 +18022,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-15T01:15:21Z",
       "out_at": "2026-12-14T11:03:15Z",
       "player": {
         "first": "Jared",
