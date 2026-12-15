@@ -18134,10 +18134,8 @@
       "status": "OUT"
     },
     "BOS:8476854": {
-      "alerted": true,
-      "out_at": "2026-12-13T17:10:17Z",
-      "pending": "OUT",
-      "pending_since": "2026-12-15T17:24:11Z",
+      "alerted": false,
+      "out_at": "2026-12-15T17:29:11Z",
       "player": {
         "first": "Hampus",
         "gp": 98,
@@ -18150,7 +18148,7 @@
         "toi": 21.2
       },
       "seen": "2026-12-13T17:10:17Z",
-      "status": "DTD"
+      "status": "OUT"
     },
     "BOS:8477956": {
       "alerted": true,
