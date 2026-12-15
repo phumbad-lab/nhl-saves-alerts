@@ -18126,6 +18126,8 @@
     "BOS:8476854": {
       "alerted": true,
       "out_at": "2026-12-13T17:10:17Z",
+      "pending": "OUT",
+      "pending_since": "2026-12-15T17:24:11Z",
       "player": {
         "first": "Hampus",
         "gp": 98,
@@ -18312,7 +18314,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-15T17:22:11Z",
       "out_at": "2026-12-14T11:03:15Z",
       "player": {
         "first": "Jared",
