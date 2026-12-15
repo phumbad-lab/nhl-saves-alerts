@@ -25,6 +25,16 @@
       "start": "2026-12-16T01:10:00Z",
       "text": "Wallstedt (MIN) - TOR@MIN 8:10PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.634195748&selectionId=78172459\u0004u23.5\u0005"
     },
+    "18590d9ee1c5a859dfbbdd91312f400b|Ukko-Pekka Luukkonen": {
+      "alt": {},
+      "lines": {
+        "FD": 24.5
+      },
+      "mid": 647,
+      "side": "UNDER",
+      "start": "2026-12-16T00:10:00Z",
+      "text": "Luukkonen (BUF) - CGY@BUF 7:10PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.634197047&selectionId=77455873\u0004u24.5\u0005"
+    },
     "1b921c60ae6a78a7f450f633028c2b4d|Ukko-Pekka Luukkonen": {
       "alt": {
         "FD": 22.5
@@ -18314,6 +18324,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-15T17:25:19Z",
       "out_at": "2026-12-14T11:03:15Z",
       "player": {
         "first": "Jared",
@@ -22933,6 +22944,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088436,
+  "tg_offset": 69088437,
   "watch": {}
 }
