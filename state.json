@@ -123,6 +123,18 @@
       "start": "2026-12-13T03:10:00Z",
       "text": "Saros (NSH) - NSH@SEA 10:10PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.633525555&selectionId=74973971\u0004u23.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA397167409%232402537525_15L42133Q1874096526Q20\u0004u22.5\u0005"
     },
+    "6a4e48c120817203a59cedb74fbf37ff|Darcy Kuemper": {
+      "alt": {
+        "FD": 24.5
+      },
+      "lines": {
+        "DK": 24.5
+      },
+      "mid": 655,
+      "side": "OVER",
+      "start": "2026-12-16T00:40:00Z",
+      "text": "Kuemper (LAK) - LAK@DET 7:40PM\n\ud83d\udc49 in at DK \u0003https://sportsbook.draftkings.com/?outcomes=0QA397837713%232406126312_13L42133Q1-1695742073Q20\u0004o24.5\u0005\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.634273063&selectionId=74879770\u0004o24.5\u0005"
+    },
     "7420ee046067516712007d7236f11e93|Juuse Saros": {
       "alt": {
         "FD": 21.5
@@ -20708,12 +20720,6 @@
     ]
   },
   "sent": {
-    "2767": {
-      "at": "2026-12-12T20:16:10Z",
-      "book": "DK",
-      "event_id": "5f054b2711b045e762f56ce49f345520",
-      "goalie": "Kevin Lankinen"
-    },
     "2768": {
       "at": "2026-12-12T20:18:11Z",
       "book": "DK",
@@ -23035,6 +23041,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088443,
+  "tg_offset": 69088444,
   "watch": {}
 }
