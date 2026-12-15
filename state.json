@@ -1019,19 +1019,19 @@
     }
   },
   "corrections_checked": "2026-12-15",
-  "credits_remaining": 16998,
+  "credits_remaining": 16997,
   "events": {
     "130069486e99bdf2dc3c88b92df01ba3": {
       "commence_time": "2026-12-16T01:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-15T16:44:12Z",
+      "last_paid_check": "2026-12-15T17:00:30Z",
       "lines": {
         "draftkings": {
           "Jesper Wallstedt": {
-            "over": -130,
+            "over": -135,
             "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA397889410%232405982445_13L42133Q1-598579072Q20",
             "point": 22.5,
-            "under": -105,
+            "under": 100,
             "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA397889410%232405982518_15L42133Q1874096526Q20"
           }
         },
@@ -18270,6 +18270,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-15T17:00:30Z",
       "out_at": "2026-12-14T11:03:15Z",
       "player": {
         "first": "Jared",
@@ -20998,7 +20999,7 @@
   "shot_stats": {
     "adjusted": true,
     "avg_shots": 27.23,
-    "fetched": "2026-12-15T11:00:24Z",
+    "fetched": "2026-12-15T17:00:30Z",
     "raw": {
       "anaheimducks": {
         "sa": 25.68571,
@@ -21009,8 +21010,8 @@
         "sf": 26.78125
       },
       "buffalosabres": {
-        "sa": 27.42424,
-        "sf": 26.78787
+        "sa": 27.48484,
+        "sf": 26.81818
       },
       "calgaryflames": {
         "sa": 29.97058,
@@ -21042,7 +21043,7 @@
       },
       "edmontonoilers": {
         "sa": 26.61111,
-        "sf": 25.30555
+        "sf": 25.33333
       },
       "floridapanthers": {
         "sa": 25.67647,
@@ -21057,7 +21058,7 @@
         "sf": 28.42857
       },
       "montrealcanadiens": {
-        "sa": 26.48571,
+        "sa": 26.51428,
         "sf": 27.42857
       },
       "nashvillepredators": {
@@ -21077,8 +21078,8 @@
         "sf": 25.87878
       },
       "ottawasenators": {
-        "sa": 26.0,
-        "sf": 25.5
+        "sa": 26.02777,
+        "sf": 25.55555
       },
       "philadelphiaflyers": {
         "sa": 27.31428,
@@ -22098,7 +22099,7 @@
     "version": 5
   },
   "skaters_ANA": {
-    "fetched": "2026-12-15T11:00:24Z",
+    "fetched": "2026-12-15T17:00:30Z",
     "value": [
       8473986,
       8475798,
@@ -22236,7 +22237,7 @@
     ]
   },
   "skaters_CHI": {
-    "fetched": "2026-12-15T11:00:24Z",
+    "fetched": "2026-12-15T17:00:30Z",
     "value": [
       8474013,
       8474141,
@@ -22265,7 +22266,7 @@
     ]
   },
   "skaters_COL": {
-    "fetched": "2026-12-15T11:00:24Z",
+    "fetched": "2026-12-15T17:00:30Z",
     "value": [
       8470613,
       8475172,
@@ -22718,7 +22719,7 @@
     ]
   },
   "skaters_VAN": {
-    "fetched": "2026-12-15T11:00:24Z",
+    "fetched": "2026-12-15T17:00:30Z",
     "value": [
       8474568,
       8475848,
