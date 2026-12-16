@@ -1105,7 +1105,7 @@
     }
   },
   "corrections_checked": "2026-12-15",
-  "credits_remaining": 16884,
+  "credits_remaining": 16880,
   "events": {
     "130069486e99bdf2dc3c88b92df01ba3": {
       "commence_time": "2026-12-16T01:10:00Z",
@@ -18496,7 +18496,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-16T00:01:13Z",
       "out_at": "2026-12-14T11:03:15Z",
       "player": {
         "first": "Jared",
@@ -20735,12 +20734,6 @@
     ]
   },
   "sent": {
-    "2787": {
-      "at": "2026-12-13T00:05:18Z",
-      "book": null,
-      "event_id": "b4047c12d26cd05e2b535cbad982602a",
-      "goalie": "Adin Hill"
-    },
     "2790": {
       "at": "2026-12-13T01:40:17Z",
       "book": null,
