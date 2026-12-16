@@ -54,6 +54,7 @@
       "alt": {
         "DK": 23.5
       },
+      "done": true,
       "lines": {
         "FD": 24.5
       },
@@ -392,6 +393,10 @@
     "163f3d9c74e7bf5c3fdb08bbd93ce315|Joonas Korpisalo": {
       "d": "2026-12-15",
       "r": "W"
+    },
+    "18590d9ee1c5a859dfbbdd91312f400b|Ukko-Pekka Luukkonen": {
+      "d": "2026-12-15",
+      "r": "L"
     },
     "1a1782b9fde64acd952ea9fd3aff7d83|Colten Ellis": {
       "d": "2026-11-04",
@@ -20434,7 +20439,8 @@
   "night_graded": {
     "2026-12-15": [
       "163f3d9c74e7bf5c3fdb08bbd93ce315|Joonas Korpisalo",
-      "604c77befce2ad3d059baeb4e53a3f6a|Pyotr Kochetkov"
+      "604c77befce2ad3d059baeb4e53a3f6a|Pyotr Kochetkov",
+      "18590d9ee1c5a859dfbbdd91312f400b|Ukko-Pekka Luukkonen"
     ]
   },
   "picks_channel": {
