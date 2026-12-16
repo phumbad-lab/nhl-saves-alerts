@@ -1117,7 +1117,7 @@
     }
   },
   "corrections_checked": "2026-12-16",
-  "credits_remaining": 16790,
+  "credits_remaining": 16786,
   "events": {
     "130069486e99bdf2dc3c88b92df01ba3": {
       "commence_time": "2026-12-16T01:15:00Z",
@@ -1426,30 +1426,30 @@
     "7271b9962406c9e10dd72674d962e942": {
       "commence_time": "2026-12-17T02:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-16T18:18:11Z",
+      "last_paid_check": "2026-12-16T20:34:11Z",
       "lines": {
         "draftkings": {
           "Ilya Nabokov": {
-            "over": -125,
+            "over": -115,
             "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA398249845%232407602806_13L42133Q1-598579072Q20",
             "point": 22.5,
-            "under": -110,
+            "under": -115,
             "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA398249845%232407602807_15L42133Q1874096526Q20"
           },
           "Semyon Varlamov": {
-            "over": -120,
+            "over": -110,
             "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA397997899%232407166601_13L42133Q11884129982Q20",
             "point": 27.5,
-            "under": -110,
+            "under": -120,
             "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA397997899%232407166602_15L42133Q1-941301704Q20"
           }
         },
         "fanduel": {
           "Ilya Nabokov": {
-            "over": -125,
+            "over": -122,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634633480&selectionId=105955448",
             "point": 22.5,
-            "under": -106,
+            "under": -108,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634633480&selectionId=105955449"
           },
           "Semyon Varlamov": {
@@ -1586,15 +1586,15 @@
     "8c681e403be2a64a5d683474c05c3487": {
       "commence_time": "2026-12-17T03:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-16T19:35:42Z",
+      "last_paid_check": "2026-12-16T20:34:11Z",
       "lines": {
         "draftkings": {
           "Carter Hart": {
-            "over": -115,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA397998752%232407209174_13L42133Q1-598579072Q20",
-            "point": 22.5,
-            "under": -120,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA397998752%232407209175_15L42133Q1874096526Q20"
+            "over": -130,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA397998752%232407207723_13L42133Q1-659212771Q20",
+            "point": 21.5,
+            "under": -105,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA397998752%232407207724_15L42133Q1888607062Q20"
           },
           "Yaroslav Askarov": {
             "over": -115,
@@ -1672,7 +1672,7 @@
     "a49a0cb4d2d6fcae0b51bc1552a1bd5b": {
       "commence_time": "2026-12-17T02:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-16T20:28:10Z",
+      "last_paid_check": "2026-12-16T20:34:11Z",
       "lines": {
         "draftkings": {
           "Leevi Merilainen": {
@@ -1877,37 +1877,37 @@
     "eca1b2343384636713f0f0e21860024e": {
       "commence_time": "2026-12-17T00:40:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-16T16:31:11Z",
+      "last_paid_check": "2026-12-16T20:34:11Z",
       "lines": {
         "draftkings": {
           "Dylan Garand": {
-            "over": -110,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA397996987%232406425375_13L42133Q1-1695742073Q20",
-            "point": 24.5,
-            "under": -125,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA397996987%232406425376_15L42133Q1731448625Q20"
+            "over": -125,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA397996987%232407705752_13L42133Q1-1895367418Q20",
+            "point": 23.5,
+            "under": -110,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA397996987%232407705753_15L42133Q184490156Q20"
           },
           "Joseph Woll": {
             "over": -105,
             "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA397996974%232407518260_13L42133Q1-659212771Q20",
             "point": 21.5,
-            "under": -125,
+            "under": -130,
             "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA397996974%232407518261_15L42133Q1888607062Q20"
           }
         },
         "fanduel": {
           "Dylan Garand": {
-            "over": -108,
+            "over": 100,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634565269&selectionId=96675312",
             "point": 24.5,
-            "under": -122,
+            "under": -132,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634565269&selectionId=96675313"
           },
           "Joseph Woll": {
-            "over": -114,
+            "over": -104,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634596812&selectionId=75454783",
-            "point": 20.5,
-            "under": -114,
+            "point": 21.5,
+            "under": -128,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634596812&selectionId=75454784"
           }
         }
@@ -18650,6 +18650,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-16T20:34:11Z",
       "out_at": "2026-12-14T11:03:15Z",
       "player": {
         "first": "Jared",
@@ -23193,6 +23194,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088450,
+  "tg_offset": 69088451,
   "watch": {}
 }
