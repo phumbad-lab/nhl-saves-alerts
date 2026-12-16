@@ -1094,7 +1094,7 @@
     }
   },
   "corrections_checked": "2026-12-16",
-  "credits_remaining": 16806,
+  "credits_remaining": 16805,
   "events": {
     "130069486e99bdf2dc3c88b92df01ba3": {
       "commence_time": "2026-12-16T01:15:00Z",
@@ -1379,8 +1379,24 @@
     "7271b9962406c9e10dd72674d962e942": {
       "commence_time": "2026-12-17T02:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-16T17:31:17Z",
+      "last_paid_check": "2026-12-16T17:47:10Z",
       "lines": {
+        "draftkings": {
+          "Ilya Nabokov": {
+            "over": -125,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA398249845%232407602806_13L42133Q1-598579072Q20",
+            "point": 22.5,
+            "under": -110,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA398249845%232407602807_15L42133Q1874096526Q20"
+          },
+          "Semyon Varlamov": {
+            "over": -120,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA397997899%232407166601_13L42133Q11884129982Q20",
+            "point": 27.5,
+            "under": -110,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA397997899%232407166602_15L42133Q1-941301704Q20"
+          }
+        },
         "fanduel": {
           "Ilya Nabokov": {
             "over": -120,
@@ -21142,6 +21158,18 @@
     "2957": {
       "at": "2026-12-16T17:31:17Z",
       "book": null,
+      "event_id": "7271b9962406c9e10dd72674d962e942",
+      "goalie": "Ilya Nabokov"
+    },
+    "2958": {
+      "at": "2026-12-16T17:47:10Z",
+      "book": null,
+      "event_id": "7271b9962406c9e10dd72674d962e942",
+      "goalie": "Semyon Varlamov"
+    },
+    "2959": {
+      "at": "2026-12-16T17:47:10Z",
+      "book": "DK",
       "event_id": "7271b9962406c9e10dd72674d962e942",
       "goalie": "Ilya Nabokov"
     }
