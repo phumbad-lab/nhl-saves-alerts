@@ -1105,7 +1105,7 @@
     }
   },
   "corrections_checked": "2026-12-15",
-  "credits_remaining": 16831,
+  "credits_remaining": 16830,
   "events": {
     "130069486e99bdf2dc3c88b92df01ba3": {
       "commence_time": "2026-12-16T01:15:00Z",
@@ -1476,7 +1476,7 @@
     "87892bead4d633eba4f3d36524f1e420": {
       "commence_time": "2026-12-16T02:40:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-16T02:13:11Z",
+      "last_paid_check": "2026-12-16T02:14:15Z",
       "lines": {
         "draftkings": {
           "Jake Oettinger": {
