@@ -90,6 +90,7 @@
       "alt": {
         "DK": 20.5
       },
+      "done": true,
       "lines": {
         "FD": 21.5
       },
@@ -635,6 +636,10 @@
     "5f16cb74336431221c132f05c0e31d04|Lukas Dostal": {
       "d": "2026-10-27",
       "r": "L"
+    },
+    "604c77befce2ad3d059baeb4e53a3f6a|Pyotr Kochetkov": {
+      "d": "2026-12-15",
+      "r": "W"
     },
     "6074c2820bced8cf7d8d9bc4e218cbdc|Pyotr Kochetkov": {
       "d": "2026-12-13",
@@ -18428,6 +18433,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-16T02:36:10Z",
       "out_at": "2026-12-14T11:03:15Z",
       "player": {
         "first": "Jared",
@@ -20428,7 +20434,8 @@
   "low_credit_warned": false,
   "night_graded": {
     "2026-12-15": [
-      "163f3d9c74e7bf5c3fdb08bbd93ce315|Joonas Korpisalo"
+      "163f3d9c74e7bf5c3fdb08bbd93ce315|Joonas Korpisalo",
+      "604c77befce2ad3d059baeb4e53a3f6a|Pyotr Kochetkov"
     ]
   },
   "picks_channel": {
