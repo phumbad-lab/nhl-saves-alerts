@@ -204,6 +204,7 @@
       "alt": {
         "DK": 22.5
       },
+      "done": true,
       "lines": {
         "FD": 23.5
       },
@@ -812,6 +813,10 @@
     },
     "8fe46a5692910faf8de7ac94676f4029|Devon Levi": {
       "d": "2026-11-07",
+      "r": "W"
+    },
+    "9374d22f89ae34b8218d8c85399c96bf|Andrei Vasilevskiy": {
+      "d": "2026-12-15",
       "r": "W"
     },
     "94142b31815d8bfcef178b16cadfe92f|Yaroslav Askarov": {
@@ -18438,6 +18443,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-16T02:53:13Z",
       "out_at": "2026-12-14T11:03:15Z",
       "player": {
         "first": "Jared",
@@ -20440,7 +20446,8 @@
     "2026-12-15": [
       "163f3d9c74e7bf5c3fdb08bbd93ce315|Joonas Korpisalo",
       "604c77befce2ad3d059baeb4e53a3f6a|Pyotr Kochetkov",
-      "18590d9ee1c5a859dfbbdd91312f400b|Ukko-Pekka Luukkonen"
+      "18590d9ee1c5a859dfbbdd91312f400b|Ukko-Pekka Luukkonen",
+      "9374d22f89ae34b8218d8c85399c96bf|Andrei Vasilevskiy"
     ]
   },
   "picks_channel": {
