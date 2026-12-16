@@ -18556,7 +18556,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-16T14:30:23Z",
       "out_at": "2026-12-14T11:03:15Z",
       "player": {
         "first": "Jared",
@@ -18575,8 +18574,6 @@
     "TBL:8476453": {
       "alerted": true,
       "out_at": "2026-12-15T16:12:12Z",
-      "pending": "DTD",
-      "pending_since": "2026-12-16T14:30:23Z",
       "player": {
         "first": "Nikita",
         "gp": 102,
