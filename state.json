@@ -1160,7 +1160,7 @@
     }
   },
   "corrections_checked": "2026-12-16",
-  "credits_remaining": 16815,
+  "credits_remaining": 16814,
   "events": {
     "130069486e99bdf2dc3c88b92df01ba3": {
       "commence_time": "2026-12-16T01:15:00Z",
@@ -1822,8 +1822,19 @@
     },
     "eca1b2343384636713f0f0e21860024e": {
       "commence_time": "2026-12-17T00:40:00Z",
-      "last_paid_check": null,
-      "lines": {},
+      "h2h_sent": true,
+      "last_paid_check": "2026-12-16T14:45:16Z",
+      "lines": {
+        "fanduel": {
+          "Dylan Garand": {
+            "over": -104,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634565269&selectionId=96675312",
+            "point": 24.5,
+            "under": -128,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634565269&selectionId=96675313"
+          }
+        }
+      },
       "matchup": "New York Rangers @ Philadelphia Flyers"
     }
   },
@@ -16403,8 +16414,15 @@
     ]
   },
   "h2h_NYR-PHI": {
-    "fetched": "2026-11-05T15:52:12Z",
+    "fetched": "2026-12-16T14:45:16Z",
     "value": [
+      [
+        "2026-11-05",
+        "PHI",
+        "NYR",
+        25,
+        29
+      ],
       [
         "2026-03-09",
         "NYR",
@@ -16425,13 +16443,6 @@
         "PHI",
         28,
         28
-      ],
-      [
-        "2025-12-20",
-        "PHI",
-        "NYR",
-        32,
-        27
       ]
     ]
   },
@@ -18556,7 +18567,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-16T14:42:12Z",
       "out_at": "2026-12-14T11:03:15Z",
       "player": {
         "first": "Jared",
@@ -20692,7 +20702,7 @@
     ]
   },
   "roster_NYR": {
-    "fetched": "2026-12-15T15:47:09Z",
+    "fetched": "2026-12-16T14:45:16Z",
     "value": [
       "Dylan Garand",
       "Joonas Korpisalo",
@@ -20707,9 +20717,9 @@
     ]
   },
   "roster_PHI": {
-    "fetched": "2026-12-14T15:34:11Z",
+    "fetched": "2026-12-16T14:45:16Z",
     "value": [
-      "Erik Portillo",
+      "Aleksei Kolosov",
       "Dan Vladar",
       "Joseph Woll"
     ]
@@ -21214,6 +21224,12 @@
       "book": "FD",
       "event_id": "87892bead4d633eba4f3d36524f1e420",
       "goalie": "Logan Thompson"
+    },
+    "2953": {
+      "at": "2026-12-16T14:45:16Z",
+      "book": null,
+      "event_id": "eca1b2343384636713f0f0e21860024e",
+      "goalie": "Dylan Garand"
     }
   },
   "shot_stats": {
@@ -22319,7 +22335,7 @@
     "version": 5
   },
   "skaters_ANA": {
-    "fetched": "2026-12-16T14:24:15Z",
+    "fetched": "2026-12-16T14:45:16Z",
     "value": [
       8473986,
       8475798,
@@ -22486,7 +22502,7 @@
     ]
   },
   "skaters_COL": {
-    "fetched": "2026-12-16T14:24:15Z",
+    "fetched": "2026-12-16T14:45:16Z",
     "value": [
       8470613,
       8475172,
@@ -22650,7 +22666,7 @@
     ]
   },
   "skaters_NYI": {
-    "fetched": "2026-12-16T14:24:15Z",
+    "fetched": "2026-12-16T14:45:16Z",
     "value": [
       8475151,
       8475170,
@@ -22679,7 +22695,7 @@
     ]
   },
   "skaters_NYR": {
-    "fetched": "2026-12-16T14:24:15Z",
+    "fetched": "2026-12-16T14:45:16Z",
     "value": [
       8475765,
       8476459,
@@ -22940,7 +22956,7 @@
     ]
   },
   "skaters_VAN": {
-    "fetched": "2026-12-16T14:24:15Z",
+    "fetched": "2026-12-16T14:45:16Z",
     "value": [
       8474568,
       8475848,
