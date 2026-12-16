@@ -1,18 +1,5 @@
 {
   "channel_posts": {
-    "02990df1da855144ec73b4ac0382ee9e|John Gibson": {
-      "alt": {
-        "FD": 23.5
-      },
-      "done": true,
-      "lines": {
-        "DK": 24.5
-      },
-      "mid": 599,
-      "side": "UNDER",
-      "start": "2026-12-13T00:10:00Z",
-      "text": "Gibson (DET) - FLA@DET 7:10PM\n\ud83d\udc49 in at DK \u0003https://sportsbook.draftkings.com/?outcomes=0QA397170368%232402856600_15L42133Q1731448625Q20\u0004u24.5\u0005\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.633407239&selectionId=76247481\u0004u23.5\u0005"
-    },
     "130069486e99bdf2dc3c88b92df01ba3|Anthony Stolarz": {
       "alt": {
         "FD": 25.5
@@ -65,19 +52,6 @@
       "start": "2026-12-16T00:10:00Z",
       "text": "Luukkonen (BUF) - CGY@BUF 7:10PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.634197047&selectionId=77455873\u0004u24.5\u0005"
     },
-    "1b921c60ae6a78a7f450f633028c2b4d|Ukko-Pekka Luukkonen": {
-      "alt": {
-        "FD": 22.5
-      },
-      "done": true,
-      "lines": {
-        "DK": 24.5
-      },
-      "mid": 600,
-      "side": "UNDER",
-      "start": "2026-12-13T00:10:00Z",
-      "text": "Luukkonen (BUF) - ANA@BUF 7:10PM\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA397146827%232402542353_15L42133Q1731448625Q20\u0004u24.5\u0005"
-    },
     "40386ec9a74f06ef333feb616ce2e470|Sergei Bobrovsky": {
       "alt": {},
       "done": true,
@@ -114,19 +88,6 @@
       "side": "UNDER",
       "start": "2026-12-13T18:10:00Z",
       "text": "Kochetkov (CAR) - BOS@CAR 1:10PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.633718139&selectionId=75074343\u0004u19.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA397294654%232403723754_15L42133Q1-767247327Q20\u0004u19.5\u0005"
-    },
-    "651812cd9f87fb995b4d36ecb9475ec6|Juuse Saros": {
-      "alt": {
-        "DK": 22.5
-      },
-      "done": true,
-      "lines": {
-        "FD": 23.5
-      },
-      "mid": 606,
-      "side": "UNDER",
-      "start": "2026-12-13T03:10:00Z",
-      "text": "Saros (NSH) - NSH@SEA 10:10PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.633525555&selectionId=74973971\u0004u23.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA397167409%232402537525_15L42133Q1874096526Q20\u0004u22.5\u0005"
     },
     "6a4e48c120817203a59cedb74fbf37ff|Darcy Kuemper": {
       "alt": {
@@ -180,19 +141,6 @@
       "start": "2026-12-15T03:10:00Z",
       "text": "Askarov (SJS) - VAN@SJS 10:10PM\n\ud83d\udc49 in at DK \u0003https://sportsbook.draftkings.com/?outcomes=0QA397802305%232405505140_13L42133Q1-659212771Q20\u0004o21.5\u0005\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.634005346&selectionId=77385758\u0004o21.5\u0005"
     },
-    "87338bd47177a7e0825e609914a42ca2|Joel Hofer": {
-      "alt": {
-        "FD": 24.5
-      },
-      "done": true,
-      "lines": {
-        "DK": 25.5
-      },
-      "mid": 608,
-      "side": "UNDER",
-      "start": "2026-12-13T01:10:00Z",
-      "text": "Hofer (STL) - STL@DAL 8:10PM\n\ud83d\udc49 in at DK \u0003https://sportsbook.draftkings.com/?outcomes=0QA397163190%232402537432_15L42133Q1458571637Q20\u0004u25.5\u0005\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.633512644&selectionId=74882015\u0004u24.5\u0005"
-    },
     "87892bead4d633eba4f3d36524f1e420|Jake Oettinger": {
       "alt": {
         "DK": 21.5
@@ -219,19 +167,6 @@
       "start": "2026-12-16T00:10:00Z",
       "text": "Vasilevskiy (TBL) - TBL@PIT 7:10PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.634348417&selectionId=74932793\u0004u23.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA397834054%232405658358_15L42133Q1874096526Q20\u0004u22.5\u0005"
     },
-    "9b364c91baaa73e1c8f6e30294dcaf0e|Devon Levi": {
-      "alt": {
-        "FD": 23.5
-      },
-      "done": true,
-      "lines": {
-        "DK": 24.5
-      },
-      "mid": 598,
-      "side": "UNDER",
-      "start": "2026-12-13T00:10:00Z",
-      "text": "Levi (EDM) - EDM@OTT 7:10PM\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA397161747%232402206969_15L42133Q1731448625Q20\u0004u24.5\u0005"
-    },
     "ab2c2eacc35e29d9a522b0a69d0a8f3b|Colten Ellis": {
       "alt": {
         "FD": 23.5
@@ -244,19 +179,6 @@
       "side": "UNDER",
       "start": "2026-12-14T19:10:00Z",
       "text": "Ellis (BUF) - BUF@OTT 2:10PM\n\ud83d\udc49 in at DK \u0003https://sportsbook.draftkings.com/?outcomes=0QA397585132%232405277528_15L42133Q1731448625Q20\u0004u24.5\u0005\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.633989827&selectionId=90265834\u0004u23.5\u0005"
-    },
-    "b4047c12d26cd05e2b535cbad982602a|Anthony Stolarz": {
-      "alt": {
-        "FD": 24.5
-      },
-      "done": true,
-      "lines": {
-        "DK": 24.5
-      },
-      "mid": 607,
-      "side": "OVER",
-      "start": "2026-12-13T00:10:00Z",
-      "text": "Stolarz (TOR) - VGK@TOR 7:10PM\n\ud83d\udc49 in at DK \u0003https://sportsbook.draftkings.com/?outcomes=0QA397150692%232403187892_13L42133Q1-1695742073Q20\u0004o24.5\u0005\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.633511328&selectionId=74842534\u0004o24.5\u0005"
     },
     "bd20d3f4bacbceffcebb8afae3e454b3|Karel Vejmelka": {
       "alt": {
@@ -322,6 +244,18 @@
       "side": "UNDER",
       "start": "2026-12-16T02:10:00Z",
       "text": "Cossa (UTA) - NYI@UTA 9:10PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.634197414&selectionId=103689735\u0004u24.5\u0005"
+    },
+    "eca1b2343384636713f0f0e21860024e|Joseph Woll": {
+      "alt": {
+        "DK": 21.5
+      },
+      "lines": {
+        "FD": 20.5
+      },
+      "mid": 671,
+      "side": "OVER",
+      "start": "2026-12-17T00:40:00Z",
+      "text": "Woll (PHI) - NYR@PHI 7:40PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.634596812&selectionId=75454783\u0004o20.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA397996974%232407518260_13L42133Q1-659212771Q20\u0004o21.5\u0005"
     }
   },
   "channel_recap_sent": "2026-12-16",
@@ -18590,6 +18524,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-16T16:42:12Z",
       "out_at": "2026-12-14T11:03:15Z",
       "player": {
         "first": "Jared",
@@ -23096,6 +23031,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088446,
+  "tg_offset": 69088447,
   "watch": {}
 }
