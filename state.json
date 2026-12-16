@@ -1296,6 +1296,12 @@
       },
       "matchup": "Florida Panthers @ Boston Bruins"
     },
+    "3b3e455113b3bc8dc82fb33d50601d10": {
+      "commence_time": "2026-12-18T00:00:00Z",
+      "last_paid_check": null,
+      "lines": {},
+      "matchup": "Calgary Flames @ Tampa Bay Lightning"
+    },
     "604c77befce2ad3d059baeb4e53a3f6a": {
       "commence_time": "2026-12-16T00:10:00Z",
       "h2h_sent": true,
@@ -18551,6 +18557,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-16T18:00:33Z",
       "out_at": "2026-12-14T11:03:15Z",
       "player": {
         "first": "Jared",
