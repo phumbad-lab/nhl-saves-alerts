@@ -324,7 +324,7 @@
       "text": "Cossa (UTA) - NYI@UTA 9:10PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.634197414&selectionId=103689735\u0004u24.5\u0005"
     }
   },
-  "channel_recap_sent": "2026-12-15",
+  "channel_recap_sent": "2026-12-16",
   "channel_record": {
     "026d37181dd4ace0df7565d9b208ce7e|Dustin Wolf": {
       "d": "2026-10-30",
@@ -1159,7 +1159,7 @@
       "r": "W"
     }
   },
-  "corrections_checked": "2026-12-15",
+  "corrections_checked": "2026-12-16",
   "credits_remaining": 16818,
   "events": {
     "130069486e99bdf2dc3c88b92df01ba3": {
@@ -5810,7 +5810,7 @@
     ]
   },
   "gl_8475151": {
-    "fetched": "2026-12-15T18:08:12Z",
+    "fetched": "2026-12-16T12:00:30Z",
     "value": [
       "2026-09-30",
       "2026-10-03",
@@ -5995,7 +5995,7 @@
     ]
   },
   "gl_8477492": {
-    "fetched": "2026-12-14T19:40:16Z",
+    "fetched": "2026-12-16T12:00:30Z",
     "value": [
       "2026-09-30",
       "2026-10-03",
@@ -6242,7 +6242,7 @@
     ]
   },
   "gl_8478498": {
-    "fetched": "2026-12-14T19:24:11Z",
+    "fetched": "2026-12-16T12:00:30Z",
     "value": [
       "2026-09-29",
       "2026-10-01",
@@ -6337,7 +6337,7 @@
     ]
   },
   "gl_8478873": {
-    "fetched": "2026-12-13T12:00:22Z",
+    "fetched": "2026-12-16T12:00:30Z",
     "value": [
       "2026-11-11",
       "2026-11-14",
@@ -6536,7 +6536,7 @@
     ]
   },
   "gl_8480078": {
-    "fetched": "2026-12-14T19:24:11Z",
+    "fetched": "2026-12-16T12:00:30Z",
     "value": [
       "2026-10-15",
       "2026-10-17",
@@ -6722,7 +6722,7 @@
     ]
   },
   "gl_8481604": {
-    "fetched": "2026-12-15T12:00:28Z",
+    "fetched": "2026-12-16T12:00:30Z",
     "value": [
       "2026-09-29",
       "2026-10-01",
@@ -6909,7 +6909,7 @@
     ]
   },
   "gl_8484798": {
-    "fetched": "2026-12-14T19:24:11Z",
+    "fetched": "2026-12-16T12:00:30Z",
     "value": [
       "2026-09-29",
       "2026-10-01",
@@ -18556,7 +18556,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-16T11:58:17Z",
       "out_at": "2026-12-14T11:03:15Z",
       "player": {
         "first": "Jared",
@@ -18743,7 +18742,7 @@
     "WPG",
     "WSH"
   ],
-  "injury_update_sent": "2026-12-15",
+  "injury_update_sent": "2026-12-16",
   "keys_ANA": {
     "fetched": "2026-12-16T00:48:12Z",
     "value": [
@@ -20555,21 +20554,7 @@
     ]
   },
   "low_credit_warned": false,
-  "night_graded": {
-    "2026-12-15": [
-      "163f3d9c74e7bf5c3fdb08bbd93ce315|Joonas Korpisalo",
-      "604c77befce2ad3d059baeb4e53a3f6a|Pyotr Kochetkov",
-      "18590d9ee1c5a859dfbbdd91312f400b|Ukko-Pekka Luukkonen",
-      "9374d22f89ae34b8218d8c85399c96bf|Andrei Vasilevskiy",
-      "6a4e48c120817203a59cedb74fbf37ff|Darcy Kuemper",
-      "6a4e48c120817203a59cedb74fbf37ff|Michal Postava",
-      "7420ee046067516712007d7236f11e93|Juuse Saros",
-      "130069486e99bdf2dc3c88b92df01ba3|Anthony Stolarz",
-      "130069486e99bdf2dc3c88b92df01ba3|Jesper Wallstedt",
-      "e3dbd05d08eea9108e6d86a0fc7a3846|Sebastian Cossa",
-      "87892bead4d633eba4f3d36524f1e420|Jake Oettinger"
-    ]
-  },
+  "night_graded": {},
   "picks_channel": {
     "id": -1004494282683,
     "title": "TheSaveMan"
