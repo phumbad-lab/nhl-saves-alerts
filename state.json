@@ -313,6 +313,7 @@
       "alt": {
         "DK": 22.5
       },
+      "done": true,
       "lines": {
         "FD": 24.5
       },
@@ -1030,6 +1031,10 @@
     },
     "e2efcb24b2d9689232946057b7e43d23|Stuart Skinner": {
       "d": "2026-11-23",
+      "r": "W"
+    },
+    "e3dbd05d08eea9108e6d86a0fc7a3846|Sebastian Cossa": {
+      "d": "2026-12-15",
       "r": "W"
     },
     "e50f9ea415b1d9ac72776dc7b15ecdc2|Drew Commesso": {
@@ -20476,7 +20481,8 @@
       "6a4e48c120817203a59cedb74fbf37ff|Michal Postava",
       "7420ee046067516712007d7236f11e93|Juuse Saros",
       "130069486e99bdf2dc3c88b92df01ba3|Anthony Stolarz",
-      "130069486e99bdf2dc3c88b92df01ba3|Jesper Wallstedt"
+      "130069486e99bdf2dc3c88b92df01ba3|Jesper Wallstedt",
+      "e3dbd05d08eea9108e6d86a0fc7a3846|Sebastian Cossa"
     ]
   },
   "picks_channel": {
