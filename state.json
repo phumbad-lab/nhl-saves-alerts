@@ -17,6 +17,7 @@
       "alt": {
         "FD": 25.5
       },
+      "done": true,
       "lines": {
         "DK": 24.5
       },
@@ -29,6 +30,7 @@
       "alt": {
         "DK": 22.5
       },
+      "done": true,
       "lines": {
         "FD": 23.5
       },
@@ -368,6 +370,14 @@
     },
     "11f3c6f0f406c5ffb575dbcd671cf964|Jake Allen": {
       "d": "2026-11-10",
+      "r": "W"
+    },
+    "130069486e99bdf2dc3c88b92df01ba3|Anthony Stolarz": {
+      "d": "2026-12-15",
+      "r": "W"
+    },
+    "130069486e99bdf2dc3c88b92df01ba3|Jesper Wallstedt": {
+      "d": "2026-12-15",
       "r": "W"
     },
     "133b6fa32f89f05a14d7146ee5070a83|Alex Nedeljkovic": {
