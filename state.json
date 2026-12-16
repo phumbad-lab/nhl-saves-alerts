@@ -1094,7 +1094,7 @@
     }
   },
   "corrections_checked": "2026-12-16",
-  "credits_remaining": 16804,
+  "credits_remaining": 16803,
   "events": {
     "130069486e99bdf2dc3c88b92df01ba3": {
       "commence_time": "2026-12-16T01:15:00Z",
@@ -1583,8 +1583,19 @@
     },
     "a49a0cb4d2d6fcae0b51bc1552a1bd5b": {
       "commence_time": "2026-12-17T02:10:00Z",
-      "last_paid_check": null,
-      "lines": {},
+      "h2h_sent": true,
+      "last_paid_check": "2026-12-16T18:09:10Z",
+      "lines": {
+        "fanduel": {
+          "Ville Husso": {
+            "over": -114,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634651544&selectionId=74880559",
+            "point": 19.5,
+            "under": -114,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634651544&selectionId=74880558"
+          }
+        }
+      },
       "matchup": "Vancouver Canucks @ Anaheim Ducks"
     },
     "ab2c2eacc35e29d9a522b0a69d0a8f3b": {
@@ -6243,7 +6254,7 @@
     ]
   },
   "gl_8478498": {
-    "fetched": "2026-12-16T12:00:30Z",
+    "fetched": "2026-12-16T18:09:10Z",
     "value": [
       "2026-09-29",
       "2026-10-01",
@@ -6338,7 +6349,7 @@
     ]
   },
   "gl_8478873": {
-    "fetched": "2026-12-16T12:00:30Z",
+    "fetched": "2026-12-16T18:09:10Z",
     "value": [
       "2026-11-11",
       "2026-11-14",
@@ -6537,7 +6548,7 @@
     ]
   },
   "gl_8480078": {
-    "fetched": "2026-12-16T12:00:30Z",
+    "fetched": "2026-12-16T18:09:10Z",
     "value": [
       "2026-10-15",
       "2026-10-17",
@@ -6910,7 +6921,7 @@
     ]
   },
   "gl_8484798": {
-    "fetched": "2026-12-16T12:00:30Z",
+    "fetched": "2026-12-16T18:09:10Z",
     "value": [
       "2026-09-29",
       "2026-10-01",
@@ -7626,8 +7637,15 @@
     ]
   },
   "h2h_ANA-VAN": {
-    "fetched": "2026-11-03T18:12:29Z",
+    "fetched": "2026-12-16T18:09:10Z",
     "value": [
+      [
+        "2026-11-03",
+        "ANA",
+        "VAN",
+        22,
+        23
+      ],
       [
         "2026-10-27",
         "VAN",
@@ -7648,13 +7666,6 @@
         "VAN",
         34,
         30
-      ],
-      [
-        "2026-01-29",
-        "ANA",
-        "VAN",
-        33,
-        26
       ]
     ]
   },
@@ -18557,7 +18568,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-16T18:08:12Z",
       "out_at": "2026-12-14T11:03:15Z",
       "player": {
         "first": "Jared",
@@ -20562,7 +20572,7 @@
     "title": "TheSaveMan"
   },
   "roster_ANA": {
-    "fetched": "2026-12-13T16:13:10Z",
+    "fetched": "2026-12-16T18:09:10Z",
     "value": [
       "Lukas Dostal",
       "Ville Husso"
@@ -20766,7 +20776,7 @@
     ]
   },
   "roster_VAN": {
-    "fetched": "2026-12-14T19:24:11Z",
+    "fetched": "2026-12-16T18:09:10Z",
     "value": [
       "Thatcher Demko",
       "Kevin Lankinen",
@@ -21179,6 +21189,12 @@
       "book": "DK",
       "event_id": "7271b9962406c9e10dd72674d962e942",
       "goalie": "Ilya Nabokov"
+    },
+    "2960": {
+      "at": "2026-12-16T18:09:10Z",
+      "book": null,
+      "event_id": "a49a0cb4d2d6fcae0b51bc1552a1bd5b",
+      "goalie": "Ville Husso"
     }
   },
   "shot_stats": {
