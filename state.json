@@ -1094,7 +1094,7 @@
     }
   },
   "corrections_checked": "2026-12-16",
-  "credits_remaining": 16807,
+  "credits_remaining": 16806,
   "events": {
     "130069486e99bdf2dc3c88b92df01ba3": {
       "commence_time": "2026-12-16T01:15:00Z",
@@ -1378,8 +1378,19 @@
     },
     "7271b9962406c9e10dd72674d962e942": {
       "commence_time": "2026-12-17T02:10:00Z",
-      "last_paid_check": null,
-      "lines": {},
+      "h2h_sent": true,
+      "last_paid_check": "2026-12-16T17:31:17Z",
+      "lines": {
+        "fanduel": {
+          "Ilya Nabokov": {
+            "over": -120,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634633480&selectionId=105955448",
+            "point": 22.5,
+            "under": -110,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634633480&selectionId=105955449"
+          }
+        }
+      },
       "matchup": "New York Islanders @ Colorado Avalanche"
     },
     "7420ee046067516712007d7236f11e93": {
@@ -11586,8 +11597,15 @@
     ]
   },
   "h2h_COL-NYI": {
-    "fetched": "2026-12-07T15:27:10Z",
+    "fetched": "2026-12-16T17:31:17Z",
     "value": [
+      [
+        "2026-12-07",
+        "COL",
+        "NYI",
+        36,
+        28
+      ],
       [
         "2025-12-04",
         "COL",
@@ -11608,13 +11626,6 @@
         "NYI",
         32,
         28
-      ],
-      [
-        "2024-10-14",
-        "NYI",
-        "COL",
-        37,
-        34
       ]
     ]
   },
@@ -20579,7 +20590,7 @@
     ]
   },
   "roster_COL": {
-    "fetched": "2026-12-14T17:37:10Z",
+    "fetched": "2026-12-16T17:31:17Z",
     "value": [
       "Mackenzie Blackwood",
       "Ilya Nabokov",
@@ -20653,7 +20664,7 @@
     ]
   },
   "roster_NYI": {
-    "fetched": "2026-12-15T13:56:12Z",
+    "fetched": "2026-12-16T17:31:17Z",
     "value": [
       "Ilya Sorokin",
       "Semyon Varlamov"
@@ -21128,6 +21139,12 @@
       "book": "DK",
       "event_id": "eca1b2343384636713f0f0e21860024e",
       "goalie": "Dylan Garand"
+    },
+    "2957": {
+      "at": "2026-12-16T17:31:17Z",
+      "book": null,
+      "event_id": "7271b9962406c9e10dd72674d962e942",
+      "goalie": "Ilya Nabokov"
     }
   },
   "shot_stats": {
