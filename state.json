@@ -1094,7 +1094,7 @@
     }
   },
   "corrections_checked": "2026-12-16",
-  "credits_remaining": 16799,
+  "credits_remaining": 16798,
   "events": {
     "130069486e99bdf2dc3c88b92df01ba3": {
       "commence_time": "2026-12-16T01:15:00Z",
@@ -1550,8 +1550,19 @@
     },
     "8c681e403be2a64a5d683474c05c3487": {
       "commence_time": "2026-12-17T03:10:00Z",
-      "last_paid_check": null,
-      "lines": {},
+      "h2h_sent": true,
+      "last_paid_check": "2026-12-16T19:05:15Z",
+      "lines": {
+        "fanduel": {
+          "Yaroslav Askarov": {
+            "over": -102,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634674980&selectionId=77385758",
+            "point": 25.5,
+            "under": -130,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634674980&selectionId=77385757"
+          }
+        }
+      },
       "matchup": "San Jose Sharks @ Vegas Golden Knights"
     },
     "9374d22f89ae34b8218d8c85399c96bf": {
@@ -17715,8 +17726,15 @@
     ]
   },
   "h2h_SJS-VGK": {
-    "fetched": "2026-11-27T18:47:18Z",
+    "fetched": "2026-12-16T19:05:15Z",
     "value": [
+      [
+        "2026-11-27",
+        "VGK",
+        "SJS",
+        28,
+        33
+      ],
       [
         "2026-01-11",
         "VGK",
@@ -17737,13 +17755,6 @@
         "VGK",
         21,
         24
-      ],
-      [
-        "2025-10-09",
-        "VGK",
-        "SJS",
-        31,
-        23
       ]
     ]
   },
@@ -18614,6 +18625,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-16T19:05:15Z",
       "out_at": "2026-12-14T11:03:15Z",
       "player": {
         "first": "Jared",
@@ -20786,7 +20798,7 @@
     ]
   },
   "roster_SJS": {
-    "fetched": "2026-12-14T19:24:11Z",
+    "fetched": "2026-12-16T19:05:15Z",
     "value": [
       "Yaroslav Askarov",
       "Alex Nedeljkovic"
@@ -20830,7 +20842,7 @@
     ]
   },
   "roster_VGK": {
-    "fetched": "2026-12-12T18:01:14Z",
+    "fetched": "2026-12-16T19:05:15Z",
     "value": [
       "Carter Hart",
       "Adin Hill"
@@ -21253,6 +21265,12 @@
       "book": "DK",
       "event_id": "a49a0cb4d2d6fcae0b51bc1552a1bd5b",
       "goalie": "Ville Husso"
+    },
+    "2963": {
+      "at": "2026-12-16T19:05:15Z",
+      "book": null,
+      "event_id": "8c681e403be2a64a5d683474c05c3487",
+      "goalie": "Yaroslav Askarov"
     }
   },
   "shot_stats": {
