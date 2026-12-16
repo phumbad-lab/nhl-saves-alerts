@@ -154,7 +154,9 @@
       "text": "Oettinger (DAL) - WSH@DAL 9:40PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.634257791&selectionId=74880669\u0004o21.5\u0005"
     },
     "8c681e403be2a64a5d683474c05c3487|Yaroslav Askarov": {
-      "alt": {},
+      "alt": {
+        "DK": 25.5
+      },
       "lines": {
         "FD": 25.5
       },
@@ -1115,7 +1117,7 @@
     }
   },
   "corrections_checked": "2026-12-16",
-  "credits_remaining": 16795,
+  "credits_remaining": 16794,
   "events": {
     "130069486e99bdf2dc3c88b92df01ba3": {
       "commence_time": "2026-12-16T01:15:00Z",
@@ -1578,21 +1580,37 @@
     "8c681e403be2a64a5d683474c05c3487": {
       "commence_time": "2026-12-17T03:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-16T19:20:15Z",
+      "last_paid_check": "2026-12-16T19:35:42Z",
       "lines": {
+        "draftkings": {
+          "Carter Hart": {
+            "over": -115,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA397998752%232407209174_13L42133Q1-598579072Q20",
+            "point": 22.5,
+            "under": -120,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA397998752%232407209175_15L42133Q1874096526Q20"
+          },
+          "Yaroslav Askarov": {
+            "over": -115,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA397998818%232407662703_13L42133Q1-389637312Q20",
+            "point": 25.5,
+            "under": -115,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA397998818%232407662704_15L42133Q1458571637Q20"
+          }
+        },
         "fanduel": {
           "Carter Hart": {
-            "over": -114,
+            "over": -102,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634675540&selectionId=92390270",
             "point": 22.5,
-            "under": -114,
+            "under": -130,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634675540&selectionId=92390272"
           },
           "Yaroslav Askarov": {
-            "over": -102,
+            "over": -104,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634674980&selectionId=77385758",
             "point": 25.5,
-            "under": -130,
+            "under": -128,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634674980&selectionId=77385757"
           }
         }
@@ -18626,7 +18644,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-16T19:34:12Z",
       "out_at": "2026-12-14T11:03:15Z",
       "player": {
         "first": "Jared",
@@ -21284,6 +21301,18 @@
       "book": null,
       "event_id": "8c681e403be2a64a5d683474c05c3487",
       "goalie": "Carter Hart"
+    },
+    "2969": {
+      "at": "2026-12-16T19:35:42Z",
+      "book": "DK",
+      "event_id": "8c681e403be2a64a5d683474c05c3487",
+      "goalie": "Carter Hart"
+    },
+    "2970": {
+      "at": "2026-12-16T19:35:42Z",
+      "book": "DK",
+      "event_id": "8c681e403be2a64a5d683474c05c3487",
+      "goalie": "Yaroslav Askarov"
     }
   },
   "shot_stats": {
