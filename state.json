@@ -1105,7 +1105,7 @@
     }
   },
   "corrections_checked": "2026-12-15",
-  "credits_remaining": 16849,
+  "credits_remaining": 16848,
   "events": {
     "130069486e99bdf2dc3c88b92df01ba3": {
       "commence_time": "2026-12-16T01:15:00Z",
@@ -1266,46 +1266,6 @@
         }
       },
       "matchup": "Winnipeg Jets @ St Louis Blues"
-    },
-    "276ad6717232798cfd35865859193bef": {
-      "commence_time": "2026-12-14T01:10:00Z",
-      "h2h_sent": true,
-      "last_paid_check": "2026-12-14T00:40:15Z",
-      "lines": {
-        "draftkings": {
-          "Dennis Hildeby": {
-            "over": -115,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA397296128%232403727180_13L42133Q1-598579072Q20",
-            "point": 22.5,
-            "under": -115,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA397296128%232403727181_15L42133Q1874096526Q20"
-          },
-          "Jordan Binnington": {
-            "over": -105,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA397296044%232404006682_13L42133Q1-1695742073Q20",
-            "point": 24.5,
-            "under": -130,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA397296044%232404006683_15L42133Q1731448625Q20"
-          }
-        },
-        "fanduel": {
-          "Dennis Hildeby": {
-            "over": -118,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633805026&selectionId=74486096",
-            "point": 22.5,
-            "under": -112,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633805026&selectionId=74486095"
-          },
-          "Jordan Binnington": {
-            "over": -108,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633722649&selectionId=74801977",
-            "point": 24.5,
-            "under": -122,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633722649&selectionId=74801976"
-          }
-        }
-      },
-      "matchup": "Tampa Bay Lightning @ St Louis Blues"
     },
     "30aea35d6ace20c82f0fea822bb8f3c6": {
       "commence_time": "2026-12-16T00:10:00Z",
@@ -18456,7 +18416,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-16T01:08:17Z",
       "out_at": "2026-12-14T11:03:15Z",
       "player": {
         "first": "Jared",
