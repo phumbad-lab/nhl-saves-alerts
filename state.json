@@ -176,6 +176,18 @@
       "start": "2026-12-16T00:10:00Z",
       "text": "Vasilevskiy (TBL) - TBL@PIT 7:10PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.634348417&selectionId=74932793\u0004u23.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA397834054%232405658358_15L42133Q1874096526Q20\u0004u22.5\u0005"
     },
+    "a49a0cb4d2d6fcae0b51bc1552a1bd5b|Ville Husso": {
+      "alt": {
+        "DK": 19.5
+      },
+      "lines": {
+        "FD": 19.5
+      },
+      "mid": 674,
+      "side": "OVER",
+      "start": "2026-12-17T02:10:00Z",
+      "text": "Husso (ANA) - VAN@ANA 9:10PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.634651544&selectionId=74880559\u0004o19.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA398254384%232407620566_13L42133Q1980555505Q20\u0004o19.5\u0005"
+    },
     "ab2c2eacc35e29d9a522b0a69d0a8f3b|Colten Ellis": {
       "alt": {
         "FD": 23.5
@@ -23172,6 +23184,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088449,
+  "tg_offset": 69088450,
   "watch": {}
 }
