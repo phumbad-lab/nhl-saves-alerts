@@ -1160,7 +1160,7 @@
     }
   },
   "corrections_checked": "2026-12-16",
-  "credits_remaining": 16811,
+  "credits_remaining": 16810,
   "events": {
     "130069486e99bdf2dc3c88b92df01ba3": {
       "commence_time": "2026-12-16T01:15:00Z",
@@ -1823,7 +1823,7 @@
     "eca1b2343384636713f0f0e21860024e": {
       "commence_time": "2026-12-17T00:40:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-16T15:31:10Z",
+      "last_paid_check": "2026-12-16T15:46:11Z",
       "lines": {
         "fanduel": {
           "Dylan Garand": {
@@ -18567,7 +18567,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-16T15:44:16Z",
       "out_at": "2026-12-14T11:03:15Z",
       "player": {
         "first": "Jared",
@@ -22336,7 +22335,7 @@
     "version": 5
   },
   "skaters_ANA": {
-    "fetched": "2026-12-16T15:26:11Z",
+    "fetched": "2026-12-16T15:46:11Z",
     "value": [
       8473986,
       8475798,
@@ -22503,7 +22502,7 @@
     ]
   },
   "skaters_COL": {
-    "fetched": "2026-12-16T15:26:11Z",
+    "fetched": "2026-12-16T15:46:11Z",
     "value": [
       8470613,
       8475172,
@@ -22667,7 +22666,7 @@
     ]
   },
   "skaters_NYI": {
-    "fetched": "2026-12-16T15:26:11Z",
+    "fetched": "2026-12-16T15:46:11Z",
     "value": [
       8475151,
       8475170,
@@ -22696,7 +22695,7 @@
     ]
   },
   "skaters_NYR": {
-    "fetched": "2026-12-16T15:26:11Z",
+    "fetched": "2026-12-16T15:46:11Z",
     "value": [
       8475765,
       8476459,
@@ -22957,7 +22956,7 @@
     ]
   },
   "skaters_VAN": {
-    "fetched": "2026-12-16T15:26:11Z",
+    "fetched": "2026-12-16T15:46:11Z",
     "value": [
       8474568,
       8475848,
