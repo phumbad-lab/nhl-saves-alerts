@@ -41,6 +41,7 @@
       "alt": {
         "FD": 27.5
       },
+      "done": true,
       "lines": {
         "DK": 28.5
       },
@@ -386,6 +387,10 @@
     "155fbdda10b6474a41649023baadfdf3|Carter Hart": {
       "d": "2026-11-24",
       "r": "L"
+    },
+    "163f3d9c74e7bf5c3fdb08bbd93ce315|Joonas Korpisalo": {
+      "d": "2026-12-15",
+      "r": "W"
     },
     "1a1782b9fde64acd952ea9fd3aff7d83|Colten Ellis": {
       "d": "2026-11-04",
@@ -18423,7 +18428,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-16T02:30:23Z",
       "out_at": "2026-12-14T11:03:15Z",
       "player": {
         "first": "Jared",
@@ -20422,7 +20426,11 @@
     ]
   },
   "low_credit_warned": false,
-  "night_graded": {},
+  "night_graded": {
+    "2026-12-15": [
+      "163f3d9c74e7bf5c3fdb08bbd93ce315|Joonas Korpisalo"
+    ]
+  },
   "picks_channel": {
     "id": -1004494282683,
     "title": "TheSaveMan"
