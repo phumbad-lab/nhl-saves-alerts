@@ -18458,6 +18458,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-16T03:45:20Z",
       "out_at": "2026-12-14T11:03:15Z",
       "player": {
         "first": "Jared",
@@ -20464,7 +20465,9 @@
       "9374d22f89ae34b8218d8c85399c96bf|Andrei Vasilevskiy",
       "6a4e48c120817203a59cedb74fbf37ff|Darcy Kuemper",
       "6a4e48c120817203a59cedb74fbf37ff|Michal Postava",
-      "7420ee046067516712007d7236f11e93|Juuse Saros"
+      "7420ee046067516712007d7236f11e93|Juuse Saros",
+      "130069486e99bdf2dc3c88b92df01ba3|Anthony Stolarz",
+      "130069486e99bdf2dc3c88b92df01ba3|Jesper Wallstedt"
     ]
   },
   "picks_channel": {
