@@ -76,19 +76,6 @@
       "start": "2026-12-16T00:10:00Z",
       "text": "Kochetkov (CAR) - CAR@CBJ 7:10PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.634272858&selectionId=75074343\u0004u21.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA397823316%232406057296_15L42133Q1-1449474Q20\u0004u20.5\u0005"
     },
-    "6074c2820bced8cf7d8d9bc4e218cbdc|Pyotr Kochetkov": {
-      "alt": {
-        "DK": 19.5
-      },
-      "done": true,
-      "lines": {
-        "FD": 19.5
-      },
-      "mid": 621,
-      "side": "UNDER",
-      "start": "2026-12-13T18:10:00Z",
-      "text": "Kochetkov (CAR) - BOS@CAR 1:10PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.633718139&selectionId=75074343\u0004u19.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA397294654%232403723754_15L42133Q1-767247327Q20\u0004u19.5\u0005"
-    },
     "6a4e48c120817203a59cedb74fbf37ff|Darcy Kuemper": {
       "alt": {
         "FD": 24.5
@@ -114,6 +101,18 @@
       "side": "UNDER",
       "start": "2026-12-16T00:40:00Z",
       "text": "Postava (DET) - LAK@DET 7:40PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.634231349&selectionId=104349736\u0004u22.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA397837459%232406404058_15L42133Q1874096526Q20\u0004u22.5\u0005"
+    },
+    "7271b9962406c9e10dd72674d962e942|Semyon Varlamov": {
+      "alt": {
+        "FD": 27.5
+      },
+      "lines": {
+        "DK": 27.5
+      },
+      "mid": 672,
+      "side": "UNDER",
+      "start": "2026-12-17T02:10:00Z",
+      "text": "Varlamov (NYI) - NYI@COL 9:10PM\n\ud83d\udc49 in at DK \u0003https://sportsbook.draftkings.com/?outcomes=0QA397997899%232407166602_15L42133Q1-941301704Q20\u0004u27.5\u0005\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.634651552&selectionId=74880667\u0004u27.5\u0005"
     },
     "7420ee046067516712007d7236f11e93|Juuse Saros": {
       "alt": {
@@ -23144,6 +23143,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088447,
+  "tg_offset": 69088448,
   "watch": {}
 }
