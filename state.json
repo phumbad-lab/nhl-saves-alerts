@@ -156,6 +156,7 @@
       "alt": {
         "FD": 21.5
       },
+      "done": true,
       "lines": {
         "DK": 20.5
       },
@@ -724,6 +725,10 @@
     "73f5b6d09294aee7eca8a4fa6e6d4edf|Logan Thompson": {
       "d": "2026-12-01",
       "r": "W"
+    },
+    "7420ee046067516712007d7236f11e93|Juuse Saros": {
+      "d": "2026-12-15",
+      "r": "L"
     },
     "74a492badcfb5a143c15071563f351b9|Jet Greaves": {
       "d": "2026-12-03",
@@ -18453,7 +18458,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-16T03:40:19Z",
       "out_at": "2026-12-14T11:03:15Z",
       "player": {
         "first": "Jared",
@@ -20459,7 +20463,8 @@
       "18590d9ee1c5a859dfbbdd91312f400b|Ukko-Pekka Luukkonen",
       "9374d22f89ae34b8218d8c85399c96bf|Andrei Vasilevskiy",
       "6a4e48c120817203a59cedb74fbf37ff|Darcy Kuemper",
-      "6a4e48c120817203a59cedb74fbf37ff|Michal Postava"
+      "6a4e48c120817203a59cedb74fbf37ff|Michal Postava",
+      "7420ee046067516712007d7236f11e93|Juuse Saros"
     ]
   },
   "picks_channel": {
