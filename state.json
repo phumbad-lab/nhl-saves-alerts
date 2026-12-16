@@ -130,6 +130,7 @@
       "alt": {
         "FD": 24.5
       },
+      "done": true,
       "lines": {
         "DK": 24.5
       },
@@ -142,6 +143,7 @@
       "alt": {
         "DK": 22.5
       },
+      "done": true,
       "lines": {
         "FD": 22.5
       },
@@ -674,6 +676,14 @@
     "682ca3a3a3b46db5ab6ffa4da19bf056|Pyotr Kochetkov": {
       "d": "2026-12-08",
       "r": "W"
+    },
+    "6a4e48c120817203a59cedb74fbf37ff|Darcy Kuemper": {
+      "d": "2026-12-15",
+      "r": "W"
+    },
+    "6a4e48c120817203a59cedb74fbf37ff|Michal Postava": {
+      "d": "2026-12-15",
+      "r": "L"
     },
     "6ae369b96d70482d384c0894ff450c5c|Jesper Wallstedt": {
       "d": "2026-11-17",
@@ -20446,7 +20456,9 @@
       "163f3d9c74e7bf5c3fdb08bbd93ce315|Joonas Korpisalo",
       "604c77befce2ad3d059baeb4e53a3f6a|Pyotr Kochetkov",
       "18590d9ee1c5a859dfbbdd91312f400b|Ukko-Pekka Luukkonen",
-      "9374d22f89ae34b8218d8c85399c96bf|Andrei Vasilevskiy"
+      "9374d22f89ae34b8218d8c85399c96bf|Andrei Vasilevskiy",
+      "6a4e48c120817203a59cedb74fbf37ff|Darcy Kuemper",
+      "6a4e48c120817203a59cedb74fbf37ff|Michal Postava"
     ]
   },
   "picks_channel": {
