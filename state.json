@@ -1160,7 +1160,7 @@
     }
   },
   "corrections_checked": "2026-12-16",
-  "credits_remaining": 16809,
+  "credits_remaining": 16808,
   "events": {
     "130069486e99bdf2dc3c88b92df01ba3": {
       "commence_time": "2026-12-16T01:15:00Z",
@@ -1823,8 +1823,17 @@
     "eca1b2343384636713f0f0e21860024e": {
       "commence_time": "2026-12-17T00:40:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-16T16:01:11Z",
+      "last_paid_check": "2026-12-16T16:16:11Z",
       "lines": {
+        "draftkings": {
+          "Joseph Woll": {
+            "over": -105,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA397996974%232407518260_13L42133Q1-659212771Q20",
+            "point": 21.5,
+            "under": -125,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA397996974%232407518261_15L42133Q1888607062Q20"
+          }
+        },
         "fanduel": {
           "Dylan Garand": {
             "over": -104,
@@ -1832,6 +1841,13 @@
             "point": 24.5,
             "under": -128,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634565269&selectionId=96675313"
+          },
+          "Joseph Woll": {
+            "over": -102,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634596812&selectionId=75454783",
+            "point": 20.5,
+            "under": -130,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634596812&selectionId=75454784"
           }
         }
       },
@@ -21200,6 +21216,12 @@
       "book": null,
       "event_id": "eca1b2343384636713f0f0e21860024e",
       "goalie": "Dylan Garand"
+    },
+    "2954": {
+      "at": "2026-12-16T16:16:11Z",
+      "book": null,
+      "event_id": "eca1b2343384636713f0f0e21860024e",
+      "goalie": "Joseph Woll"
     }
   },
   "shot_stats": {
