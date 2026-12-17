@@ -1190,7 +1190,7 @@
     }
   },
   "corrections_checked": "2026-12-17",
-  "credits_remaining": 16638,
+  "credits_remaining": 16637,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -1937,7 +1937,7 @@
     "bda63b60d7d323a16cece54a23287ede": {
       "commence_time": "2026-12-18T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-17T19:39:31Z",
+      "last_paid_check": "2026-12-17T19:55:13Z",
       "lines": {
         "draftkings": {
           "Jeremy Swayman": {
@@ -19024,7 +19024,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-17T19:54:13Z",
       "out_at": "2026-12-14T11:03:15Z",
       "player": {
         "first": "Jared",
