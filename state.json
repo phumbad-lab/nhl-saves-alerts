@@ -18690,8 +18690,6 @@
     "VGK:8478109": {
       "alerted": true,
       "out_at": "2026-12-17T02:56:11Z",
-      "pending": "DTD",
-      "pending_since": "2026-12-17T14:20:16Z",
       "player": {
         "first": "Victor",
         "gp": 21,
@@ -18704,7 +18702,7 @@
         "toi": 15.8
       },
       "seen": "2026-12-15T20:23:11Z",
-      "status": "OUT"
+      "status": "DTD"
     },
     "WSH:8479345": {
       "alerted": true,
