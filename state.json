@@ -1190,7 +1190,7 @@
     }
   },
   "corrections_checked": "2026-12-17",
-  "credits_remaining": 16587,
+  "credits_remaining": 16585,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -1470,7 +1470,7 @@
     "3b3e455113b3bc8dc82fb33d50601d10": {
       "commence_time": "2026-12-18T00:00:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-17T22:17:24Z",
+      "last_paid_check": "2026-12-17T22:33:23Z",
       "lines": {
         "draftkings": {
           "Dennis Hildeby": {
@@ -1479,6 +1479,13 @@
             "point": 22.5,
             "under": -120,
             "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA398464405%232408717254_15L42133Q1874096526Q20"
+          },
+          "Dustin Wolf": {
+            "over": -110,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA398493183%232408760809_13L42133Q1-54034395Q20",
+            "point": 26.5,
+            "under": -120,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA398493183%232408760810_15L42133Q11150106798Q20"
           }
         },
         "fanduel": {
@@ -1975,7 +1982,7 @@
     "c6153628c4406ad7018a23bf1708dc15": {
       "commence_time": "2026-12-18T00:40:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-17T22:17:24Z",
+      "last_paid_check": "2026-12-17T22:33:23Z",
       "lines": {
         "draftkings": {
           "Connor Hellebuyck": {
@@ -6739,7 +6746,7 @@
     ]
   },
   "gl_8479542": {
-    "fetched": "2026-12-17T12:00:29Z",
+    "fetched": "2026-12-17T22:33:23Z",
     "value": [
       "2026-10-01",
       "2026-10-03",
@@ -6975,7 +6982,7 @@
     ]
   },
   "gl_8480860": {
-    "fetched": "2026-12-17T12:00:29Z",
+    "fetched": "2026-12-17T22:33:23Z",
     "value": [
       "2026-10-01",
       "2026-10-03",
@@ -21710,6 +21717,12 @@
       "book": "FD",
       "event_id": "3b3e455113b3bc8dc82fb33d50601d10",
       "goalie": "Dennis Hildeby"
+    },
+    "3019": {
+      "at": "2026-12-17T22:33:23Z",
+      "book": null,
+      "event_id": "3b3e455113b3bc8dc82fb33d50601d10",
+      "goalie": "Dustin Wolf"
     }
   },
   "shot_stats": {
