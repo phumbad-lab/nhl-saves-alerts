@@ -1129,7 +1129,7 @@
     }
   },
   "corrections_checked": "2026-12-16",
-  "credits_remaining": 16753,
+  "credits_remaining": 16752,
   "events": {
     "130069486e99bdf2dc3c88b92df01ba3": {
       "commence_time": "2026-12-16T01:15:00Z",
@@ -1514,46 +1514,6 @@
         }
       },
       "matchup": "Seattle Kraken @ Nashville Predators"
-    },
-    "7ba233f382e63016355e276684b26426": {
-      "commence_time": "2026-12-15T03:15:00Z",
-      "h2h_sent": true,
-      "last_paid_check": "2026-12-15T00:19:10Z",
-      "lines": {
-        "draftkings": {
-          "Kevin Lankinen": {
-            "over": -110,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA397588596%232405466029_13L42133Q1-389637312Q20",
-            "point": 25.5,
-            "under": -125,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA397588596%232405466030_15L42133Q1458571637Q20"
-          },
-          "Yaroslav Askarov": {
-            "over": -110,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA397802305%232405505140_13L42133Q1-659212771Q20",
-            "point": 21.5,
-            "under": -125,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA397802305%232405505141_15L42133Q1888607062Q20"
-          }
-        },
-        "fanduel": {
-          "Kevin Lankinen": {
-            "over": -102,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634004309&selectionId=74923651",
-            "point": 25.5,
-            "under": -130,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634004309&selectionId=74923650"
-          },
-          "Yaroslav Askarov": {
-            "over": -104,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634005346&selectionId=77385758",
-            "point": 21.5,
-            "under": -128,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634005346&selectionId=77385757"
-          }
-        }
-      },
-      "matchup": "Vancouver Canucks @ San Jose Sharks"
     },
     "87892bead4d633eba4f3d36524f1e420": {
       "commence_time": "2026-12-16T02:50:00Z",
@@ -18549,7 +18509,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-17T03:14:26Z",
       "out_at": "2026-12-14T11:03:15Z",
       "player": {
         "first": "Jared",
