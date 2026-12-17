@@ -18874,6 +18874,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-17T17:40:22Z",
       "out_at": "2026-12-14T11:03:15Z",
       "player": {
         "first": "Jared",
@@ -21111,12 +21112,6 @@
     ]
   },
   "sent": {
-    "2847": {
-      "at": "2026-12-14T17:40:17Z",
-      "book": null,
-      "event_id": "c4649c4ee56efffa22f0aad2beac71dc",
-      "goalie": "Akira Schmid"
-    },
     "2849": {
       "at": "2026-12-14T18:40:16Z",
       "book": null,
