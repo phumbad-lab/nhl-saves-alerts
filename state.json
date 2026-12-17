@@ -1178,7 +1178,7 @@
     }
   },
   "corrections_checked": "2026-12-17",
-  "credits_remaining": 16666,
+  "credits_remaining": 16665,
   "events": {
     "130069486e99bdf2dc3c88b92df01ba3": {
       "commence_time": "2026-12-16T01:15:00Z",
@@ -1890,23 +1890,23 @@
     "bda63b60d7d323a16cece54a23287ede": {
       "commence_time": "2026-12-18T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-17T18:21:18Z",
+      "last_paid_check": "2026-12-17T18:37:12Z",
       "lines": {
         "draftkings": {
           "Jeremy Swayman": {
-            "over": -120,
+            "over": -110,
             "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA398269581%232407680989_13L42133Q1-598579072Q20",
             "point": 22.5,
-            "under": -115,
+            "under": -125,
             "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA398269581%232407681043_15L42133Q1874096526Q20"
           }
         },
         "fanduel": {
           "Jeremy Swayman": {
-            "over": -118,
+            "over": -120,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634943308&selectionId=74879760",
             "point": 22.5,
-            "under": -112,
+            "under": -110,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634943308&selectionId=74879759"
           }
         }
@@ -18976,6 +18976,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-17T18:37:12Z",
       "out_at": "2026-12-14T11:03:15Z",
       "player": {
         "first": "Jared",
