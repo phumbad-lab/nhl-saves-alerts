@@ -1129,7 +1129,7 @@
     }
   },
   "corrections_checked": "2026-12-16",
-  "credits_remaining": 16761,
+  "credits_remaining": 16760,
   "events": {
     "130069486e99bdf2dc3c88b92df01ba3": {
       "commence_time": "2026-12-16T01:15:00Z",
@@ -18549,7 +18549,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-17T02:12:15Z",
       "out_at": "2026-12-14T11:03:15Z",
       "player": {
         "first": "Jared",
