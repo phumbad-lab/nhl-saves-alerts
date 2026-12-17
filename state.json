@@ -106,6 +106,7 @@
       "alt": {
         "FD": 27.5
       },
+      "done": true,
       "lines": {
         "DK": 27.5
       },
@@ -182,6 +183,7 @@
       "alt": {
         "FD": 25.5
       },
+      "done": true,
       "lines": {
         "DK": 25.5
       },
@@ -194,6 +196,7 @@
       "alt": {
         "DK": 19.5
       },
+      "done": true,
       "lines": {
         "FD": 19.5
       },
@@ -700,6 +703,10 @@
       "d": "2026-11-03",
       "r": "L"
     },
+    "7271b9962406c9e10dd72674d962e942|Semyon Varlamov": {
+      "d": "2026-12-16",
+      "r": "L"
+    },
     "73f5b6d09294aee7eca8a4fa6e6d4edf|Kevin Lankinen": {
       "d": "2026-12-01",
       "r": "L"
@@ -855,6 +862,14 @@
     "a3c2f39dce2dbf9e8cb78acce24cd379|Yaroslav Askarov": {
       "d": "2026-11-04",
       "r": "W"
+    },
+    "a49a0cb4d2d6fcae0b51bc1552a1bd5b|Leevi Merilainen": {
+      "d": "2026-12-16",
+      "r": "L"
+    },
+    "a49a0cb4d2d6fcae0b51bc1552a1bd5b|Ville Husso": {
+      "d": "2026-12-16",
+      "r": "L"
     },
     "a837b9f2f6922e8208a6ccbb1534bb85|Jake Oettinger": {
       "d": "2026-11-12",
@@ -18514,6 +18529,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-17T04:47:15Z",
       "out_at": "2026-12-14T11:03:15Z",
       "player": {
         "first": "Jared",
@@ -20514,7 +20530,10 @@
   "low_credit_warned": false,
   "night_graded": {
     "2026-12-16": [
-      "eca1b2343384636713f0f0e21860024e|Joseph Woll"
+      "eca1b2343384636713f0f0e21860024e|Joseph Woll",
+      "7271b9962406c9e10dd72674d962e942|Semyon Varlamov",
+      "a49a0cb4d2d6fcae0b51bc1552a1bd5b|Leevi Merilainen",
+      "a49a0cb4d2d6fcae0b51bc1552a1bd5b|Ville Husso"
     ]
   },
   "picks_channel": {
