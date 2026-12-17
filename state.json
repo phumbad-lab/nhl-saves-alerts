@@ -18570,7 +18570,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-17T14:19:19Z",
       "out_at": "2026-12-14T11:03:15Z",
       "player": {
         "first": "Jared",
@@ -18691,6 +18690,8 @@
     "VGK:8478109": {
       "alerted": true,
       "out_at": "2026-12-17T02:56:11Z",
+      "pending": "DTD",
+      "pending_since": "2026-12-17T14:20:16Z",
       "player": {
         "first": "Victor",
         "gp": 21,
