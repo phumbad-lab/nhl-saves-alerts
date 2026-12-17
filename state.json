@@ -1721,46 +1721,6 @@
       },
       "matchup": "Vancouver Canucks @ Anaheim Ducks"
     },
-    "bd20d3f4bacbceffcebb8afae3e454b3": {
-      "commence_time": "2026-12-15T02:10:00Z",
-      "h2h_sent": true,
-      "last_paid_check": "2026-12-15T00:19:10Z",
-      "lines": {
-        "draftkings": {
-          "Karel Vejmelka": {
-            "over": 100,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA397587790%232405511136_13L42133Q1-389637312Q20",
-            "point": 25.5,
-            "under": -135,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA397587790%232405511137_15L42133Q1458571637Q20"
-          },
-          "Scott Wedgewood": {
-            "over": -110,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA397587919%232405374326_13L42133Q1-1895367418Q20",
-            "point": 23.5,
-            "under": -125,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA397587919%232405374327_15L42133Q184490156Q20"
-          }
-        },
-        "fanduel": {
-          "Karel Vejmelka": {
-            "over": 100,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634006907&selectionId=75028426",
-            "point": 25.5,
-            "under": -132,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634006907&selectionId=75028425"
-          },
-          "Scott Wedgewood": {
-            "over": -112,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634006919&selectionId=74880670",
-            "point": 23.5,
-            "under": -118,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634006919&selectionId=74880668"
-          }
-        }
-      },
-      "matchup": "Utah Mammoth @ Colorado Avalanche"
-    },
     "bda63b60d7d323a16cece54a23287ede": {
       "commence_time": "2026-12-18T00:10:00Z",
       "last_paid_check": null,
