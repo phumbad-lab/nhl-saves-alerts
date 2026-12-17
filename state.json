@@ -1196,6 +1196,12 @@
       },
       "matchup": "Toronto Maple Leafs @ Minnesota Wild"
     },
+    "13b9f369bd9bb3474c7e82785b930ab7": {
+      "commence_time": "2026-12-18T18:10:00Z",
+      "last_paid_check": null,
+      "lines": {},
+      "matchup": "Chicago Blackhawks @ Ottawa Senators"
+    },
     "163f3d9c74e7bf5c3fdb08bbd93ce315": {
       "commence_time": "2026-12-16T00:10:00Z",
       "h2h_sent": true,
@@ -18691,7 +18697,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-17T16:03:11Z",
       "out_at": "2026-12-14T11:03:15Z",
       "player": {
         "first": "Jared",
