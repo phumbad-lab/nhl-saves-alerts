@@ -1189,7 +1189,7 @@
     }
   },
   "corrections_checked": "2026-12-17",
-  "credits_remaining": 16559,
+  "credits_remaining": 16557,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -1378,7 +1378,7 @@
     "1ff4f5e390985f6c07a0829fa5ff616e": {
       "commence_time": "2026-12-18T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-17T23:41:10Z",
+      "last_paid_check": "2026-12-17T23:50:15Z",
       "lines": {
         "draftkings": {
           "Logan Thompson": {
@@ -1955,14 +1955,14 @@
     "bda63b60d7d323a16cece54a23287ede": {
       "commence_time": "2026-12-18T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-17T23:41:10Z",
+      "last_paid_check": "2026-12-17T23:50:15Z",
       "lines": {
         "draftkings": {
           "Jeremy Swayman": {
-            "over": -120,
+            "over": -115,
             "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA398269581%232407680989_13L42133Q1-598579072Q20",
             "point": 22.5,
-            "under": -115,
+            "under": -120,
             "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA398269581%232407681043_15L42133Q1874096526Q20"
           }
         },
@@ -1975,10 +1975,10 @@
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634943308&selectionId=74879759"
           },
           "Joel Hofer": {
-            "over": -120,
+            "over": -102,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635068637&selectionId=74882014",
-            "point": 23.5,
-            "under": -110,
+            "point": 24.5,
+            "under": -130,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635068637&selectionId=74882015"
           }
         }
