@@ -1190,7 +1190,7 @@
     }
   },
   "corrections_checked": "2026-12-17",
-  "credits_remaining": 16654,
+  "credits_remaining": 16653,
   "events": {
     "130069486e99bdf2dc3c88b92df01ba3": {
       "commence_time": "2026-12-16T01:15:00Z",
@@ -1917,7 +1917,7 @@
     "bda63b60d7d323a16cece54a23287ede": {
       "commence_time": "2026-12-18T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-17T18:52:18Z",
+      "last_paid_check": "2026-12-17T19:08:16Z",
       "lines": {
         "draftkings": {
           "Jeremy Swayman": {
