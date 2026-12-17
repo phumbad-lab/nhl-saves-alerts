@@ -1178,7 +1178,7 @@
     }
   },
   "corrections_checked": "2026-12-17",
-  "credits_remaining": 16665,
+  "credits_remaining": 16663,
   "events": {
     "130069486e99bdf2dc3c88b92df01ba3": {
       "commence_time": "2026-12-16T01:15:00Z",
@@ -1440,7 +1440,7 @@
     "3b3e455113b3bc8dc82fb33d50601d10": {
       "commence_time": "2026-12-18T00:00:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-17T18:25:14Z",
+      "last_paid_check": "2026-12-17T18:40:17Z",
       "lines": {
         "draftkings": {
           "Dennis Hildeby": {
@@ -1887,6 +1887,12 @@
       },
       "matchup": "Vancouver Canucks @ Anaheim Ducks"
     },
+    "b289a84fdbc16580d286c13f654abbbe": {
+      "commence_time": "2026-12-19T00:40:00Z",
+      "last_paid_check": null,
+      "lines": {},
+      "matchup": "Montr\u00e9al Canadiens @ Buffalo Sabres"
+    },
     "bda63b60d7d323a16cece54a23287ede": {
       "commence_time": "2026-12-18T00:10:00Z",
       "h2h_sent": true,
@@ -1916,7 +1922,7 @@
     "c6153628c4406ad7018a23bf1708dc15": {
       "commence_time": "2026-12-18T00:40:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-17T18:25:14Z",
+      "last_paid_check": "2026-12-17T18:40:17Z",
       "lines": {
         "draftkings": {
           "Connor Hellebuyck": {
@@ -21213,12 +21219,6 @@
     ]
   },
   "sent": {
-    "2849": {
-      "at": "2026-12-14T18:40:16Z",
-      "book": null,
-      "event_id": "ab2c2eacc35e29d9a522b0a69d0a8f3b",
-      "goalie": "Colten Ellis"
-    },
     "2851": {
       "at": "2026-12-14T19:24:11Z",
       "book": null,
