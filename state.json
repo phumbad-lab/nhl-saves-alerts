@@ -52,6 +52,18 @@
       "start": "2026-12-16T00:10:00Z",
       "text": "Luukkonen (BUF) - CGY@BUF 7:10PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.634197047&selectionId=77455873\u0004u24.5\u0005"
     },
+    "1ff4f5e390985f6c07a0829fa5ff616e|Logan Thompson": {
+      "alt": {
+        "DK": 22.5
+      },
+      "lines": {
+        "FD": 22.5
+      },
+      "mid": 691,
+      "side": "OVER",
+      "start": "2026-12-18T00:10:00Z",
+      "text": "Thompson (WSH) - DET@WSH 7:10PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.634937663&selectionId=75074479\u0004o22.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA398279784%232408426454_13L42133Q1-598579072Q20\u0004o22.5\u0005"
+    },
     "3bf64a67ae15fbffa53486b06dcd0ffc|Brandon Bussi": {
       "alt": {
         "DK": 22.5
@@ -230,19 +242,6 @@
       "side": "OVER",
       "start": "2026-12-17T02:10:00Z",
       "text": "Husso (ANA) - VAN@ANA 9:10PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.634651544&selectionId=74880559\u0004o19.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA398254384%232407620566_13L42133Q1980555505Q20\u0004o19.5\u0005"
-    },
-    "ab2c2eacc35e29d9a522b0a69d0a8f3b|Colten Ellis": {
-      "alt": {
-        "FD": 23.5
-      },
-      "done": true,
-      "lines": {
-        "DK": 24.5
-      },
-      "mid": 632,
-      "side": "UNDER",
-      "start": "2026-12-14T19:10:00Z",
-      "text": "Ellis (BUF) - BUF@OTT 2:10PM\n\ud83d\udc49 in at DK \u0003https://sportsbook.draftkings.com/?outcomes=0QA397585132%232405277528_15L42133Q1731448625Q20\u0004u24.5\u0005\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.633989827&selectionId=90265834\u0004u23.5\u0005"
     },
     "bd20d3f4bacbceffcebb8afae3e454b3|Karel Vejmelka": {
       "alt": {
@@ -23608,6 +23607,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088459,
+  "tg_offset": 69088460,
   "watch": {}
 }
