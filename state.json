@@ -1190,7 +1190,7 @@
     }
   },
   "corrections_checked": "2026-12-17",
-  "credits_remaining": 16649,
+  "credits_remaining": 16648,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -1484,30 +1484,37 @@
     "3bf64a67ae15fbffa53486b06dcd0ffc": {
       "commence_time": "2026-12-18T02:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-17T19:05:14Z",
+      "last_paid_check": "2026-12-17T19:20:23Z",
       "lines": {
         "draftkings": {
           "Brandon Bussi": {
-            "over": -125,
+            "over": -120,
             "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA398497176%232408774882_13L42133Q1-598579072Q20",
             "point": 22.5,
-            "under": -105,
+            "under": -110,
             "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA398497176%232408774883_15L42133Q1874096526Q20"
+          },
+          "Karel Vejmelka": {
+            "over": -130,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA398292809%232408791437_13L42133Q1-54034395Q20",
+            "point": 26.5,
+            "under": -105,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA398292809%232408791438_15L42133Q11150106798Q20"
           }
         },
         "fanduel": {
           "Brandon Bussi": {
-            "over": -130,
+            "over": -120,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634995761&selectionId=89960228",
             "point": 22.5,
-            "under": -102,
+            "under": -110,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634995761&selectionId=89960227"
           },
           "Karel Vejmelka": {
-            "over": -104,
+            "over": -102,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634990642&selectionId=75028426",
             "point": 27.5,
-            "under": -128,
+            "under": -130,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634990642&selectionId=75028425"
           }
         }
@@ -21726,6 +21733,12 @@
       "book": "DK",
       "event_id": "3bf64a67ae15fbffa53486b06dcd0ffc",
       "goalie": "Brandon Bussi"
+    },
+    "3016": {
+      "at": "2026-12-17T19:20:23Z",
+      "book": "DK",
+      "event_id": "3bf64a67ae15fbffa53486b06dcd0ffc",
+      "goalie": "Karel Vejmelka"
     }
   },
   "shot_stats": {
@@ -22858,7 +22871,7 @@
     ]
   },
   "skaters_BOS": {
-    "fetched": "2026-12-17T18:59:16Z",
+    "fetched": "2026-12-17T19:20:23Z",
     "value": [
       8476374,
       8476854,
@@ -22941,7 +22954,7 @@
     ]
   },
   "skaters_CGY": {
-    "fetched": "2026-12-17T18:59:16Z",
+    "fetched": "2026-12-17T19:20:23Z",
     "value": [
       8474150,
       8476456,
@@ -23281,7 +23294,7 @@
     ]
   },
   "skaters_SEA": {
-    "fetched": "2026-12-17T18:59:16Z",
+    "fetched": "2026-12-17T19:20:23Z",
     "value": [
       8474586,
       8476457,
@@ -23364,7 +23377,7 @@
     ]
   },
   "skaters_TBL": {
-    "fetched": "2026-12-17T18:59:16Z",
+    "fetched": "2026-12-17T19:20:23Z",
     "value": [
       8474151,
       8474590,
@@ -23423,7 +23436,7 @@
     ]
   },
   "skaters_UTA": {
-    "fetched": "2026-12-17T18:59:16Z",
+    "fetched": "2026-12-17T19:20:23Z",
     "value": [
       8475314,
       8476389,
@@ -23535,7 +23548,7 @@
     ]
   },
   "skaters_WSH": {
-    "fetched": "2026-12-17T18:59:16Z",
+    "fetched": "2026-12-17T19:20:23Z",
     "value": [
       8471214,
       8476432,
