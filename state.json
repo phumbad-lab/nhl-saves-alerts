@@ -1129,7 +1129,7 @@
     }
   },
   "corrections_checked": "2026-12-16",
-  "credits_remaining": 16754,
+  "credits_remaining": 16753,
   "events": {
     "130069486e99bdf2dc3c88b92df01ba3": {
       "commence_time": "2026-12-16T01:15:00Z",
@@ -1596,7 +1596,7 @@
       "matchup": "Washington Capitals @ Dallas Stars"
     },
     "8c681e403be2a64a5d683474c05c3487": {
-      "commence_time": "2026-12-17T03:10:00Z",
+      "commence_time": "2026-12-17T03:20:00Z",
       "h2h_sent": true,
       "last_paid_check": "2026-12-16T23:46:11Z",
       "lines": {
@@ -18549,7 +18549,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-17T03:02:11Z",
       "out_at": "2026-12-14T11:03:15Z",
       "player": {
         "first": "Jared",
