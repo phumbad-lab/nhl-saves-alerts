@@ -1154,7 +1154,7 @@
     }
   },
   "corrections_checked": "2026-12-17",
-  "credits_remaining": 16731,
+  "credits_remaining": 16730,
   "events": {
     "130069486e99bdf2dc3c88b92df01ba3": {
       "commence_time": "2026-12-16T01:15:00Z",
@@ -1684,8 +1684,19 @@
     },
     "9f389d3b654443ab556f79e892f6ae37": {
       "commence_time": "2026-12-18T00:10:00Z",
-      "last_paid_check": null,
-      "lines": {},
+      "h2h_sent": true,
+      "last_paid_check": "2026-12-17T15:55:14Z",
+      "lines": {
+        "fanduel": {
+          "Sergei Murashov": {
+            "over": -122,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634941897&selectionId=91004572",
+            "point": 23.5,
+            "under": -108,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634941897&selectionId=91004573"
+          }
+        }
+      },
       "matchup": "Los Angeles Kings @ Pittsburgh Penguins"
     },
     "a49a0cb4d2d6fcae0b51bc1552a1bd5b": {
@@ -14338,8 +14349,15 @@
     ]
   },
   "h2h_LAK-PIT": {
-    "fetched": "2026-11-07T19:04:10Z",
+    "fetched": "2026-12-17T15:55:14Z",
     "value": [
+      [
+        "2026-11-07",
+        "PIT",
+        "LAK",
+        19,
+        28
+      ],
       [
         "2025-11-09",
         "LAK",
@@ -14360,13 +14378,6 @@
         "LAK",
         32,
         26
-      ],
-      [
-        "2024-12-17",
-        "LAK",
-        "PIT",
-        31,
-        31
       ]
     ]
   },
@@ -20762,7 +20773,7 @@
     ]
   },
   "roster_LAK": {
-    "fetched": "2026-12-15T15:45:15Z",
+    "fetched": "2026-12-17T15:55:14Z",
     "value": [
       "Anton Forsberg",
       "Darcy Kuemper"
@@ -20827,7 +20838,7 @@
     ]
   },
   "roster_PIT": {
-    "fetched": "2026-12-15T15:55:12Z",
+    "fetched": "2026-12-17T15:55:14Z",
     "value": [
       "Sergei Murashov",
       "Arturs Silovs"
@@ -21337,6 +21348,12 @@
       "book": null,
       "event_id": "3b3e455113b3bc8dc82fb33d50601d10",
       "goalie": "Andrei Vasilevskiy"
+    },
+    "2992": {
+      "at": "2026-12-17T15:55:14Z",
+      "book": null,
+      "event_id": "9f389d3b654443ab556f79e892f6ae37",
+      "goalie": "Sergei Murashov"
     }
   },
   "shot_stats": {
