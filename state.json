@@ -1190,7 +1190,7 @@
     }
   },
   "corrections_checked": "2026-12-17",
-  "credits_remaining": 16640,
+  "credits_remaining": 16638,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -1379,7 +1379,7 @@
     "1ff4f5e390985f6c07a0829fa5ff616e": {
       "commence_time": "2026-12-18T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-17T19:29:27Z",
+      "last_paid_check": "2026-12-17T19:45:22Z",
       "lines": {
         "draftkings": {
           "Logan Thompson": {
@@ -2069,15 +2069,15 @@
     "f36d84cfb242735cb3fb2b8cdf3befea": {
       "commence_time": "2026-12-18T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-17T19:29:27Z",
+      "last_paid_check": "2026-12-17T19:45:22Z",
       "lines": {
         "draftkings": {
           "Cam Talbot": {
-            "over": 100,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA398282987%232408692733_13L42133Q1-659212771Q20",
-            "point": 21.5,
-            "under": -135,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA398282987%232408692734_15L42133Q1888607062Q20"
+            "over": -130,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA398282987%232408810399_13L42133Q1-1959470774Q20",
+            "point": 20.5,
+            "under": -105,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA398282987%232408810400_15L42133Q1-1449474Q20"
           }
         },
         "fanduel": {
@@ -19024,6 +19024,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-17T19:45:22Z",
       "out_at": "2026-12-14T11:03:15Z",
       "player": {
         "first": "Jared",
