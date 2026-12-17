@@ -52,17 +52,6 @@
       "start": "2026-12-16T00:10:00Z",
       "text": "Luukkonen (BUF) - CGY@BUF 7:10PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.634197047&selectionId=77455873\u0004u24.5\u0005"
     },
-    "40386ec9a74f06ef333feb616ce2e470|Sergei Bobrovsky": {
-      "alt": {},
-      "done": true,
-      "lines": {
-        "DK": 25.5
-      },
-      "mid": 620,
-      "side": "UNDER",
-      "start": "2026-12-14T00:10:00Z",
-      "text": "Bobrovsky (TOR) - ANA@TOR 7:10PM\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA397295610%232402825803_15L42133Q1458571637Q20\u0004u25.5\u0005"
-    },
     "604c77befce2ad3d059baeb4e53a3f6a|Pyotr Kochetkov": {
       "alt": {
         "DK": 20.5
@@ -232,18 +221,15 @@
       "start": "2026-12-15T02:10:00Z",
       "text": "Vejmelka (UTA) - UTA@COL 9:10PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.634006907&selectionId=75028425\u0004u25.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA397587790%232405511137_15L42133Q1458571637Q20\u0004u25.5\u0005"
     },
-    "c35f76b7aad73245afb8028e7cd16eac|Dylan Garand": {
-      "alt": {
-        "DK": 24.5
-      },
-      "done": true,
+    "bda63b60d7d323a16cece54a23287ede|Jeremy Swayman": {
+      "alt": {},
       "lines": {
         "FD": 22.5
       },
-      "mid": 618,
+      "mid": 684,
       "side": "OVER",
-      "start": "2026-12-13T23:10:00Z",
-      "text": "Garand (NYR) - CBJ@NYR 6:10PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.633717588&selectionId=96675312\u0004o22.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA397337389%232403022078_13L42133Q1-1695742073Q20\u0004o24.5\u0005"
+      "start": "2026-12-18T00:10:00Z",
+      "text": "Swayman (BOS) - STL@BOS 7:10PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.634943308&selectionId=74879760\u0004o22.5\u0005"
     },
     "c4649c4ee56efffa22f0aad2beac71dc|Akira Schmid": {
       "alt": {
@@ -1154,7 +1140,7 @@
     }
   },
   "corrections_checked": "2026-12-17",
-  "credits_remaining": 16725,
+  "credits_remaining": 16724,
   "events": {
     "130069486e99bdf2dc3c88b92df01ba3": {
       "commence_time": "2026-12-16T01:15:00Z",
@@ -1748,7 +1734,7 @@
     "bda63b60d7d323a16cece54a23287ede": {
       "commence_time": "2026-12-18T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-17T16:03:11Z",
+      "last_paid_check": "2026-12-17T16:18:11Z",
       "lines": {
         "fanduel": {
           "Jeremy Swayman": {
@@ -20934,12 +20920,6 @@
     ]
   },
   "sent": {
-    "2841": {
-      "at": "2026-12-14T16:17:11Z",
-      "book": "DK",
-      "event_id": "c7ed911153c1c0493da9e34be3a3e19e",
-      "goalie": "Jakub Dobes"
-    },
     "2842": {
       "at": "2026-12-14T16:48:11Z",
       "book": null,
@@ -23244,6 +23224,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088453,
+  "tg_offset": 69088454,
   "watch": {}
 }
