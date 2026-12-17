@@ -1140,7 +1140,7 @@
     }
   },
   "corrections_checked": "2026-12-17",
-  "credits_remaining": 16722,
+  "credits_remaining": 16720,
   "events": {
     "130069486e99bdf2dc3c88b92df01ba3": {
       "commence_time": "2026-12-16T01:15:00Z",
@@ -1311,7 +1311,7 @@
     "1ff4f5e390985f6c07a0829fa5ff616e": {
       "commence_time": "2026-12-18T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-17T16:09:13Z",
+      "last_paid_check": "2026-12-17T16:25:15Z",
       "lines": {
         "fanduel": {
           "Logan Thompson": {
@@ -1847,8 +1847,19 @@
     },
     "f36d84cfb242735cb3fb2b8cdf3befea": {
       "commence_time": "2026-12-18T00:10:00Z",
-      "last_paid_check": null,
-      "lines": {},
+      "h2h_sent": true,
+      "last_paid_check": "2026-12-17T16:25:15Z",
+      "lines": {
+        "fanduel": {
+          "Cam Talbot": {
+            "over": -102,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634950888&selectionId=74101477",
+            "point": 23.5,
+            "under": -130,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634950888&selectionId=74101478"
+          }
+        }
+      },
       "matchup": "Seattle Kraken @ Columbus Blue Jackets"
     }
   },
@@ -10124,6 +10135,39 @@
         "CBJ",
         24,
         29
+      ]
+    ]
+  },
+  "h2h_CBJ-SEA": {
+    "fetched": "2026-12-17T16:25:15Z",
+    "value": [
+      [
+        "2026-03-21",
+        "SEA",
+        "CBJ",
+        17,
+        28
+      ],
+      [
+        "2025-11-11",
+        "CBJ",
+        "SEA",
+        34,
+        23
+      ],
+      [
+        "2025-01-09",
+        "SEA",
+        "CBJ",
+        31,
+        24
+      ],
+      [
+        "2024-11-12",
+        "CBJ",
+        "SEA",
+        40,
+        33
       ]
     ]
   },
@@ -20717,7 +20761,7 @@
     ]
   },
   "roster_CBJ": {
-    "fetched": "2026-12-15T15:46:10Z",
+    "fetched": "2026-12-17T16:25:15Z",
     "value": [
       "Jet Greaves",
       "Cam Talbot"
@@ -20849,7 +20893,7 @@
     ]
   },
   "roster_SEA": {
-    "fetched": "2026-12-15T16:41:10Z",
+    "fetched": "2026-12-17T16:25:15Z",
     "value": [
       "Joey Daccord",
       "Philipp Grubauer"
@@ -21352,6 +21396,12 @@
       "book": null,
       "event_id": "bda63b60d7d323a16cece54a23287ede",
       "goalie": "Jeremy Swayman"
+    },
+    "2995": {
+      "at": "2026-12-17T16:25:15Z",
+      "book": null,
+      "event_id": "f36d84cfb242735cb3fb2b8cdf3befea",
+      "goalie": "Cam Talbot"
     }
   },
   "shot_stats": {
