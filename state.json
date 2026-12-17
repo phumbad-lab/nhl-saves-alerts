@@ -294,6 +294,18 @@
       "side": "OVER",
       "start": "2026-12-17T00:40:00Z",
       "text": "Woll (PHI) - NYR@PHI 7:40PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.634596812&selectionId=75454783\u0004o20.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA397996974%232407518260_13L42133Q1-659212771Q20\u0004o21.5\u0005"
+    },
+    "f36d84cfb242735cb3fb2b8cdf3befea|Cam Talbot": {
+      "alt": {
+        "DK": 22.5
+      },
+      "lines": {
+        "FD": 22.5
+      },
+      "mid": 687,
+      "side": "OVER",
+      "start": "2026-12-18T00:10:00Z",
+      "text": "Talbot (CBJ) - SEA@CBJ 7:10PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.634950888&selectionId=74101477\u0004o22.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA398282987%232408693220_13L42133Q1-598579072Q20\u0004o22.5\u0005"
     }
   },
   "channel_recap_sent": "2026-12-17",
@@ -23408,6 +23420,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088455,
+  "tg_offset": 69088456,
   "watch": {}
 }
