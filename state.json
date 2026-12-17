@@ -18853,6 +18853,7 @@
     },
     "BOS:8477956": {
       "alerted": true,
+      "missing_since": "2026-12-17T19:40:21Z",
       "out_at": "2026-12-09T21:46:13Z",
       "player": {
         "first": "David",
@@ -21261,30 +21262,6 @@
     ]
   },
   "sent": {
-    "2853": {
-      "at": "2026-12-14T19:40:16Z",
-      "book": null,
-      "event_id": "bd20d3f4bacbceffcebb8afae3e454b3",
-      "goalie": "Karel Vejmelka"
-    },
-    "2854": {
-      "at": "2026-12-14T19:40:16Z",
-      "book": "FD",
-      "event_id": "bd20d3f4bacbceffcebb8afae3e454b3",
-      "goalie": "Scott Wedgewood"
-    },
-    "2855": {
-      "at": "2026-12-14T19:40:16Z",
-      "book": null,
-      "event_id": "7ba233f382e63016355e276684b26426",
-      "goalie": "Yaroslav Askarov"
-    },
-    "2856": {
-      "at": "2026-12-14T19:40:16Z",
-      "book": "DK",
-      "event_id": "7ba233f382e63016355e276684b26426",
-      "goalie": "Kevin Lankinen"
-    },
     "2857": {
       "at": "2026-12-14T19:43:11Z",
       "book": "FD",
