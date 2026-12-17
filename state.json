@@ -158,6 +158,7 @@
       "alt": {
         "DK": 25.5
       },
+      "done": true,
       "lines": {
         "FD": 25.5
       },
@@ -813,6 +814,10 @@
     },
     "8b83d890c678327027f602ee80fe58cb|Logan Thompson": {
       "d": "2026-11-12",
+      "r": "W"
+    },
+    "8c681e403be2a64a5d683474c05c3487|Yaroslav Askarov": {
+      "d": "2026-12-16",
       "r": "W"
     },
     "8cc194f857794535b569d3138dbcb2fe|Ilya Sorokin": {
@@ -20532,7 +20537,8 @@
       "eca1b2343384636713f0f0e21860024e|Joseph Woll",
       "7271b9962406c9e10dd72674d962e942|Semyon Varlamov",
       "a49a0cb4d2d6fcae0b51bc1552a1bd5b|Leevi Merilainen",
-      "a49a0cb4d2d6fcae0b51bc1552a1bd5b|Ville Husso"
+      "a49a0cb4d2d6fcae0b51bc1552a1bd5b|Ville Husso",
+      "8c681e403be2a64a5d683474c05c3487|Yaroslav Askarov"
     ]
   },
   "picks_channel": {
