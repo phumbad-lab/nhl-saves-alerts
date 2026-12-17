@@ -1164,7 +1164,7 @@
     }
   },
   "corrections_checked": "2026-12-17",
-  "credits_remaining": 16701,
+  "credits_remaining": 16698,
   "events": {
     "130069486e99bdf2dc3c88b92df01ba3": {
       "commence_time": "2026-12-16T01:15:00Z",
@@ -1335,7 +1335,7 @@
     "1ff4f5e390985f6c07a0829fa5ff616e": {
       "commence_time": "2026-12-18T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-17T16:56:11Z",
+      "last_paid_check": "2026-12-17T17:11:14Z",
       "lines": {
         "draftkings": {
           "Logan Thompson": {
@@ -1730,9 +1730,16 @@
     "9f389d3b654443ab556f79e892f6ae37": {
       "commence_time": "2026-12-18T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-17T16:56:11Z",
+      "last_paid_check": "2026-12-17T17:11:14Z",
       "lines": {
         "draftkings": {
+          "Darcy Kuemper": {
+            "over": -105,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA398272980%232407696685_13L42133Q1-1695742073Q20",
+            "point": 24.5,
+            "under": -130,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA398272980%232407696719_15L42133Q1731448625Q20"
+          },
           "Sergei Murashov": {
             "over": -120,
             "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA398272438%232407695487_13L42133Q1-1895367418Q20",
@@ -1742,11 +1749,18 @@
           }
         },
         "fanduel": {
+          "Darcy Kuemper": {
+            "over": -110,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634959873&selectionId=74879770",
+            "point": 24.5,
+            "under": -120,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634959873&selectionId=74879771"
+          },
           "Sergei Murashov": {
-            "over": -122,
+            "over": -125,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634941897&selectionId=91004572",
             "point": 23.5,
-            "under": -108,
+            "under": -106,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634941897&selectionId=91004573"
           }
         }
@@ -1928,7 +1942,7 @@
     "f36d84cfb242735cb3fb2b8cdf3befea": {
       "commence_time": "2026-12-18T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-17T16:56:11Z",
+      "last_paid_check": "2026-12-17T17:11:14Z",
       "lines": {
         "draftkings": {
           "Cam Talbot": {
@@ -21547,6 +21561,12 @@
       "book": null,
       "event_id": "3b3e455113b3bc8dc82fb33d50601d10",
       "goalie": "Dennis Hildeby"
+    },
+    "3006": {
+      "at": "2026-12-17T17:11:14Z",
+      "book": null,
+      "event_id": "9f389d3b654443ab556f79e892f6ae37",
+      "goalie": "Darcy Kuemper"
     }
   },
   "shot_stats": {
