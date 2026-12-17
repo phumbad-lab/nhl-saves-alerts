@@ -52,6 +52,18 @@
       "start": "2026-12-16T00:10:00Z",
       "text": "Luukkonen (BUF) - CGY@BUF 7:10PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.634197047&selectionId=77455873\u0004u24.5\u0005"
     },
+    "3bf64a67ae15fbffa53486b06dcd0ffc|Brandon Bussi": {
+      "alt": {
+        "DK": 22.5
+      },
+      "lines": {
+        "FD": 23.5
+      },
+      "mid": 690,
+      "side": "UNDER",
+      "start": "2026-12-18T02:10:00Z",
+      "text": "Bussi (CAR) - CAR@UTA 9:10PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.634995761&selectionId=89960227\u0004u23.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA398497176%232408774883_15L42133Q1874096526Q20\u0004u22.5\u0005"
+    },
     "3c423eb32849c807946625f1a425c92f|Casey DeSmith": {
       "alt": {
         "FD": 23.5
@@ -18991,7 +19003,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-17T18:50:17Z",
       "out_at": "2026-12-14T11:03:15Z",
       "player": {
         "first": "Jared",
@@ -23581,6 +23592,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088457,
+  "tg_offset": 69088458,
   "watch": {}
 }
