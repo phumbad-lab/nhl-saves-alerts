@@ -1154,7 +1154,7 @@
     }
   },
   "corrections_checked": "2026-12-17",
-  "credits_remaining": 16730,
+  "credits_remaining": 16729,
   "events": {
     "130069486e99bdf2dc3c88b92df01ba3": {
       "commence_time": "2026-12-16T01:15:00Z",
@@ -1741,8 +1741,19 @@
     },
     "bda63b60d7d323a16cece54a23287ede": {
       "commence_time": "2026-12-18T00:10:00Z",
-      "last_paid_check": null,
-      "lines": {},
+      "h2h_sent": true,
+      "last_paid_check": "2026-12-17T16:03:11Z",
+      "lines": {
+        "fanduel": {
+          "Jeremy Swayman": {
+            "over": -118,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634943308&selectionId=74879760",
+            "point": 22.5,
+            "under": -112,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634943308&selectionId=74879759"
+          }
+        }
+      },
       "matchup": "St Louis Blues @ Boston Bruins"
     },
     "c6153628c4406ad7018a23bf1708dc15": {
@@ -8211,8 +8222,15 @@
     ]
   },
   "h2h_BOS-STL": {
-    "fetched": "2026-10-29T17:04:19Z",
+    "fetched": "2026-12-17T16:03:11Z",
     "value": [
+      [
+        "2026-10-29",
+        "BOS",
+        "STL",
+        31,
+        18
+      ],
       [
         "2025-12-09",
         "BOS",
@@ -8233,13 +8251,6 @@
         "BOS",
         31,
         18
-      ],
-      [
-        "2024-11-12",
-        "BOS",
-        "STL",
-        30,
-        22
       ]
     ]
   },
@@ -18680,6 +18691,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-17T16:03:11Z",
       "out_at": "2026-12-14T11:03:15Z",
       "player": {
         "first": "Jared",
@@ -20691,7 +20703,7 @@
     ]
   },
   "roster_BOS": {
-    "fetched": "2026-12-15T13:48:10Z",
+    "fetched": "2026-12-17T16:03:11Z",
     "value": [
       "Michael DiPietro",
       "Jeremy Swayman"
@@ -20859,7 +20871,7 @@
     ]
   },
   "roster_STL": {
-    "fetched": "2026-12-15T16:37:11Z",
+    "fetched": "2026-12-17T16:03:11Z",
     "value": [
       "Jordan Binnington",
       "Joel Hofer"
@@ -21348,6 +21360,12 @@
       "book": null,
       "event_id": "9f389d3b654443ab556f79e892f6ae37",
       "goalie": "Sergei Murashov"
+    },
+    "2993": {
+      "at": "2026-12-17T16:03:11Z",
+      "book": null,
+      "event_id": "bda63b60d7d323a16cece54a23287ede",
+      "goalie": "Jeremy Swayman"
     }
   },
   "shot_stats": {
