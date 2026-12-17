@@ -1190,7 +1190,7 @@
     }
   },
   "corrections_checked": "2026-12-17",
-  "credits_remaining": 16647,
+  "credits_remaining": 16645,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -1458,7 +1458,7 @@
     "3b3e455113b3bc8dc82fb33d50601d10": {
       "commence_time": "2026-12-18T00:00:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-17T19:11:18Z",
+      "last_paid_check": "2026-12-17T19:27:17Z",
       "lines": {
         "draftkings": {
           "Dennis Hildeby": {
@@ -1476,6 +1476,13 @@
             "point": 23.5,
             "under": -114,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634940499&selectionId=74932793"
+          },
+          "Dennis Hildeby": {
+            "over": -130,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635021825&selectionId=74486096",
+            "point": 21.5,
+            "under": -102,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635021825&selectionId=74486095"
           }
         }
       },
@@ -1956,7 +1963,7 @@
     "c6153628c4406ad7018a23bf1708dc15": {
       "commence_time": "2026-12-18T00:40:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-17T19:11:18Z",
+      "last_paid_check": "2026-12-17T19:27:17Z",
       "lines": {
         "draftkings": {
           "Connor Hellebuyck": {
@@ -19016,7 +19023,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-17T19:26:17Z",
       "out_at": "2026-12-14T11:03:15Z",
       "player": {
         "first": "Jared",
@@ -21733,6 +21739,12 @@
       "book": "DK",
       "event_id": "3bf64a67ae15fbffa53486b06dcd0ffc",
       "goalie": "Karel Vejmelka"
+    },
+    "3017": {
+      "at": "2026-12-17T19:27:17Z",
+      "book": "FD",
+      "event_id": "3b3e455113b3bc8dc82fb33d50601d10",
+      "goalie": "Dennis Hildeby"
     }
   },
   "shot_stats": {
