@@ -1154,7 +1154,7 @@
     }
   },
   "corrections_checked": "2026-12-17",
-  "credits_remaining": 16734,
+  "credits_remaining": 16733,
   "events": {
     "130069486e99bdf2dc3c88b92df01ba3": {
       "commence_time": "2026-12-16T01:15:00Z",
@@ -1375,8 +1375,19 @@
     },
     "3b3e455113b3bc8dc82fb33d50601d10": {
       "commence_time": "2026-12-18T00:00:00Z",
-      "last_paid_check": null,
-      "lines": {},
+      "h2h_sent": true,
+      "last_paid_check": "2026-12-17T15:50:18Z",
+      "lines": {
+        "fanduel": {
+          "Andrei Vasilevskiy": {
+            "over": -112,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634940499&selectionId=74932792",
+            "point": 23.5,
+            "under": -118,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634940499&selectionId=74932793"
+          }
+        }
+      },
       "matchup": "Calgary Flames @ Tampa Bay Lightning"
     },
     "3bf64a67ae15fbffa53486b06dcd0ffc": {
@@ -10726,6 +10737,39 @@
         "SJS",
         30,
         26
+      ]
+    ]
+  },
+  "h2h_CGY-TBL": {
+    "fetched": "2026-12-17T15:50:18Z",
+    "value": [
+      [
+        "2026-03-22",
+        "TBL",
+        "CGY",
+        35,
+        29
+      ],
+      [
+        "2025-11-26",
+        "CGY",
+        "TBL",
+        32,
+        23
+      ],
+      [
+        "2025-02-27",
+        "CGY",
+        "TBL",
+        28,
+        22
+      ],
+      [
+        "2024-12-12",
+        "TBL",
+        "CGY",
+        26,
+        22
       ]
     ]
   },
@@ -20666,7 +20710,7 @@
     ]
   },
   "roster_CGY": {
-    "fetched": "2026-12-15T13:53:10Z",
+    "fetched": "2026-12-17T15:50:18Z",
     "value": [
       "Devin Cooley",
       "Dustin Wolf"
@@ -20812,7 +20856,7 @@
     ]
   },
   "roster_TBL": {
-    "fetched": "2026-12-15T15:55:12Z",
+    "fetched": "2026-12-17T15:50:18Z",
     "value": [
       "Dennis Hildeby",
       "Andrei Vasilevskiy"
@@ -20863,12 +20907,6 @@
     ]
   },
   "sent": {
-    "2837": {
-      "at": "2026-12-14T15:50:17Z",
-      "book": "DK",
-      "event_id": "c4649c4ee56efffa22f0aad2beac71dc",
-      "goalie": "Joseph Woll"
-    },
     "2838": {
       "at": "2026-12-14T16:02:11Z",
       "book": null,
@@ -21294,6 +21332,12 @@
       "book": null,
       "event_id": "1ff4f5e390985f6c07a0829fa5ff616e",
       "goalie": "Logan Thompson"
+    },
+    "2991": {
+      "at": "2026-12-17T15:50:18Z",
+      "book": null,
+      "event_id": "3b3e455113b3bc8dc82fb33d50601d10",
+      "goalie": "Andrei Vasilevskiy"
     }
   },
   "shot_stats": {
