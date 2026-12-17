@@ -1166,7 +1166,7 @@
     }
   },
   "corrections_checked": "2026-12-17",
-  "credits_remaining": 16691,
+  "credits_remaining": 16690,
   "events": {
     "130069486e99bdf2dc3c88b92df01ba3": {
       "commence_time": "2026-12-16T01:15:00Z",
@@ -1435,7 +1435,7 @@
     "3c423eb32849c807946625f1a425c92f": {
       "commence_time": "2026-12-18T01:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-17T17:22:15Z",
+      "last_paid_check": "2026-12-17T17:37:19Z",
       "lines": {
         "draftkings": {
           "Devon Levi": {
@@ -21112,12 +21112,6 @@
     ]
   },
   "sent": {
-    "2846": {
-      "at": "2026-12-14T17:37:10Z",
-      "book": null,
-      "event_id": "bd20d3f4bacbceffcebb8afae3e454b3",
-      "goalie": "Scott Wedgewood"
-    },
     "2847": {
       "at": "2026-12-14T17:40:17Z",
       "book": null,
