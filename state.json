@@ -1773,46 +1773,6 @@
       "lines": {},
       "matchup": "Toronto Maple Leafs @ New Jersey Devils"
     },
-    "c7ed911153c1c0493da9e34be3a3e19e": {
-      "commence_time": "2026-12-15T00:45:00Z",
-      "h2h_sent": true,
-      "last_paid_check": "2026-12-15T00:19:10Z",
-      "lines": {
-        "draftkings": {
-          "Devon Levi": {
-            "over": 100,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA397586567%232404276463_13L42133Q1-1695742073Q20",
-            "point": 24.5,
-            "under": -135,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA397586567%232404276550_15L42133Q1731448625Q20"
-          },
-          "Jakub Dobes": {
-            "over": -130,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA397767221%232405327374_13L42133Q1-659212771Q20",
-            "point": 21.5,
-            "under": -105,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA397767221%232405327375_15L42133Q1888607062Q20"
-          }
-        },
-        "fanduel": {
-          "Devon Levi": {
-            "over": -112,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633961267&selectionId=74676067",
-            "point": 24.5,
-            "under": -118,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633961267&selectionId=74676066"
-          },
-          "Jakub Dobes": {
-            "over": 100,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633950384&selectionId=78840903",
-            "point": 22.5,
-            "under": -132,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633950384&selectionId=78840902"
-          }
-        }
-      },
-      "matchup": "Edmonton Oilers @ Montr\u00e9al Canadiens"
-    },
     "e3dbd05d08eea9108e6d86a0fc7a3846": {
       "commence_time": "2026-12-16T02:10:00Z",
       "h2h_sent": true,
