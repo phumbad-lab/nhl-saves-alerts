@@ -284,6 +284,7 @@
       "alt": {
         "DK": 21.5
       },
+      "done": true,
       "lines": {
         "FD": 20.5
       },
@@ -1055,6 +1056,10 @@
       "d": "2026-11-03",
       "r": "L"
     },
+    "eca1b2343384636713f0f0e21860024e|Joseph Woll": {
+      "d": "2026-12-16",
+      "r": "W"
+    },
     "edbb603c4a7ed77b892f7bba6dcef824|Casey DeSmith": {
       "d": "2026-11-15",
       "r": "W"
@@ -1129,7 +1134,7 @@
     }
   },
   "corrections_checked": "2026-12-16",
-  "credits_remaining": 16751,
+  "credits_remaining": 16750,
   "events": {
     "130069486e99bdf2dc3c88b92df01ba3": {
       "commence_time": "2026-12-16T01:15:00Z",
@@ -18509,6 +18514,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-17T03:17:14Z",
       "out_at": "2026-12-14T11:03:15Z",
       "player": {
         "first": "Jared",
@@ -20507,7 +20513,11 @@
     ]
   },
   "low_credit_warned": false,
-  "night_graded": {},
+  "night_graded": {
+    "2026-12-16": [
+      "eca1b2343384636713f0f0e21860024e|Joseph Woll"
+    ]
+  },
   "picks_channel": {
     "id": -1004494282683,
     "title": "TheSaveMan"
@@ -22927,7 +22937,7 @@
     ]
   },
   "skaters_VGK": {
-    "fetched": "2026-12-17T02:56:11Z",
+    "fetched": "2026-12-17T03:17:14Z",
     "value": [
       8475188,
       8475343,
