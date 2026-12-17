@@ -1166,7 +1166,7 @@
     }
   },
   "corrections_checked": "2026-12-17",
-  "credits_remaining": 16672,
+  "credits_remaining": 16669,
   "events": {
     "130069486e99bdf2dc3c88b92df01ba3": {
       "commence_time": "2026-12-16T01:15:00Z",
@@ -1421,7 +1421,7 @@
     "3b3e455113b3bc8dc82fb33d50601d10": {
       "commence_time": "2026-12-18T00:00:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-17T18:09:27Z",
+      "last_paid_check": "2026-12-17T18:25:14Z",
       "lines": {
         "draftkings": {
           "Dennis Hildeby": {
@@ -1464,9 +1464,16 @@
     "3c423eb32849c807946625f1a425c92f": {
       "commence_time": "2026-12-18T01:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-17T18:09:27Z",
+      "last_paid_check": "2026-12-17T18:25:14Z",
       "lines": {
         "draftkings": {
+          "Casey DeSmith": {
+            "over": -105,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA398493033%232408760153_13L42133Q1-1895367418Q20",
+            "point": 23.5,
+            "under": -125,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA398493033%232408760154_15L42133Q184490156Q20"
+          },
           "Devon Levi": {
             "over": -120,
             "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA398296152%232408718048_13L42133Q1-659212771Q20",
@@ -1476,11 +1483,18 @@
           }
         },
         "fanduel": {
+          "Casey DeSmith": {
+            "over": -104,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634988942&selectionId=69574675",
+            "point": 23.5,
+            "under": -125,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634988942&selectionId=69574674"
+          },
           "Devon Levi": {
-            "over": -110,
+            "over": -106,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634954082&selectionId=74676067",
             "point": 21.5,
-            "under": -120,
+            "under": -125,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634954082&selectionId=74676066"
           }
         }
@@ -1876,7 +1890,7 @@
     "c6153628c4406ad7018a23bf1708dc15": {
       "commence_time": "2026-12-18T00:40:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-17T18:09:27Z",
+      "last_paid_check": "2026-12-17T18:25:14Z",
       "lines": {
         "draftkings": {
           "Connor Hellebuyck": {
@@ -21634,6 +21648,12 @@
       "book": null,
       "event_id": "3bf64a67ae15fbffa53486b06dcd0ffc",
       "goalie": "Karel Vejmelka"
+    },
+    "3009": {
+      "at": "2026-12-17T18:25:14Z",
+      "book": null,
+      "event_id": "3c423eb32849c807946625f1a425c92f",
+      "goalie": "Casey DeSmith"
     }
   },
   "shot_stats": {
