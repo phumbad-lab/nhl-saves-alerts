@@ -1178,7 +1178,7 @@
     }
   },
   "corrections_checked": "2026-12-17",
-  "credits_remaining": 16661,
+  "credits_remaining": 16660,
   "events": {
     "130069486e99bdf2dc3c88b92df01ba3": {
       "commence_time": "2026-12-16T01:15:00Z",
@@ -1466,8 +1466,17 @@
     "3bf64a67ae15fbffa53486b06dcd0ffc": {
       "commence_time": "2026-12-18T02:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-17T18:33:15Z",
+      "last_paid_check": "2026-12-17T18:49:10Z",
       "lines": {
+        "draftkings": {
+          "Brandon Bussi": {
+            "over": -125,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA398497176%232408774882_13L42133Q1-598579072Q20",
+            "point": 22.5,
+            "under": -105,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA398497176%232408774883_15L42133Q1874096526Q20"
+          }
+        },
         "fanduel": {
           "Brandon Bussi": {
             "over": -102,
@@ -21690,6 +21699,12 @@
     "3012": {
       "at": "2026-12-17T18:33:15Z",
       "book": null,
+      "event_id": "3bf64a67ae15fbffa53486b06dcd0ffc",
+      "goalie": "Brandon Bussi"
+    },
+    "3013": {
+      "at": "2026-12-17T18:49:10Z",
+      "book": "DK",
       "event_id": "3bf64a67ae15fbffa53486b06dcd0ffc",
       "goalie": "Brandon Bussi"
     }
