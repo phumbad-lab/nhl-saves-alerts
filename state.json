@@ -1189,7 +1189,7 @@
     }
   },
   "corrections_checked": "2026-12-17",
-  "credits_remaining": 16567,
+  "credits_remaining": 16564,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -1378,7 +1378,7 @@
     "1ff4f5e390985f6c07a0829fa5ff616e": {
       "commence_time": "2026-12-18T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-17T23:15:24Z",
+      "last_paid_check": "2026-12-17T23:25:19Z",
       "lines": {
         "draftkings": {
           "Logan Thompson": {
@@ -1955,7 +1955,7 @@
     "bda63b60d7d323a16cece54a23287ede": {
       "commence_time": "2026-12-18T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-17T23:15:24Z",
+      "last_paid_check": "2026-12-17T23:25:19Z",
       "lines": {
         "draftkings": {
           "Jeremy Swayman": {
@@ -2094,7 +2094,7 @@
     "f36d84cfb242735cb3fb2b8cdf3befea": {
       "commence_time": "2026-12-18T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-17T23:15:24Z",
+      "last_paid_check": "2026-12-17T23:25:19Z",
       "lines": {
         "draftkings": {
           "Cam Talbot": {
@@ -19031,6 +19031,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-17T23:25:19Z",
       "out_at": "2026-12-14T11:03:15Z",
       "player": {
         "first": "Jared",
@@ -22867,7 +22868,7 @@
     ]
   },
   "skaters_BOS": {
-    "fetched": "2026-12-17T23:05:16Z",
+    "fetched": "2026-12-17T23:25:19Z",
     "value": [
       8476374,
       8476854,
@@ -22950,7 +22951,7 @@
     ]
   },
   "skaters_CGY": {
-    "fetched": "2026-12-17T23:05:16Z",
+    "fetched": "2026-12-17T23:25:19Z",
     "value": [
       8474150,
       8476456,
@@ -23289,7 +23290,7 @@
     ]
   },
   "skaters_SEA": {
-    "fetched": "2026-12-17T23:05:16Z",
+    "fetched": "2026-12-17T23:25:19Z",
     "value": [
       8474586,
       8476457,
@@ -23372,7 +23373,7 @@
     ]
   },
   "skaters_TBL": {
-    "fetched": "2026-12-17T23:05:16Z",
+    "fetched": "2026-12-17T23:25:19Z",
     "value": [
       8474151,
       8474590,
@@ -23431,7 +23432,7 @@
     ]
   },
   "skaters_UTA": {
-    "fetched": "2026-12-17T23:05:16Z",
+    "fetched": "2026-12-17T23:25:19Z",
     "value": [
       8475314,
       8476389,
@@ -23543,7 +23544,7 @@
     ]
   },
   "skaters_WSH": {
-    "fetched": "2026-12-17T23:05:16Z",
+    "fetched": "2026-12-17T23:25:19Z",
     "value": [
       8471214,
       8476432,
