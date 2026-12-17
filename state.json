@@ -18853,6 +18853,7 @@
     },
     "BOS:8477956": {
       "alerted": true,
+      "missing_since": "2026-12-17T19:35:18Z",
       "out_at": "2026-12-09T21:46:13Z",
       "player": {
         "first": "David",
