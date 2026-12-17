@@ -1190,7 +1190,7 @@
     }
   },
   "corrections_checked": "2026-12-17",
-  "credits_remaining": 16577,
+  "credits_remaining": 16575,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -1379,7 +1379,7 @@
     "1ff4f5e390985f6c07a0829fa5ff616e": {
       "commence_time": "2026-12-18T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-17T22:51:15Z",
+      "last_paid_check": "2026-12-17T23:07:12Z",
       "lines": {
         "draftkings": {
           "Logan Thompson": {
@@ -2095,7 +2095,7 @@
     "f36d84cfb242735cb3fb2b8cdf3befea": {
       "commence_time": "2026-12-18T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-17T22:51:15Z",
+      "last_paid_check": "2026-12-17T23:07:12Z",
       "lines": {
         "draftkings": {
           "Cam Talbot": {
@@ -19032,6 +19032,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-17T23:07:12Z",
       "out_at": "2026-12-14T11:03:15Z",
       "player": {
         "first": "Jared",
