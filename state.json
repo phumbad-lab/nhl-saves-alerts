@@ -1190,7 +1190,7 @@
     }
   },
   "corrections_checked": "2026-12-17",
-  "credits_remaining": 16579,
+  "credits_remaining": 16578,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -1956,24 +1956,31 @@
     "bda63b60d7d323a16cece54a23287ede": {
       "commence_time": "2026-12-18T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-17T22:46:11Z",
+      "last_paid_check": "2026-12-17T23:01:15Z",
       "lines": {
         "draftkings": {
           "Jeremy Swayman": {
-            "over": -110,
+            "over": -115,
             "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA398269581%232407680989_13L42133Q1-598579072Q20",
             "point": 22.5,
-            "under": -125,
+            "under": -120,
             "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA398269581%232407681043_15L42133Q1874096526Q20"
           }
         },
         "fanduel": {
           "Jeremy Swayman": {
-            "over": -120,
+            "over": -122,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634943308&selectionId=74879760",
             "point": 22.5,
-            "under": -110,
+            "under": -108,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634943308&selectionId=74879759"
+          },
+          "Joel Hofer": {
+            "over": -106,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635068637&selectionId=74882014",
+            "point": 23.5,
+            "under": -125,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635068637&selectionId=74882015"
           }
         }
       },
@@ -6218,7 +6225,7 @@
     ]
   },
   "gl_8476854": {
-    "fetched": "2026-12-17T12:00:29Z",
+    "fetched": "2026-12-17T23:01:15Z",
     "value": [
       "2026-09-29",
       "2026-10-02",
@@ -19025,6 +19032,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-17T23:01:15Z",
       "out_at": "2026-12-14T11:03:15Z",
       "player": {
         "first": "Jared",
@@ -21723,6 +21731,12 @@
       "book": null,
       "event_id": "3b3e455113b3bc8dc82fb33d50601d10",
       "goalie": "Dustin Wolf"
+    },
+    "3020": {
+      "at": "2026-12-17T23:01:15Z",
+      "book": null,
+      "event_id": "bda63b60d7d323a16cece54a23287ede",
+      "goalie": "Joel Hofer"
     }
   },
   "shot_stats": {
