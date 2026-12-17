@@ -1154,7 +1154,7 @@
     }
   },
   "corrections_checked": "2026-12-17",
-  "credits_remaining": 16729,
+  "credits_remaining": 16728,
   "events": {
     "130069486e99bdf2dc3c88b92df01ba3": {
       "commence_time": "2026-12-16T01:15:00Z",
@@ -1382,14 +1382,14 @@
     "3b3e455113b3bc8dc82fb33d50601d10": {
       "commence_time": "2026-12-18T00:00:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-17T15:50:18Z",
+      "last_paid_check": "2026-12-17T16:06:15Z",
       "lines": {
         "fanduel": {
           "Andrei Vasilevskiy": {
-            "over": -112,
+            "over": -114,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634940499&selectionId=74932792",
             "point": 23.5,
-            "under": -118,
+            "under": -114,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634940499&selectionId=74932793"
           }
         }
@@ -18697,6 +18697,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-17T16:06:15Z",
       "out_at": "2026-12-14T11:03:15Z",
       "player": {
         "first": "Jared",
