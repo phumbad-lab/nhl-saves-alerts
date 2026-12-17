@@ -1154,7 +1154,7 @@
     }
   },
   "corrections_checked": "2026-12-17",
-  "credits_remaining": 16732,
+  "credits_remaining": 16731,
   "events": {
     "130069486e99bdf2dc3c88b92df01ba3": {
       "commence_time": "2026-12-16T01:15:00Z",
@@ -1319,14 +1319,14 @@
     "1ff4f5e390985f6c07a0829fa5ff616e": {
       "commence_time": "2026-12-18T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-17T15:38:17Z",
+      "last_paid_check": "2026-12-17T15:54:10Z",
       "lines": {
         "fanduel": {
           "Logan Thompson": {
-            "over": -128,
+            "over": -130,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634937663&selectionId=75074479",
             "point": 22.5,
-            "under": -104,
+            "under": -102,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634937663&selectionId=75074478"
           }
         }
@@ -22469,7 +22469,7 @@
     ]
   },
   "skaters_BOS": {
-    "fetched": "2026-12-17T15:33:16Z",
+    "fetched": "2026-12-17T15:54:10Z",
     "value": [
       8476374,
       8476854,
@@ -22552,7 +22552,7 @@
     ]
   },
   "skaters_CGY": {
-    "fetched": "2026-12-17T15:33:16Z",
+    "fetched": "2026-12-17T15:54:10Z",
     "value": [
       8474150,
       8476456,
@@ -22892,7 +22892,7 @@
     ]
   },
   "skaters_SEA": {
-    "fetched": "2026-12-17T15:33:16Z",
+    "fetched": "2026-12-17T15:54:10Z",
     "value": [
       8474586,
       8476457,
@@ -22975,7 +22975,7 @@
     ]
   },
   "skaters_TBL": {
-    "fetched": "2026-12-17T15:33:16Z",
+    "fetched": "2026-12-17T15:54:10Z",
     "value": [
       8474151,
       8474590,
@@ -23034,7 +23034,7 @@
     ]
   },
   "skaters_UTA": {
-    "fetched": "2026-12-17T15:33:16Z",
+    "fetched": "2026-12-17T15:54:10Z",
     "value": [
       8475314,
       8476389,
@@ -23146,7 +23146,7 @@
     ]
   },
   "skaters_WSH": {
-    "fetched": "2026-12-17T15:33:16Z",
+    "fetched": "2026-12-17T15:54:10Z",
     "value": [
       8471214,
       8476432,
