@@ -1190,7 +1190,7 @@
     }
   },
   "corrections_checked": "2026-12-17",
-  "credits_remaining": 16592,
+  "credits_remaining": 16590,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -1470,7 +1470,7 @@
     "3b3e455113b3bc8dc82fb33d50601d10": {
       "commence_time": "2026-12-18T00:00:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-17T22:02:11Z",
+      "last_paid_check": "2026-12-17T22:17:24Z",
       "lines": {
         "draftkings": {
           "Dennis Hildeby": {
@@ -1975,7 +1975,7 @@
     "c6153628c4406ad7018a23bf1708dc15": {
       "commence_time": "2026-12-18T00:40:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-17T22:02:11Z",
+      "last_paid_check": "2026-12-17T22:17:24Z",
       "lines": {
         "draftkings": {
           "Connor Hellebuyck": {
