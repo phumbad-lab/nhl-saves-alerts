@@ -18667,7 +18667,7 @@
       "status": "OUT"
     },
     "VGK:8478109": {
-      "alerted": false,
+      "alerted": true,
       "out_at": "2026-12-17T02:56:11Z",
       "player": {
         "first": "Victor",
