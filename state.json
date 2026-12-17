@@ -1140,7 +1140,7 @@
     }
   },
   "corrections_checked": "2026-12-17",
-  "credits_remaining": 16715,
+  "credits_remaining": 16713,
   "events": {
     "130069486e99bdf2dc3c88b92df01ba3": {
       "commence_time": "2026-12-16T01:15:00Z",
@@ -1311,7 +1311,7 @@
     "1ff4f5e390985f6c07a0829fa5ff616e": {
       "commence_time": "2026-12-18T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-17T16:25:15Z",
+      "last_paid_check": "2026-12-17T16:40:16Z",
       "lines": {
         "fanduel": {
           "Logan Thompson": {
@@ -1868,14 +1868,23 @@
     "f36d84cfb242735cb3fb2b8cdf3befea": {
       "commence_time": "2026-12-18T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-17T16:25:15Z",
+      "last_paid_check": "2026-12-17T16:40:16Z",
       "lines": {
+        "draftkings": {
+          "Cam Talbot": {
+            "over": -115,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA398282987%232408693220_13L42133Q1-598579072Q20",
+            "point": 22.5,
+            "under": -115,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA398282987%232408693221_15L42133Q1874096526Q20"
+          }
+        },
         "fanduel": {
           "Cam Talbot": {
-            "over": -102,
+            "over": -110,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634950888&selectionId=74101477",
-            "point": 23.5,
-            "under": -130,
+            "point": 22.5,
+            "under": -120,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634950888&selectionId=74101478"
           }
         }
@@ -18780,7 +18789,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-17T16:39:16Z",
       "out_at": "2026-12-14T11:03:15Z",
       "player": {
         "first": "Jared",
@@ -21467,6 +21475,12 @@
       "book": "DK",
       "event_id": "c6153628c4406ad7018a23bf1708dc15",
       "goalie": "Connor Hellebuyck"
+    },
+    "2998": {
+      "at": "2026-12-17T16:40:16Z",
+      "book": "DK",
+      "event_id": "f36d84cfb242735cb3fb2b8cdf3befea",
+      "goalie": "Cam Talbot"
     }
   },
   "shot_stats": {
