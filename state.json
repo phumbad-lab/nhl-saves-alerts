@@ -1166,7 +1166,7 @@
     }
   },
   "corrections_checked": "2026-12-17",
-  "credits_remaining": 16674,
+  "credits_remaining": 16673,
   "events": {
     "130069486e99bdf2dc3c88b92df01ba3": {
       "commence_time": "2026-12-16T01:15:00Z",
@@ -1446,8 +1446,19 @@
     },
     "3bf64a67ae15fbffa53486b06dcd0ffc": {
       "commence_time": "2026-12-18T02:10:00Z",
-      "last_paid_check": null,
-      "lines": {},
+      "h2h_sent": true,
+      "last_paid_check": "2026-12-17T18:18:11Z",
+      "lines": {
+        "fanduel": {
+          "Karel Vejmelka": {
+            "over": -102,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634990642&selectionId=75028426",
+            "point": 27.5,
+            "under": -130,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634990642&selectionId=75028425"
+          }
+        }
+      },
       "matchup": "Carolina Hurricanes @ Utah Mammoth"
     },
     "3c423eb32849c807946625f1a425c92f": {
@@ -6596,7 +6607,7 @@
     ]
   },
   "gl_8479410": {
-    "fetched": "2026-12-17T12:00:29Z",
+    "fetched": "2026-12-17T18:18:11Z",
     "value": [
       "2026-10-01",
       "2026-10-03",
@@ -9739,6 +9750,39 @@
         "CAR",
         20,
         26
+      ]
+    ]
+  },
+  "h2h_CAR-UTA": {
+    "fetched": "2026-12-17T18:18:11Z",
+    "value": [
+      [
+        "2026-04-11",
+        "CAR",
+        "UTA",
+        29,
+        27
+      ],
+      [
+        "2026-01-29",
+        "UTA",
+        "CAR",
+        25,
+        33
+      ],
+      [
+        "2025-02-08",
+        "UTA",
+        "CAR",
+        39,
+        38
+      ],
+      [
+        "2024-11-13",
+        "CAR",
+        "UTA",
+        50,
+        21
       ]
     ]
   },
@@ -20918,7 +20962,7 @@
     ]
   },
   "roster_CAR": {
-    "fetched": "2026-12-15T15:46:10Z",
+    "fetched": "2026-12-17T18:18:11Z",
     "value": [
       "Brandon Bussi",
       "Pyotr Kochetkov"
@@ -21092,7 +21136,7 @@
     ]
   },
   "roster_UTA": {
-    "fetched": "2026-12-15T13:56:12Z",
+    "fetched": "2026-12-17T18:18:11Z",
     "value": [
       "Sebastian Cossa",
       "Karel Vejmelka"
@@ -21584,6 +21628,12 @@
       "book": "DK",
       "event_id": "3c423eb32849c807946625f1a425c92f",
       "goalie": "Devon Levi"
+    },
+    "3008": {
+      "at": "2026-12-17T18:18:11Z",
+      "book": null,
+      "event_id": "3bf64a67ae15fbffa53486b06dcd0ffc",
+      "goalie": "Karel Vejmelka"
     }
   },
   "shot_stats": {
