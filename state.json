@@ -1199,6 +1199,12 @@
       "lines": {},
       "matchup": "Anaheim Ducks @ Minnesota Wild"
     },
+    "0610068b49061396b19528ef8d03a7f7": {
+      "commence_time": "2026-12-19T20:40:00Z",
+      "last_paid_check": null,
+      "lines": {},
+      "matchup": "Utah Mammoth @ Edmonton Oilers"
+    },
     "13b9f369bd9bb3474c7e82785b930ab7": {
       "commence_time": "2026-12-18T18:10:00Z",
       "h2h_sent": true,
@@ -1312,6 +1318,12 @@
       "last_paid_check": null,
       "lines": {},
       "matchup": "Carolina Hurricanes @ Colorado Avalanche"
+    },
+    "36f0ad5c84d6bfd5e5d882cdab878c43": {
+      "commence_time": "2026-12-19T17:10:00Z",
+      "last_paid_check": null,
+      "lines": {},
+      "matchup": "Boston Bruins @ New Jersey Devils"
     },
     "3b3e455113b3bc8dc82fb33d50601d10": {
       "commence_time": "2026-12-18T00:12:00Z",
@@ -1592,6 +1604,12 @@
         }
       },
       "matchup": "Vancouver Canucks @ Anaheim Ducks"
+    },
+    "a4a55417717b7089683e992491c27877": {
+      "commence_time": "2026-12-19T18:10:00Z",
+      "last_paid_check": null,
+      "lines": {},
+      "matchup": "Calgary Flames @ Florida Panthers"
     },
     "b289a84fdbc16580d286c13f654abbbe": {
       "commence_time": "2026-12-19T00:40:00Z",
@@ -18736,6 +18754,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-18T16:05:18Z",
       "out_at": "2026-12-14T11:03:15Z",
       "player": {
         "first": "Jared",
