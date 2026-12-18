@@ -1225,7 +1225,7 @@
     }
   },
   "corrections_checked": "2026-12-18",
-  "credits_remaining": 16433,
+  "credits_remaining": 16432,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -1481,7 +1481,7 @@
     "2e9eff2d6cc2822eb69babaccee844b7": {
       "commence_time": "2026-12-19T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-18T20:59:15Z",
+      "last_paid_check": "2026-12-18T21:14:15Z",
       "lines": {
         "draftkings": {
           "Arturs Silovs": {
