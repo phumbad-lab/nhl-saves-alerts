@@ -1329,6 +1329,12 @@
       "lines": {},
       "matchup": "New York Islanders @ Vegas Golden Knights"
     },
+    "2718c7abe48af87a32158f117d72fc5f": {
+      "commence_time": "2026-12-20T00:10:00Z",
+      "last_paid_check": null,
+      "lines": {},
+      "matchup": "Dallas Stars @ Winnipeg Jets"
+    },
     "2a96bfba1ace40135964bb5556365fd4": {
       "commence_time": "2026-12-20T00:00:00Z",
       "last_paid_check": null,
@@ -1533,6 +1539,12 @@
       },
       "matchup": "New York Islanders @ Colorado Avalanche"
     },
+    "8b5e0f0f038018d3a7fa55c2e4ec1227": {
+      "commence_time": "2026-12-20T00:10:00Z",
+      "last_paid_check": null,
+      "lines": {},
+      "matchup": "Los Angeles Kings @ Columbus Blue Jackets"
+    },
     "8c681e403be2a64a5d683474c05c3487": {
       "commence_time": "2026-12-17T03:20:00Z",
       "h2h_sent": true,
@@ -1572,6 +1584,12 @@
         }
       },
       "matchup": "San Jose Sharks @ Vegas Golden Knights"
+    },
+    "8cd25497e7db938f5eb7557c5a4bcb10": {
+      "commence_time": "2026-12-20T00:10:00Z",
+      "last_paid_check": null,
+      "lines": {},
+      "matchup": "St Louis Blues @ Washington Capitals"
     },
     "9f389d3b654443ab556f79e892f6ae37": {
       "commence_time": "2026-12-18T00:10:00Z",
@@ -1698,6 +1716,12 @@
         }
       },
       "matchup": "Montr\u00e9al Canadiens @ Buffalo Sabres"
+    },
+    "ba7995c240b676a7ac8ac4db60d3b397": {
+      "commence_time": "2026-12-20T00:10:00Z",
+      "last_paid_check": null,
+      "lines": {},
+      "matchup": "Tampa Bay Lightning @ Toronto Maple Leafs"
     },
     "bda63b60d7d323a16cece54a23287ede": {
       "commence_time": "2026-12-18T00:15:00Z",
