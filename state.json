@@ -1191,7 +1191,7 @@
     }
   },
   "corrections_checked": "2026-12-18",
-  "credits_remaining": 16464,
+  "credits_remaining": 16463,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -21188,30 +21188,6 @@
     ]
   },
   "sent": {
-    "2913": {
-      "at": "2026-12-15T18:08:12Z",
-      "book": null,
-      "event_id": "604c77befce2ad3d059baeb4e53a3f6a",
-      "goalie": "Pyotr Kochetkov"
-    },
-    "2914": {
-      "at": "2026-12-15T18:08:12Z",
-      "book": null,
-      "event_id": "6a4e48c120817203a59cedb74fbf37ff",
-      "goalie": "Darcy Kuemper"
-    },
-    "2915": {
-      "at": "2026-12-15T18:08:12Z",
-      "book": "DK",
-      "event_id": "1d03c5fc611756bac357ee659a2bf1ed",
-      "goalie": "Stuart Skinner"
-    },
-    "2916": {
-      "at": "2026-12-15T18:08:12Z",
-      "book": null,
-      "event_id": "e3dbd05d08eea9108e6d86a0fc7a3846",
-      "goalie": "Ilya Sorokin"
-    },
     "2928": {
       "at": "2026-12-15T19:37:11Z",
       "book": "DK",
