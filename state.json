@@ -1197,46 +1197,6 @@
       "lines": {},
       "matchup": "Anaheim Ducks @ Minnesota Wild"
     },
-    "130069486e99bdf2dc3c88b92df01ba3": {
-      "commence_time": "2026-12-16T01:15:00Z",
-      "h2h_sent": true,
-      "last_paid_check": "2026-12-15T19:21:16Z",
-      "lines": {
-        "draftkings": {
-          "Anthony Stolarz": {
-            "over": -130,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA397889482%232406551418_13L42133Q1-1695742073Q20",
-            "point": 24.5,
-            "under": -105,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA397889482%232406551419_15L42133Q1731448625Q20"
-          },
-          "Jesper Wallstedt": {
-            "over": -105,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA397889410%232406301744_13L42133Q1-1895367418Q20",
-            "point": 23.5,
-            "under": -130,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA397889410%232406301745_15L42133Q184490156Q20"
-          }
-        },
-        "fanduel": {
-          "Anthony Stolarz": {
-            "over": -106,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634251274&selectionId=74842534",
-            "point": 25.5,
-            "under": -125,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634251274&selectionId=74842533"
-          },
-          "Jesper Wallstedt": {
-            "over": -102,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634195748&selectionId=78172460",
-            "point": 23.5,
-            "under": -130,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634195748&selectionId=78172459"
-          }
-        }
-      },
-      "matchup": "Toronto Maple Leafs @ Minnesota Wild"
-    },
     "13b9f369bd9bb3474c7e82785b930ab7": {
       "commence_time": "2026-12-18T18:10:00Z",
       "last_paid_check": null,
