@@ -19018,8 +19018,6 @@
     "PIT:8476483": {
       "alerted": false,
       "out_at": null,
-      "pending": "OUT",
-      "pending_since": "2026-12-18T18:36:22Z",
       "player": {
         "first": "Rickard",
         "gp": 94,
