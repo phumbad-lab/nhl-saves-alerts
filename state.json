@@ -19040,7 +19040,7 @@
       "status": "OUT"
     },
     "PIT:8476483": {
-      "alerted": false,
+      "alerted": true,
       "out_at": "2026-12-18T18:46:34Z",
       "player": {
         "first": "Rickard",
@@ -21182,14 +21182,14 @@
     ]
   },
   "roster_PIT": {
-    "fetched": "2026-12-17T15:55:14Z",
+    "fetched": "2026-12-18T18:52:28Z",
     "value": [
       "Sergei Murashov",
       "Arturs Silovs"
     ]
   },
   "roster_SEA": {
-    "fetched": "2026-12-17T16:25:15Z",
+    "fetched": "2026-12-18T18:52:28Z",
     "value": [
       "Joey Daccord",
       "Philipp Grubauer"
