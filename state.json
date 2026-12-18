@@ -103,6 +103,18 @@
       "start": "2026-12-18T00:10:00Z",
       "text": "Thompson (WSH) - DET@WSH 7:10PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.634937663&selectionId=75074479\u0004o22.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA398279784%232408426454_13L42133Q1-598579072Q20\u0004o22.5\u0005"
     },
+    "231cef77d1401706afff447bf9c025f5|Carter Hart": {
+      "alt": {
+        "FD": 21.5
+      },
+      "lines": {
+        "DK": 21.5
+      },
+      "mid": 709,
+      "side": "OVER",
+      "start": "2026-12-19T03:10:00Z",
+      "text": "Hart (VGK) - NYI@VGK 10:10PM\n\ud83d\udc49 in at DK \u0003https://sportsbook.draftkings.com/?outcomes=0QA398476068%232409385301_13L42133Q1-659212771Q20\u0004o21.5\u0005\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.635357186&selectionId=92390270\u0004o21.5\u0005"
+    },
     "2f982585216f41d72d1cdb65bc842f25|Pyotr Kochetkov": {
       "alt": {
         "DK": 24.5
@@ -23789,6 +23801,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088467,
+  "tg_offset": 69088468,
   "watch": {}
 }
