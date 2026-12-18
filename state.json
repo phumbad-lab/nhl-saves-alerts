@@ -1219,7 +1219,7 @@
     }
   },
   "corrections_checked": "2026-12-17",
-  "credits_remaining": 16519,
+  "credits_remaining": 16518,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -1229,8 +1229,19 @@
     },
     "13b9f369bd9bb3474c7e82785b930ab7": {
       "commence_time": "2026-12-18T18:10:00Z",
-      "last_paid_check": null,
-      "lines": {},
+      "h2h_sent": true,
+      "last_paid_check": "2026-12-18T10:12:13Z",
+      "lines": {
+        "fanduel": {
+          "Linus Ullmark": {
+            "over": -120,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635167616&selectionId=74880127",
+            "point": 19.5,
+            "under": -110,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635167616&selectionId=74880126"
+          }
+        }
+      },
       "matchup": "Chicago Blackhawks @ Ottawa Senators"
     },
     "19b2372529b3641ca0262710d1c9c7e0": {
@@ -5679,7 +5690,7 @@
     ]
   },
   "gl_8474141": {
-    "fetched": "2026-12-12T23:40:19Z",
+    "fetched": "2026-12-18T10:12:13Z",
     "value": [
       "2026-09-29",
       "2026-10-01",
@@ -6646,7 +6657,7 @@
     ]
   },
   "gl_8481524": {
-    "fetched": "2026-12-12T23:40:19Z",
+    "fetched": "2026-12-18T10:12:13Z",
     "value": [
       "2026-09-29",
       "2026-10-01",
@@ -6805,7 +6816,7 @@
     ]
   },
   "gl_8484144": {
-    "fetched": "2026-12-12T23:40:19Z",
+    "fetched": "2026-12-18T10:12:13Z",
     "value": [
       "2026-10-13",
       "2026-10-15",
@@ -11196,6 +11207,39 @@
         "NYR",
         32,
         30
+      ]
+    ]
+  },
+  "h2h_CHI-OTT": {
+    "fetched": "2026-12-18T10:12:13Z",
+    "value": [
+      [
+        "2025-12-20",
+        "CHI",
+        "OTT",
+        24,
+        40
+      ],
+      [
+        "2025-10-28",
+        "OTT",
+        "CHI",
+        24,
+        26
+      ],
+      [
+        "2025-04-15",
+        "CHI",
+        "OTT",
+        16,
+        37
+      ],
+      [
+        "2025-03-05",
+        "OTT",
+        "CHI",
+        26,
+        20
       ]
     ]
   },
@@ -18666,7 +18710,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-18T10:08:15Z",
       "out_at": "2026-12-14T11:03:15Z",
       "player": {
         "first": "Jared",
@@ -20689,7 +20732,7 @@
     ]
   },
   "roster_CHI": {
-    "fetched": "2026-12-12T15:42:10Z",
+    "fetched": "2026-12-18T10:12:13Z",
     "value": [
       "Drew Commesso",
       "Spencer Knight"
@@ -20785,7 +20828,7 @@
     ]
   },
   "roster_OTT": {
-    "fetched": "2026-12-14T17:03:18Z",
+    "fetched": "2026-12-18T10:12:13Z",
     "value": [
       "Samuel Ersson",
       "Linus Ullmark"
@@ -21364,6 +21407,12 @@
       "book": "FD",
       "event_id": "c6153628c4406ad7018a23bf1708dc15",
       "goalie": "Anthony Stolarz"
+    },
+    "3036": {
+      "at": "2026-12-18T10:12:13Z",
+      "book": null,
+      "event_id": "13b9f369bd9bb3474c7e82785b930ab7",
+      "goalie": "Linus Ullmark"
     }
   },
   "shot_stats": {
