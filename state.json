@@ -1191,7 +1191,7 @@
     }
   },
   "corrections_checked": "2026-12-18",
-  "credits_remaining": 16460,
+  "credits_remaining": 16459,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -1259,7 +1259,7 @@
     "19b2372529b3641ca0262710d1c9c7e0": {
       "commence_time": "2026-12-19T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-18T17:59:16Z",
+      "last_paid_check": "2026-12-18T18:14:19Z",
       "lines": {
         "draftkings": {
           "Joonas Korpisalo": {
@@ -1268,6 +1268,22 @@
             "point": 24.5,
             "under": -115,
             "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA398472357%232408694329_15L42133Q1731448625Q20"
+          }
+        },
+        "fanduel": {
+          "Joonas Korpisalo": {
+            "over": -106,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635314010&selectionId=74802630",
+            "point": 24.5,
+            "under": -125,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635314010&selectionId=74802628"
+          },
+          "Juuse Saros": {
+            "over": -125,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635309806&selectionId=74973972",
+            "point": 24.5,
+            "under": -106,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635309806&selectionId=74973971"
           }
         }
       },
@@ -6894,7 +6910,7 @@
     ]
   },
   "gl_8481604": {
-    "fetched": "2026-12-18T12:00:30Z",
+    "fetched": "2026-12-18T18:14:19Z",
     "value": [
       "2026-09-29",
       "2026-10-01",
@@ -21565,6 +21581,18 @@
       "book": null,
       "event_id": "0560a52a2b43f4c42160cde3fcf278ab",
       "goalie": "Ville Husso"
+    },
+    "3056": {
+      "at": "2026-12-18T18:14:19Z",
+      "book": null,
+      "event_id": "19b2372529b3641ca0262710d1c9c7e0",
+      "goalie": "Juuse Saros"
+    },
+    "3057": {
+      "at": "2026-12-18T18:14:19Z",
+      "book": "FD",
+      "event_id": "19b2372529b3641ca0262710d1c9c7e0",
+      "goalie": "Joonas Korpisalo"
     }
   },
   "shot_stats": {
