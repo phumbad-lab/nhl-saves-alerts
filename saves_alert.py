@@ -509,6 +509,40 @@ def fmt_h2h(h2h, ab, side=None):
     return lines
 
 
+def stats_from_log(state, now, saved):
+    """Dec 18: the NHL stats feed (api.nhle.com/stats/rest team/summary) started answering
+    400 'Unsupported request (SEASON)' on Dec 17, so team numbers froze at Dec 16 11:20 PM and
+    alerts showed stale L5 lines (DET's 22-shot game at WSH missing). Same numbers from the scores
+    feed game log we already keep: per-game shots for/against, overall and home/road. League save%
+    carries over from the last good copy (it barely moves)."""
+    abbrevs = cached(state, "team_abbrevs", now, timedelta(days=1), load_abbrevs) or {}
+    games = update_game_log(state, now)
+    ab_map = {ab: key for key, ab in abbrevs.items()}
+    acc = {}
+    for ds, away, home, a_sog, h_sog in games:
+        for team, sf, sa, at_home in ((away, a_sog, h_sog, False), (home, h_sog, a_sog, True)):
+            acc.setdefault(team, []).append((sf, sa, at_home))
+
+    def summ(rows):
+        return {"sf": sum(r[0] for r in rows) / len(rows), "sa": sum(r[1] for r in rows) / len(rows),
+                "gp": len(rows)} if rows else None
+    teams = {}
+    for team, rows in acc.items():
+        key = ab_map.get(team)
+        if not key:
+            continue
+        t = summ(rows)
+        t["home"], t["road"] = summ([r for r in rows if r[2]]), summ([r for r in rows if not r[2]])
+        teams[key] = t
+    if len(teams) < 20:
+        return None
+    raw = {k: {"sf": t["sf"], "sa": t["sa"]} for k, t in teams.items()}
+    return {"fetched": iso(now), "season": season_id(now), "teams": teams, "raw": raw,
+            "avg_shots": round(sum(t["sf"] for t in teams.values()) / len(teams), 2),
+            "save_pct": (saved or {}).get("save_pct", 0.885), "version": STATS_VERSION,
+            "source": "game_log"}
+
+
 def get_shot_stats(state, now):
     saved = state.get("shot_stats")
     if saved and now - parse_iso(saved["fetched"]) < STATS_REFRESH \
@@ -516,9 +550,15 @@ def get_shot_stats(state, now):
         return saved
     try:
         fresh = fetch_shot_stats(now)
-    except Exception as e:  # network hiccup: fall back to the last good copy
-        print(f"Couldn't load NHL team stats ({e}); using last saved copy if any.")
-        return saved
+    except Exception as e:  # NHL stats feed down or changed: rebuild from our own game log
+        print(f"Couldn't load NHL team stats ({e}); rebuilding from the scores-feed game log.")
+        try:
+            fresh = stats_from_log(state, now, saved)
+        except Exception as e2:
+            print(f"Couldn't rebuild stats from the game log ({e2}); using last saved copy.")
+            fresh = None
+        if not fresh:
+            return saved
     if fresh and OPPONENT_ADJUST:
         try:
             abbrevs = cached(state, "team_abbrevs", now, timedelta(days=1), load_abbrevs) or {}

@@ -133,6 +133,7 @@ INJ: Marchand LW (FLA) 2.6 SOG/g (1) · SF w/ 30.5 (2), w/o 25.3 (3)
 - Longer term: injury stage 3 (math), recent form (once ~8–10 GP), game script/moneyline, line-move alerts, best parlay pair, friend via Telegram group, letting H2H nudge expected saves.
 
 ## Known limits
+- **NHL stats feed broke Dec 17 (owner Dec 18: Woll alert's DET L5 For missed DET's game at WSH):** `api.nhle.com/stats/rest/en/team/summary` started answering 400 `Unsupported request (SEASON)` (also `(SORT)` with the website's own params) around Dec 17 4 AM UTC, so `get_shot_stats()` kept the Dec 16 11:20 PM copy and the game log (only refreshed with the stats) stopped at Dec 15. Fix: `stats_from_log()` rebuilds the team numbers (per-game shots for/against, home/road, raw ranks) from the scores-feed game log when the stats feed fails; league save% carries over from the last good copy; marked `source: game_log`. Raw DET numbers matched the NHL feed within ~0.1. If the stats feed comes back, it's used again automatically.
 - The Odds API sometimes lacks the saves market for a game the books have posted (FLA@CBJ Oct 13: DK had shots/points props but no saves in the feed). Workaround: `line` command.
 - Late-posted goalies can still be missed if a book posts after the last check (Talbot Oct 9, Bussi Oct 10 never appeared in the feed).
 - Alerts depend on The Odds API carrying the market for that goalie.
