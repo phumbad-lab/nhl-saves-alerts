@@ -1191,7 +1191,7 @@
     }
   },
   "corrections_checked": "2026-12-18",
-  "credits_remaining": 16483,
+  "credits_remaining": 16482,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -1625,23 +1625,23 @@
     "b289a84fdbc16580d286c13f654abbbe": {
       "commence_time": "2026-12-19T00:40:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-18T16:38:26Z",
+      "last_paid_check": "2026-12-18T16:54:16Z",
       "lines": {
         "draftkings": {
           "Colten Ellis": {
-            "over": -105,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA398473640%232409586700_13L42133Q1-1695742073Q20",
-            "point": 24.5,
-            "under": -130,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA398473640%232409586701_15L42133Q1731448625Q20"
+            "over": -130,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA398473640%232409631068_13L42133Q1-1895367418Q20",
+            "point": 23.5,
+            "under": -105,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA398473640%232409631069_15L42133Q184490156Q20"
           }
         },
         "fanduel": {
           "Colten Ellis": {
-            "over": -125,
+            "over": -122,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635262685&selectionId=90265835",
             "point": 23.5,
-            "under": -106,
+            "under": -108,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635262685&selectionId=90265834"
           }
         }
@@ -18798,6 +18798,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-18T16:54:16Z",
       "out_at": "2026-12-14T11:03:15Z",
       "player": {
         "first": "Jared",
