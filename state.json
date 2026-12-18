@@ -1191,12 +1191,23 @@
     }
   },
   "corrections_checked": "2026-12-18",
-  "credits_remaining": 16470,
+  "credits_remaining": 16469,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
-      "last_paid_check": null,
-      "lines": {},
+      "h2h_sent": true,
+      "last_paid_check": "2026-12-18T17:57:17Z",
+      "lines": {
+        "fanduel": {
+          "Ville Husso": {
+            "over": -104,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635308410&selectionId=74880559",
+            "point": 24.5,
+            "under": -128,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635308410&selectionId=74880558"
+          }
+        }
+      },
       "matchup": "Anaheim Ducks @ Minnesota Wild"
     },
     "0610068b49061396b19528ef8d03a7f7": {
@@ -7294,8 +7305,15 @@
     ]
   },
   "h2h_ANA-MIN": {
-    "fetched": "2026-12-01T18:53:10Z",
+    "fetched": "2026-12-18T17:57:17Z",
     "value": [
+      [
+        "2026-12-01",
+        "MIN",
+        "ANA",
+        29,
+        26
+      ],
       [
         "2026-04-14",
         "ANA",
@@ -7316,13 +7334,6 @@
         "MIN",
         28,
         30
-      ],
-      [
-        "2025-04-15",
-        "ANA",
-        "MIN",
-        29,
-        40
       ]
     ]
   },
@@ -20938,7 +20949,7 @@
     "title": "TheSaveMan"
   },
   "roster_ANA": {
-    "fetched": "2026-12-16T18:09:10Z",
+    "fetched": "2026-12-18T17:57:17Z",
     "value": [
       "Lukas Dostal",
       "Ville Husso"
@@ -21034,7 +21045,7 @@
     ]
   },
   "roster_MIN": {
-    "fetched": "2026-12-15T13:49:10Z",
+    "fetched": "2026-12-18T17:57:17Z",
     "value": [
       "Filip Gustavsson",
       "Jesper Wallstedt"
@@ -21542,6 +21553,12 @@
       "book": "DK",
       "event_id": "2f982585216f41d72d1cdb65bc842f25",
       "goalie": "Scott Wedgewood"
+    },
+    "3055": {
+      "at": "2026-12-18T17:57:17Z",
+      "book": null,
+      "event_id": "0560a52a2b43f4c42160cde3fcf278ab",
+      "goalie": "Ville Husso"
     }
   },
   "shot_stats": {
