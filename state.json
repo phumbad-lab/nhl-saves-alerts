@@ -1191,7 +1191,7 @@
     }
   },
   "corrections_checked": "2026-12-18",
-  "credits_remaining": 16474,
+  "credits_remaining": 16473,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -1326,8 +1326,19 @@
     },
     "2f982585216f41d72d1cdb65bc842f25": {
       "commence_time": "2026-12-19T02:10:00Z",
-      "last_paid_check": null,
-      "lines": {},
+      "h2h_sent": true,
+      "last_paid_check": "2026-12-18T17:40:19Z",
+      "lines": {
+        "fanduel": {
+          "Scott Wedgewood": {
+            "over": -130,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635305393&selectionId=74880670",
+            "point": 26.5,
+            "under": -102,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635305393&selectionId=74880668"
+          }
+        }
+      },
       "matchup": "Carolina Hurricanes @ Colorado Avalanche"
     },
     "36f0ad5c84d6bfd5e5d882cdab878c43": {
@@ -9283,6 +9294,39 @@
         "CAR",
         20,
         27
+      ]
+    ]
+  },
+  "h2h_CAR-COL": {
+    "fetched": "2026-12-18T17:40:19Z",
+    "value": [
+      [
+        "2026-01-03",
+        "COL",
+        "CAR",
+        34,
+        28
+      ],
+      [
+        "2025-10-23",
+        "CAR",
+        "COL",
+        31,
+        48
+      ],
+      [
+        "2024-12-05",
+        "COL",
+        "CAR",
+        19,
+        35
+      ],
+      [
+        "2024-11-09",
+        "CAR",
+        "COL",
+        31,
+        29
       ]
     ]
   },
@@ -20907,7 +20951,7 @@
     ]
   },
   "roster_CAR": {
-    "fetched": "2026-12-17T18:18:11Z",
+    "fetched": "2026-12-18T17:40:19Z",
     "value": [
       "Brandon Bussi",
       "Pyotr Kochetkov"
@@ -20935,7 +20979,7 @@
     ]
   },
   "roster_COL": {
-    "fetched": "2026-12-16T17:31:17Z",
+    "fetched": "2026-12-18T17:40:19Z",
     "value": [
       "Mackenzie Blackwood",
       "Ilya Nabokov",
@@ -21507,6 +21551,12 @@
       "book": "DK",
       "event_id": "b289a84fdbc16580d286c13f654abbbe",
       "goalie": "Jakub Dobes"
+    },
+    "3053": {
+      "at": "2026-12-18T17:40:19Z",
+      "book": null,
+      "event_id": "2f982585216f41d72d1cdb65bc842f25",
+      "goalie": "Scott Wedgewood"
     }
   },
   "shot_stats": {
