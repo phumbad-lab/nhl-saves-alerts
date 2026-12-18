@@ -127,6 +127,18 @@
       "start": "2026-12-19T03:10:00Z",
       "text": "Hart (VGK) - NYI@VGK 10:10PM\n\ud83d\udc49 in at DK \u0003https://sportsbook.draftkings.com/?outcomes=0QA398476068%232409385301_13L42133Q1-659212771Q20\u0004o21.5\u0005\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.635357186&selectionId=92390270\u0004o21.5\u0005"
     },
+    "2e9eff2d6cc2822eb69babaccee844b7|Arturs Silovs": {
+      "alt": {
+        "DK": 22.5
+      },
+      "lines": {
+        "FD": 21.5
+      },
+      "mid": 711,
+      "side": "OVER",
+      "start": "2026-12-19T00:10:00Z",
+      "text": "Silovs (PIT) - SEA@PIT 7:10PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.635380016&selectionId=74843679\u0004o21.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA398474795%232409782611_13L42133Q1-598579072Q20\u0004o22.5\u0005"
+    },
     "2f982585216f41d72d1cdb65bc842f25|Pyotr Kochetkov": {
       "alt": {
         "DK": 24.5
@@ -23846,6 +23858,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088469,
+  "tg_offset": 69088470,
   "watch": {}
 }
