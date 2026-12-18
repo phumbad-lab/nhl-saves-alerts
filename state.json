@@ -90,6 +90,18 @@
       "start": "2026-12-16T00:10:00Z",
       "text": "Luukkonen (BUF) - CGY@BUF 7:10PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.634197047&selectionId=77455873\u0004u24.5\u0005"
     },
+    "1c55164f2393b8fafa0c786b7a6065c6|Daniil Tarasov": {
+      "alt": {
+        "DK": 22.5
+      },
+      "lines": {
+        "FD": 22.5
+      },
+      "mid": 710,
+      "side": "UNDER",
+      "start": "2026-12-19T00:10:00Z",
+      "text": "Tarasov (DET) - DET@PHI 7:10PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.635328039&selectionId=74979848\u0004u22.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA398472769%232409744222_15L42133Q1874096526Q20\u0004u22.5\u0005"
+    },
     "1ff4f5e390985f6c07a0829fa5ff616e|Logan Thompson": {
       "alt": {
         "DK": 22.5
@@ -23801,6 +23813,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088468,
+  "tg_offset": 69088469,
   "watch": {}
 }
