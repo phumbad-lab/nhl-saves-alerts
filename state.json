@@ -1177,7 +1177,7 @@
     }
   },
   "corrections_checked": "2026-12-18",
-  "credits_remaining": 16497,
+  "credits_remaining": 16496,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -1188,8 +1188,17 @@
     "13b9f369bd9bb3474c7e82785b930ab7": {
       "commence_time": "2026-12-18T18:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-18T14:22:16Z",
+      "last_paid_check": "2026-12-18T14:38:16Z",
       "lines": {
+        "draftkings": {
+          "Linus Ullmark": {
+            "over": -110,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA398463923%232409335044_13L42133Q1980555505Q20",
+            "point": 19.5,
+            "under": -125,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA398463923%232409335045_15L42133Q1-767247327Q20"
+          }
+        },
         "fanduel": {
           "Drew Commesso": {
             "over": -130,
@@ -21345,6 +21354,12 @@
       "book": null,
       "event_id": "13b9f369bd9bb3474c7e82785b930ab7",
       "goalie": "Drew Commesso"
+    },
+    "3044": {
+      "at": "2026-12-18T14:38:16Z",
+      "book": "DK",
+      "event_id": "13b9f369bd9bb3474c7e82785b930ab7",
+      "goalie": "Linus Ullmark"
     }
   },
   "shot_stats": {
