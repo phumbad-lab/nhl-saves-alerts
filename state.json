@@ -1191,7 +1191,7 @@
     }
   },
   "corrections_checked": "2026-12-18",
-  "credits_remaining": 16486,
+  "credits_remaining": 16485,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -1614,7 +1614,7 @@
     "b289a84fdbc16580d286c13f654abbbe": {
       "commence_time": "2026-12-19T00:40:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-18T16:23:17Z",
+      "last_paid_check": "2026-12-18T16:38:26Z",
       "lines": {
         "draftkings": {
           "Colten Ellis": {
@@ -18754,6 +18754,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-18T16:38:26Z",
       "out_at": "2026-12-14T11:03:15Z",
       "player": {
         "first": "Jared",
