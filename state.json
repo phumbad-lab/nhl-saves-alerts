@@ -1191,7 +1191,7 @@
     }
   },
   "corrections_checked": "2026-12-18",
-  "credits_remaining": 16454,
+  "credits_remaining": 16453,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -1375,18 +1375,25 @@
     "2f982585216f41d72d1cdb65bc842f25": {
       "commence_time": "2026-12-19T02:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-18T18:26:17Z",
+      "last_paid_check": "2026-12-18T18:42:15Z",
       "lines": {
         "draftkings": {
           "Scott Wedgewood": {
-            "over": -125,
+            "over": -110,
             "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA398475817%232408801574_13L42133Q11884129982Q20",
             "point": 27.5,
-            "under": -110,
+            "under": -120,
             "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA398475817%232408801575_15L42133Q1-941301704Q20"
           }
         },
         "fanduel": {
+          "Pyotr Kochetkov": {
+            "over": -104,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635324335&selectionId=75074342",
+            "point": 25.5,
+            "under": -128,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635324335&selectionId=75074343"
+          },
           "Scott Wedgewood": {
             "over": -102,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635305393&selectionId=74880670",
@@ -6192,7 +6199,7 @@
     ]
   },
   "gl_8477492": {
-    "fetched": "2026-12-18T12:00:30Z",
+    "fetched": "2026-12-18T18:42:15Z",
     "value": [
       "2026-09-30",
       "2026-10-03",
@@ -21610,6 +21617,12 @@
       "book": "FD",
       "event_id": "1c55164f2393b8fafa0c786b7a6065c6",
       "goalie": "Joseph Woll"
+    },
+    "3059": {
+      "at": "2026-12-18T18:42:15Z",
+      "book": null,
+      "event_id": "2f982585216f41d72d1cdb65bc842f25",
+      "goalie": "Pyotr Kochetkov"
     }
   },
   "shot_stats": {
