@@ -18859,7 +18859,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-18T00:25:16Z",
       "out_at": "2026-12-14T11:03:15Z",
       "player": {
         "first": "Jared",
@@ -18894,6 +18893,7 @@
     },
     "UTA:8479410": {
       "alerted": true,
+      "missing_since": "2026-12-18T00:26:14Z",
       "out_at": "2026-11-30T18:42:16Z",
       "player": {
         "first": "Mikhail",
