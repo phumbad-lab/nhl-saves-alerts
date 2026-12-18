@@ -18728,6 +18728,7 @@
     },
     "BOS:8479325": {
       "alerted": false,
+      "missing_since": "2026-12-18T17:38:15Z",
       "out_at": null,
       "player": {
         "first": "Charlie",
