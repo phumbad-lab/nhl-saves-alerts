@@ -1191,7 +1191,7 @@
     }
   },
   "corrections_checked": "2026-12-18",
-  "credits_remaining": 16476,
+  "credits_remaining": 16475,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -1248,7 +1248,7 @@
     "19b2372529b3641ca0262710d1c9c7e0": {
       "commence_time": "2026-12-19T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-18T17:12:28Z",
+      "last_paid_check": "2026-12-18T17:28:25Z",
       "lines": {
         "draftkings": {
           "Joonas Korpisalo": {
