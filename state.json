@@ -1219,7 +1219,7 @@
     }
   },
   "corrections_checked": "2026-12-17",
-  "credits_remaining": 16518,
+  "credits_remaining": 16517,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -1230,7 +1230,7 @@
     "13b9f369bd9bb3474c7e82785b930ab7": {
       "commence_time": "2026-12-18T18:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-18T10:12:13Z",
+      "last_paid_check": "2026-12-18T10:27:16Z",
       "lines": {
         "fanduel": {
           "Linus Ullmark": {
@@ -18710,6 +18710,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-18T10:27:16Z",
       "out_at": "2026-12-14T11:03:15Z",
       "player": {
         "first": "Jared",
