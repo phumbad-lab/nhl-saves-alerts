@@ -1255,46 +1255,6 @@
       "lines": {},
       "matchup": "Detroit Red Wings @ Philadelphia Flyers"
     },
-    "1d03c5fc611756bac357ee659a2bf1ed": {
-      "commence_time": "2026-12-16T01:10:00Z",
-      "h2h_sent": true,
-      "last_paid_check": "2026-12-15T19:21:16Z",
-      "lines": {
-        "draftkings": {
-          "Joel Hofer": {
-            "over": -120,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA397850758%232406464642_13L42133Q1-1895367418Q20",
-            "point": 23.5,
-            "under": -115,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA397850758%232406464643_15L42133Q184490156Q20"
-          },
-          "Stuart Skinner": {
-            "over": -125,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA397851001%232406497959_13L42133Q1-598579072Q20",
-            "point": 22.5,
-            "under": -110,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA397851001%232406497960_15L42133Q1874096526Q20"
-          }
-        },
-        "fanduel": {
-          "Joel Hofer": {
-            "over": -130,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634245407&selectionId=74882014",
-            "point": 23.5,
-            "under": -102,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634245407&selectionId=74882015"
-          },
-          "Stuart Skinner": {
-            "over": -118,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634268150&selectionId=74079397",
-            "point": 22.5,
-            "under": -112,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634268150&selectionId=74079396"
-          }
-        }
-      },
-      "matchup": "Winnipeg Jets @ St Louis Blues"
-    },
     "1ff4f5e390985f6c07a0829fa5ff616e": {
       "commence_time": "2026-12-18T00:10:00Z",
       "h2h_sent": true,
@@ -1505,46 +1465,6 @@
         }
       },
       "matchup": "New York Islanders @ Colorado Avalanche"
-    },
-    "7420ee046067516712007d7236f11e93": {
-      "commence_time": "2026-12-16T01:10:00Z",
-      "h2h_sent": true,
-      "last_paid_check": "2026-12-15T19:21:16Z",
-      "lines": {
-        "draftkings": {
-          "Juuse Saros": {
-            "over": -130,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA397827590%232405631749_13L42133Q1-1959470774Q20",
-            "point": 20.5,
-            "under": -105,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA397827590%232405631765_15L42133Q1-1449474Q20"
-          },
-          "Philipp Grubauer": {
-            "over": -110,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA397827741%232406123501_13L42133Q1-389637312Q20",
-            "point": 25.5,
-            "under": -125,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA397827741%232406123502_15L42133Q1458571637Q20"
-          }
-        },
-        "fanduel": {
-          "Juuse Saros": {
-            "over": -114,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634246259&selectionId=74973972",
-            "point": 21.5,
-            "under": -114,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634246259&selectionId=74973971"
-          },
-          "Philipp Grubauer": {
-            "over": -128,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634271573&selectionId=74802625",
-            "point": 24.5,
-            "under": -104,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634271573&selectionId=74802624"
-          }
-        }
-      },
-      "matchup": "Seattle Kraken @ Nashville Predators"
     },
     "87892bead4d633eba4f3d36524f1e420": {
       "commence_time": "2026-12-16T02:50:00Z",
