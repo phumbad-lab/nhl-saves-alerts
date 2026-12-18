@@ -19167,24 +19167,6 @@
       "seen": "2026-12-18T02:36:13Z",
       "status": "OUT"
     },
-    "SEA:8477955": {
-      "alerted": true,
-      "missing_since": "2026-12-18T19:19:13Z",
-      "out_at": "2026-12-14T11:03:15Z",
-      "player": {
-        "first": "Jared",
-        "gp": 63,
-        "id": 8477955,
-        "last": "McCann",
-        "pos": "L",
-        "role": "shooter",
-        "shots": 145,
-        "sog": 2.3,
-        "toi": 16.4
-      },
-      "seen": "2026-12-14T11:03:15Z",
-      "status": "OUT"
-    },
     "TBL:8479542": {
       "alerted": true,
       "out_at": "2026-12-05T16:21:10Z",
