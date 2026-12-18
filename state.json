@@ -19324,7 +19324,6 @@
     },
     "PIT:8471215": {
       "alerted": false,
-      "missing_since": "2026-12-18T23:38:13Z",
       "out_at": "2026-12-18T23:37:16Z",
       "player": {
         "first": "Evgeni",
@@ -23502,7 +23501,7 @@
     ]
   },
   "skaters_PIT": {
-    "fetched": "2026-12-18T23:19:14Z",
+    "fetched": "2026-12-18T23:39:23Z",
     "value": [
       8471215,
       8471675,
