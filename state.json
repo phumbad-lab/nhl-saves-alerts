@@ -1,5 +1,17 @@
 {
   "channel_posts": {
+    "0560a52a2b43f4c42160cde3fcf278ab|Filip Gustavsson": {
+      "alt": {
+        "DK": 22.5
+      },
+      "lines": {
+        "FD": 22.5
+      },
+      "mid": 708,
+      "side": "OVER",
+      "start": "2026-12-19T01:10:00Z",
+      "text": "Gustavsson (MIN) - ANA@MIN 8:10PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.635322306&selectionId=74880672\u0004o22.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA398488230%232409347370_13L42133Q1-598579072Q20\u0004o22.5\u0005"
+    },
     "130069486e99bdf2dc3c88b92df01ba3|Anthony Stolarz": {
       "alt": {
         "FD": 25.5
@@ -23777,6 +23789,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088466,
+  "tg_offset": 69088467,
   "watch": {}
 }
