@@ -1189,7 +1189,7 @@
     }
   },
   "corrections_checked": "2026-12-17",
-  "credits_remaining": 16536,
+  "credits_remaining": 16534,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -1788,7 +1788,7 @@
     "c6153628c4406ad7018a23bf1708dc15": {
       "commence_time": "2026-12-18T00:40:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-18T00:13:13Z",
+      "last_paid_check": "2026-12-18T00:14:14Z",
       "lines": {
         "draftkings": {
           "Connor Hellebuyck": {
@@ -18859,24 +18859,6 @@
       },
       "seen": "2026-12-14T11:03:15Z",
       "status": "OUT"
-    },
-    "TBL:8476453": {
-      "alerted": true,
-      "missing_since": "2026-12-17T23:43:31Z",
-      "out_at": "2026-12-15T16:12:12Z",
-      "player": {
-        "first": "Nikita",
-        "gp": 102,
-        "id": 8476453,
-        "last": "Kucherov",
-        "pos": "R",
-        "role": "shooter",
-        "shots": 307,
-        "sog": 3.0,
-        "toi": 20.4
-      },
-      "seen": "2026-11-29T02:15:17Z",
-      "status": "DTD"
     },
     "TBL:8479542": {
       "alerted": true,
