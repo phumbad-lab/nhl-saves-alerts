@@ -1191,7 +1191,7 @@
     }
   },
   "corrections_checked": "2026-12-18",
-  "credits_remaining": 16487,
+  "credits_remaining": 16486,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -1254,7 +1254,7 @@
     "1c55164f2393b8fafa0c786b7a6065c6": {
       "commence_time": "2026-12-19T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-18T16:19:15Z",
+      "last_paid_check": "2026-12-18T16:34:27Z",
       "lines": {
         "draftkings": {
           "Joseph Woll": {
@@ -20957,12 +20957,6 @@
     ]
   },
   "sent": {
-    "2889": {
-      "at": "2026-12-15T16:34:13Z",
-      "book": "DK",
-      "event_id": "163f3d9c74e7bf5c3fdb08bbd93ce315",
-      "goalie": "Connor Hellebuyck"
-    },
     "2890": {
       "at": "2026-12-15T16:37:11Z",
       "book": null,
