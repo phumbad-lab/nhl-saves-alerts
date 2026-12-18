@@ -1215,7 +1215,7 @@
     }
   },
   "corrections_checked": "2026-12-18",
-  "credits_remaining": 16440,
+  "credits_remaining": 16438,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -1419,9 +1419,16 @@
     "231cef77d1401706afff447bf9c025f5": {
       "commence_time": "2026-12-19T03:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-18T19:41:15Z",
+      "last_paid_check": "2026-12-18T19:57:32Z",
       "lines": {
         "draftkings": {
+          "Carter Hart": {
+            "over": -125,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA398476068%232409385393_13L42133Q1-598579072Q20",
+            "point": 22.5,
+            "under": -110,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA398476068%232409385394_15L42133Q1874096526Q20"
+          },
           "Ilya Sorokin": {
             "over": -110,
             "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA398476078%232409643012_13L42133Q1-389637312Q20",
@@ -1431,6 +1438,13 @@
           }
         },
         "fanduel": {
+          "Carter Hart": {
+            "over": 100,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635357186&selectionId=92390270",
+            "point": 22.5,
+            "under": -132,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635357186&selectionId=92390272"
+          },
           "Ilya Sorokin": {
             "over": 100,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635330683&selectionId=75039652",
@@ -21780,6 +21794,12 @@
       "book": "DK",
       "event_id": "1c55164f2393b8fafa0c786b7a6065c6",
       "goalie": "Daniil Tarasov"
+    },
+    "3073": {
+      "at": "2026-12-18T19:57:32Z",
+      "book": null,
+      "event_id": "231cef77d1401706afff447bf9c025f5",
+      "goalie": "Carter Hart"
     }
   },
   "shot_stats": {
