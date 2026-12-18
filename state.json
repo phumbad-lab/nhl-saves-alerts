@@ -1203,7 +1203,7 @@
     }
   },
   "corrections_checked": "2026-12-18",
-  "credits_remaining": 16447,
+  "credits_remaining": 16446,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -1278,7 +1278,7 @@
     "19b2372529b3641ca0262710d1c9c7e0": {
       "commence_time": "2026-12-19T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-18T18:46:34Z",
+      "last_paid_check": "2026-12-18T19:02:37Z",
       "lines": {
         "draftkings": {
           "Joonas Korpisalo": {
@@ -1287,6 +1287,13 @@
             "point": 24.5,
             "under": -115,
             "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA398472357%232408694329_15L42133Q1731448625Q20"
+          },
+          "Juuse Saros": {
+            "over": -130,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA398472439%232408694461_13L42133Q1-1695742073Q20",
+            "point": 24.5,
+            "under": -105,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA398472439%232408694508_15L42133Q1731448625Q20"
           }
         },
         "fanduel": {
@@ -21722,6 +21729,12 @@
       "book": "DK",
       "event_id": "2f982585216f41d72d1cdb65bc842f25",
       "goalie": "Pyotr Kochetkov"
+    },
+    "3066": {
+      "at": "2026-12-18T19:02:37Z",
+      "book": "DK",
+      "event_id": "19b2372529b3641ca0262710d1c9c7e0",
+      "goalie": "Juuse Saros"
     }
   },
   "shot_stats": {
