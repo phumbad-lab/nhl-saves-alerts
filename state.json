@@ -1191,7 +1191,7 @@
     }
   },
   "corrections_checked": "2026-12-18",
-  "credits_remaining": 16485,
+  "credits_remaining": 16484,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -1247,8 +1247,19 @@
     },
     "19b2372529b3641ca0262710d1c9c7e0": {
       "commence_time": "2026-12-19T00:10:00Z",
-      "last_paid_check": null,
-      "lines": {},
+      "h2h_sent": true,
+      "last_paid_check": "2026-12-18T16:42:14Z",
+      "lines": {
+        "draftkings": {
+          "Joonas Korpisalo": {
+            "over": -120,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA398472357%232408694267_13L42133Q1-1695742073Q20",
+            "point": 24.5,
+            "under": -115,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA398472357%232408694329_15L42133Q1731448625Q20"
+          }
+        }
+      },
       "matchup": "Nashville Predators @ New York Rangers"
     },
     "1c55164f2393b8fafa0c786b7a6065c6": {
@@ -15940,6 +15951,39 @@
       ]
     ]
   },
+  "h2h_NSH-NYR": {
+    "fetched": "2026-12-18T16:42:14Z",
+    "value": [
+      [
+        "2025-12-21",
+        "NYR",
+        "NSH",
+        17,
+        32
+      ],
+      [
+        "2025-11-10",
+        "NSH",
+        "NYR",
+        30,
+        18
+      ],
+      [
+        "2025-03-02",
+        "NSH",
+        "NYR",
+        34,
+        34
+      ],
+      [
+        "2024-12-17",
+        "NYR",
+        "NSH",
+        25,
+        32
+      ]
+    ]
+  },
   "h2h_NSH-OTT": {
     "fetched": "2026-11-30T13:27:12Z",
     "value": [
@@ -20842,7 +20886,7 @@
     ]
   },
   "roster_NSH": {
-    "fetched": "2026-12-15T16:41:10Z",
+    "fetched": "2026-12-18T16:42:14Z",
     "value": [
       "Justus Annunen",
       "Juuse Saros"
@@ -20856,7 +20900,7 @@
     ]
   },
   "roster_NYR": {
-    "fetched": "2026-12-16T14:45:16Z",
+    "fetched": "2026-12-18T16:42:14Z",
     "value": [
       "Dylan Garand",
       "Joonas Korpisalo",
@@ -20958,12 +21002,6 @@
     ]
   },
   "sent": {
-    "2892": {
-      "at": "2026-12-15T16:42:11Z",
-      "book": "DK",
-      "event_id": "9374d22f89ae34b8218d8c85399c96bf",
-      "goalie": "Arturs Silovs"
-    },
     "2893": {
       "at": "2026-12-15T17:01:10Z",
       "book": null,
@@ -21389,6 +21427,12 @@
       "book": "FD",
       "event_id": "b289a84fdbc16580d286c13f654abbbe",
       "goalie": "Colten Ellis"
+    },
+    "3050": {
+      "at": "2026-12-18T16:42:14Z",
+      "book": null,
+      "event_id": "19b2372529b3641ca0262710d1c9c7e0",
+      "goalie": "Joonas Korpisalo"
     }
   },
   "shot_stats": {
