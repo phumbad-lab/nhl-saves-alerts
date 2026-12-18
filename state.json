@@ -38,6 +38,18 @@
       "start": "2026-12-18T18:10:00Z",
       "text": "Commesso (CHI) - CHI@OTT 1:10PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.635177301&selectionId=74315236\u0004o20.5\u0005"
     },
+    "13b9f369bd9bb3474c7e82785b930ab7|Linus Ullmark": {
+      "alt": {
+        "FD": 19.5
+      },
+      "lines": {
+        "DK": 19.5
+      },
+      "mid": 702,
+      "side": "UNDER",
+      "start": "2026-12-18T18:10:00Z",
+      "text": "Ullmark (OTT) - CHI@OTT 1:10PM\n\ud83d\udc49 in at DK \u0003https://sportsbook.draftkings.com/?outcomes=0QA398463923%232409335045_15L42133Q1-767247327Q20\u0004u19.5\u0005\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.635167616&selectionId=74880126\u0004u19.5\u0005"
+    },
     "163f3d9c74e7bf5c3fdb08bbd93ce315|Joonas Korpisalo": {
       "alt": {
         "FD": 27.5
@@ -23241,6 +23253,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088462,
+  "tg_offset": 69088463,
   "watch": {}
 }
