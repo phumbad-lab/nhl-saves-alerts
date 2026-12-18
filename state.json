@@ -326,6 +326,7 @@
       "alt": {
         "DK": 22.5
       },
+      "done": true,
       "lines": {
         "FD": 22.5
       },
@@ -1140,6 +1141,10 @@
     "f27b209b3ed34a6dfb27f1670ffa514f|Stuart Skinner": {
       "d": "2026-10-29",
       "r": "L"
+    },
+    "f36d84cfb242735cb3fb2b8cdf3befea|Cam Talbot": {
+      "d": "2026-12-17",
+      "r": "W"
     },
     "f3b622fed365136e09be1f7b53052543|Jet Greaves": {
       "d": "2026-11-14",
@@ -18669,6 +18674,7 @@
     },
     "PIT:8476483": {
       "alerted": false,
+      "missing_since": "2026-12-18T02:40:16Z",
       "out_at": null,
       "player": {
         "first": "Rickard",
@@ -18686,6 +18692,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-18T02:40:16Z",
       "out_at": "2026-12-14T11:03:15Z",
       "player": {
         "first": "Jared",
@@ -20653,7 +20660,8 @@
   "night_graded": {
     "2026-12-17": [
       "bda63b60d7d323a16cece54a23287ede|Jeremy Swayman",
-      "1ff4f5e390985f6c07a0829fa5ff616e|Logan Thompson"
+      "1ff4f5e390985f6c07a0829fa5ff616e|Logan Thompson",
+      "f36d84cfb242735cb3fb2b8cdf3befea|Cam Talbot"
     ]
   },
   "picks_channel": {
