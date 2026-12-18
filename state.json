@@ -101,6 +101,18 @@
       "start": "2026-12-19T02:10:00Z",
       "text": "Kochetkov (CAR) - CAR@COL 9:10PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.635324335&selectionId=75074343\u0004u25.5\u0005"
     },
+    "2f982585216f41d72d1cdb65bc842f25|Scott Wedgewood": {
+      "alt": {
+        "FD": 27.5
+      },
+      "lines": {
+        "DK": 27.5
+      },
+      "mid": 705,
+      "side": "UNDER",
+      "start": "2026-12-19T02:10:00Z",
+      "text": "Wedgewood (COL) - CAR@COL 9:10PM\n\ud83d\udc49 in at DK \u0003https://sportsbook.draftkings.com/?outcomes=0QA398475817%232408801575_15L42133Q1-941301704Q20\u0004u27.5\u0005\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.635305393&selectionId=74880668\u0004u27.5\u0005"
+    },
     "3bf64a67ae15fbffa53486b06dcd0ffc|Brandon Bussi": {
       "alt": {
         "DK": 22.5
@@ -1203,7 +1215,7 @@
     }
   },
   "corrections_checked": "2026-12-18",
-  "credits_remaining": 16445,
+  "credits_remaining": 16444,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -1384,7 +1396,7 @@
     "231cef77d1401706afff447bf9c025f5": {
       "commence_time": "2026-12-19T03:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-18T18:55:17Z",
+      "last_paid_check": "2026-12-18T19:10:21Z",
       "lines": {
         "draftkings": {
           "Ilya Sorokin": {
@@ -1393,6 +1405,15 @@
             "point": 25.5,
             "under": -125,
             "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA398476078%232409643013_15L42133Q1458571637Q20"
+          }
+        },
+        "fanduel": {
+          "Ilya Sorokin": {
+            "over": -114,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635330683&selectionId=75039652",
+            "point": 25.5,
+            "under": -114,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635330683&selectionId=75039651"
           }
         }
       },
@@ -21735,6 +21756,12 @@
       "book": "DK",
       "event_id": "19b2372529b3641ca0262710d1c9c7e0",
       "goalie": "Juuse Saros"
+    },
+    "3068": {
+      "at": "2026-12-18T19:10:21Z",
+      "book": "FD",
+      "event_id": "231cef77d1401706afff447bf9c025f5",
+      "goalie": "Ilya Sorokin"
     }
   },
   "shot_stats": {
@@ -23607,6 +23634,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088464,
+  "tg_offset": 69088465,
   "watch": {}
 }
