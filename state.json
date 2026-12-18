@@ -1215,13 +1215,29 @@
     }
   },
   "corrections_checked": "2026-12-18",
-  "credits_remaining": 16444,
+  "credits_remaining": 16443,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-18T18:58:15Z",
+      "last_paid_check": "2026-12-18T19:13:15Z",
       "lines": {
+        "draftkings": {
+          "Filip Gustavsson": {
+            "over": -115,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA398488230%232409347370_13L42133Q1-598579072Q20",
+            "point": 22.5,
+            "under": -120,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA398488230%232409347371_15L42133Q1874096526Q20"
+          },
+          "Ville Husso": {
+            "over": -110,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA398474106%232409339633_13L42133Q1-1695742073Q20",
+            "point": 24.5,
+            "under": -125,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA398474106%232409339634_15L42133Q1731448625Q20"
+          }
+        },
         "fanduel": {
           "Filip Gustavsson": {
             "over": -122,
@@ -21762,6 +21778,18 @@
       "book": "FD",
       "event_id": "231cef77d1401706afff447bf9c025f5",
       "goalie": "Ilya Sorokin"
+    },
+    "3069": {
+      "at": "2026-12-18T19:13:15Z",
+      "book": "DK",
+      "event_id": "0560a52a2b43f4c42160cde3fcf278ab",
+      "goalie": "Filip Gustavsson"
+    },
+    "3070": {
+      "at": "2026-12-18T19:13:15Z",
+      "book": "DK",
+      "event_id": "0560a52a2b43f4c42160cde3fcf278ab",
+      "goalie": "Ville Husso"
     }
   },
   "shot_stats": {
