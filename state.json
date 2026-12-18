@@ -1191,7 +1191,7 @@
     }
   },
   "corrections_checked": "2026-12-18",
-  "credits_remaining": 16462,
+  "credits_remaining": 16461,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -1350,11 +1350,11 @@
     "2f982585216f41d72d1cdb65bc842f25": {
       "commence_time": "2026-12-19T02:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-18T17:55:20Z",
+      "last_paid_check": "2026-12-18T18:11:15Z",
       "lines": {
         "draftkings": {
           "Scott Wedgewood": {
-            "over": -120,
+            "over": -125,
             "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA398475817%232408801574_13L42133Q11884129982Q20",
             "point": 27.5,
             "under": -110,
