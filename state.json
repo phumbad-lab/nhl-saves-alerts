@@ -1191,7 +1191,7 @@
     }
   },
   "corrections_checked": "2026-12-18",
-  "credits_remaining": 16494,
+  "credits_remaining": 16493,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -1595,8 +1595,19 @@
     },
     "b289a84fdbc16580d286c13f654abbbe": {
       "commence_time": "2026-12-19T00:40:00Z",
-      "last_paid_check": null,
-      "lines": {},
+      "h2h_sent": true,
+      "last_paid_check": "2026-12-18T15:37:14Z",
+      "lines": {
+        "draftkings": {
+          "Colten Ellis": {
+            "over": -120,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA398473640%232409586700_13L42133Q1-1695742073Q20",
+            "point": 24.5,
+            "under": -110,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA398473640%232409586701_15L42133Q1731448625Q20"
+          }
+        }
+      },
       "matchup": "Montr\u00e9al Canadiens @ Buffalo Sabres"
     },
     "bda63b60d7d323a16cece54a23287ede": {
@@ -8610,8 +8621,15 @@
     ]
   },
   "h2h_BUF-MTL": {
-    "fetched": "2026-10-17T14:57:11Z",
+    "fetched": "2026-12-18T15:37:14Z",
     "value": [
+      [
+        "2026-10-17",
+        "BUF",
+        "MTL",
+        26,
+        34
+      ],
       [
         "2026-10-13",
         "BUF",
@@ -8632,13 +8650,6 @@
         "MTL",
         36,
         22
-      ],
-      [
-        "2026-05-14",
-        "MTL",
-        "BUF",
-        26,
-        36
       ]
     ]
   },
@@ -18716,7 +18727,6 @@
     },
     "SEA:8477955": {
       "alerted": true,
-      "missing_since": "2026-12-18T15:36:47Z",
       "out_at": "2026-12-14T11:03:15Z",
       "player": {
         "first": "Jared",
@@ -20701,7 +20711,7 @@
     ]
   },
   "roster_BUF": {
-    "fetched": "2026-12-15T13:53:10Z",
+    "fetched": "2026-12-18T15:37:14Z",
     "value": [
       "Colten Ellis",
       "Ukko-Pekka Luukkonen",
@@ -20790,7 +20800,7 @@
     ]
   },
   "roster_MTL": {
-    "fetched": "2026-12-14T16:02:11Z",
+    "fetched": "2026-12-18T15:37:14Z",
     "value": [
       "Jakub Dobes",
       "Jacob Fowler"
@@ -21399,6 +21409,12 @@
       "book": null,
       "event_id": "1c55164f2393b8fafa0c786b7a6065c6",
       "goalie": "Joseph Woll"
+    },
+    "3048": {
+      "at": "2026-12-18T15:37:14Z",
+      "book": null,
+      "event_id": "b289a84fdbc16580d286c13f654abbbe",
+      "goalie": "Colten Ellis"
     }
   },
   "shot_stats": {
