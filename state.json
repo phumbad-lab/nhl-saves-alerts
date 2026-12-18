@@ -26,6 +26,16 @@
       "start": "2026-12-16T01:10:00Z",
       "text": "Wallstedt (MIN) - TOR@MIN 8:10PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.634195748&selectionId=78172459\u0004u23.5\u0005"
     },
+    "13b9f369bd9bb3474c7e82785b930ab7|Drew Commesso": {
+      "alt": {},
+      "lines": {
+        "FD": 20.5
+      },
+      "mid": 700,
+      "side": "OVER",
+      "start": "2026-12-18T18:10:00Z",
+      "text": "Commesso (CHI) - CHI@OTT 1:10PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.635177301&selectionId=74315236\u0004o20.5\u0005"
+    },
     "163f3d9c74e7bf5c3fdb08bbd93ce315|Joonas Korpisalo": {
       "alt": {
         "FD": 27.5
@@ -169,19 +179,6 @@
       "start": "2026-12-16T01:10:00Z",
       "text": "Saros (NSH) - SEA@NSH 8:10PM\n\ud83d\udc49 in at DK \u0003https://sportsbook.draftkings.com/?outcomes=0QA397827590%232405631749_13L42133Q1-1959470774Q20\u0004o20.5\u0005\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.634246259&selectionId=74973972\u0004o21.5\u0005"
     },
-    "7ba233f382e63016355e276684b26426|Yaroslav Askarov": {
-      "alt": {
-        "FD": 21.5
-      },
-      "done": true,
-      "lines": {
-        "DK": 21.5
-      },
-      "mid": 634,
-      "side": "OVER",
-      "start": "2026-12-15T03:10:00Z",
-      "text": "Askarov (SJS) - VAN@SJS 10:10PM\n\ud83d\udc49 in at DK \u0003https://sportsbook.draftkings.com/?outcomes=0QA397802305%232405505140_13L42133Q1-659212771Q20\u0004o21.5\u0005\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.634005346&selectionId=77385758\u0004o21.5\u0005"
-    },
     "87892bead4d633eba4f3d36524f1e420|Jake Oettinger": {
       "alt": {
         "DK": 21.5
@@ -247,19 +244,6 @@
       "start": "2026-12-17T02:10:00Z",
       "text": "Husso (ANA) - VAN@ANA 9:10PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.634651544&selectionId=74880559\u0004o19.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA398254384%232407620566_13L42133Q1980555505Q20\u0004o19.5\u0005"
     },
-    "bd20d3f4bacbceffcebb8afae3e454b3|Karel Vejmelka": {
-      "alt": {
-        "DK": 25.5
-      },
-      "done": true,
-      "lines": {
-        "FD": 25.5
-      },
-      "mid": 636,
-      "side": "UNDER",
-      "start": "2026-12-15T02:10:00Z",
-      "text": "Vejmelka (UTA) - UTA@COL 9:10PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.634006907&selectionId=75028425\u0004u25.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA397587790%232405511137_15L42133Q1458571637Q20\u0004u25.5\u0005"
-    },
     "bda63b60d7d323a16cece54a23287ede|Jeremy Swayman": {
       "alt": {
         "DK": 22.5
@@ -272,32 +256,6 @@
       "side": "OVER",
       "start": "2026-12-18T00:10:00Z",
       "text": "Swayman (BOS) - STL@BOS 7:10PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.634943308&selectionId=74879760\u0004o22.5\u0005"
-    },
-    "c4649c4ee56efffa22f0aad2beac71dc|Akira Schmid": {
-      "alt": {
-        "FD": 22.5
-      },
-      "done": true,
-      "lines": {
-        "DK": 22.5
-      },
-      "mid": 631,
-      "side": "OVER",
-      "start": "2026-12-15T00:10:00Z",
-      "text": "Schmid (FLA) - FLA@PHI 7:10PM\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA397742579%232405194864_13L42133Q1-598579072Q20\u0004o22.5\u0005"
-    },
-    "c7ed911153c1c0493da9e34be3a3e19e|Jakub Dobes": {
-      "alt": {
-        "DK": 22.5
-      },
-      "done": true,
-      "lines": {
-        "FD": 21.5
-      },
-      "mid": 629,
-      "side": "OVER",
-      "start": "2026-12-15T00:40:00Z",
-      "text": "Dobes (MTL) - EDM@MTL 7:40PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.633950384&selectionId=78840903\u0004o21.5\u0005"
     },
     "e3dbd05d08eea9108e6d86a0fc7a3846|Sebastian Cossa": {
       "alt": {
@@ -23289,6 +23247,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088460,
+  "tg_offset": 69088461,
   "watch": {}
 }
