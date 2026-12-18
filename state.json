@@ -18640,6 +18640,23 @@
       "seen": "2026-12-13T17:10:17Z",
       "status": "OUT"
     },
+    "BOS:8479325": {
+      "alerted": false,
+      "out_at": null,
+      "player": {
+        "first": "Charlie",
+        "gp": 97,
+        "id": 8479325,
+        "last": "McAvoy",
+        "pos": "D",
+        "role": "defense",
+        "shots": 152,
+        "sog": 1.6,
+        "toi": 24.4
+      },
+      "seen": "2026-12-18T17:34:35Z",
+      "status": "DTD"
+    },
     "BUF:8480807": {
       "alerted": true,
       "out_at": "2026-12-05T01:48:16Z",
