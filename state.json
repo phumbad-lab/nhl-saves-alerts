@@ -1219,7 +1219,7 @@
     }
   },
   "corrections_checked": "2026-12-17",
-  "credits_remaining": 16516,
+  "credits_remaining": 16515,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -1230,9 +1230,16 @@
     "13b9f369bd9bb3474c7e82785b930ab7": {
       "commence_time": "2026-12-18T18:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-18T10:43:16Z",
+      "last_paid_check": "2026-12-18T10:58:16Z",
       "lines": {
         "fanduel": {
+          "Drew Commesso": {
+            "over": -125,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635177301&selectionId=74315236",
+            "point": 20.5,
+            "under": -106,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635177301&selectionId=74315237"
+          },
           "Linus Ullmark": {
             "over": -120,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635167616&selectionId=74880127",
@@ -18710,6 +18717,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-18T10:58:16Z",
       "out_at": "2026-12-14T11:03:15Z",
       "player": {
         "first": "Jared",
@@ -21413,6 +21421,12 @@
       "book": null,
       "event_id": "13b9f369bd9bb3474c7e82785b930ab7",
       "goalie": "Linus Ullmark"
+    },
+    "3037": {
+      "at": "2026-12-18T10:58:16Z",
+      "book": null,
+      "event_id": "13b9f369bd9bb3474c7e82785b930ab7",
+      "goalie": "Drew Commesso"
     }
   },
   "shot_stats": {
