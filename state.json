@@ -1191,7 +1191,7 @@
     }
   },
   "corrections_checked": "2026-12-18",
-  "credits_remaining": 16493,
+  "credits_remaining": 16492,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -1248,7 +1248,7 @@
     "1c55164f2393b8fafa0c786b7a6065c6": {
       "commence_time": "2026-12-19T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-18T15:33:13Z",
+      "last_paid_check": "2026-12-18T15:48:16Z",
       "lines": {
         "draftkings": {
           "Joseph Woll": {
@@ -18727,6 +18727,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-18T15:48:16Z",
       "out_at": "2026-12-14T11:03:15Z",
       "player": {
         "first": "Jared",
