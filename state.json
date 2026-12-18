@@ -1215,7 +1215,7 @@
     }
   },
   "corrections_checked": "2026-12-18",
-  "credits_remaining": 16442,
+  "credits_remaining": 16441,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -1419,7 +1419,7 @@
     "231cef77d1401706afff447bf9c025f5": {
       "commence_time": "2026-12-19T03:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-18T19:10:21Z",
+      "last_paid_check": "2026-12-18T19:26:14Z",
       "lines": {
         "draftkings": {
           "Ilya Sorokin": {
