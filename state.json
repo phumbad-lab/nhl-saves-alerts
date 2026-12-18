@@ -1261,7 +1261,7 @@
     }
   },
   "corrections_checked": "2026-12-18",
-  "credits_remaining": 16423,
+  "credits_remaining": 16422,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -1517,14 +1517,14 @@
     "2e9eff2d6cc2822eb69babaccee844b7": {
       "commence_time": "2026-12-19T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-18T22:01:13Z",
+      "last_paid_check": "2026-12-18T22:17:24Z",
       "lines": {
         "draftkings": {
           "Arturs Silovs": {
-            "over": -105,
+            "over": -110,
             "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA398474795%232409782611_13L42133Q1-598579072Q20",
             "point": 22.5,
-            "under": -130,
+            "under": -125,
             "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA398474795%232409782612_15L42133Q1874096526Q20"
           },
           "Joey Daccord": {
@@ -1533,6 +1533,22 @@
             "point": 26.5,
             "under": -120,
             "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA398475218%232409383185_15L42133Q11150106798Q20"
+          }
+        },
+        "fanduel": {
+          "Arturs Silovs": {
+            "over": -132,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635380016&selectionId=74843679",
+            "point": 21.5,
+            "under": 100,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635380016&selectionId=74843680"
+          },
+          "Joey Daccord": {
+            "over": -104,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635380015&selectionId=74979817",
+            "point": 26.5,
+            "under": -128,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635380015&selectionId=74979816"
           }
         }
       },
@@ -21942,6 +21958,18 @@
       "book": null,
       "event_id": "2e9eff2d6cc2822eb69babaccee844b7",
       "goalie": "Joey Daccord"
+    },
+    "3089": {
+      "at": "2026-12-18T22:17:24Z",
+      "book": "FD",
+      "event_id": "2e9eff2d6cc2822eb69babaccee844b7",
+      "goalie": "Arturs Silovs"
+    },
+    "3090": {
+      "at": "2026-12-18T22:17:24Z",
+      "book": "FD",
+      "event_id": "2e9eff2d6cc2822eb69babaccee844b7",
+      "goalie": "Joey Daccord"
     }
   },
   "shot_stats": {
@@ -23468,7 +23496,7 @@
     ]
   },
   "skaters_PIT": {
-    "fetched": "2026-12-18T21:55:27Z",
+    "fetched": "2026-12-18T22:17:24Z",
     "value": [
       8471215,
       8471675,
