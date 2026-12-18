@@ -89,6 +89,16 @@
       "start": "2026-12-18T00:10:00Z",
       "text": "Thompson (WSH) - DET@WSH 7:10PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.634937663&selectionId=75074479\u0004o22.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA398279784%232408426454_13L42133Q1-598579072Q20\u0004o22.5\u0005"
     },
+    "2f982585216f41d72d1cdb65bc842f25|Pyotr Kochetkov": {
+      "alt": {},
+      "lines": {
+        "FD": 25.5
+      },
+      "mid": 703,
+      "side": "UNDER",
+      "start": "2026-12-19T02:10:00Z",
+      "text": "Kochetkov (CAR) - CAR@COL 9:10PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.635324335&selectionId=75074343\u0004u25.5\u0005"
+    },
     "3bf64a67ae15fbffa53486b06dcd0ffc|Brandon Bussi": {
       "alt": {
         "DK": 22.5
@@ -23509,6 +23519,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088463,
+  "tg_offset": 69088464,
   "watch": {}
 }
