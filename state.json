@@ -1191,19 +1191,26 @@
     }
   },
   "corrections_checked": "2026-12-18",
-  "credits_remaining": 16453,
+  "credits_remaining": 16452,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-18T18:28:14Z",
+      "last_paid_check": "2026-12-18T18:43:15Z",
       "lines": {
         "fanduel": {
+          "Filip Gustavsson": {
+            "over": -125,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635322306&selectionId=74880672",
+            "point": 22.5,
+            "under": -106,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635322306&selectionId=74880673"
+          },
           "Ville Husso": {
-            "over": -104,
+            "over": -102,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635308410&selectionId=74880559",
             "point": 24.5,
-            "under": -128,
+            "under": -130,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635308410&selectionId=74880558"
           }
         }
@@ -6502,7 +6509,7 @@
     ]
   },
   "gl_8478864": {
-    "fetched": "2026-12-18T12:00:30Z",
+    "fetched": "2026-12-18T18:43:15Z",
     "value": [
       "2026-10-01",
       "2026-10-03",
@@ -6541,7 +6548,7 @@
     ]
   },
   "gl_8478873": {
-    "fetched": "2026-12-18T12:00:30Z",
+    "fetched": "2026-12-18T18:43:15Z",
     "value": [
       "2026-11-11",
       "2026-11-14",
@@ -21623,6 +21630,12 @@
       "book": null,
       "event_id": "2f982585216f41d72d1cdb65bc842f25",
       "goalie": "Pyotr Kochetkov"
+    },
+    "3060": {
+      "at": "2026-12-18T18:43:15Z",
+      "book": null,
+      "event_id": "0560a52a2b43f4c42160cde3fcf278ab",
+      "goalie": "Filip Gustavsson"
     }
   },
   "shot_stats": {
