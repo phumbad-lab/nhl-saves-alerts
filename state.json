@@ -1191,7 +1191,7 @@
     }
   },
   "corrections_checked": "2026-12-18",
-  "credits_remaining": 16481,
+  "credits_remaining": 16480,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -1265,7 +1265,7 @@
     "1c55164f2393b8fafa0c786b7a6065c6": {
       "commence_time": "2026-12-19T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-18T16:49:33Z",
+      "last_paid_check": "2026-12-18T17:05:20Z",
       "lines": {
         "draftkings": {
           "Joseph Woll": {
@@ -21001,12 +21001,6 @@
     ]
   },
   "sent": {
-    "2894": {
-      "at": "2026-12-15T17:05:16Z",
-      "book": null,
-      "event_id": "163f3d9c74e7bf5c3fdb08bbd93ce315",
-      "goalie": "Joonas Korpisalo"
-    },
     "2895": {
       "at": "2026-12-15T17:16:10Z",
       "book": null,
