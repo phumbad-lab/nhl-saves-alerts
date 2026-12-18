@@ -18662,6 +18662,23 @@
       "seen": "2026-12-03T23:41:10Z",
       "status": "OUT"
     },
+    "PIT:8476483": {
+      "alerted": false,
+      "out_at": null,
+      "player": {
+        "first": "Rickard",
+        "gp": 93,
+        "id": 8476483,
+        "last": "Rakell",
+        "pos": "R",
+        "role": "shooter",
+        "shots": 245,
+        "sog": 2.6,
+        "toi": 19.2
+      },
+      "seen": "2026-12-18T02:36:13Z",
+      "status": "DTD"
+    },
     "SEA:8477955": {
       "alerted": true,
       "out_at": "2026-12-14T11:03:15Z",
