@@ -1261,7 +1261,7 @@
     }
   },
   "corrections_checked": "2026-12-18",
-  "credits_remaining": 16425,
+  "credits_remaining": 16424,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -1517,7 +1517,7 @@
     "2e9eff2d6cc2822eb69babaccee844b7": {
       "commence_time": "2026-12-19T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-18T21:27:34Z",
+      "last_paid_check": "2026-12-18T21:45:42Z",
       "lines": {
         "draftkings": {
           "Arturs Silovs": {
@@ -23048,7 +23048,7 @@
     "version": 5
   },
   "skaters_ANA": {
-    "fetched": "2026-12-18T21:24:31Z",
+    "fetched": "2026-12-18T21:45:42Z",
     "value": [
       8473986,
       8475798,
@@ -23104,7 +23104,7 @@
     ]
   },
   "skaters_BUF": {
-    "fetched": "2026-12-18T21:24:31Z",
+    "fetched": "2026-12-18T21:45:42Z",
     "value": [
       8475722,
       8475842,
@@ -23215,7 +23215,7 @@
     ]
   },
   "skaters_COL": {
-    "fetched": "2026-12-18T21:24:31Z",
+    "fetched": "2026-12-18T21:45:42Z",
     "value": [
       8470613,
       8475172,
@@ -23324,7 +23324,7 @@
     ]
   },
   "skaters_MIN": {
-    "fetched": "2026-12-18T21:24:31Z",
+    "fetched": "2026-12-18T21:45:42Z",
     "value": [
       8473422,
       8474567,
@@ -23379,7 +23379,7 @@
     ]
   },
   "skaters_NYI": {
-    "fetched": "2026-12-18T21:24:31Z",
+    "fetched": "2026-12-18T21:45:42Z",
     "value": [
       8475151,
       8475170,
@@ -23408,7 +23408,7 @@
     ]
   },
   "skaters_NYR": {
-    "fetched": "2026-12-18T21:24:31Z",
+    "fetched": "2026-12-18T21:45:42Z",
     "value": [
       8475765,
       8476459,
