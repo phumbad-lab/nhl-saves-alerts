@@ -1,0 +1,15 @@
+name: Score probe (temporary)
+on: workflow_dispatch
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          python3 - <<'PY'
+          import json, urllib.request
+          for d in ("2026-12-16", "2026-12-17"):
+              req = urllib.request.Request(f"https://api-web.nhle.com/v1/score/{d}", headers={"User-Agent": "Mozilla/5.0"})
+              g = json.loads(urllib.request.urlopen(req, timeout=30).read()).get("games", [])
+              for x in g:
+                  print(f"::notice::{d} {x['awayTeam']['abbrev']}@{x['homeTeam']['abbrev']} type={x.get('gameType')} state={x.get('gameState')} sched={x.get('gameScheduleState')} sog={x['awayTeam'].get('sog')}-{x['homeTeam'].get('sog')}")
+          PY
