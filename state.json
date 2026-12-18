@@ -81,6 +81,7 @@
       "alt": {
         "FD": 23.5
       },
+      "done": true,
       "lines": {
         "DK": 23.5
       },
@@ -93,6 +94,7 @@
       "alt": {
         "DK": 21.5
       },
+      "done": true,
       "lines": {
         "FD": 21.5
       },
@@ -520,6 +522,14 @@
     },
     "3a8553e25e16a66e676afc349395fec6|Drew Commesso": {
       "d": "2026-11-22",
+      "r": "L"
+    },
+    "3c423eb32849c807946625f1a425c92f|Casey DeSmith": {
+      "d": "2026-12-17",
+      "r": "W"
+    },
+    "3c423eb32849c807946625f1a425c92f|Devon Levi": {
+      "d": "2026-12-17",
       "r": "L"
     },
     "3c9c12dd09fa11bfd64e53f0d52dcb58|Spencer Knight": {
@@ -20620,7 +20630,9 @@
     "2026-12-17": [
       "bda63b60d7d323a16cece54a23287ede|Jeremy Swayman",
       "1ff4f5e390985f6c07a0829fa5ff616e|Logan Thompson",
-      "f36d84cfb242735cb3fb2b8cdf3befea|Cam Talbot"
+      "f36d84cfb242735cb3fb2b8cdf3befea|Cam Talbot",
+      "3c423eb32849c807946625f1a425c92f|Casey DeSmith",
+      "3c423eb32849c807946625f1a425c92f|Devon Levi"
     ]
   },
   "picks_channel": {
