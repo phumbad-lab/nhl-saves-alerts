@@ -19322,6 +19322,23 @@
       "seen": "2026-12-03T23:41:10Z",
       "status": "OUT"
     },
+    "PIT:8471215": {
+      "alerted": false,
+      "out_at": "2026-12-18T23:37:16Z",
+      "player": {
+        "first": "Evgeni",
+        "gp": 87,
+        "id": 8471215,
+        "last": "Malkin",
+        "pos": "C",
+        "role": "shooter",
+        "shots": 217,
+        "sog": 2.5,
+        "toi": 17.7
+      },
+      "seen": "2026-12-18T23:37:16Z",
+      "status": "OUT"
+    },
     "PIT:8476483": {
       "alerted": true,
       "out_at": "2026-12-18T18:46:34Z",
@@ -21963,7 +21980,7 @@
   "shot_stats": {
     "adjusted": true,
     "avg_shots": 27.26,
-    "fetched": "2026-12-18T17:36:17Z",
+    "fetched": "2026-12-18T23:37:16Z",
     "raw": {
       "anaheimducks": {
         "sa": 25.36111111111111,
