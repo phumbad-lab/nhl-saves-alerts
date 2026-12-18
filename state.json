@@ -18754,6 +18754,7 @@
     },
     "SEA:8477955": {
       "alerted": true,
+      "missing_since": "2026-12-18T16:31:31Z",
       "out_at": "2026-12-14T11:03:15Z",
       "player": {
         "first": "Jared",
@@ -20957,12 +20958,6 @@
     ]
   },
   "sent": {
-    "2888": {
-      "at": "2026-12-15T16:31:12Z",
-      "book": "DK",
-      "event_id": "6a4e48c120817203a59cedb74fbf37ff",
-      "goalie": "Michal Postava"
-    },
     "2889": {
       "at": "2026-12-15T16:34:13Z",
       "book": "DK",
