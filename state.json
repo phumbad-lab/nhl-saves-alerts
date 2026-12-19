@@ -1204,7 +1204,7 @@
     }
   },
   "corrections_checked": "2026-12-19",
-  "credits_remaining": 16341,
+  "credits_remaining": 16340,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -1248,8 +1248,19 @@
     },
     "0610068b49061396b19528ef8d03a7f7": {
       "commence_time": "2026-12-19T20:40:00Z",
-      "last_paid_check": null,
-      "lines": {},
+      "h2h_sent": true,
+      "last_paid_check": "2026-12-19T16:35:19Z",
+      "lines": {
+        "draftkings": {
+          "Tristan Jarry": {
+            "over": -120,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA398784338%232410819869_13L42133Q1-1695742073Q20",
+            "point": 24.5,
+            "under": -110,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA398784338%232410819870_15L42133Q1731448625Q20"
+          }
+        }
+      },
       "matchup": "Utah Mammoth @ Edmonton Oilers"
     },
     "13b9f369bd9bb3474c7e82785b930ab7": {
@@ -14182,8 +14193,15 @@
     ]
   },
   "h2h_EDM-UTA": {
-    "fetched": "2026-10-17T18:05:12Z",
+    "fetched": "2026-12-19T16:35:19Z",
     "value": [
+      [
+        "2026-10-17",
+        "EDM",
+        "UTA",
+        21,
+        28
+      ],
       [
         "2026-10-15",
         "UTA",
@@ -14204,13 +14222,6 @@
         "UTA",
         26,
         18
-      ],
-      [
-        "2025-10-28",
-        "UTA",
-        "EDM",
-        23,
-        24
       ]
     ]
   },
@@ -21487,7 +21498,7 @@
     ]
   },
   "roster_EDM": {
-    "fetched": "2026-12-17T16:36:17Z",
+    "fetched": "2026-12-19T16:35:19Z",
     "value": [
       "Frederik Andersen",
       "Tristan Jarry",
@@ -21611,7 +21622,7 @@
     ]
   },
   "roster_UTA": {
-    "fetched": "2026-12-17T18:18:11Z",
+    "fetched": "2026-12-19T16:35:19Z",
     "value": [
       "Sebastian Cossa",
       "Karel Vejmelka"
@@ -22157,6 +22168,12 @@
       "book": "DK",
       "event_id": "ba7995c240b676a7ac8ac4db60d3b397",
       "goalie": "Anthony Stolarz"
+    },
+    "3123": {
+      "at": "2026-12-19T16:35:19Z",
+      "book": null,
+      "event_id": "0610068b49061396b19528ef8d03a7f7",
+      "goalie": "Tristan Jarry"
     }
   },
   "shot_stats": {
