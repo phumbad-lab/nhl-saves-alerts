@@ -146,6 +146,7 @@
       "alt": {
         "DK": 24.5
       },
+      "done": true,
       "lines": {
         "FD": 25.5
       },
@@ -158,6 +159,7 @@
       "alt": {
         "FD": 27.5
       },
+      "done": true,
       "lines": {
         "DK": 27.5
       },
@@ -569,6 +571,14 @@
     "2e9eff2d6cc2822eb69babaccee844b7|Arturs Silovs": {
       "d": "2026-12-18",
       "r": "W"
+    },
+    "2f982585216f41d72d1cdb65bc842f25|Pyotr Kochetkov": {
+      "d": "2026-12-18",
+      "r": "L"
+    },
+    "2f982585216f41d72d1cdb65bc842f25|Scott Wedgewood": {
+      "d": "2026-12-18",
+      "r": "L"
     },
     "335e0828d32c0c78646ed876d6ca4555|Devon Levi": {
       "d": "2026-11-17",
@@ -21157,7 +21167,9 @@
       "13b9f369bd9bb3474c7e82785b930ab7|Linus Ullmark",
       "1c55164f2393b8fafa0c786b7a6065c6|Daniil Tarasov",
       "2e9eff2d6cc2822eb69babaccee844b7|Arturs Silovs",
-      "0560a52a2b43f4c42160cde3fcf278ab|Filip Gustavsson"
+      "0560a52a2b43f4c42160cde3fcf278ab|Filip Gustavsson",
+      "2f982585216f41d72d1cdb65bc842f25|Pyotr Kochetkov",
+      "2f982585216f41d72d1cdb65bc842f25|Scott Wedgewood"
     ]
   },
   "picks_channel": {
