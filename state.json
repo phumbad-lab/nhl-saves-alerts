@@ -129,6 +129,18 @@
       "start": "2026-12-19T17:10:00Z",
       "text": "Allen (NJD) - BOS@NJD 12:10PM\n\ud83d\udc49 in at DK \u0003https://sportsbook.draftkings.com/?outcomes=0QA398883754%232410736198_15L42133Q1874096526Q20\u0004u22.5\u0005\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.635587662&selectionId=74675854\u0004u21.5\u0005"
     },
+    "36f0ad5c84d6bfd5e5d882cdab878c43|Michael DiPietro": {
+      "alt": {
+        "FD": 27.5
+      },
+      "lines": {
+        "DK": 27.5
+      },
+      "mid": 721,
+      "side": "UNDER",
+      "start": "2026-12-19T17:10:00Z",
+      "text": "DiPietro (BOS) - BOS@NJD 12:10PM\n\ud83d\udc49 in at DK \u0003https://sportsbook.draftkings.com/?outcomes=0QA398688124%232410529803_15L42133Q1-941301704Q20\u0004u27.5\u0005\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.635536784&selectionId=103992255\u0004u27.5\u0005"
+    },
     "3bf64a67ae15fbffa53486b06dcd0ffc|Brandon Bussi": {
       "alt": {
         "DK": 22.5
@@ -23773,6 +23785,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088472,
+  "tg_offset": 69088473,
   "watch": {}
 }
