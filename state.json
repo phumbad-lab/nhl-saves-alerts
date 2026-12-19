@@ -17,6 +17,7 @@
       "alt": {
         "FD": 23.5
       },
+      "done": true,
       "lines": {
         "DK": 23.5
       },
@@ -358,6 +359,10 @@
     },
     "05a8ed51399342594c33ae0faa0f9027|Pyotr Kochetkov": {
       "d": "2026-10-29",
+      "r": "L"
+    },
+    "0610068b49061396b19528ef8d03a7f7|Karel Vejmelka": {
+      "d": "2026-12-19",
       "r": "L"
     },
     "069bea369487ef0cd3017c9ceea68817|Leevi Merilainen": {
@@ -21577,7 +21582,8 @@
   "night_graded": {
     "2026-12-19": [
       "36f0ad5c84d6bfd5e5d882cdab878c43|Jake Allen",
-      "36f0ad5c84d6bfd5e5d882cdab878c43|Michael DiPietro"
+      "36f0ad5c84d6bfd5e5d882cdab878c43|Michael DiPietro",
+      "0610068b49061396b19528ef8d03a7f7|Karel Vejmelka"
     ]
   },
   "picks_channel": {
