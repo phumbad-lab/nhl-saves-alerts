@@ -1824,46 +1824,6 @@
       },
       "matchup": "Los Angeles Kings @ Pittsburgh Penguins"
     },
-    "a49a0cb4d2d6fcae0b51bc1552a1bd5b": {
-      "commence_time": "2026-12-17T02:20:00Z",
-      "h2h_sent": true,
-      "last_paid_check": "2026-12-16T23:46:11Z",
-      "lines": {
-        "draftkings": {
-          "Leevi Merilainen": {
-            "over": -115,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA397997615%232407644217_13L42133Q1-389637312Q20",
-            "point": 25.5,
-            "under": -120,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA397997615%232407644218_15L42133Q1458571637Q20"
-          },
-          "Ville Husso": {
-            "over": -115,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA398254384%232407620566_13L42133Q1980555505Q20",
-            "point": 19.5,
-            "under": -120,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA398254384%232407620567_15L42133Q1-767247327Q20"
-          }
-        },
-        "fanduel": {
-          "Leevi Merilainen": {
-            "over": -108,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634706918&selectionId=78174825",
-            "point": 25.5,
-            "under": -122,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634706918&selectionId=78174826"
-          },
-          "Ville Husso": {
-            "over": -112,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634651544&selectionId=74880559",
-            "point": 19.5,
-            "under": -118,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634651544&selectionId=74880558"
-          }
-        }
-      },
-      "matchup": "Vancouver Canucks @ Anaheim Ducks"
-    },
     "a4a55417717b7089683e992491c27877": {
       "commence_time": "2026-12-19T18:10:00Z",
       "last_paid_check": null,
