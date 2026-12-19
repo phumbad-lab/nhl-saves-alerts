@@ -132,6 +132,7 @@
       "alt": {
         "DK": 22.5
       },
+      "done": true,
       "lines": {
         "FD": 21.5
       },
@@ -558,6 +559,10 @@
     },
     "2df93287814e2ffcbf1186e138b4a3d8|Ilya Sorokin": {
       "d": "2026-11-12",
+      "r": "W"
+    },
+    "2e9eff2d6cc2822eb69babaccee844b7|Arturs Silovs": {
+      "d": "2026-12-18",
       "r": "W"
     },
     "335e0828d32c0c78646ed876d6ca4555|Devon Levi": {
@@ -21185,7 +21190,8 @@
     "2026-12-18": [
       "13b9f369bd9bb3474c7e82785b930ab7|Drew Commesso",
       "13b9f369bd9bb3474c7e82785b930ab7|Linus Ullmark",
-      "1c55164f2393b8fafa0c786b7a6065c6|Daniil Tarasov"
+      "1c55164f2393b8fafa0c786b7a6065c6|Daniil Tarasov",
+      "2e9eff2d6cc2822eb69babaccee844b7|Arturs Silovs"
     ]
   },
   "picks_channel": {
