@@ -1228,7 +1228,7 @@
     }
   },
   "corrections_checked": "2026-12-19",
-  "credits_remaining": 16248,
+  "credits_remaining": 16245,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -1279,7 +1279,7 @@
     "0610068b49061396b19528ef8d03a7f7": {
       "commence_time": "2026-12-19T20:40:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-19T19:14:13Z",
+      "last_paid_check": "2026-12-19T19:29:14Z",
       "lines": {
         "draftkings": {
           "Tristan Jarry": {
@@ -1851,7 +1851,7 @@
     "8b5e0f0f038018d3a7fa55c2e4ec1227": {
       "commence_time": "2026-12-20T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-19T19:14:13Z",
+      "last_paid_check": "2026-12-19T19:29:14Z",
       "lines": {
         "draftkings": {
           "Anton Forsberg": {
@@ -1884,7 +1884,7 @@
     "8cd25497e7db938f5eb7557c5a4bcb10": {
       "commence_time": "2026-12-20T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-19T19:14:13Z",
+      "last_paid_check": "2026-12-19T19:29:14Z",
       "lines": {
         "draftkings": {
           "Logan Thompson": {
