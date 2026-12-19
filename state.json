@@ -1299,7 +1299,7 @@
     }
   },
   "corrections_checked": "2026-12-19",
-  "credits_remaining": 16377,
+  "credits_remaining": 16376,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -1634,8 +1634,19 @@
     },
     "36f0ad5c84d6bfd5e5d882cdab878c43": {
       "commence_time": "2026-12-19T17:10:00Z",
-      "last_paid_check": null,
-      "lines": {},
+      "h2h_sent": true,
+      "last_paid_check": "2026-12-19T12:23:14Z",
+      "lines": {
+        "fanduel": {
+          "Michael DiPietro": {
+            "over": -104,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635536784&selectionId=103992256",
+            "point": 27.5,
+            "under": -128,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635536784&selectionId=103992255"
+          }
+        }
+      },
       "matchup": "Boston Bruins @ New Jersey Devils"
     },
     "3b3e455113b3bc8dc82fb33d50601d10": {
@@ -8361,8 +8372,15 @@
     ]
   },
   "h2h_BOS-NJD": {
-    "fetched": "2026-12-12T16:02:11Z",
+    "fetched": "2026-12-19T12:23:14Z",
     "value": [
+      [
+        "2026-12-12",
+        "NJD",
+        "BOS",
+        24,
+        20
+      ],
       [
         "2026-04-14",
         "NJD",
@@ -8383,13 +8401,6 @@
         "BOS",
         30,
         22
-      ],
-      [
-        "2025-04-15",
-        "NJD",
-        "BOS",
-        26,
-        24
       ]
     ]
   },
@@ -21253,7 +21264,7 @@
     ]
   },
   "roster_BOS": {
-    "fetched": "2026-12-17T16:03:11Z",
+    "fetched": "2026-12-19T12:23:14Z",
     "value": [
       "Michael DiPietro",
       "Jeremy Swayman"
@@ -21356,7 +21367,7 @@
     ]
   },
   "roster_NJD": {
-    "fetched": "2026-12-17T15:36:12Z",
+    "fetched": "2026-12-19T12:23:14Z",
     "value": [
       "Jake Allen",
       "Connor Hellebuyck"
@@ -21916,6 +21927,12 @@
       "book": "FD",
       "event_id": "2e9eff2d6cc2822eb69babaccee844b7",
       "goalie": "Joey Daccord"
+    },
+    "3103": {
+      "at": "2026-12-19T12:23:14Z",
+      "book": null,
+      "event_id": "36f0ad5c84d6bfd5e5d882cdab878c43",
+      "goalie": "Michael DiPietro"
     }
   },
   "shot_stats": {
