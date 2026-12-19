@@ -1204,7 +1204,7 @@
     }
   },
   "corrections_checked": "2026-12-19",
-  "credits_remaining": 16310,
+  "credits_remaining": 16308,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -1803,30 +1803,30 @@
     "8b5e0f0f038018d3a7fa55c2e4ec1227": {
       "commence_time": "2026-12-20T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-19T17:23:16Z",
+      "last_paid_check": "2026-12-19T17:39:14Z",
       "lines": {
         "draftkings": {
           "Anton Forsberg": {
-            "over": -125,
+            "over": -110,
             "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA398739893%232409941154_13L42133Q1-1695742073Q20",
             "point": 24.5,
-            "under": -110,
+            "under": -125,
             "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA398739893%232409941248_15L42133Q1731448625Q20"
           },
           "Jet Greaves": {
-            "over": -130,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA398891124%232410819085_13L42133Q1-1895367418Q20",
-            "point": 23.5,
-            "under": -105,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA398891124%232410819086_15L42133Q184490156Q20"
+            "over": -115,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA398891124%232410759274_13L42133Q1-1695742073Q20",
+            "point": 24.5,
+            "under": -115,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA398891124%232410759275_15L42133Q1731448625Q20"
           }
         },
         "fanduel": {
           "Jet Greaves": {
-            "over": -130,
+            "over": -125,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635603885&selectionId=77747671",
             "point": 23.5,
-            "under": -102,
+            "under": -106,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635603885&selectionId=77747672"
           }
         }
@@ -1836,7 +1836,7 @@
     "8cd25497e7db938f5eb7557c5a4bcb10": {
       "commence_time": "2026-12-20T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-19T17:23:16Z",
+      "last_paid_check": "2026-12-19T17:39:14Z",
       "lines": {
         "draftkings": {
           "Logan Thompson": {
@@ -23463,7 +23463,7 @@
     ]
   },
   "skaters_CGY": {
-    "fetched": "2026-12-19T17:19:13Z",
+    "fetched": "2026-12-19T17:39:14Z",
     "value": [
       8474150,
       8476456,
@@ -23629,7 +23629,7 @@
     ]
   },
   "skaters_MIN": {
-    "fetched": "2026-12-19T17:19:13Z",
+    "fetched": "2026-12-19T17:39:14Z",
     "value": [
       8473422,
       8474567,
@@ -23883,7 +23883,7 @@
     ]
   },
   "skaters_TBL": {
-    "fetched": "2026-12-19T17:19:13Z",
+    "fetched": "2026-12-19T17:39:14Z",
     "value": [
       8474151,
       8474590,
@@ -23971,7 +23971,7 @@
     ]
   },
   "skaters_VAN": {
-    "fetched": "2026-12-19T17:19:13Z",
+    "fetched": "2026-12-19T17:39:14Z",
     "value": [
       8474568,
       8475848,
@@ -24055,7 +24055,7 @@
     ]
   },
   "skaters_WSH": {
-    "fetched": "2026-12-19T17:19:13Z",
+    "fetched": "2026-12-19T17:39:14Z",
     "value": [
       8471214,
       8476432,
