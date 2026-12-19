@@ -1204,7 +1204,7 @@
     }
   },
   "corrections_checked": "2026-12-19",
-  "credits_remaining": 16312,
+  "credits_remaining": 16311,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -1459,23 +1459,37 @@
     "2718c7abe48af87a32158f117d72fc5f": {
       "commence_time": "2026-12-20T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-19T17:14:15Z",
+      "last_paid_check": "2026-12-19T17:30:23Z",
       "lines": {
         "draftkings": {
+          "Jake Oettinger": {
+            "over": -125,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA398674968%232410645069_13L42133Q1-1695742073Q20",
+            "point": 24.5,
+            "under": -110,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA398674968%232410645070_15L42133Q1731448625Q20"
+          },
           "Stuart Skinner": {
             "over": -120,
             "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA398675249%232410753568_13L42133Q1-598579072Q20",
             "point": 22.5,
-            "under": -115,
+            "under": -110,
             "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA398675249%232410753569_15L42133Q1874096526Q20"
           }
         },
         "fanduel": {
-          "Stuart Skinner": {
+          "Jake Oettinger": {
             "over": -114,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635643027&selectionId=74880669",
+            "point": 24.5,
+            "under": -114,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635643027&selectionId=74880671"
+          },
+          "Stuart Skinner": {
+            "over": -120,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635601174&selectionId=74079397",
             "point": 22.5,
-            "under": -114,
+            "under": -110,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635601174&selectionId=74079396"
           }
         }
@@ -22232,6 +22246,12 @@
       "book": "DK",
       "event_id": "ba7995c240b676a7ac8ac4db60d3b397",
       "goalie": "Dennis Hildeby"
+    },
+    "3129": {
+      "at": "2026-12-19T17:30:23Z",
+      "book": null,
+      "event_id": "2718c7abe48af87a32158f117d72fc5f",
+      "goalie": "Jake Oettinger"
     }
   },
   "shot_stats": {
