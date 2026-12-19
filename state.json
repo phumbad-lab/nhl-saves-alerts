@@ -1204,7 +1204,7 @@
     }
   },
   "corrections_checked": "2026-12-19",
-  "credits_remaining": 16269,
+  "credits_remaining": 16267,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -1821,7 +1821,7 @@
     "8b5e0f0f038018d3a7fa55c2e4ec1227": {
       "commence_time": "2026-12-20T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-19T18:10:21Z",
+      "last_paid_check": "2026-12-19T18:25:32Z",
       "lines": {
         "draftkings": {
           "Anton Forsberg": {
@@ -1832,11 +1832,11 @@
             "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA398739893%232409941248_15L42133Q1731448625Q20"
           },
           "Jet Greaves": {
-            "over": -105,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA398891124%232410759274_13L42133Q1-1695742073Q20",
-            "point": 24.5,
-            "under": -130,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA398891124%232410759275_15L42133Q1731448625Q20"
+            "over": -130,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA398891124%232410819085_13L42133Q1-1895367418Q20",
+            "point": 23.5,
+            "under": 100,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA398891124%232410819086_15L42133Q184490156Q20"
           }
         },
         "fanduel": {
@@ -1854,7 +1854,7 @@
     "8cd25497e7db938f5eb7557c5a4bcb10": {
       "commence_time": "2026-12-20T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-19T18:10:21Z",
+      "last_paid_check": "2026-12-19T18:25:32Z",
       "lines": {
         "draftkings": {
           "Logan Thompson": {
@@ -21720,12 +21720,6 @@
     ]
   },
   "sent": {
-    "2962": {
-      "at": "2026-12-16T18:24:15Z",
-      "book": "DK",
-      "event_id": "a49a0cb4d2d6fcae0b51bc1552a1bd5b",
-      "goalie": "Ville Husso"
-    },
     "2963": {
       "at": "2026-12-16T19:05:15Z",
       "book": null,
