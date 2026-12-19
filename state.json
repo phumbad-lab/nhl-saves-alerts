@@ -244,6 +244,16 @@
       "start": "2026-12-17T02:10:00Z",
       "text": "Husso (ANA) - VAN@ANA 9:10PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.634651544&selectionId=74880559\u0004o19.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA398254384%232407620566_13L42133Q1980555505Q20\u0004o19.5\u0005"
     },
+    "ba7995c240b676a7ac8ac4db60d3b397|Anthony Stolarz": {
+      "alt": {},
+      "lines": {
+        "FD": 24.5
+      },
+      "mid": 724,
+      "side": "OVER",
+      "start": "2026-12-20T00:10:00Z",
+      "text": "Stolarz (TOR) - TBL@TOR 7:10PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.635603831&selectionId=74842534\u0004o24.5\u0005"
+    },
     "bda63b60d7d323a16cece54a23287ede|Jeremy Swayman": {
       "alt": {
         "DK": 22.5
@@ -1192,7 +1202,7 @@
     }
   },
   "corrections_checked": "2026-12-19",
-  "credits_remaining": 16351,
+  "credits_remaining": 16350,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -1748,7 +1758,7 @@
     "8b5e0f0f038018d3a7fa55c2e4ec1227": {
       "commence_time": "2026-12-20T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-19T15:49:15Z",
+      "last_paid_check": "2026-12-19T16:05:17Z",
       "lines": {
         "fanduel": {
           "Jet Greaves": {
@@ -23996,6 +24006,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088474,
+  "tg_offset": 69088475,
   "watch": {}
 }
