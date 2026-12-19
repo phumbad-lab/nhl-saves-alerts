@@ -1190,7 +1190,7 @@
     }
   },
   "corrections_checked": "2026-12-19",
-  "credits_remaining": 16361,
+  "credits_remaining": 16360,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -1736,8 +1736,19 @@
     },
     "8b5e0f0f038018d3a7fa55c2e4ec1227": {
       "commence_time": "2026-12-20T00:10:00Z",
-      "last_paid_check": null,
-      "lines": {},
+      "h2h_sent": true,
+      "last_paid_check": "2026-12-19T15:34:14Z",
+      "lines": {
+        "fanduel": {
+          "Jet Greaves": {
+            "over": -130,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635603885&selectionId=77747671",
+            "point": 23.5,
+            "under": -102,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635603885&selectionId=77747672"
+          }
+        }
+      },
       "matchup": "Los Angeles Kings @ Columbus Blue Jackets"
     },
     "8cd25497e7db938f5eb7557c5a4bcb10": {
@@ -10214,6 +10225,39 @@
         "FLA",
         31,
         40
+      ]
+    ]
+  },
+  "h2h_CBJ-LAK": {
+    "fetched": "2026-12-19T15:34:14Z",
+    "value": [
+      [
+        "2026-03-09",
+        "LAK",
+        "CBJ",
+        31,
+        32
+      ],
+      [
+        "2025-12-22",
+        "CBJ",
+        "LAK",
+        30,
+        24
+      ],
+      [
+        "2025-01-25",
+        "LAK",
+        "CBJ",
+        33,
+        24
+      ],
+      [
+        "2024-11-09",
+        "CBJ",
+        "LAK",
+        26,
+        23
       ]
     ]
   },
@@ -21240,7 +21284,7 @@
     ]
   },
   "roster_CBJ": {
-    "fetched": "2026-12-17T16:25:15Z",
+    "fetched": "2026-12-19T15:34:14Z",
     "value": [
       "Jet Greaves",
       "Cam Talbot"
@@ -21300,9 +21344,10 @@
     ]
   },
   "roster_LAK": {
-    "fetched": "2026-12-17T15:55:14Z",
+    "fetched": "2026-12-19T15:34:14Z",
     "value": [
       "Anton Forsberg",
+      "Carter George",
       "Darcy Kuemper"
     ]
   },
@@ -21923,6 +21968,12 @@
       "book": null,
       "event_id": "2718c7abe48af87a32158f117d72fc5f",
       "goalie": "Stuart Skinner"
+    },
+    "3115": {
+      "at": "2026-12-19T15:34:14Z",
+      "book": null,
+      "event_id": "8b5e0f0f038018d3a7fa55c2e4ec1227",
+      "goalie": "Jet Greaves"
     }
   },
   "shot_stats": {
