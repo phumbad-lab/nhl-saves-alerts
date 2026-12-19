@@ -256,6 +256,18 @@
       "start": "2026-12-20T00:10:00Z",
       "text": "Stolarz (TOR) - TBL@TOR 7:10PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.635603831&selectionId=74842534\u0004o24.5\u0005"
     },
+    "ba7995c240b676a7ac8ac4db60d3b397|Dennis Hildeby": {
+      "alt": {
+        "DK": 23.5
+      },
+      "lines": {
+        "FD": 23.5
+      },
+      "mid": 726,
+      "side": "UNDER",
+      "start": "2026-12-20T00:10:00Z",
+      "text": "Hildeby (TBL) - TBL@TOR 7:10PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.635631839&selectionId=74486095\u0004u23.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA398919865%232410856348_15L42133Q184490156Q20\u0004u23.5\u0005"
+    },
     "bda63b60d7d323a16cece54a23287ede|Jeremy Swayman": {
       "alt": {
         "DK": 22.5
@@ -24134,6 +24146,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088475,
+  "tg_offset": 69088476,
   "watch": {}
 }
