@@ -1204,7 +1204,7 @@
     }
   },
   "corrections_checked": "2026-12-19",
-  "credits_remaining": 16317,
+  "credits_remaining": 16313,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -1789,7 +1789,7 @@
     "8b5e0f0f038018d3a7fa55c2e4ec1227": {
       "commence_time": "2026-12-20T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-19T17:07:28Z",
+      "last_paid_check": "2026-12-19T17:23:16Z",
       "lines": {
         "draftkings": {
           "Anton Forsberg": {
@@ -1822,7 +1822,7 @@
     "8cd25497e7db938f5eb7557c5a4bcb10": {
       "commence_time": "2026-12-20T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-19T17:08:15Z",
+      "last_paid_check": "2026-12-19T17:23:16Z",
       "lines": {
         "draftkings": {
           "Logan Thompson": {
@@ -1888,7 +1888,7 @@
     "a4a55417717b7089683e992491c27877": {
       "commence_time": "2026-12-19T18:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-19T17:08:15Z",
+      "last_paid_check": "2026-12-19T17:23:16Z",
       "lines": {
         "draftkings": {
           "Jacob Markstrom": {
@@ -1954,7 +1954,7 @@
     "ba7995c240b676a7ac8ac4db60d3b397": {
       "commence_time": "2026-12-20T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-19T17:07:28Z",
+      "last_paid_check": "2026-12-19T17:23:16Z",
       "lines": {
         "draftkings": {
           "Anthony Stolarz": {
@@ -1963,6 +1963,13 @@
             "point": 24.5,
             "under": -115,
             "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA398801007%232410806160_15L42133Q1731448625Q20"
+          },
+          "Dennis Hildeby": {
+            "over": -115,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA398919865%232410856347_13L42133Q1-1895367418Q20",
+            "point": 23.5,
+            "under": -115,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA398919865%232410856348_15L42133Q184490156Q20"
           }
         },
         "fanduel": {
@@ -22237,6 +22244,12 @@
       "book": null,
       "event_id": "8b5e0f0f038018d3a7fa55c2e4ec1227",
       "goalie": "Anton Forsberg"
+    },
+    "3128": {
+      "at": "2026-12-19T17:23:16Z",
+      "book": "DK",
+      "event_id": "ba7995c240b676a7ac8ac4db60d3b397",
+      "goalie": "Dennis Hildeby"
     }
   },
   "shot_stats": {
