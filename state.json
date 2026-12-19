@@ -1299,7 +1299,7 @@
     }
   },
   "corrections_checked": "2026-12-19",
-  "credits_remaining": 16371,
+  "credits_remaining": 16370,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -1653,14 +1653,23 @@
     "36f0ad5c84d6bfd5e5d882cdab878c43": {
       "commence_time": "2026-12-19T17:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-19T13:10:20Z",
+      "last_paid_check": "2026-12-19T13:25:32Z",
       "lines": {
+        "draftkings": {
+          "Michael DiPietro": {
+            "over": -120,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA398688124%232410529802_13L42133Q11884129982Q20",
+            "point": 27.5,
+            "under": -115,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA398688124%232410529803_15L42133Q1-941301704Q20"
+          }
+        },
         "fanduel": {
           "Michael DiPietro": {
-            "over": -104,
+            "over": -102,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635536784&selectionId=103992256",
             "point": 27.5,
-            "under": -128,
+            "under": -130,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635536784&selectionId=103992255"
           }
         }
@@ -21952,6 +21961,12 @@
       "book": null,
       "event_id": "2a96bfba1ace40135964bb5556365fd4",
       "goalie": "Jesper Wallstedt"
+    },
+    "3107": {
+      "at": "2026-12-19T13:25:32Z",
+      "book": "DK",
+      "event_id": "36f0ad5c84d6bfd5e5d882cdab878c43",
+      "goalie": "Michael DiPietro"
     }
   },
   "shot_stats": {
