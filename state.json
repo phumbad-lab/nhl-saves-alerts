@@ -121,6 +121,7 @@
       "alt": {
         "FD": 21.5
       },
+      "done": true,
       "lines": {
         "DK": 21.5
       },
@@ -543,6 +544,10 @@
     "21cd36d8c877a851efe2016178ff0bd1|Juuse Saros": {
       "d": "2026-11-13",
       "r": "L"
+    },
+    "231cef77d1401706afff447bf9c025f5|Carter Hart": {
+      "d": "2026-12-18",
+      "r": "W"
     },
     "255113db19ec8c1f5e1c45d16b7e2469|Justus Annunen": {
       "d": "2026-12-06",
@@ -21169,7 +21174,8 @@
       "2e9eff2d6cc2822eb69babaccee844b7|Arturs Silovs",
       "0560a52a2b43f4c42160cde3fcf278ab|Filip Gustavsson",
       "2f982585216f41d72d1cdb65bc842f25|Pyotr Kochetkov",
-      "2f982585216f41d72d1cdb65bc842f25|Scott Wedgewood"
+      "2f982585216f41d72d1cdb65bc842f25|Scott Wedgewood",
+      "231cef77d1401706afff447bf9c025f5|Carter Hart"
     ]
   },
   "picks_channel": {
