@@ -4,6 +4,7 @@
       "alt": {
         "DK": 22.5
       },
+      "done": true,
       "lines": {
         "FD": 22.5
       },
@@ -399,6 +400,10 @@
     },
     "0375b6f5d1e52ad15dad40ecb78c8fa1|Connor Hellebuyck": {
       "d": "2026-12-03",
+      "r": "L"
+    },
+    "0560a52a2b43f4c42160cde3fcf278ab|Filip Gustavsson": {
+      "d": "2026-12-18",
       "r": "L"
     },
     "05a8ed51399342594c33ae0faa0f9027|Jet Greaves": {
@@ -21151,7 +21156,8 @@
       "13b9f369bd9bb3474c7e82785b930ab7|Drew Commesso",
       "13b9f369bd9bb3474c7e82785b930ab7|Linus Ullmark",
       "1c55164f2393b8fafa0c786b7a6065c6|Daniil Tarasov",
-      "2e9eff2d6cc2822eb69babaccee844b7|Arturs Silovs"
+      "2e9eff2d6cc2822eb69babaccee844b7|Arturs Silovs",
+      "0560a52a2b43f4c42160cde3fcf278ab|Filip Gustavsson"
     ]
   },
   "picks_channel": {
