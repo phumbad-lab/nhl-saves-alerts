@@ -1204,7 +1204,7 @@
     }
   },
   "corrections_checked": "2026-12-19",
-  "credits_remaining": 16335,
+  "credits_remaining": 16334,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -1249,15 +1249,15 @@
     "0610068b49061396b19528ef8d03a7f7": {
       "commence_time": "2026-12-19T20:40:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-19T16:35:19Z",
+      "last_paid_check": "2026-12-19T16:50:29Z",
       "lines": {
         "draftkings": {
           "Tristan Jarry": {
-            "over": -120,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA398784338%232410819869_13L42133Q1-1695742073Q20",
-            "point": 24.5,
-            "under": -110,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA398784338%232410819870_15L42133Q1731448625Q20"
+            "over": -130,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA398784338%232410289829_13L42133Q1-1895367418Q20",
+            "point": 23.5,
+            "under": -105,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA398784338%232410289844_15L42133Q184490156Q20"
           }
         }
       },
@@ -19296,7 +19296,6 @@
     },
     "BOS:8479325": {
       "alerted": false,
-      "missing_since": "2026-12-19T16:48:15Z",
       "out_at": null,
       "player": {
         "first": "Charlie",
