@@ -1216,7 +1216,7 @@
     }
   },
   "corrections_checked": "2026-12-19",
-  "credits_remaining": 16252,
+  "credits_remaining": 16248,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -1267,7 +1267,7 @@
     "0610068b49061396b19528ef8d03a7f7": {
       "commence_time": "2026-12-19T20:40:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-19T18:58:31Z",
+      "last_paid_check": "2026-12-19T19:14:13Z",
       "lines": {
         "draftkings": {
           "Tristan Jarry": {
@@ -1839,7 +1839,7 @@
     "8b5e0f0f038018d3a7fa55c2e4ec1227": {
       "commence_time": "2026-12-20T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-19T18:58:31Z",
+      "last_paid_check": "2026-12-19T19:14:13Z",
       "lines": {
         "draftkings": {
           "Anton Forsberg": {
@@ -1850,11 +1850,11 @@
             "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA398739893%232409941248_15L42133Q1731448625Q20"
           },
           "Jet Greaves": {
-            "over": -130,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA398891124%232410819085_13L42133Q1-1895367418Q20",
-            "point": 23.5,
-            "under": 100,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA398891124%232410819086_15L42133Q184490156Q20"
+            "over": 100,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA398891124%232410759274_13L42133Q1-1695742073Q20",
+            "point": 24.5,
+            "under": -130,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA398891124%232410759275_15L42133Q1731448625Q20"
           }
         },
         "fanduel": {
@@ -1872,7 +1872,7 @@
     "8cd25497e7db938f5eb7557c5a4bcb10": {
       "commence_time": "2026-12-20T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-19T18:58:31Z",
+      "last_paid_check": "2026-12-19T19:14:13Z",
       "lines": {
         "draftkings": {
           "Logan Thompson": {
@@ -2170,7 +2170,7 @@
     "f804559f7a84c9dfcf69df29367704eb": {
       "commence_time": "2026-12-20T03:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-19T18:58:31Z",
+      "last_paid_check": "2026-12-19T19:14:13Z",
       "lines": {
         "draftkings": {
           "Leevi Merilainen": {
@@ -2179,6 +2179,13 @@
             "point": 23.5,
             "under": -115,
             "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA398733165%232410907757_15L42133Q184490156Q20"
+          },
+          "Yaroslav Askarov": {
+            "over": -115,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA398949752%232410997087_13L42133Q1-659212771Q20",
+            "point": 21.5,
+            "under": -115,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA398949752%232410997088_15L42133Q1888607062Q20"
           }
         },
         "fanduel": {
@@ -2188,6 +2195,13 @@
             "point": 23.5,
             "under": -102,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635651793&selectionId=78174826"
+          },
+          "Yaroslav Askarov": {
+            "over": -132,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635675088&selectionId=77385758",
+            "point": 21.5,
+            "under": 100,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635675088&selectionId=77385757"
           }
         }
       },
@@ -6827,7 +6841,7 @@
     ]
   },
   "gl_8478498": {
-    "fetched": "2026-12-19T12:00:45Z",
+    "fetched": "2026-12-19T19:14:13Z",
     "value": [
       "2026-09-29",
       "2026-10-01",
@@ -7121,7 +7135,7 @@
     ]
   },
   "gl_8480078": {
-    "fetched": "2026-12-19T12:00:45Z",
+    "fetched": "2026-12-19T19:14:13Z",
     "value": [
       "2026-10-15",
       "2026-10-17",
@@ -7494,7 +7508,7 @@
     ]
   },
   "gl_8484798": {
-    "fetched": "2026-12-19T12:00:45Z",
+    "fetched": "2026-12-19T19:14:13Z",
     "value": [
       "2026-09-29",
       "2026-10-01",
@@ -22268,6 +22282,12 @@
       "book": "DK",
       "event_id": "f804559f7a84c9dfcf69df29367704eb",
       "goalie": "Leevi Merilainen"
+    },
+    "3138": {
+      "at": "2026-12-19T19:14:13Z",
+      "book": null,
+      "event_id": "f804559f7a84c9dfcf69df29367704eb",
+      "goalie": "Yaroslav Askarov"
     }
   },
   "shot_stats": {
