@@ -1192,7 +1192,7 @@
     }
   },
   "corrections_checked": "2026-12-19",
-  "credits_remaining": 16354,
+  "credits_remaining": 16352,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -1765,14 +1765,14 @@
     "8cd25497e7db938f5eb7557c5a4bcb10": {
       "commence_time": "2026-12-20T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-19T15:37:14Z",
+      "last_paid_check": "2026-12-19T15:52:16Z",
       "lines": {
         "fanduel": {
           "Logan Thompson": {
-            "over": -122,
+            "over": -128,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635604931&selectionId=75074479",
             "point": 21.5,
-            "under": -108,
+            "under": -104,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635604931&selectionId=75074478"
           }
         }
@@ -1822,14 +1822,23 @@
     "a4a55417717b7089683e992491c27877": {
       "commence_time": "2026-12-19T18:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-19T15:37:14Z",
+      "last_paid_check": "2026-12-19T15:52:16Z",
       "lines": {
-        "fanduel": {
+        "draftkings": {
           "Jacob Markstrom": {
-            "over": -102,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635604802&selectionId=74591079",
+            "over": -105,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA398775624%232410762067_13L42133Q1-1895367418Q20",
             "point": 23.5,
             "under": -130,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA398775624%232410762068_15L42133Q184490156Q20"
+          }
+        },
+        "fanduel": {
+          "Jacob Markstrom": {
+            "over": 100,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635604802&selectionId=74591079",
+            "point": 23.5,
+            "under": -132,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635604802&selectionId=74591081"
           }
         }
@@ -22109,6 +22118,12 @@
       "book": "DK",
       "event_id": "2718c7abe48af87a32158f117d72fc5f",
       "goalie": "Stuart Skinner"
+    },
+    "3120": {
+      "at": "2026-12-19T15:52:16Z",
+      "book": "DK",
+      "event_id": "a4a55417717b7089683e992491c27877",
+      "goalie": "Jacob Markstrom"
     }
   },
   "shot_stats": {
