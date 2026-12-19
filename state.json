@@ -1250,7 +1250,7 @@
     }
   },
   "corrections_checked": "2026-12-19",
-  "credits_remaining": 16214,
+  "credits_remaining": 16213,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -1936,14 +1936,14 @@
     "8cd25497e7db938f5eb7557c5a4bcb10": {
       "commence_time": "2026-12-20T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-19T22:22:15Z",
+      "last_paid_check": "2026-12-19T22:37:24Z",
       "lines": {
         "draftkings": {
           "Logan Thompson": {
-            "over": -120,
+            "over": -115,
             "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA398741916%232410817525_13L42133Q1-659212771Q20",
             "point": 21.5,
-            "under": -110,
+            "under": -120,
             "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA398741916%232410817526_15L42133Q1888607062Q20"
           }
         },
