@@ -306,6 +306,18 @@
       "side": "OVER",
       "start": "2026-12-18T00:10:00Z",
       "text": "Talbot (CBJ) - SEA@CBJ 7:10PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.634950888&selectionId=74101477\u0004o22.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA398282987%232408693220_13L42133Q1-598579072Q20\u0004o22.5\u0005"
+    },
+    "f804559f7a84c9dfcf69df29367704eb|Yaroslav Askarov": {
+      "alt": {
+        "FD": 21.5
+      },
+      "lines": {
+        "DK": 21.5
+      },
+      "mid": 727,
+      "side": "OVER",
+      "start": "2026-12-20T03:10:00Z",
+      "text": "Askarov (SJS) - SJS@VAN 10:10PM\n\ud83d\udc49 in at DK \u0003https://sportsbook.draftkings.com/?outcomes=0QA398949752%232410997087_13L42133Q1-659212771Q20\u0004o21.5\u0005\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.635675088&selectionId=77385758\u0004o21.5\u0005"
     }
   },
   "channel_recap_sent": "2026-12-19",
@@ -24160,6 +24172,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088477,
+  "tg_offset": 69088478,
   "watch": {}
 }
