@@ -1204,7 +1204,7 @@
     }
   },
   "corrections_checked": "2026-12-19",
-  "credits_remaining": 16336,
+  "credits_remaining": 16335,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -1459,23 +1459,23 @@
     "2718c7abe48af87a32158f117d72fc5f": {
       "commence_time": "2026-12-20T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-19T16:27:15Z",
+      "last_paid_check": "2026-12-19T16:42:16Z",
       "lines": {
         "draftkings": {
           "Stuart Skinner": {
-            "over": -130,
+            "over": -120,
             "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA398675249%232410753568_13L42133Q1-598579072Q20",
             "point": 22.5,
-            "under": -105,
+            "under": -115,
             "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA398675249%232410753569_15L42133Q1874096526Q20"
           }
         },
         "fanduel": {
           "Stuart Skinner": {
-            "over": -122,
+            "over": -114,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635601174&selectionId=74079397",
             "point": 22.5,
-            "under": -108,
+            "under": -114,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635601174&selectionId=74079396"
           }
         }
