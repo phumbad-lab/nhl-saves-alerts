@@ -1216,7 +1216,7 @@
     }
   },
   "corrections_checked": "2026-12-19",
-  "credits_remaining": 16259,
+  "credits_remaining": 16252,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -1267,7 +1267,7 @@
     "0610068b49061396b19528ef8d03a7f7": {
       "commence_time": "2026-12-19T20:40:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-19T18:53:13Z",
+      "last_paid_check": "2026-12-19T18:58:31Z",
       "lines": {
         "draftkings": {
           "Tristan Jarry": {
@@ -1483,15 +1483,15 @@
     "2718c7abe48af87a32158f117d72fc5f": {
       "commence_time": "2026-12-20T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-19T17:30:23Z",
+      "last_paid_check": "2026-12-19T18:58:31Z",
       "lines": {
         "draftkings": {
           "Jake Oettinger": {
-            "over": -125,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA398674968%232410645069_13L42133Q1-1695742073Q20",
-            "point": 24.5,
+            "over": -120,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA398674968%232410881708_13L42133Q1-598579072Q20",
+            "point": 22.5,
             "under": -110,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA398674968%232410645070_15L42133Q1731448625Q20"
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA398674968%232410881709_15L42133Q1874096526Q20"
           },
           "Stuart Skinner": {
             "over": -120,
@@ -1503,17 +1503,17 @@
         },
         "fanduel": {
           "Jake Oettinger": {
-            "over": -114,
+            "over": -104,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635643027&selectionId=74880669",
-            "point": 24.5,
-            "under": -114,
+            "point": 23.5,
+            "under": -128,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635643027&selectionId=74880671"
           },
           "Stuart Skinner": {
-            "over": -120,
+            "over": -118,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635601174&selectionId=74079397",
             "point": 22.5,
-            "under": -110,
+            "under": -112,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635601174&selectionId=74079396"
           }
         }
@@ -1529,37 +1529,37 @@
     "2a96bfba1ace40135964bb5556365fd4": {
       "commence_time": "2026-12-20T00:00:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-19T14:00:27Z",
+      "last_paid_check": "2026-12-19T18:58:31Z",
       "lines": {
         "draftkings": {
           "Jacob Fowler": {
-            "over": -110,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA398795298%232410535543_13L42133Q1-389637312Q20",
-            "point": 25.5,
-            "under": -120,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA398795298%232410535544_15L42133Q1458571637Q20"
+            "over": -125,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA398795298%232410423083_13L42133Q1-1695742073Q20",
+            "point": 24.5,
+            "under": -110,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA398795298%232410423084_15L42133Q1731448625Q20"
           },
           "Jesper Wallstedt": {
-            "over": -110,
+            "over": -115,
             "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA398795467%232410655520_13L42133Q1-598579072Q20",
             "point": 22.5,
-            "under": -125,
+            "under": -115,
             "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA398795467%232410655521_15L42133Q1874096526Q20"
           }
         },
         "fanduel": {
           "Jacob Fowler": {
-            "over": -120,
+            "over": -130,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635537282&selectionId=92532103",
-            "point": 25.5,
-            "under": -110,
+            "point": 24.5,
+            "under": -102,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635537282&selectionId=92532105"
           },
           "Jesper Wallstedt": {
-            "over": -114,
+            "over": -118,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635537300&selectionId=78172460",
             "point": 22.5,
-            "under": -114,
+            "under": -112,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635537300&selectionId=78172459"
           }
         }
@@ -1833,7 +1833,7 @@
     "8b5e0f0f038018d3a7fa55c2e4ec1227": {
       "commence_time": "2026-12-20T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-19T18:56:26Z",
+      "last_paid_check": "2026-12-19T18:58:31Z",
       "lines": {
         "draftkings": {
           "Anton Forsberg": {
@@ -1866,7 +1866,7 @@
     "8cd25497e7db938f5eb7557c5a4bcb10": {
       "commence_time": "2026-12-20T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-19T18:56:26Z",
+      "last_paid_check": "2026-12-19T18:58:31Z",
       "lines": {
         "draftkings": {
           "Logan Thompson": {
@@ -2005,7 +2005,7 @@
     "ba7995c240b676a7ac8ac4db60d3b397": {
       "commence_time": "2026-12-20T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-19T17:23:16Z",
+      "last_paid_check": "2026-12-19T18:58:31Z",
       "lines": {
         "draftkings": {
           "Anthony Stolarz": {
@@ -2016,26 +2016,26 @@
             "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA398801007%232410806160_15L42133Q1731448625Q20"
           },
           "Dennis Hildeby": {
-            "over": -115,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA398919865%232410856347_13L42133Q1-1895367418Q20",
-            "point": 23.5,
-            "under": -115,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA398919865%232410856348_15L42133Q184490156Q20"
+            "over": -125,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA398919865%232410914361_13L42133Q1-598579072Q20",
+            "point": 22.5,
+            "under": -110,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA398919865%232410914362_15L42133Q1874096526Q20"
           }
         },
         "fanduel": {
           "Anthony Stolarz": {
-            "over": -108,
+            "over": -104,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635603831&selectionId=74842534",
             "point": 24.5,
-            "under": -122,
+            "under": -128,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635603831&selectionId=74842533"
           },
           "Dennis Hildeby": {
-            "over": -118,
+            "over": -122,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635631839&selectionId=74486096",
-            "point": 23.5,
-            "under": -112,
+            "point": 22.5,
+            "under": -108,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635631839&selectionId=74486095"
           }
         }
@@ -2164,7 +2164,7 @@
     "f804559f7a84c9dfcf69df29367704eb": {
       "commence_time": "2026-12-20T03:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-19T18:48:16Z",
+      "last_paid_check": "2026-12-19T18:58:31Z",
       "lines": {
         "draftkings": {
           "Leevi Merilainen": {
@@ -24146,6 +24146,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088476,
+  "tg_offset": 69088477,
   "watch": {}
 }
