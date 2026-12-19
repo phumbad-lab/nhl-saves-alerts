@@ -1250,7 +1250,7 @@
     }
   },
   "corrections_checked": "2026-12-19",
-  "credits_remaining": 16223,
+  "credits_remaining": 16222,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -1936,7 +1936,7 @@
     "8cd25497e7db938f5eb7557c5a4bcb10": {
       "commence_time": "2026-12-20T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-19T21:34:20Z",
+      "last_paid_check": "2026-12-19T21:50:19Z",
       "lines": {
         "draftkings": {
           "Logan Thompson": {
