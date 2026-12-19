@@ -13,6 +13,18 @@
       "start": "2026-12-19T01:10:00Z",
       "text": "Gustavsson (MIN) - ANA@MIN 8:10PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.635322306&selectionId=74880672\u0004o22.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA398488230%232409347370_13L42133Q1-598579072Q20\u0004o22.5\u0005"
     },
+    "0610068b49061396b19528ef8d03a7f7|Karel Vejmelka": {
+      "alt": {
+        "FD": 23.5
+      },
+      "lines": {
+        "DK": 23.5
+      },
+      "mid": 730,
+      "side": "UNDER",
+      "start": "2026-12-19T20:40:00Z",
+      "text": "Vejmelka (UTA) - UTA@EDM 3:40PM\n\ud83d\udc49 in at DK \u0003https://sportsbook.draftkings.com/?outcomes=0QA398784106%232411132360_15L42133Q184490156Q20\u0004u23.5\u0005\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.635693722&selectionId=75028425\u0004u23.5\u0005"
+    },
     "13b9f369bd9bb3474c7e82785b930ab7|Drew Commesso": {
       "alt": {
         "DK": 22.5
@@ -24203,6 +24215,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088478,
+  "tg_offset": 69088479,
   "watch": {}
 }
