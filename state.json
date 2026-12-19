@@ -1204,7 +1204,7 @@
     }
   },
   "corrections_checked": "2026-12-19",
-  "credits_remaining": 16311,
+  "credits_remaining": 16310,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -1249,7 +1249,7 @@
     "0610068b49061396b19528ef8d03a7f7": {
       "commence_time": "2026-12-19T20:40:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-19T17:21:15Z",
+      "last_paid_check": "2026-12-19T17:37:13Z",
       "lines": {
         "draftkings": {
           "Tristan Jarry": {
