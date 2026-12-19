@@ -1238,7 +1238,7 @@
     }
   },
   "corrections_checked": "2026-12-19",
-  "credits_remaining": 16239,
+  "credits_remaining": 16238,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -1289,15 +1289,38 @@
     "0610068b49061396b19528ef8d03a7f7": {
       "commence_time": "2026-12-19T20:40:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-19T19:55:18Z",
+      "last_paid_check": "2026-12-19T20:10:33Z",
       "lines": {
         "draftkings": {
+          "Karel Vejmelka": {
+            "over": -115,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA398784106%232411132359_13L42133Q1-1895367418Q20",
+            "point": 23.5,
+            "under": -115,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA398784106%232411132360_15L42133Q184490156Q20"
+          },
           "Tristan Jarry": {
             "over": -125,
             "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA398784338%232410289829_13L42133Q1-1895367418Q20",
             "point": 23.5,
             "under": -110,
             "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA398784338%232410289844_15L42133Q184490156Q20"
+          }
+        },
+        "fanduel": {
+          "Karel Vejmelka": {
+            "over": -106,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635693722&selectionId=75028426",
+            "point": 23.5,
+            "under": -125,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635693722&selectionId=75028425"
+          },
+          "Tristan Jarry": {
+            "over": -114,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635695704&selectionId=74843127",
+            "point": 23.5,
+            "under": -114,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635695704&selectionId=74843126"
           }
         }
       },
@@ -22297,6 +22320,18 @@
       "book": null,
       "event_id": "f804559f7a84c9dfcf69df29367704eb",
       "goalie": "Yaroslav Askarov"
+    },
+    "3142": {
+      "at": "2026-12-19T20:10:33Z",
+      "book": null,
+      "event_id": "0610068b49061396b19528ef8d03a7f7",
+      "goalie": "Karel Vejmelka"
+    },
+    "3143": {
+      "at": "2026-12-19T20:10:33Z",
+      "book": "FD",
+      "event_id": "0610068b49061396b19528ef8d03a7f7",
+      "goalie": "Tristan Jarry"
     }
   },
   "shot_stats": {
