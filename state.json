@@ -1250,7 +1250,7 @@
     }
   },
   "corrections_checked": "2026-12-19",
-  "credits_remaining": 16226,
+  "credits_remaining": 16225,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -1936,7 +1936,7 @@
     "8cd25497e7db938f5eb7557c5a4bcb10": {
       "commence_time": "2026-12-20T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-19T20:47:15Z",
+      "last_paid_check": "2026-12-19T21:03:15Z",
       "lines": {
         "draftkings": {
           "Logan Thompson": {
@@ -23986,7 +23986,7 @@
     ]
   },
   "skaters_TBL": {
-    "fetched": "2026-12-19T20:42:17Z",
+    "fetched": "2026-12-19T21:03:15Z",
     "value": [
       8474151,
       8474590,
@@ -24074,7 +24074,7 @@
     ]
   },
   "skaters_VAN": {
-    "fetched": "2026-12-19T20:42:17Z",
+    "fetched": "2026-12-19T21:03:15Z",
     "value": [
       8474568,
       8475848,
@@ -24158,7 +24158,7 @@
     ]
   },
   "skaters_WSH": {
-    "fetched": "2026-12-19T20:42:17Z",
+    "fetched": "2026-12-19T21:03:15Z",
     "value": [
       8471214,
       8476432,
