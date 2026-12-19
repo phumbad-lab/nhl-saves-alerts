@@ -1202,7 +1202,7 @@
     }
   },
   "corrections_checked": "2026-12-19",
-  "credits_remaining": 16350,
+  "credits_remaining": 16349,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -1898,7 +1898,7 @@
     "ba7995c240b676a7ac8ac4db60d3b397": {
       "commence_time": "2026-12-20T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-19T15:50:20Z",
+      "last_paid_check": "2026-12-19T16:06:16Z",
       "lines": {
         "fanduel": {
           "Anthony Stolarz": {
