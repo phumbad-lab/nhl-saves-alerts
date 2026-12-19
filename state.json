@@ -1204,7 +1204,7 @@
     }
   },
   "corrections_checked": "2026-12-19",
-  "credits_remaining": 16342,
+  "credits_remaining": 16341,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -1448,7 +1448,7 @@
     "2718c7abe48af87a32158f117d72fc5f": {
       "commence_time": "2026-12-20T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-19T16:11:16Z",
+      "last_paid_check": "2026-12-19T16:27:15Z",
       "lines": {
         "draftkings": {
           "Stuart Skinner": {
