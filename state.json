@@ -1204,7 +1204,7 @@
     }
   },
   "corrections_checked": "2026-12-19",
-  "credits_remaining": 16339,
+  "credits_remaining": 16338,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -1938,7 +1938,7 @@
     "ba7995c240b676a7ac8ac4db60d3b397": {
       "commence_time": "2026-12-20T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-19T16:21:27Z",
+      "last_paid_check": "2026-12-19T16:37:15Z",
       "lines": {
         "draftkings": {
           "Anthony Stolarz": {
