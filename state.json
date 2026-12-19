@@ -1204,7 +1204,7 @@
     }
   },
   "corrections_checked": "2026-12-19",
-  "credits_remaining": 16267,
+  "credits_remaining": 16266,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -2152,8 +2152,17 @@
     "f804559f7a84c9dfcf69df29367704eb": {
       "commence_time": "2026-12-20T03:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-19T18:17:16Z",
+      "last_paid_check": "2026-12-19T18:32:17Z",
       "lines": {
+        "draftkings": {
+          "Leevi Merilainen": {
+            "over": -125,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA398733165%232410907756_13L42133Q1-1895367418Q20",
+            "point": 23.5,
+            "under": -110,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA398733165%232410907757_15L42133Q184490156Q20"
+          }
+        },
         "fanduel": {
           "Leevi Merilainen": {
             "over": -130,
@@ -22245,6 +22254,12 @@
     "3131": {
       "at": "2026-12-19T17:47:15Z",
       "book": null,
+      "event_id": "f804559f7a84c9dfcf69df29367704eb",
+      "goalie": "Leevi Merilainen"
+    },
+    "3133": {
+      "at": "2026-12-19T18:32:17Z",
+      "book": "DK",
       "event_id": "f804559f7a84c9dfcf69df29367704eb",
       "goalie": "Leevi Merilainen"
     }
