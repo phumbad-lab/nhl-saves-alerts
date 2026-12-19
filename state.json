@@ -19473,24 +19473,6 @@
       "seen": "2026-11-13T02:08:11Z",
       "status": "OUT"
     },
-    "MIN:8478864": {
-      "alerted": true,
-      "missing_since": "2026-12-19T17:46:15Z",
-      "out_at": "2026-12-12T18:44:15Z",
-      "player": {
-        "first": "Kirill",
-        "gp": 112,
-        "id": 8478864,
-        "last": "Kaprizov",
-        "pos": "L",
-        "role": "shooter",
-        "shots": 359,
-        "sog": 3.2,
-        "toi": 22.0
-      },
-      "seen": "2026-12-12T18:44:15Z",
-      "status": "OUT"
-    },
     "NYI:8475151": {
       "alerted": true,
       "out_at": "2026-11-24T20:09:11Z",
