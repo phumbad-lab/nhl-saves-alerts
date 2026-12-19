@@ -1204,7 +1204,7 @@
     }
   },
   "corrections_checked": "2026-12-19",
-  "credits_remaining": 16285,
+  "credits_remaining": 16284,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -1902,7 +1902,7 @@
     "a4a55417717b7089683e992491c27877": {
       "commence_time": "2026-12-19T18:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-19T17:58:14Z",
+      "last_paid_check": "2026-12-19T17:59:15Z",
       "lines": {
         "draftkings": {
           "Jacob Markstrom": {
@@ -23482,7 +23482,7 @@
     ]
   },
   "skaters_CGY": {
-    "fetched": "2026-12-19T17:39:14Z",
+    "fetched": "2026-12-19T17:59:15Z",
     "value": [
       8474150,
       8476456,
@@ -23648,7 +23648,7 @@
     ]
   },
   "skaters_MIN": {
-    "fetched": "2026-12-19T17:39:14Z",
+    "fetched": "2026-12-19T17:59:15Z",
     "value": [
       8473422,
       8474567,
@@ -23902,7 +23902,7 @@
     ]
   },
   "skaters_TBL": {
-    "fetched": "2026-12-19T17:39:14Z",
+    "fetched": "2026-12-19T17:59:15Z",
     "value": [
       8474151,
       8474590,
@@ -23990,7 +23990,7 @@
     ]
   },
   "skaters_VAN": {
-    "fetched": "2026-12-19T17:39:14Z",
+    "fetched": "2026-12-19T17:59:15Z",
     "value": [
       8474568,
       8475848,
@@ -24074,7 +24074,7 @@
     ]
   },
   "skaters_WSH": {
-    "fetched": "2026-12-19T17:39:14Z",
+    "fetched": "2026-12-19T17:59:15Z",
     "value": [
       8471214,
       8476432,
