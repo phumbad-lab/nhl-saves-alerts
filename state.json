@@ -94,6 +94,7 @@
       "alt": {
         "DK": 22.5
       },
+      "done": true,
       "lines": {
         "FD": 22.5
       },
@@ -21183,7 +21184,8 @@
   "night_graded": {
     "2026-12-18": [
       "13b9f369bd9bb3474c7e82785b930ab7|Drew Commesso",
-      "13b9f369bd9bb3474c7e82785b930ab7|Linus Ullmark"
+      "13b9f369bd9bb3474c7e82785b930ab7|Linus Ullmark",
+      "1c55164f2393b8fafa0c786b7a6065c6|Daniil Tarasov"
     ]
   },
   "picks_channel": {
