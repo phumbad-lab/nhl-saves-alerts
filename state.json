@@ -1204,7 +1204,7 @@
     }
   },
   "corrections_checked": "2026-12-19",
-  "credits_remaining": 16304,
+  "credits_remaining": 16303,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -1902,7 +1902,7 @@
     "a4a55417717b7089683e992491c27877": {
       "commence_time": "2026-12-19T18:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-19T17:43:13Z",
+      "last_paid_check": "2026-12-19T17:44:29Z",
       "lines": {
         "draftkings": {
           "Jacob Markstrom": {
@@ -19446,7 +19446,6 @@
     },
     "MIN:8478864": {
       "alerted": true,
-      "missing_since": "2026-12-19T17:43:13Z",
       "out_at": "2026-12-12T18:44:15Z",
       "player": {
         "first": "Kirill",
