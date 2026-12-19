@@ -1190,7 +1190,7 @@
     }
   },
   "corrections_checked": "2026-12-19",
-  "credits_remaining": 16359,
+  "credits_remaining": 16357,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -1753,8 +1753,19 @@
     },
     "8cd25497e7db938f5eb7557c5a4bcb10": {
       "commence_time": "2026-12-20T00:10:00Z",
-      "last_paid_check": null,
-      "lines": {},
+      "h2h_sent": true,
+      "last_paid_check": "2026-12-19T15:37:14Z",
+      "lines": {
+        "fanduel": {
+          "Logan Thompson": {
+            "over": -122,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635604931&selectionId=75074479",
+            "point": 21.5,
+            "under": -108,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635604931&selectionId=75074478"
+          }
+        }
+      },
       "matchup": "St Louis Blues @ Washington Capitals"
     },
     "9f389d3b654443ab556f79e892f6ae37": {
@@ -1799,8 +1810,19 @@
     },
     "a4a55417717b7089683e992491c27877": {
       "commence_time": "2026-12-19T18:10:00Z",
-      "last_paid_check": null,
-      "lines": {},
+      "h2h_sent": true,
+      "last_paid_check": "2026-12-19T15:37:14Z",
+      "lines": {
+        "fanduel": {
+          "Jacob Markstrom": {
+            "over": -102,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635604802&selectionId=74591079",
+            "point": 23.5,
+            "under": -130,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635604802&selectionId=74591081"
+          }
+        }
+      },
       "matchup": "Calgary Flames @ Florida Panthers"
     },
     "b289a84fdbc16580d286c13f654abbbe": {
@@ -10833,6 +10855,39 @@
       ]
     ]
   },
+  "h2h_CGY-FLA": {
+    "fetched": "2026-12-19T15:37:14Z",
+    "value": [
+      [
+        "2026-03-20",
+        "FLA",
+        "CGY",
+        25,
+        36
+      ],
+      [
+        "2025-11-28",
+        "CGY",
+        "FLA",
+        34,
+        41
+      ],
+      [
+        "2025-03-01",
+        "CGY",
+        "FLA",
+        23,
+        42
+      ],
+      [
+        "2024-12-14",
+        "FLA",
+        "CGY",
+        32,
+        27
+      ]
+    ]
+  },
   "h2h_CGY-LAK": {
     "fetched": "2026-11-14T18:59:14Z",
     "value": [
@@ -18556,8 +18611,15 @@
     ]
   },
   "h2h_STL-WSH": {
-    "fetched": "2026-11-28T11:59:11Z",
+    "fetched": "2026-12-19T15:37:14Z",
     "value": [
+      [
+        "2026-11-28",
+        "WSH",
+        "STL",
+        33,
+        16
+      ],
       [
         "2026-03-24",
         "WSH",
@@ -18578,13 +18640,6 @@
         "WSH",
         19,
         18
-      ],
-      [
-        "2024-11-09",
-        "WSH",
-        "STL",
-        27,
-        25
       ]
     ]
   },
@@ -21335,7 +21390,7 @@
     ]
   },
   "roster_CGY": {
-    "fetched": "2026-12-17T15:50:18Z",
+    "fetched": "2026-12-19T15:37:14Z",
     "value": [
       "Devin Cooley",
       "Dustin Wolf"
@@ -21381,7 +21436,7 @@
     ]
   },
   "roster_FLA": {
-    "fetched": "2026-12-15T13:48:10Z",
+    "fetched": "2026-12-19T15:37:14Z",
     "value": [
       "Jacob Markstrom",
       "Akira Schmid"
@@ -21475,7 +21530,7 @@
     ]
   },
   "roster_STL": {
-    "fetched": "2026-12-17T16:03:11Z",
+    "fetched": "2026-12-19T15:37:14Z",
     "value": [
       "Jordan Binnington",
       "Joel Hofer"
@@ -21526,7 +21581,7 @@
     ]
   },
   "roster_WSH": {
-    "fetched": "2026-12-17T15:38:17Z",
+    "fetched": "2026-12-19T15:37:14Z",
     "value": [
       "Charlie Lindgren",
       "Clay Stevenson",
@@ -22025,6 +22080,18 @@
       "book": null,
       "event_id": "ba7995c240b676a7ac8ac4db60d3b397",
       "goalie": "Anthony Stolarz"
+    },
+    "3117": {
+      "at": "2026-12-19T15:37:14Z",
+      "book": null,
+      "event_id": "a4a55417717b7089683e992491c27877",
+      "goalie": "Jacob Markstrom"
+    },
+    "3118": {
+      "at": "2026-12-19T15:37:14Z",
+      "book": null,
+      "event_id": "8cd25497e7db938f5eb7557c5a4bcb10",
+      "goalie": "Logan Thompson"
     }
   },
   "shot_stats": {
