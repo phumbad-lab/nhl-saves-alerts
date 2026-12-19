@@ -1250,7 +1250,7 @@
     }
   },
   "corrections_checked": "2026-12-19",
-  "credits_remaining": 16212,
+  "credits_remaining": 16211,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -1936,23 +1936,30 @@
     "8cd25497e7db938f5eb7557c5a4bcb10": {
       "commence_time": "2026-12-20T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-19T22:53:13Z",
+      "last_paid_check": "2026-12-19T23:08:14Z",
       "lines": {
         "draftkings": {
           "Logan Thompson": {
-            "over": -115,
+            "over": -110,
             "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA398741916%232410817525_13L42133Q1-659212771Q20",
             "point": 21.5,
-            "under": -120,
+            "under": -125,
             "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA398741916%232410817526_15L42133Q1888607062Q20"
           }
         },
         "fanduel": {
-          "Logan Thompson": {
+          "Joel Hofer": {
             "over": -118,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635723417&selectionId=74882014",
+            "point": 25.5,
+            "under": -112,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635723417&selectionId=74882015"
+          },
+          "Logan Thompson": {
+            "over": -114,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635604931&selectionId=75074479",
             "point": 21.5,
-            "under": -112,
+            "under": -114,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635604931&selectionId=75074478"
           }
         }
@@ -7026,7 +7033,7 @@
     ]
   },
   "gl_8479345": {
-    "fetched": "2026-12-19T12:00:45Z",
+    "fetched": "2026-12-19T23:08:14Z",
     "value": [
       "2026-10-02",
       "2026-10-03",
@@ -22334,6 +22341,12 @@
       "book": "FD",
       "event_id": "8b5e0f0f038018d3a7fa55c2e4ec1227",
       "goalie": "Anton Forsberg"
+    },
+    "3153": {
+      "at": "2026-12-19T23:08:14Z",
+      "book": null,
+      "event_id": "8cd25497e7db938f5eb7557c5a4bcb10",
+      "goalie": "Joel Hofer"
     }
   },
   "shot_stats": {
