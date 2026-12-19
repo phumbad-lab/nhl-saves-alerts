@@ -133,6 +133,7 @@
       "alt": {
         "FD": 21.5
       },
+      "done": true,
       "lines": {
         "DK": 22.5
       },
@@ -145,6 +146,7 @@
       "alt": {
         "FD": 27.5
       },
+      "done": true,
       "lines": {
         "DK": 27.5
       },
@@ -525,6 +527,14 @@
     "35f166bc5dbb833315fe376ae27e63a3|Spencer Knight": {
       "d": "2026-10-29",
       "r": "W"
+    },
+    "36f0ad5c84d6bfd5e5d882cdab878c43|Jake Allen": {
+      "d": "2026-12-19",
+      "r": "L"
+    },
+    "36f0ad5c84d6bfd5e5d882cdab878c43|Michael DiPietro": {
+      "d": "2026-12-19",
+      "r": "L"
     },
     "38779d99fd6274c9008c5cc03fa504ef|Jeremy Swayman": {
       "d": "2026-11-18",
@@ -21532,7 +21542,12 @@
     ]
   },
   "low_credit_warned": false,
-  "night_graded": {},
+  "night_graded": {
+    "2026-12-19": [
+      "36f0ad5c84d6bfd5e5d882cdab878c43|Jake Allen",
+      "36f0ad5c84d6bfd5e5d882cdab878c43|Michael DiPietro"
+    ]
+  },
   "picks_channel": {
     "id": -1004494282683,
     "title": "TheSaveMan"
