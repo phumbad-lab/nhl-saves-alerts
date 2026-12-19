@@ -1204,7 +1204,7 @@
     }
   },
   "corrections_checked": "2026-12-19",
-  "credits_remaining": 16273,
+  "credits_remaining": 16271,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -1246,6 +1246,12 @@
       },
       "matchup": "Anaheim Ducks @ Minnesota Wild"
     },
+    "06068cec02adbdc76deb0ffdaf3ed39c": {
+      "commence_time": "2026-12-21T00:10:00Z",
+      "last_paid_check": null,
+      "lines": {},
+      "matchup": "Anaheim Ducks @ Edmonton Oilers"
+    },
     "0610068b49061396b19528ef8d03a7f7": {
       "commence_time": "2026-12-19T20:40:00Z",
       "h2h_sent": true,
@@ -1262,6 +1268,12 @@
         }
       },
       "matchup": "Utah Mammoth @ Edmonton Oilers"
+    },
+    "124c32e5f826762c85287a696d138fc0": {
+      "commence_time": "2026-12-21T00:10:00Z",
+      "last_paid_check": null,
+      "lines": {},
+      "matchup": "Nashville Predators @ New Jersey Devils"
     },
     "13b9f369bd9bb3474c7e82785b930ab7": {
       "commence_time": "2026-12-18T18:19:00Z",
@@ -1495,6 +1507,12 @@
         }
       },
       "matchup": "Dallas Stars @ Winnipeg Jets"
+    },
+    "27a2d6685eb0375f9360e0172336885a": {
+      "commence_time": "2026-12-21T00:10:00Z",
+      "last_paid_check": null,
+      "lines": {},
+      "matchup": "New York Rangers @ New York Islanders"
     },
     "2a96bfba1ace40135964bb5556365fd4": {
       "commence_time": "2026-12-20T00:00:00Z",
@@ -1803,7 +1821,7 @@
     "8b5e0f0f038018d3a7fa55c2e4ec1227": {
       "commence_time": "2026-12-20T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-19T17:54:15Z",
+      "last_paid_check": "2026-12-19T18:10:21Z",
       "lines": {
         "draftkings": {
           "Anton Forsberg": {
@@ -1814,10 +1832,10 @@
             "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA398739893%232409941248_15L42133Q1731448625Q20"
           },
           "Jet Greaves": {
-            "over": -115,
+            "over": -105,
             "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA398891124%232410759274_13L42133Q1-1695742073Q20",
             "point": 24.5,
-            "under": -115,
+            "under": -130,
             "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA398891124%232410759275_15L42133Q1731448625Q20"
           }
         },
@@ -1836,7 +1854,7 @@
     "8cd25497e7db938f5eb7557c5a4bcb10": {
       "commence_time": "2026-12-20T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-19T17:54:15Z",
+      "last_paid_check": "2026-12-19T18:10:21Z",
       "lines": {
         "draftkings": {
           "Logan Thompson": {
@@ -1849,10 +1867,10 @@
         },
         "fanduel": {
           "Logan Thompson": {
-            "over": -130,
+            "over": -114,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635604931&selectionId=75074479",
             "point": 21.5,
-            "under": -102,
+            "under": -114,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635604931&selectionId=75074478"
           }
         }
