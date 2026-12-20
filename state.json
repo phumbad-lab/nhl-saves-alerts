@@ -1275,7 +1275,7 @@
     }
   },
   "corrections_checked": "2026-12-20",
-  "credits_remaining": 16051,
+  "credits_remaining": 16048,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -1377,7 +1377,7 @@
     "124c32e5f826762c85287a696d138fc0": {
       "commence_time": "2026-12-21T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-20T16:14:16Z",
+      "last_paid_check": "2026-12-20T16:30:33Z",
       "lines": {
         "draftkings": {
           "Connor Hellebuyck": {
@@ -1386,6 +1386,15 @@
             "point": 23.5,
             "under": -110,
             "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA398903439%232411808271_15L42133Q184490156Q20"
+          }
+        },
+        "fanduel": {
+          "Connor Hellebuyck": {
+            "over": -112,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635892328&selectionId=74843125",
+            "point": 23.5,
+            "under": -118,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635892328&selectionId=74843124"
           }
         }
       },
@@ -1594,7 +1603,7 @@
     "27a2d6685eb0375f9360e0172336885a": {
       "commence_time": "2026-12-21T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-20T16:14:16Z",
+      "last_paid_check": "2026-12-20T16:30:33Z",
       "lines": {
         "fanduel": {
           "Dylan Garand": {
@@ -1819,8 +1828,24 @@
     "6c0212e7ea882f208cc1cd498b8cb2d4": {
       "commence_time": "2026-12-20T18:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-20T16:14:16Z",
+      "last_paid_check": "2026-12-20T16:30:33Z",
       "lines": {
+        "draftkings": {
+          "Aleksei Kolosov": {
+            "over": -115,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA399134229%232412043777_13L42133Q1-598579072Q20",
+            "point": 22.5,
+            "under": -115,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA399134229%232412043778_15L42133Q1874096526Q20"
+          },
+          "Jeremy Swayman": {
+            "over": -115,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA398902351%232411728270_13L42133Q1-1895367418Q20",
+            "point": 23.5,
+            "under": -115,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA398902351%232411728271_15L42133Q184490156Q20"
+          }
+        },
         "fanduel": {
           "Aleksei Kolosov": {
             "over": -106,
@@ -22427,6 +22452,24 @@
       "book": "FD",
       "event_id": "7aa1b5aba0bb154f10d794755bfea518",
       "goalie": "Ilya Nabokov"
+    },
+    "3176": {
+      "at": "2026-12-20T16:30:33Z",
+      "book": "DK",
+      "event_id": "6c0212e7ea882f208cc1cd498b8cb2d4",
+      "goalie": "Aleksei Kolosov"
+    },
+    "3177": {
+      "at": "2026-12-20T16:30:33Z",
+      "book": "DK",
+      "event_id": "6c0212e7ea882f208cc1cd498b8cb2d4",
+      "goalie": "Jeremy Swayman"
+    },
+    "3178": {
+      "at": "2026-12-20T16:30:33Z",
+      "book": "FD",
+      "event_id": "124c32e5f826762c85287a696d138fc0",
+      "goalie": "Connor Hellebuyck"
     }
   },
   "shot_stats": {
