@@ -1275,7 +1275,7 @@
     }
   },
   "corrections_checked": "2026-12-20",
-  "credits_remaining": 15864,
+  "credits_remaining": 15862,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -1320,7 +1320,7 @@
     "06068cec02adbdc76deb0ffdaf3ed39c": {
       "commence_time": "2026-12-21T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-20T23:25:05Z",
+      "last_paid_check": "2026-12-20T23:40:21Z",
       "lines": {
         "draftkings": {
           "Devon Levi": {
@@ -1333,10 +1333,10 @@
         },
         "fanduel": {
           "Devon Levi": {
-            "over": -125,
+            "over": -128,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635892180&selectionId=74676067",
             "point": 23.5,
-            "under": -106,
+            "under": -104,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635892180&selectionId=74676066"
           }
         }
@@ -1914,7 +1914,7 @@
     "7aa1b5aba0bb154f10d794755bfea518": {
       "commence_time": "2026-12-21T01:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-20T23:25:05Z",
+      "last_paid_check": "2026-12-20T23:40:21Z",
       "lines": {
         "draftkings": {
           "Ilya Nabokov": {
@@ -21947,12 +21947,6 @@
     ]
   },
   "sent": {
-    "3026": {
-      "at": "2026-12-17T23:40:17Z",
-      "book": null,
-      "event_id": "f36d84cfb242735cb3fb2b8cdf3befea",
-      "goalie": "Philipp Grubauer"
-    },
     "3027": {
       "at": "2026-12-18T00:15:16Z",
       "book": null,
