@@ -1275,7 +1275,7 @@
     }
   },
   "corrections_checked": "2026-12-20",
-  "credits_remaining": 16055,
+  "credits_remaining": 16054,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -1843,7 +1843,7 @@
     "7aa1b5aba0bb154f10d794755bfea518": {
       "commence_time": "2026-12-21T01:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-20T16:06:13Z",
+      "last_paid_check": "2026-12-20T16:21:33Z",
       "lines": {
         "draftkings": {
           "Ilya Nabokov": {
@@ -1852,6 +1852,15 @@
             "point": 20.5,
             "under": -110,
             "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA398971768%232411792184_15L42133Q1-1449474Q20"
+          }
+        },
+        "fanduel": {
+          "Ilya Nabokov": {
+            "over": 100,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635892486&selectionId=105955448",
+            "point": 21.5,
+            "under": -132,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635892486&selectionId=105955449"
           }
         }
       },
@@ -22418,6 +22427,12 @@
       "book": null,
       "event_id": "27a2d6685eb0375f9360e0172336885a",
       "goalie": "Dylan Garand"
+    },
+    "3174": {
+      "at": "2026-12-20T16:21:33Z",
+      "book": "FD",
+      "event_id": "7aa1b5aba0bb154f10d794755bfea518",
+      "goalie": "Ilya Nabokov"
     }
   },
   "shot_stats": {
