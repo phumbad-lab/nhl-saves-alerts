@@ -329,6 +329,7 @@
       "alt": {
         "FD": 21.5
       },
+      "done": true,
       "lines": {
         "DK": 21.5
       },
@@ -1234,6 +1235,10 @@
     },
     "f7510932dec00855b611e3685080819c|Philipp Grubauer": {
       "d": "2026-10-28",
+      "r": "L"
+    },
+    "f804559f7a84c9dfcf69df29367704eb|Yaroslav Askarov": {
+      "d": "2026-12-19",
       "r": "L"
     },
     "f84f85e8c5fdd0a70594563b0041d706|John Gibson": {
@@ -21319,7 +21324,8 @@
       "0610068b49061396b19528ef8d03a7f7|Karel Vejmelka",
       "2718c7abe48af87a32158f117d72fc5f|Stuart Skinner",
       "ba7995c240b676a7ac8ac4db60d3b397|Anthony Stolarz",
-      "ba7995c240b676a7ac8ac4db60d3b397|Dennis Hildeby"
+      "ba7995c240b676a7ac8ac4db60d3b397|Dennis Hildeby",
+      "f804559f7a84c9dfcf69df29367704eb|Yaroslav Askarov"
     ]
   },
   "picks_channel": {
