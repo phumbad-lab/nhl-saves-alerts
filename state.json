@@ -19704,6 +19704,8 @@
     "NYI:8477500": {
       "alerted": false,
       "out_at": null,
+      "pending": "OUT",
+      "pending_since": "2026-12-20T22:55:15Z",
       "player": {
         "first": "Bo",
         "gp": 103,
