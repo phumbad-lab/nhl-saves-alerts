@@ -1275,7 +1275,7 @@
     }
   },
   "corrections_checked": "2026-12-20",
-  "credits_remaining": 15926,
+  "credits_remaining": 15925,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -1925,8 +1925,19 @@
     },
     "8656fcbe77822d6ef8d0f33ed0424fda": {
       "commence_time": "2026-12-20T22:10:00Z",
-      "last_paid_check": null,
-      "lines": {},
+      "h2h_sent": true,
+      "last_paid_check": "2026-12-20T21:33:15Z",
+      "lines": {
+        "fanduel": {
+          "Michal Postava": {
+            "over": -122,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635953781&selectionId=104349737",
+            "point": 22.5,
+            "under": -108,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635953781&selectionId=104349736"
+          }
+        }
+      },
       "matchup": "Tampa Bay Lightning @ Detroit Red Wings"
     },
     "8b5e0f0f038018d3a7fa55c2e4ec1227": {
@@ -7075,7 +7086,7 @@
     ]
   },
   "gl_8479542": {
-    "fetched": "2026-12-20T12:00:28Z",
+    "fetched": "2026-12-20T21:33:15Z",
     "value": [
       "2026-10-01",
       "2026-10-03",
@@ -13819,8 +13830,15 @@
     ]
   },
   "h2h_DET-TBL": {
-    "fetched": "2026-11-14T14:08:10Z",
+    "fetched": "2026-12-20T21:33:15Z",
     "value": [
+      [
+        "2026-11-14",
+        "DET",
+        "TBL",
+        21,
+        32
+      ],
       [
         "2026-11-03",
         "DET",
@@ -13841,13 +13859,6 @@
         "TBL",
         25,
         29
-      ],
-      [
-        "2025-11-28",
-        "TBL",
-        "DET",
-        27,
-        37
       ]
     ]
   },
@@ -21742,7 +21753,7 @@
     ]
   },
   "roster_DET": {
-    "fetched": "2026-12-18T15:33:13Z",
+    "fetched": "2026-12-20T21:33:15Z",
     "value": [
       "John Gibson",
       "Samuel Montembeault",
@@ -21860,7 +21871,7 @@
     ]
   },
   "roster_TBL": {
-    "fetched": "2026-12-19T15:35:16Z",
+    "fetched": "2026-12-20T21:33:15Z",
     "value": [
       "Dennis Hildeby",
       "Mads Sogaard",
@@ -22440,6 +22451,12 @@
       "book": "DK",
       "event_id": "637f2797c6ca6469791faa1ab511cbee",
       "goalie": "Nico Daws"
+    },
+    "3187": {
+      "at": "2026-12-20T21:33:15Z",
+      "book": null,
+      "event_id": "8656fcbe77822d6ef8d0f33ed0424fda",
+      "goalie": "Michal Postava"
     }
   },
   "shot_stats": {
