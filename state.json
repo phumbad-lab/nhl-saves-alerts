@@ -1275,7 +1275,7 @@
     }
   },
   "corrections_checked": "2026-12-20",
-  "credits_remaining": 15961,
+  "credits_remaining": 15957,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -1900,15 +1900,15 @@
     "7aa1b5aba0bb154f10d794755bfea518": {
       "commence_time": "2026-12-21T01:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-20T20:00:28Z",
+      "last_paid_check": "2026-12-20T20:16:17Z",
       "lines": {
         "draftkings": {
           "Ilya Nabokov": {
-            "over": -120,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA398971768%232411792183_13L42133Q1-1959470774Q20",
-            "point": 20.5,
-            "under": -110,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA398971768%232411792184_15L42133Q1-1449474Q20"
+            "over": -130,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA398971768%232411789836_13L42133Q1980555505Q20",
+            "point": 19.5,
+            "under": -105,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA398971768%232411789837_15L42133Q1-767247327Q20"
           }
         },
         "fanduel": {
