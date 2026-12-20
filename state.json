@@ -1275,7 +1275,7 @@
     }
   },
   "corrections_checked": "2026-12-20",
-  "credits_remaining": 16027,
+  "credits_remaining": 16023,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -1626,15 +1626,15 @@
     "27a2d6685eb0375f9360e0172336885a": {
       "commence_time": "2026-12-21T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-20T17:01:13Z",
+      "last_paid_check": "2026-12-20T17:16:27Z",
       "lines": {
         "draftkings": {
           "Dylan Garand": {
-            "over": -105,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA399137113%232412053031_13L42133Q1-389637312Q20",
-            "point": 25.5,
-            "under": -130,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA399137113%232412053032_15L42133Q1458571637Q20"
+            "over": -130,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA399137113%232412052915_13L42133Q1-1695742073Q20",
+            "point": 24.5,
+            "under": -105,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA399137113%232412052916_15L42133Q1731448625Q20"
           }
         },
         "fanduel": {
