@@ -1275,7 +1275,7 @@
     }
   },
   "corrections_checked": "2026-12-20",
-  "credits_remaining": 15992,
+  "credits_remaining": 15991,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -1887,7 +1887,7 @@
     "7aa1b5aba0bb154f10d794755bfea518": {
       "commence_time": "2026-12-21T01:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-20T18:27:15Z",
+      "last_paid_check": "2026-12-20T18:42:28Z",
       "lines": {
         "draftkings": {
           "Ilya Nabokov": {
@@ -23748,7 +23748,7 @@
     ]
   },
   "skaters_DAL": {
-    "fetched": "2026-12-20T18:21:28Z",
+    "fetched": "2026-12-20T18:42:28Z",
     "value": [
       8473994,
       8474102,
