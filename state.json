@@ -1275,7 +1275,7 @@
     }
   },
   "corrections_checked": "2026-12-20",
-  "credits_remaining": 16064,
+  "credits_remaining": 16062,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -1366,11 +1366,11 @@
     "124c32e5f826762c85287a696d138fc0": {
       "commence_time": "2026-12-21T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-20T15:42:28Z",
+      "last_paid_check": "2026-12-20T15:58:15Z",
       "lines": {
         "draftkings": {
           "Connor Hellebuyck": {
-            "over": -125,
+            "over": -120,
             "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA398903439%232411808270_13L42133Q1-1895367418Q20",
             "point": 23.5,
             "under": -110,
@@ -1778,8 +1778,19 @@
     },
     "6c0212e7ea882f208cc1cd498b8cb2d4": {
       "commence_time": "2026-12-20T18:10:00Z",
-      "last_paid_check": null,
-      "lines": {},
+      "h2h_sent": true,
+      "last_paid_check": "2026-12-20T15:58:15Z",
+      "lines": {
+        "fanduel": {
+          "Aleksei Kolosov": {
+            "over": 100,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635887027&selectionId=77543242",
+            "point": 22.5,
+            "under": -132,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635887027&selectionId=77543241"
+          }
+        }
+      },
       "matchup": "Philadelphia Flyers @ Boston Bruins"
     },
     "7aa1b5aba0bb154f10d794755bfea518": {
@@ -8554,8 +8565,15 @@
     ]
   },
   "h2h_BOS-PHI": {
-    "fetched": "2026-10-10T15:00:20Z",
+    "fetched": "2026-12-20T15:58:15Z",
     "value": [
+      [
+        "2026-10-10",
+        "PHI",
+        "BOS",
+        15,
+        32
+      ],
       [
         "2026-04-05",
         "BOS",
@@ -8576,13 +8594,6 @@
         "BOS",
         36,
         27
-      ],
-      [
-        "2024-12-07",
-        "PHI",
-        "BOS",
-        26,
-        31
       ]
     ]
   },
@@ -21500,7 +21511,7 @@
     ]
   },
   "roster_BOS": {
-    "fetched": "2026-12-19T12:23:14Z",
+    "fetched": "2026-12-20T15:58:15Z",
     "value": [
       "Michael DiPietro",
       "Jeremy Swayman"
@@ -21641,7 +21652,7 @@
     ]
   },
   "roster_PHI": {
-    "fetched": "2026-12-18T15:33:13Z",
+    "fetched": "2026-12-20T15:58:15Z",
     "value": [
       "Aleksei Kolosov",
       "Dan Vladar",
@@ -22262,6 +22273,12 @@
       "book": null,
       "event_id": "7aa1b5aba0bb154f10d794755bfea518",
       "goalie": "Ilya Nabokov"
+    },
+    "3167": {
+      "at": "2026-12-20T15:58:15Z",
+      "book": null,
+      "event_id": "6c0212e7ea882f208cc1cd498b8cb2d4",
+      "goalie": "Aleksei Kolosov"
     }
   },
   "shot_stats": {
