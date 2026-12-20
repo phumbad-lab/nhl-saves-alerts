@@ -1275,7 +1275,7 @@
     }
   },
   "corrections_checked": "2026-12-20",
-  "credits_remaining": 15899,
+  "credits_remaining": 15898,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -1926,7 +1926,7 @@
     "8656fcbe77822d6ef8d0f33ed0424fda": {
       "commence_time": "2026-12-20T22:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-20T21:57:24Z",
+      "last_paid_check": "2026-12-20T21:58:20Z",
       "lines": {
         "draftkings": {
           "Michal Postava": {
