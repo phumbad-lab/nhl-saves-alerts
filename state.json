@@ -1275,7 +1275,7 @@
     }
   },
   "corrections_checked": "2026-12-20",
-  "credits_remaining": 16006,
+  "credits_remaining": 16003,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -1320,7 +1320,7 @@
     "06068cec02adbdc76deb0ffdaf3ed39c": {
       "commence_time": "2026-12-21T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-20T17:45:21Z",
+      "last_paid_check": "2026-12-20T18:00:27Z",
       "lines": {
         "draftkings": {
           "Devon Levi": {
@@ -1818,7 +1818,7 @@
     "637f2797c6ca6469791faa1ab511cbee": {
       "commence_time": "2026-12-20T22:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-20T17:45:21Z",
+      "last_paid_check": "2026-12-20T18:00:27Z",
       "lines": {
         "draftkings": {
           "Casey DeSmith": {
@@ -1831,17 +1831,17 @@
         },
         "fanduel": {
           "Casey DeSmith": {
-            "over": -108,
+            "over": -112,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635891538&selectionId=69574675",
             "point": 22.5,
-            "under": -122,
+            "under": -118,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635891538&selectionId=69574674"
           },
           "Nico Daws": {
-            "over": -130,
+            "over": -106,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635891549&selectionId=79796961",
-            "point": 21.5,
-            "under": -102,
+            "point": 22.5,
+            "under": -125,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635891549&selectionId=79796960"
           }
         }
@@ -2140,7 +2140,7 @@
     "e96c4d5944e90114f3106aeea7eb74db": {
       "commence_time": "2026-12-20T23:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-20T17:45:21Z",
+      "last_paid_check": "2026-12-20T18:00:27Z",
       "lines": {
         "draftkings": {
           "Ukko-Pekka Luukkonen": {
