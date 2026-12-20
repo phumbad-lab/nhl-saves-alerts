@@ -19647,24 +19647,6 @@
       "seen": "2026-11-18T03:47:15Z",
       "status": "OUT"
     },
-    "COL:8477492": {
-      "alerted": true,
-      "missing_since": "2026-12-20T20:51:15Z",
-      "out_at": "2026-11-14T17:18:12Z",
-      "player": {
-        "first": "Nathan",
-        "gp": 100,
-        "id": 8477492,
-        "last": "MacKinnon",
-        "pos": "C",
-        "role": "shooter",
-        "shots": 421,
-        "sog": 4.2,
-        "toi": 21.9
-      },
-      "seen": "2026-11-13T02:08:11Z",
-      "status": "OUT"
-    },
     "DAL:8478420": {
       "alerted": true,
       "out_at": "2026-12-20T16:39:16Z",
