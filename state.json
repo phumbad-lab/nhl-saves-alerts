@@ -19291,6 +19291,23 @@
       "seen": "2026-11-13T02:08:11Z",
       "status": "OUT"
     },
+    "DAL:8478420": {
+      "alerted": false,
+      "out_at": null,
+      "player": {
+        "first": "Mikko",
+        "gp": 97,
+        "id": 8478420,
+        "last": "Rantanen",
+        "pos": "R",
+        "role": "shooter",
+        "shots": 213,
+        "sog": 2.2,
+        "toi": 20.1
+      },
+      "seen": "2026-12-20T02:46:19Z",
+      "status": "DTD"
+    },
     "NYI:8475151": {
       "alerted": true,
       "out_at": "2026-11-24T20:09:11Z",
