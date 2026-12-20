@@ -1275,7 +1275,7 @@
     }
   },
   "corrections_checked": "2026-12-20",
-  "credits_remaining": 15998,
+  "credits_remaining": 15997,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -1422,46 +1422,6 @@
         }
       },
       "matchup": "Nashville Predators @ New Jersey Devils"
-    },
-    "13b9f369bd9bb3474c7e82785b930ab7": {
-      "commence_time": "2026-12-18T18:19:00Z",
-      "h2h_sent": true,
-      "last_paid_check": "2026-12-18T14:53:16Z",
-      "lines": {
-        "draftkings": {
-          "Drew Commesso": {
-            "over": -120,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA398660366%232409560742_13L42133Q1-598579072Q20",
-            "point": 22.5,
-            "under": -110,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA398660366%232409560743_15L42133Q1874096526Q20"
-          },
-          "Linus Ullmark": {
-            "over": -110,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA398463923%232409335044_13L42133Q1980555505Q20",
-            "point": 19.5,
-            "under": -125,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA398463923%232409335045_15L42133Q1-767247327Q20"
-          }
-        },
-        "fanduel": {
-          "Drew Commesso": {
-            "over": -132,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635177301&selectionId=74315236",
-            "point": 22.5,
-            "under": 100,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635177301&selectionId=74315237"
-          },
-          "Linus Ullmark": {
-            "over": -114,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635167616&selectionId=74880127",
-            "point": 19.5,
-            "under": -114,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635167616&selectionId=74880126"
-          }
-        }
-      },
-      "matchup": "Chicago Blackhawks @ Ottawa Senators"
     },
     "19b2372529b3641ca0262710d1c9c7e0": {
       "commence_time": "2026-12-19T00:10:00Z",
@@ -1632,7 +1592,7 @@
     "27a2d6685eb0375f9360e0172336885a": {
       "commence_time": "2026-12-21T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-20T18:04:14Z",
+      "last_paid_check": "2026-12-20T18:19:15Z",
       "lines": {
         "draftkings": {
           "Dylan Garand": {
