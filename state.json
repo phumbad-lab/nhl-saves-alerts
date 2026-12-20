@@ -95,6 +95,7 @@
       "alt": {
         "DK": 22.5
       },
+      "done": true,
       "lines": {
         "FD": 22.5
       },
@@ -508,6 +509,10 @@
     "2710c71fe10ea21bfbc69e8c247a63fb|Karel Vejmelka": {
       "d": "2026-12-10",
       "r": "W"
+    },
+    "2718c7abe48af87a32158f117d72fc5f|Stuart Skinner": {
+      "d": "2026-12-19",
+      "r": "L"
     },
     "2c807988a077495f0a1349ddd3ab6936|Sebastian Cossa": {
       "d": "2026-11-21",
@@ -21301,7 +21306,8 @@
     "2026-12-19": [
       "36f0ad5c84d6bfd5e5d882cdab878c43|Jake Allen",
       "36f0ad5c84d6bfd5e5d882cdab878c43|Michael DiPietro",
-      "0610068b49061396b19528ef8d03a7f7|Karel Vejmelka"
+      "0610068b49061396b19528ef8d03a7f7|Karel Vejmelka",
+      "2718c7abe48af87a32158f117d72fc5f|Stuart Skinner"
     ]
   },
   "picks_channel": {
