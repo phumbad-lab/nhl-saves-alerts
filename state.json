@@ -1275,7 +1275,7 @@
     }
   },
   "corrections_checked": "2026-12-20",
-  "credits_remaining": 16030,
+  "credits_remaining": 16027,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -1320,7 +1320,7 @@
     "06068cec02adbdc76deb0ffdaf3ed39c": {
       "commence_time": "2026-12-21T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-20T16:58:23Z",
+      "last_paid_check": "2026-12-20T17:14:24Z",
       "lines": {
         "draftkings": {
           "Devon Levi": {
@@ -1812,7 +1812,7 @@
     "637f2797c6ca6469791faa1ab511cbee": {
       "commence_time": "2026-12-20T22:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-20T16:58:23Z",
+      "last_paid_check": "2026-12-20T17:14:24Z",
       "lines": {
         "fanduel": {
           "Casey DeSmith": {
@@ -2125,7 +2125,7 @@
     "e96c4d5944e90114f3106aeea7eb74db": {
       "commence_time": "2026-12-20T23:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-20T16:58:23Z",
+      "last_paid_check": "2026-12-20T17:14:24Z",
       "lines": {
         "draftkings": {
           "Ukko-Pekka Luukkonen": {
@@ -2138,10 +2138,10 @@
         },
         "fanduel": {
           "Ukko-Pekka Luukkonen": {
-            "over": -132,
+            "over": -114,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635891319&selectionId=77455874",
-            "point": 22.5,
-            "under": 100,
+            "point": 23.5,
+            "under": -114,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635891319&selectionId=77455873"
           }
         }
