@@ -1255,7 +1255,7 @@
     }
   },
   "corrections_checked": "2026-12-19",
-  "credits_remaining": 16198,
+  "credits_remaining": 16196,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -1714,46 +1714,6 @@
         }
       },
       "matchup": "Boston Bruins @ New Jersey Devils"
-    },
-    "3b3e455113b3bc8dc82fb33d50601d10": {
-      "commence_time": "2026-12-18T00:12:00Z",
-      "h2h_sent": true,
-      "last_paid_check": "2026-12-17T23:15:24Z",
-      "lines": {
-        "draftkings": {
-          "Dennis Hildeby": {
-            "over": -110,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA398464405%232408717253_13L42133Q1-598579072Q20",
-            "point": 22.5,
-            "under": -120,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA398464405%232408717254_15L42133Q1874096526Q20"
-          },
-          "Dustin Wolf": {
-            "over": -120,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA398493183%232408930572_13L42133Q1-389637312Q20",
-            "point": 25.5,
-            "under": -115,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA398493183%232408930573_15L42133Q1458571637Q20"
-          }
-        },
-        "fanduel": {
-          "Andrei Vasilevskiy": {
-            "over": -114,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634940499&selectionId=74932792",
-            "point": 23.5,
-            "under": -114,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634940499&selectionId=74932793"
-          },
-          "Dennis Hildeby": {
-            "over": -130,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635021825&selectionId=74486096",
-            "point": 21.5,
-            "under": -102,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635021825&selectionId=74486095"
-          }
-        }
-      },
-      "matchup": "Calgary Flames @ Tampa Bay Lightning"
     },
     "3bf64a67ae15fbffa53486b06dcd0ffc": {
       "commence_time": "2026-12-18T02:10:00Z",
