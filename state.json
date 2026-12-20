@@ -1275,7 +1275,7 @@
     }
   },
   "corrections_checked": "2026-12-20",
-  "credits_remaining": 15909,
+  "credits_remaining": 15908,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -1926,14 +1926,14 @@
     "8656fcbe77822d6ef8d0f33ed0424fda": {
       "commence_time": "2026-12-20T22:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-20T21:50:19Z",
+      "last_paid_check": "2026-12-20T21:51:19Z",
       "lines": {
         "fanduel": {
           "Michal Postava": {
-            "over": -132,
+            "over": -102,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635953781&selectionId=104349737",
-            "point": 22.5,
-            "under": 100,
+            "point": 23.5,
+            "under": -130,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635953781&selectionId=104349736"
           }
         }
