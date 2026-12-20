@@ -1275,7 +1275,7 @@
     }
   },
   "corrections_checked": "2026-12-20",
-  "credits_remaining": 16015,
+  "credits_remaining": 16014,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -1915,7 +1915,7 @@
     "7aa1b5aba0bb154f10d794755bfea518": {
       "commence_time": "2026-12-21T01:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-20T17:25:16Z",
+      "last_paid_check": "2026-12-20T17:41:13Z",
       "lines": {
         "draftkings": {
           "Ilya Nabokov": {
@@ -22507,7 +22507,7 @@
   "shot_stats": {
     "adjusted": true,
     "avg_shots": 27.33,
-    "fetched": "2026-12-20T11:40:30Z",
+    "fetched": "2026-12-20T17:41:13Z",
     "raw": {
       "anaheimducks": {
         "sa": 25.35135135135135,
@@ -23800,7 +23800,7 @@
     ]
   },
   "skaters_DAL": {
-    "fetched": "2026-12-20T17:20:21Z",
+    "fetched": "2026-12-20T17:41:13Z",
     "value": [
       8473994,
       8474102,
