@@ -1275,7 +1275,7 @@
     }
   },
   "corrections_checked": "2026-12-20",
-  "credits_remaining": 16065,
+  "credits_remaining": 16064,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -1785,7 +1785,7 @@
     "7aa1b5aba0bb154f10d794755bfea518": {
       "commence_time": "2026-12-21T01:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-20T15:33:17Z",
+      "last_paid_check": "2026-12-20T15:50:21Z",
       "lines": {
         "draftkings": {
           "Ilya Nabokov": {
@@ -21729,12 +21729,6 @@
     ]
   },
   "sent": {
-    "2991": {
-      "at": "2026-12-17T15:50:18Z",
-      "book": null,
-      "event_id": "3b3e455113b3bc8dc82fb33d50601d10",
-      "goalie": "Andrei Vasilevskiy"
-    },
     "2992": {
       "at": "2026-12-17T15:55:14Z",
       "book": null,
