@@ -19636,7 +19636,7 @@
       "status": "OUT"
     },
     "DAL:8478420": {
-      "alerted": false,
+      "alerted": true,
       "out_at": "2026-12-20T16:39:16Z",
       "player": {
         "first": "Mikko",
