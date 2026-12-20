@@ -1275,7 +1275,7 @@
     }
   },
   "corrections_checked": "2026-12-20",
-  "credits_remaining": 15882,
+  "credits_remaining": 15880,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -1320,7 +1320,7 @@
     "06068cec02adbdc76deb0ffdaf3ed39c": {
       "commence_time": "2026-12-21T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-20T22:09:15Z",
+      "last_paid_check": "2026-12-20T22:24:23Z",
       "lines": {
         "draftkings": {
           "Devon Levi": {
@@ -2151,7 +2151,7 @@
     "e96c4d5944e90114f3106aeea7eb74db": {
       "commence_time": "2026-12-20T23:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-20T22:09:15Z",
+      "last_paid_check": "2026-12-20T22:24:23Z",
       "lines": {
         "draftkings": {
           "Ukko-Pekka Luukkonen": {
@@ -23578,7 +23578,7 @@
     "version": 5
   },
   "skaters_ANA": {
-    "fetched": "2026-12-20T22:04:16Z",
+    "fetched": "2026-12-20T22:24:23Z",
     "value": [
       8473986,
       8475798,
@@ -23634,7 +23634,7 @@
     ]
   },
   "skaters_BUF": {
-    "fetched": "2026-12-20T22:04:16Z",
+    "fetched": "2026-12-20T22:24:23Z",
     "value": [
       8475722,
       8475842,
@@ -23909,7 +23909,7 @@
     ]
   },
   "skaters_NYI": {
-    "fetched": "2026-12-20T22:04:16Z",
+    "fetched": "2026-12-20T22:24:23Z",
     "value": [
       8475151,
       8475170,
