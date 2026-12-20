@@ -2018,46 +2018,6 @@
       },
       "matchup": "Tampa Bay Lightning @ Toronto Maple Leafs"
     },
-    "c6153628c4406ad7018a23bf1708dc15": {
-      "commence_time": "2026-12-18T00:45:00Z",
-      "h2h_sent": true,
-      "last_paid_check": "2026-12-18T00:19:34Z",
-      "lines": {
-        "draftkings": {
-          "Anthony Stolarz": {
-            "over": -120,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA398305359%232409027668_13L42133Q11884129982Q20",
-            "point": 27.5,
-            "under": -110,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA398305359%232409027669_15L42133Q1-941301704Q20"
-          },
-          "Connor Hellebuyck": {
-            "over": -115,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA398305208%232408711476_13L42133Q1-598579072Q20",
-            "point": 22.5,
-            "under": -120,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA398305208%232408711477_15L42133Q1874096526Q20"
-          }
-        },
-        "fanduel": {
-          "Anthony Stolarz": {
-            "over": -120,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635078683&selectionId=74842534",
-            "point": 28.5,
-            "under": -110,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635078683&selectionId=74842533"
-          },
-          "Connor Hellebuyck": {
-            "over": -112,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634937294&selectionId=74843125",
-            "point": 22.5,
-            "under": -118,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634937294&selectionId=74843124"
-          }
-        }
-      },
-      "matchup": "Toronto Maple Leafs @ New Jersey Devils"
-    },
     "e96c4d5944e90114f3106aeea7eb74db": {
       "commence_time": "2026-12-20T23:10:00Z",
       "last_paid_check": null,
