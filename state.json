@@ -1275,7 +1275,7 @@
     }
   },
   "corrections_checked": "2026-12-20",
-  "credits_remaining": 16073,
+  "credits_remaining": 16072,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -1744,7 +1744,7 @@
     "6650f0bc8c57e120c289e4433797c569": {
       "commence_time": "2026-12-20T13:20:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-20T13:17:15Z",
+      "last_paid_check": "2026-12-20T13:19:23Z",
       "lines": {
         "fanduel": {
           "Drew Commesso": {
