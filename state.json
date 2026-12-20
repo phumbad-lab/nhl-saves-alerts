@@ -19620,6 +19620,8 @@
     "DAL:8478420": {
       "alerted": false,
       "out_at": null,
+      "pending": "OUT",
+      "pending_since": "2026-12-20T16:34:14Z",
       "player": {
         "first": "Mikko",
         "gp": 98,
