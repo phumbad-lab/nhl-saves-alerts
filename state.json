@@ -1275,7 +1275,7 @@
     }
   },
   "corrections_checked": "2026-12-20",
-  "credits_remaining": 15873,
+  "credits_remaining": 15872,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -1900,7 +1900,7 @@
     "7aa1b5aba0bb154f10d794755bfea518": {
       "commence_time": "2026-12-21T01:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-20T22:38:17Z",
+      "last_paid_check": "2026-12-20T22:54:13Z",
       "lines": {
         "draftkings": {
           "Ilya Nabokov": {
@@ -19704,8 +19704,6 @@
     "NYI:8477500": {
       "alerted": false,
       "out_at": null,
-      "pending": "OUT",
-      "pending_since": "2026-12-20T22:53:13Z",
       "player": {
         "first": "Bo",
         "gp": 103,
