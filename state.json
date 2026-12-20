@@ -1275,7 +1275,7 @@
     }
   },
   "corrections_checked": "2026-12-20",
-  "credits_remaining": 15965,
+  "credits_remaining": 15964,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -1592,7 +1592,7 @@
     "27a2d6685eb0375f9360e0172336885a": {
       "commence_time": "2026-12-21T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-20T19:52:17Z",
+      "last_paid_check": "2026-12-20T20:07:24Z",
       "lines": {
         "draftkings": {
           "Dylan Garand": {
@@ -23743,7 +23743,7 @@
     ]
   },
   "skaters_DAL": {
-    "fetched": "2026-12-20T19:46:17Z",
+    "fetched": "2026-12-20T20:07:24Z",
     "value": [
       8473994,
       8474102,
