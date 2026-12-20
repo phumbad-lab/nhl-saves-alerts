@@ -1275,7 +1275,7 @@
     }
   },
   "corrections_checked": "2026-12-20",
-  "credits_remaining": 15867,
+  "credits_remaining": 15866,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -1598,15 +1598,22 @@
     "27a2d6685eb0375f9360e0172336885a": {
       "commence_time": "2026-12-21T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-20T22:59:20Z",
+      "last_paid_check": "2026-12-20T23:15:19Z",
       "lines": {
         "draftkings": {
           "Dylan Garand": {
-            "over": -110,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA399137113%232412052915_13L42133Q1-1695742073Q20",
-            "point": 24.5,
-            "under": -125,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA399137113%232412052916_15L42133Q1731448625Q20"
+            "over": -130,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA399137113%232412595689_13L42133Q1-1895367418Q20",
+            "point": 23.5,
+            "under": -105,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA399137113%232412595690_15L42133Q184490156Q20"
+          },
+          "Ilya Sorokin": {
+            "over": -120,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA398904217%232412627202_13L42133Q1-598579072Q20",
+            "point": 22.5,
+            "under": -110,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA398904217%232412627203_15L42133Q1874096526Q20"
           }
         },
         "fanduel": {
@@ -22471,6 +22478,12 @@
     "3189": {
       "at": "2026-12-20T22:59:20Z",
       "book": null,
+      "event_id": "27a2d6685eb0375f9360e0172336885a",
+      "goalie": "Ilya Sorokin"
+    },
+    "3191": {
+      "at": "2026-12-20T23:15:19Z",
+      "book": "DK",
       "event_id": "27a2d6685eb0375f9360e0172336885a",
       "goalie": "Ilya Sorokin"
     }
