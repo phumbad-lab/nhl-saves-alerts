@@ -1275,7 +1275,7 @@
     }
   },
   "corrections_checked": "2026-12-20",
-  "credits_remaining": 15974,
+  "credits_remaining": 15972,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -1320,7 +1320,7 @@
     "06068cec02adbdc76deb0ffdaf3ed39c": {
       "commence_time": "2026-12-21T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-20T19:32:17Z",
+      "last_paid_check": "2026-12-20T19:48:16Z",
       "lines": {
         "draftkings": {
           "Devon Levi": {
@@ -2119,7 +2119,7 @@
     "e96c4d5944e90114f3106aeea7eb74db": {
       "commence_time": "2026-12-20T23:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-20T19:32:17Z",
+      "last_paid_check": "2026-12-20T19:48:16Z",
       "lines": {
         "draftkings": {
           "Ukko-Pekka Luukkonen": {
