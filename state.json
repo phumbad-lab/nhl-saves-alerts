@@ -19710,9 +19710,7 @@
     },
     "NYI:8477500": {
       "alerted": false,
-      "out_at": null,
-      "pending": "OUT",
-      "pending_since": "2026-12-20T22:55:15Z",
+      "out_at": "2026-12-20T23:00:21Z",
       "player": {
         "first": "Bo",
         "gp": 103,
@@ -19725,7 +19723,7 @@
         "toi": 20.8
       },
       "seen": "2026-12-19T06:23:21Z",
-      "status": "DTD"
+      "status": "OUT"
     },
     "PHI:8480015": {
       "alerted": true,
