@@ -1275,7 +1275,7 @@
     }
   },
   "corrections_checked": "2026-12-20",
-  "credits_remaining": 15929,
+  "credits_remaining": 15927,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -1320,7 +1320,7 @@
     "06068cec02adbdc76deb0ffdaf3ed39c": {
       "commence_time": "2026-12-21T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-20T21:06:16Z",
+      "last_paid_check": "2026-12-20T21:22:26Z",
       "lines": {
         "draftkings": {
           "Devon Levi": {
@@ -2131,7 +2131,7 @@
     "e96c4d5944e90114f3106aeea7eb74db": {
       "commence_time": "2026-12-20T23:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-20T21:06:16Z",
+      "last_paid_check": "2026-12-20T21:22:26Z",
       "lines": {
         "draftkings": {
           "Ukko-Pekka Luukkonen": {
@@ -2144,10 +2144,10 @@
         },
         "fanduel": {
           "Ukko-Pekka Luukkonen": {
-            "over": -114,
+            "over": -118,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635891319&selectionId=77455874",
             "point": 23.5,
-            "under": -114,
+            "under": -112,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635891319&selectionId=77455873"
           }
         }
@@ -23546,7 +23546,7 @@
     "version": 5
   },
   "skaters_ANA": {
-    "fetched": "2026-12-20T21:01:16Z",
+    "fetched": "2026-12-20T21:22:26Z",
     "value": [
       8473986,
       8475798,
@@ -23602,7 +23602,7 @@
     ]
   },
   "skaters_BUF": {
-    "fetched": "2026-12-20T21:01:16Z",
+    "fetched": "2026-12-20T21:22:26Z",
     "value": [
       8475722,
       8475842,
@@ -23877,7 +23877,7 @@
     ]
   },
   "skaters_NYI": {
-    "fetched": "2026-12-20T21:01:16Z",
+    "fetched": "2026-12-20T21:22:26Z",
     "value": [
       8475151,
       8475170,
@@ -24079,7 +24079,7 @@
     ]
   },
   "skaters_TBL": {
-    "fetched": "2026-12-20T21:01:16Z",
+    "fetched": "2026-12-20T21:22:26Z",
     "value": [
       8474151,
       8474590,
