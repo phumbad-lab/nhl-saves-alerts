@@ -1275,7 +1275,7 @@
     }
   },
   "corrections_checked": "2026-12-20",
-  "credits_remaining": 15934,
+  "credits_remaining": 15933,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -1598,7 +1598,7 @@
     "27a2d6685eb0375f9360e0172336885a": {
       "commence_time": "2026-12-21T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-20T20:54:16Z",
+      "last_paid_check": "2026-12-20T21:10:32Z",
       "lines": {
         "draftkings": {
           "Dylan Garand": {
@@ -2041,6 +2041,12 @@
         }
       },
       "matchup": "Calgary Flames @ Florida Panthers"
+    },
+    "a4acec2883d676fc6147a7c30b805a95": {
+      "commence_time": "2026-12-22T03:10:00Z",
+      "last_paid_check": null,
+      "lines": {},
+      "matchup": "Carolina Hurricanes @ Vegas Golden Knights"
     },
     "b289a84fdbc16580d286c13f654abbbe": {
       "commence_time": "2026-12-19T00:40:00Z",
