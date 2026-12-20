@@ -1275,7 +1275,7 @@
     }
   },
   "corrections_checked": "2026-12-20",
-  "credits_remaining": 16100,
+  "credits_remaining": 16099,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -1744,14 +1744,14 @@
     "6650f0bc8c57e120c289e4433797c569": {
       "commence_time": "2026-12-20T13:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-20T12:46:16Z",
+      "last_paid_check": "2026-12-20T12:47:13Z",
       "lines": {
         "fanduel": {
           "Drew Commesso": {
-            "over": -110,
+            "over": -104,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635835832&selectionId=74315236",
             "point": 24.5,
-            "under": -120,
+            "under": -128,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635835832&selectionId=74315237"
           },
           "Linus Ullmark": {
