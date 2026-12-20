@@ -19644,7 +19644,7 @@
       "status": "DTD"
     },
     "PHI:8480015": {
-      "alerted": false,
+      "alerted": true,
       "out_at": "2026-12-20T16:20:21Z",
       "player": {
         "first": "Owen",
