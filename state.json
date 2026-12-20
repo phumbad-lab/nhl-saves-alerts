@@ -1275,7 +1275,7 @@
     }
   },
   "corrections_checked": "2026-12-20",
-  "credits_remaining": 16048,
+  "credits_remaining": 16047,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -1868,7 +1868,7 @@
     "7aa1b5aba0bb154f10d794755bfea518": {
       "commence_time": "2026-12-21T01:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-20T16:21:33Z",
+      "last_paid_check": "2026-12-20T16:37:13Z",
       "lines": {
         "draftkings": {
           "Ilya Nabokov": {
@@ -21885,12 +21885,6 @@
     ]
   },
   "sent": {
-    "2996": {
-      "at": "2026-12-17T16:36:17Z",
-      "book": null,
-      "event_id": "3c423eb32849c807946625f1a425c92f",
-      "goalie": "Devon Levi"
-    },
     "2997": {
       "at": "2026-12-17T16:38:10Z",
       "book": "DK",
@@ -23578,7 +23572,7 @@
     "version": 5
   },
   "skaters_ANA": {
-    "fetched": "2026-12-20T16:17:13Z",
+    "fetched": "2026-12-20T16:37:13Z",
     "value": [
       8473986,
       8475798,
@@ -23606,7 +23600,7 @@
     ]
   },
   "skaters_BOS": {
-    "fetched": "2026-12-20T16:17:13Z",
+    "fetched": "2026-12-20T16:37:13Z",
     "value": [
       8476374,
       8476854,
@@ -23634,7 +23628,7 @@
     ]
   },
   "skaters_BUF": {
-    "fetched": "2026-12-20T16:17:13Z",
+    "fetched": "2026-12-20T16:37:13Z",
     "value": [
       8475722,
       8475842,
@@ -23744,7 +23738,7 @@
     ]
   },
   "skaters_COL": {
-    "fetched": "2026-12-20T16:17:13Z",
+    "fetched": "2026-12-20T16:37:13Z",
     "value": [
       8470613,
       8475172,
@@ -23907,7 +23901,7 @@
     ]
   },
   "skaters_NYI": {
-    "fetched": "2026-12-20T16:17:13Z",
+    "fetched": "2026-12-20T16:37:13Z",
     "value": [
       8475151,
       8475170,
@@ -24109,7 +24103,7 @@
     ]
   },
   "skaters_TBL": {
-    "fetched": "2026-12-20T16:17:13Z",
+    "fetched": "2026-12-20T16:37:13Z",
     "value": [
       8474151,
       8474590,
