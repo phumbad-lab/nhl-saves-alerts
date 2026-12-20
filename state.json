@@ -1275,7 +1275,7 @@
     }
   },
   "corrections_checked": "2026-12-20",
-  "credits_remaining": 16054,
+  "credits_remaining": 16053,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -2068,7 +2068,7 @@
     "e96c4d5944e90114f3106aeea7eb74db": {
       "commence_time": "2026-12-20T23:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-20T16:11:24Z",
+      "last_paid_check": "2026-12-20T16:27:13Z",
       "lines": {
         "fanduel": {
           "Ukko-Pekka Luukkonen": {
