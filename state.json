@@ -1275,7 +1275,7 @@
     }
   },
   "corrections_checked": "2026-12-20",
-  "credits_remaining": 16061,
+  "credits_remaining": 16060,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -2011,8 +2011,19 @@
     },
     "e96c4d5944e90114f3106aeea7eb74db": {
       "commence_time": "2026-12-20T23:10:00Z",
-      "last_paid_check": null,
-      "lines": {},
+      "h2h_sent": true,
+      "last_paid_check": "2026-12-20T16:11:24Z",
+      "lines": {
+        "fanduel": {
+          "Ukko-Pekka Luukkonen": {
+            "over": -132,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635891319&selectionId=77455874",
+            "point": 22.5,
+            "under": 100,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635891319&selectionId=77455873"
+          }
+        }
+      },
       "matchup": "Los Angeles Kings @ Buffalo Sabres"
     },
     "f804559f7a84c9dfcf69df29367704eb": {
@@ -9126,8 +9137,15 @@
     ]
   },
   "h2h_BUF-LAK": {
-    "fetched": "2026-10-31T19:00:25Z",
+    "fetched": "2026-12-20T16:11:24Z",
     "value": [
+      [
+        "2026-10-31",
+        "BUF",
+        "LAK",
+        31,
+        29
+      ],
       [
         "2026-03-21",
         "BUF",
@@ -9148,13 +9166,6 @@
         "LAK",
         19,
         23
-      ],
-      [
-        "2024-10-10",
-        "LAK",
-        "BUF",
-        23,
-        33
       ]
     ]
   },
@@ -21518,7 +21529,7 @@
     ]
   },
   "roster_BUF": {
-    "fetched": "2026-12-18T15:37:14Z",
+    "fetched": "2026-12-20T16:11:24Z",
     "value": [
       "Colten Ellis",
       "Ukko-Pekka Luukkonen",
@@ -21594,7 +21605,7 @@
     ]
   },
   "roster_LAK": {
-    "fetched": "2026-12-19T15:34:14Z",
+    "fetched": "2026-12-20T16:11:24Z",
     "value": [
       "Anton Forsberg",
       "Carter George",
@@ -22273,6 +22284,12 @@
       "book": null,
       "event_id": "6c0212e7ea882f208cc1cd498b8cb2d4",
       "goalie": "Aleksei Kolosov"
+    },
+    "3168": {
+      "at": "2026-12-20T16:11:24Z",
+      "book": null,
+      "event_id": "e96c4d5944e90114f3106aeea7eb74db",
+      "goalie": "Ukko-Pekka Luukkonen"
     }
   },
   "shot_stats": {
