@@ -1275,7 +1275,7 @@
     }
   },
   "corrections_checked": "2026-12-20",
-  "credits_remaining": 15870,
+  "credits_remaining": 15869,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -2158,7 +2158,7 @@
     "e96c4d5944e90114f3106aeea7eb74db": {
       "commence_time": "2026-12-20T23:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-20T22:50:33Z",
+      "last_paid_check": "2026-12-20T23:06:15Z",
       "lines": {
         "draftkings": {
           "Ukko-Pekka Luukkonen": {
@@ -2171,10 +2171,10 @@
         },
         "fanduel": {
           "Ukko-Pekka Luukkonen": {
-            "over": -114,
+            "over": -112,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635891319&selectionId=77455874",
             "point": 23.5,
-            "under": -114,
+            "under": -118,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635891319&selectionId=77455873"
           }
         }
@@ -19709,7 +19709,7 @@
       "status": "OUT"
     },
     "NYI:8477500": {
-      "alerted": false,
+      "alerted": true,
       "out_at": "2026-12-20T23:00:21Z",
       "player": {
         "first": "Bo",
@@ -23579,7 +23579,7 @@
     "version": 5
   },
   "skaters_ANA": {
-    "fetched": "2026-12-20T22:46:14Z",
+    "fetched": "2026-12-20T23:06:15Z",
     "value": [
       8473986,
       8475798,
@@ -23635,7 +23635,7 @@
     ]
   },
   "skaters_BUF": {
-    "fetched": "2026-12-20T22:46:14Z",
+    "fetched": "2026-12-20T23:06:15Z",
     "value": [
       8475722,
       8475842,
@@ -23910,7 +23910,7 @@
     ]
   },
   "skaters_NYI": {
-    "fetched": "2026-12-20T22:46:14Z",
+    "fetched": "2026-12-20T23:06:15Z",
     "value": [
       8475151,
       8475170,
