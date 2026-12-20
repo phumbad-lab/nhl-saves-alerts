@@ -264,6 +264,7 @@
       "alt": {
         "DK": 24.5
       },
+      "done": true,
       "lines": {
         "FD": 24.5
       },
@@ -276,6 +277,7 @@
       "alt": {
         "DK": 23.5
       },
+      "done": true,
       "lines": {
         "FD": 23.5
       },
@@ -1041,6 +1043,14 @@
     "b8f3c483149e46a5f7c24ea941be8649|Arturs Silovs": {
       "d": "2026-10-29",
       "r": "W"
+    },
+    "ba7995c240b676a7ac8ac4db60d3b397|Anthony Stolarz": {
+      "d": "2026-12-19",
+      "r": "W"
+    },
+    "ba7995c240b676a7ac8ac4db60d3b397|Dennis Hildeby": {
+      "d": "2026-12-19",
+      "r": "L"
     },
     "bd20d3f4bacbceffcebb8afae3e454b3|Karel Vejmelka": {
       "d": "2026-12-14",
@@ -21307,7 +21317,9 @@
       "36f0ad5c84d6bfd5e5d882cdab878c43|Jake Allen",
       "36f0ad5c84d6bfd5e5d882cdab878c43|Michael DiPietro",
       "0610068b49061396b19528ef8d03a7f7|Karel Vejmelka",
-      "2718c7abe48af87a32158f117d72fc5f|Stuart Skinner"
+      "2718c7abe48af87a32158f117d72fc5f|Stuart Skinner",
+      "ba7995c240b676a7ac8ac4db60d3b397|Anthony Stolarz",
+      "ba7995c240b676a7ac8ac4db60d3b397|Dennis Hildeby"
     ]
   },
   "picks_channel": {
