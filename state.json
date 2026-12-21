@@ -1317,46 +1317,6 @@
       },
       "matchup": "Anaheim Ducks @ Edmonton Oilers"
     },
-    "0610068b49061396b19528ef8d03a7f7": {
-      "commence_time": "2026-12-19T20:45:00Z",
-      "h2h_sent": true,
-      "last_paid_check": "2026-12-19T20:10:33Z",
-      "lines": {
-        "draftkings": {
-          "Karel Vejmelka": {
-            "over": -115,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA398784106%232411132359_13L42133Q1-1895367418Q20",
-            "point": 23.5,
-            "under": -115,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA398784106%232411132360_15L42133Q184490156Q20"
-          },
-          "Tristan Jarry": {
-            "over": -125,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA398784338%232410289829_13L42133Q1-1895367418Q20",
-            "point": 23.5,
-            "under": -110,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA398784338%232410289844_15L42133Q184490156Q20"
-          }
-        },
-        "fanduel": {
-          "Karel Vejmelka": {
-            "over": -106,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635693722&selectionId=75028426",
-            "point": 23.5,
-            "under": -125,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635693722&selectionId=75028425"
-          },
-          "Tristan Jarry": {
-            "over": -114,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635695704&selectionId=74843127",
-            "point": 23.5,
-            "under": -114,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635695704&selectionId=74843126"
-          }
-        }
-      },
-      "matchup": "Utah Mammoth @ Edmonton Oilers"
-    },
     "0c2638b54e1604842923cc6c8940997a": {
       "commence_time": "2026-12-23T00:09:00Z",
       "last_paid_check": null,
