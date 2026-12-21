@@ -1569,46 +1569,6 @@
       },
       "matchup": "Montr\u00e9al Canadiens @ Minnesota Wild"
     },
-    "2f982585216f41d72d1cdb65bc842f25": {
-      "commence_time": "2026-12-19T02:10:00Z",
-      "h2h_sent": true,
-      "last_paid_check": "2026-12-18T21:27:34Z",
-      "lines": {
-        "draftkings": {
-          "Pyotr Kochetkov": {
-            "over": -110,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA398586148%232409701084_13L42133Q1-1695742073Q20",
-            "point": 24.5,
-            "under": -120,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA398586148%232409701085_15L42133Q1731448625Q20"
-          },
-          "Scott Wedgewood": {
-            "over": -105,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA398475817%232408801574_13L42133Q11884129982Q20",
-            "point": 27.5,
-            "under": -130,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA398475817%232408801575_15L42133Q1-941301704Q20"
-          }
-        },
-        "fanduel": {
-          "Pyotr Kochetkov": {
-            "over": -104,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635324335&selectionId=75074342",
-            "point": 25.5,
-            "under": -128,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635324335&selectionId=75074343"
-          },
-          "Scott Wedgewood": {
-            "over": -102,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635305393&selectionId=74880670",
-            "point": 27.5,
-            "under": -130,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635305393&selectionId=74880668"
-          }
-        }
-      },
-      "matchup": "Carolina Hurricanes @ Colorado Avalanche"
-    },
     "36f0ad5c84d6bfd5e5d882cdab878c43": {
       "commence_time": "2026-12-19T17:10:00Z",
       "h2h_sent": true,
