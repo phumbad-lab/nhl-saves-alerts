@@ -2004,6 +2004,12 @@
       },
       "matchup": "Los Angeles Kings @ Buffalo Sabres"
     },
+    "e9ce4a9543be82d7b4c60684864c9133": {
+      "commence_time": "2026-12-23T01:10:00Z",
+      "last_paid_check": null,
+      "lines": {},
+      "matchup": "Calgary Flames @ Dallas Stars"
+    },
     "ef50e8971b9ce8ebd505fdb998876cb6": {
       "commence_time": "2026-12-23T00:11:00Z",
       "last_paid_check": null,
@@ -21907,12 +21913,6 @@
     ]
   },
   "sent": {
-    "3068": {
-      "at": "2026-12-18T19:10:21Z",
-      "book": "FD",
-      "event_id": "231cef77d1401706afff447bf9c025f5",
-      "goalie": "Ilya Sorokin"
-    },
     "3069": {
       "at": "2026-12-18T19:13:15Z",
       "book": "DK",
