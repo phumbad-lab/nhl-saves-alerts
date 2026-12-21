@@ -19832,26 +19832,6 @@
       "seen": "2026-12-01T23:37:10Z",
       "status": "OUT"
     },
-    "VGK:8478109": {
-      "alerted": false,
-      "missing_since": "2026-12-21T21:42:15Z",
-      "out_at": null,
-      "pending": "OUT",
-      "pending_since": "2026-12-21T21:40:34Z",
-      "player": {
-        "first": "Victor",
-        "gp": 21,
-        "id": 8478109,
-        "last": "Olofsson",
-        "pos": "L",
-        "role": "shooter",
-        "shots": 47,
-        "sog": 2.2,
-        "toi": 15.8
-      },
-      "seen": "2026-12-21T14:25:17Z",
-      "status": "DTD"
-    },
     "WPG:8478398": {
       "alerted": false,
       "out_at": null,
@@ -23706,7 +23686,7 @@
     ]
   },
   "skaters_DAL": {
-    "fetched": "2026-12-21T16:11:15Z",
+    "fetched": "2026-12-21T22:12:15Z",
     "value": [
       8473994,
       8474102,
