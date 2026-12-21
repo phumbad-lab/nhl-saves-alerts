@@ -1275,7 +1275,7 @@
     }
   },
   "corrections_checked": "2026-12-21",
-  "credits_remaining": 15762,
+  "credits_remaining": 15761,
   "events": {
     "06068cec02adbdc76deb0ffdaf3ed39c": {
       "commence_time": "2026-12-21T00:10:00Z",
@@ -1904,7 +1904,7 @@
     "a4acec2883d676fc6147a7c30b805a95": {
       "commence_time": "2026-12-22T03:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-21T21:14:15Z",
+      "last_paid_check": "2026-12-21T21:29:18Z",
       "lines": {
         "draftkings": {
           "Adin Hill": {
@@ -1913,6 +1913,13 @@
             "point": 26.5,
             "under": -110,
             "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA399377898%232413419725_15L42133Q11150106798Q20"
+          },
+          "Brandon Bussi": {
+            "over": -120,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA399273008%232413000962_13L42133Q1-598579072Q20",
+            "point": 22.5,
+            "under": -115,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA399273008%232413000963_15L42133Q1874096526Q20"
           }
         },
         "fanduel": {
@@ -22389,6 +22396,12 @@
     "3208": {
       "at": "2026-12-21T20:11:21Z",
       "book": null,
+      "event_id": "a4acec2883d676fc6147a7c30b805a95",
+      "goalie": "Brandon Bussi"
+    },
+    "3209": {
+      "at": "2026-12-21T21:29:18Z",
+      "book": "DK",
       "event_id": "a4acec2883d676fc6147a7c30b805a95",
       "goalie": "Brandon Bussi"
     }
