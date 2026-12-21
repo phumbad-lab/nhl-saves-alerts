@@ -1275,7 +1275,7 @@
     }
   },
   "corrections_checked": "2026-12-20",
-  "credits_remaining": 15851,
+  "credits_remaining": 15850,
   "events": {
     "0560a52a2b43f4c42160cde3fcf278ab": {
       "commence_time": "2026-12-19T01:10:00Z",
@@ -1808,7 +1808,7 @@
     "7aa1b5aba0bb154f10d794755bfea518": {
       "commence_time": "2026-12-21T01:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-21T00:25:16Z",
+      "last_paid_check": "2026-12-21T00:40:23Z",
       "lines": {
         "draftkings": {
           "Ilya Nabokov": {
@@ -1975,46 +1975,6 @@
       "last_paid_check": null,
       "lines": {},
       "matchup": "Carolina Hurricanes @ Vegas Golden Knights"
-    },
-    "b289a84fdbc16580d286c13f654abbbe": {
-      "commence_time": "2026-12-19T00:40:00Z",
-      "h2h_sent": true,
-      "last_paid_check": "2026-12-18T21:27:34Z",
-      "lines": {
-        "draftkings": {
-          "Colten Ellis": {
-            "over": -130,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA398473640%232409631068_13L42133Q1-1895367418Q20",
-            "point": 23.5,
-            "under": -105,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA398473640%232409631069_15L42133Q184490156Q20"
-          },
-          "Jakub Dobes": {
-            "over": -130,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA398683085%232409652970_13L42133Q1-598579072Q20",
-            "point": 22.5,
-            "under": -105,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA398683085%232409652971_15L42133Q1874096526Q20"
-          }
-        },
-        "fanduel": {
-          "Colten Ellis": {
-            "over": -122,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635262685&selectionId=90265835",
-            "point": 23.5,
-            "under": -108,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635262685&selectionId=90265834"
-          },
-          "Jakub Dobes": {
-            "over": -102,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635291154&selectionId=78840903",
-            "point": 23.5,
-            "under": -130,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635291154&selectionId=78840902"
-          }
-        }
-      },
-      "matchup": "Montr\u00e9al Canadiens @ Buffalo Sabres"
     },
     "ba7995c240b676a7ac8ac4db60d3b397": {
       "commence_time": "2026-12-20T00:15:00Z",
