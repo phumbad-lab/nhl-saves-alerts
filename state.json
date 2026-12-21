@@ -19668,6 +19668,23 @@
       "seen": "2026-12-01T23:37:10Z",
       "status": "OUT"
     },
+    "VGK:8478109": {
+      "alerted": false,
+      "out_at": null,
+      "player": {
+        "first": "Victor",
+        "gp": 21,
+        "id": 8478109,
+        "last": "Olofsson",
+        "pos": "L",
+        "role": "shooter",
+        "shots": 47,
+        "sog": 2.2,
+        "toi": 15.8
+      },
+      "seen": "2026-12-21T14:25:17Z",
+      "status": "DTD"
+    },
     "WPG:8478398": {
       "alerted": false,
       "out_at": null,
