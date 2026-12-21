@@ -19673,13 +19673,13 @@
       "out_at": null,
       "player": {
         "first": "Kyle",
-        "gp": 119,
+        "gp": 120,
         "id": 8478398,
         "last": "Connor",
         "pos": "L",
         "role": "shooter",
-        "shots": 424,
-        "sog": 3.6,
+        "shots": 426,
+        "sog": 3.5,
         "toi": 21.6
       },
       "seen": "2026-12-21T01:48:14Z",
@@ -19739,44 +19739,44 @@
   ],
   "injury_update_sent": "2026-12-21",
   "keys_ANA": {
-    "fetched": "2026-12-21T00:52:14Z",
+    "fetched": "2026-12-21T12:52:17Z",
     "value": [
       {
         "first": "Cutter",
-        "gp": 112,
+        "gp": 113,
         "id": 8483445,
         "last": "Gauthier",
         "pos": "L",
         "role": "shooter",
-        "shots": 432,
+        "shots": 438,
         "sog": 3.9,
         "toi": 17.8
       },
       {
         "first": "Leo",
-        "gp": 102,
+        "gp": 103,
         "id": 8484153,
         "last": "Carlsson",
         "pos": "C",
         "role": "shooter",
-        "shots": 252,
+        "shots": 257,
         "sog": 2.5,
         "toi": 19.3
       },
       {
         "first": "Beckett",
-        "gp": 115,
+        "gp": 116,
         "id": 8484762,
         "last": "Sennecke",
         "pos": "R",
         "role": "shooter",
-        "shots": 284,
+        "shots": 289,
         "sog": 2.5,
-        "toi": 18.2
+        "toi": 18.3
       },
       {
         "first": "Jackson",
-        "gp": 119,
+        "gp": 120,
         "id": 8481605,
         "last": "LaCombe",
         "pos": "D",
@@ -19787,19 +19787,19 @@
       },
       {
         "first": "Tristan",
-        "gp": 38,
+        "gp": 39,
         "id": 8483482,
         "last": "Luneau",
         "pos": "D",
         "role": "defense",
-        "shots": 56,
+        "shots": 58,
         "sog": 1.5,
-        "toi": 20.1
+        "toi": 20.0
       }
     ]
   },
   "keys_BOS": {
-    "fetched": "2026-12-21T00:52:14Z",
+    "fetched": "2026-12-21T12:52:17Z",
     "value": [
       {
         "first": "David",
@@ -19859,38 +19859,38 @@
     ]
   },
   "keys_BUF": {
-    "fetched": "2026-12-21T00:52:14Z",
+    "fetched": "2026-12-21T12:52:17Z",
     "value": [
       {
         "first": "Tage",
-        "gp": 116,
+        "gp": 117,
         "id": 8479420,
         "last": "Thompson",
         "pos": "C",
         "role": "shooter",
-        "shots": 390,
+        "shots": 392,
         "sog": 3.4,
         "toi": 19.5
       },
       {
         "first": "Rasmus",
-        "gp": 109,
+        "gp": 110,
         "id": 8480839,
         "last": "Dahlin",
         "pos": "D",
         "role": "shooter",
-        "shots": 275,
+        "shots": 279,
         "sog": 2.5,
         "toi": 24.5
       },
       {
         "first": "Jack",
-        "gp": 117,
+        "gp": 118,
         "id": 8482097,
         "last": "Quinn",
         "pos": "R",
         "role": "shooter",
-        "shots": 297,
+        "shots": 300,
         "sog": 2.5,
         "toi": 16.7
       },
@@ -19908,7 +19908,7 @@
     ]
   },
   "keys_CAR": {
-    "fetched": "2026-12-21T00:52:14Z",
+    "fetched": "2026-12-21T12:52:17Z",
     "value": [
       {
         "first": "Seth",
@@ -19968,7 +19968,7 @@
     ]
   },
   "keys_CBJ": {
-    "fetched": "2026-12-21T00:52:14Z",
+    "fetched": "2026-12-21T12:52:17Z",
     "value": [
       {
         "first": "Zach",
@@ -20017,7 +20017,7 @@
     ]
   },
   "keys_CGY": {
-    "fetched": "2026-12-21T00:52:14Z",
+    "fetched": "2026-12-21T12:52:17Z",
     "value": [
       {
         "first": "Mikael",
@@ -20077,7 +20077,7 @@
     ]
   },
   "keys_CHI": {
-    "fetched": "2026-12-21T00:52:14Z",
+    "fetched": "2026-12-21T12:52:17Z",
     "value": [
       {
         "first": "Connor",
@@ -20137,76 +20137,76 @@
     ]
   },
   "keys_COL": {
-    "fetched": "2026-12-21T00:52:14Z",
+    "fetched": "2026-12-21T12:52:17Z",
     "value": [
       {
         "first": "Nathan",
-        "gp": 100,
+        "gp": 101,
         "id": 8477492,
         "last": "MacKinnon",
         "pos": "C",
         "role": "shooter",
-        "shots": 421,
+        "shots": 427,
         "sog": 4.2,
-        "toi": 21.9
+        "toi": 21.8
       },
       {
         "first": "Cale",
-        "gp": 106,
+        "gp": 107,
         "id": 8480069,
         "last": "Makar",
         "pos": "D",
         "role": "shooter",
-        "shots": 297,
+        "shots": 299,
         "sog": 2.8,
         "toi": 24.6
       },
       {
         "first": "Martin",
-        "gp": 109,
+        "gp": 110,
         "id": 8480039,
         "last": "Necas",
         "pos": "C",
         "role": "shooter",
-        "shots": 281,
+        "shots": 282,
         "sog": 2.6,
         "toi": 21.0
       },
       {
         "first": "Devon",
-        "gp": 103,
+        "gp": 104,
         "id": 8478038,
         "last": "Toews",
         "pos": "D",
         "role": "defense",
-        "shots": 186,
+        "shots": 189,
         "sog": 1.8,
         "toi": 22.6
       }
     ]
   },
   "keys_DAL": {
-    "fetched": "2026-12-21T00:52:14Z",
+    "fetched": "2026-12-21T12:52:17Z",
     "value": [
       {
         "first": "Jason",
-        "gp": 116,
+        "gp": 117,
         "id": 8480027,
         "last": "Robertson",
         "pos": "L",
         "role": "shooter",
-        "shots": 410,
-        "sog": 3.5,
+        "shots": 416,
+        "sog": 3.6,
         "toi": 20.1
       },
       {
         "first": "Wyatt",
-        "gp": 114,
+        "gp": 115,
         "id": 8482740,
         "last": "Johnston",
         "pos": "C",
         "role": "shooter",
-        "shots": 303,
+        "shots": 305,
         "sog": 2.7,
         "toi": 19.9
       },
@@ -20223,45 +20223,45 @@
       },
       {
         "first": "Miro",
-        "gp": 106,
+        "gp": 107,
         "id": 8480036,
         "last": "Heiskanen",
         "pos": "D",
         "role": "defense",
-        "shots": 200,
+        "shots": 204,
         "sog": 1.9,
         "toi": 25.5
       },
       {
         "first": "Thomas",
-        "gp": 104,
+        "gp": 105,
         "id": 8481581,
         "last": "Harley",
         "pos": "D",
         "role": "defense",
-        "shots": 177,
+        "shots": 181,
         "sog": 1.7,
         "toi": 23.7
       }
     ]
   },
   "keys_DET": {
-    "fetched": "2026-12-21T00:52:14Z",
+    "fetched": "2026-12-21T12:52:17Z",
     "value": [
       {
         "first": "Alex",
-        "gp": 117,
+        "gp": 118,
         "id": 8479337,
         "last": "DeBrincat",
         "pos": "R",
         "role": "shooter",
-        "shots": 411,
+        "shots": 414,
         "sog": 3.5,
-        "toi": 18.8
+        "toi": 18.7
       },
       {
         "first": "Viktor",
-        "gp": 35,
+        "gp": 36,
         "id": 8478042,
         "last": "Arvidsson",
         "pos": "L",
@@ -20272,79 +20272,79 @@
       },
       {
         "first": "Moritz",
-        "gp": 117,
+        "gp": 118,
         "id": 8481542,
         "last": "Seider",
         "pos": "D",
         "role": "shooter",
-        "shots": 266,
+        "shots": 268,
         "sog": 2.3,
-        "toi": 25.7
+        "toi": 25.6
       },
       {
         "first": "Simon",
-        "gp": 77,
+        "gp": 78,
         "id": 8482762,
         "last": "Edvinsson",
         "pos": "D",
         "role": "defense",
-        "shots": 95,
-        "sog": 1.2,
-        "toi": 22.3
+        "shots": 99,
+        "sog": 1.3,
+        "toi": 22.4
       }
     ]
   },
   "keys_EDM": {
-    "fetched": "2026-12-21T00:52:14Z",
+    "fetched": "2026-12-21T12:52:17Z",
     "value": [
       {
         "first": "Connor",
-        "gp": 120,
+        "gp": 121,
         "id": 8478402,
         "last": "McDavid",
         "pos": "C",
         "role": "shooter",
-        "shots": 410,
+        "shots": 414,
         "sog": 3.4,
-        "toi": 23.2
+        "toi": 23.3
       },
       {
         "first": "Leon",
-        "gp": 103,
+        "gp": 104,
         "id": 8477934,
         "last": "Draisaitl",
         "pos": "C",
         "role": "shooter",
-        "shots": 324,
+        "shots": 326,
         "sog": 3.1,
         "toi": 21.9
       },
       {
         "first": "Evan",
-        "gp": 120,
+        "gp": 121,
         "id": 8480803,
         "last": "Bouchard",
         "pos": "D",
         "role": "shooter",
-        "shots": 319,
+        "shots": 322,
         "sog": 2.7,
-        "toi": 25.0
+        "toi": 24.9
       },
       {
         "first": "Ryan",
-        "gp": 38,
+        "gp": 39,
         "id": 8478854,
         "last": "Shea",
         "pos": "D",
         "role": "defense",
-        "shots": 35,
+        "shots": 37,
         "sog": 0.9,
-        "toi": 22.9
+        "toi": 23.0
       }
     ]
   },
   "keys_FLA": {
-    "fetched": "2026-12-21T00:52:14Z",
+    "fetched": "2026-12-21T12:52:17Z",
     "value": [
       {
         "first": "Brady",
@@ -20404,55 +20404,55 @@
     ]
   },
   "keys_LAK": {
-    "fetched": "2026-12-21T00:52:14Z",
+    "fetched": "2026-12-21T12:52:17Z",
     "value": [
       {
         "first": "Adrian",
-        "gp": 113,
+        "gp": 114,
         "id": 8477960,
         "last": "Kempe",
         "pos": "R",
         "role": "shooter",
-        "shots": 325,
+        "shots": 329,
         "sog": 2.9,
         "toi": 19.4
       },
       {
         "first": "Artemi",
-        "gp": 55,
+        "gp": 56,
         "id": 8478550,
         "last": "Panarin",
         "pos": "L",
         "role": "shooter",
-        "shots": 153,
+        "shots": 154,
         "sog": 2.8,
         "toi": 20.7
       },
       {
         "first": "Alex",
-        "gp": 115,
+        "gp": 116,
         "id": 8482155,
         "last": "Laferriere",
         "pos": "R",
         "role": "shooter",
-        "shots": 318,
+        "shots": 320,
         "sog": 2.8,
         "toi": 18.7
       },
       {
         "first": "Drew",
-        "gp": 104,
+        "gp": 105,
         "id": 8474563,
         "last": "Doughty",
         "pos": "D",
         "role": "defense",
         "shots": 133,
         "sog": 1.3,
-        "toi": 22.8
+        "toi": 22.7
       },
       {
         "first": "Mikey",
-        "gp": 113,
+        "gp": 114,
         "id": 8479998,
         "last": "Anderson",
         "pos": "D",
@@ -20464,7 +20464,7 @@
     ]
   },
   "keys_MIN": {
-    "fetched": "2026-12-21T00:52:14Z",
+    "fetched": "2026-12-21T12:52:17Z",
     "value": [
       {
         "first": "Matt",
@@ -20524,7 +20524,7 @@
     ]
   },
   "keys_MTL": {
-    "fetched": "2026-12-21T00:52:14Z",
+    "fetched": "2026-12-21T12:52:17Z",
     "value": [
       {
         "first": "Cole",
@@ -20584,11 +20584,11 @@
     ]
   },
   "keys_NJD": {
-    "fetched": "2026-12-21T00:52:14Z",
+    "fetched": "2026-12-21T12:52:17Z",
     "value": [
       {
         "first": "Jack",
-        "gp": 97,
+        "gp": 98,
         "id": 8481559,
         "last": "Hughes",
         "pos": "C",
@@ -20599,90 +20599,90 @@
       },
       {
         "first": "Timo",
-        "gp": 113,
+        "gp": 114,
         "id": 8478414,
         "last": "Meier",
         "pos": "R",
         "role": "shooter",
-        "shots": 389,
+        "shots": 391,
         "sog": 3.4,
         "toi": 18.1
       },
       {
         "first": "Dougie",
-        "gp": 113,
+        "gp": 114,
         "id": 8476462,
         "last": "Hamilton",
         "pos": "D",
         "role": "shooter",
-        "shots": 295,
+        "shots": 297,
         "sog": 2.6,
         "toi": 21.3
       },
       {
         "first": "Luke",
-        "gp": 104,
+        "gp": 105,
         "id": 8482684,
         "last": "Hughes",
         "pos": "D",
         "role": "defense",
-        "shots": 239,
+        "shots": 243,
         "sog": 2.3,
         "toi": 23.6
       }
     ]
   },
   "keys_NSH": {
-    "fetched": "2026-12-21T00:52:14Z",
+    "fetched": "2026-12-21T12:52:17Z",
     "value": [
       {
         "first": "Filip",
-        "gp": 117,
+        "gp": 118,
         "id": 8476887,
         "last": "Forsberg",
         "pos": "L",
         "role": "shooter",
-        "shots": 348,
+        "shots": 350,
         "sog": 3.0,
-        "toi": 19.2
+        "toi": 19.3
       },
       {
         "first": "Roman",
-        "gp": 103,
+        "gp": 104,
         "id": 8474600,
         "last": "Josi",
         "pos": "D",
         "role": "shooter",
-        "shots": 283,
-        "sog": 2.7,
+        "shots": 286,
+        "sog": 2.8,
         "toi": 24.9
       },
       {
         "first": "Steven",
-        "gp": 117,
+        "gp": 118,
         "id": 8474564,
         "last": "Stamkos",
         "pos": "C",
         "role": "shooter",
         "shots": 288,
-        "sog": 2.5,
+        "sog": 2.4,
         "toi": 17.9
       },
       {
         "first": "Brady",
-        "gp": 117,
+        "gp": 118,
         "id": 8476869,
         "last": "Skjei",
         "pos": "D",
         "role": "defense",
-        "shots": 152,
+        "shots": 156,
         "sog": 1.3,
         "toi": 21.8
       }
     ]
   },
   "keys_NYI": {
-    "fetched": "2026-12-21T00:52:14Z",
+    "fetched": "2026-12-21T12:52:17Z",
     "value": [
       {
         "first": "Bo",
@@ -20697,14 +20697,14 @@
       },
       {
         "first": "Matthew",
-        "gp": 117,
+        "gp": 118,
         "id": 8485366,
         "last": "Schaefer",
         "pos": "D",
         "role": "shooter",
-        "shots": 344,
+        "shots": 348,
         "sog": 2.9,
-        "toi": 25.4
+        "toi": 25.5
       },
       {
         "first": "Kyle",
@@ -20719,79 +20719,79 @@
       },
       {
         "first": "Logan",
-        "gp": 32,
+        "gp": 33,
         "id": 8479378,
         "last": "Stanley",
         "pos": "D",
         "role": "defense",
-        "shots": 29,
-        "sog": 0.9,
-        "toi": 20.8
+        "shots": 33,
+        "sog": 1.0,
+        "toi": 20.9
       }
     ]
   },
   "keys_NYR": {
-    "fetched": "2026-12-21T00:52:14Z",
+    "fetched": "2026-12-21T12:52:17Z",
     "value": [
       {
         "first": "Pavel",
-        "gp": 22,
+        "gp": 23,
         "id": 8481604,
         "last": "Dorofeyev",
         "pos": "R",
         "role": "shooter",
-        "shots": 66,
-        "sog": 3.0,
+        "shots": 67,
+        "sog": 2.9,
         "toi": 16.6
       },
       {
         "first": "Mika",
-        "gp": 116,
+        "gp": 117,
         "id": 8476459,
         "last": "Zibanejad",
         "pos": "C",
         "role": "shooter",
-        "shots": 286,
+        "shots": 290,
         "sog": 2.5,
         "toi": 20.8
       },
       {
         "first": "J.T.",
-        "gp": 104,
+        "gp": 105,
         "id": 8476468,
         "last": "Miller",
         "pos": "C",
         "role": "shooter",
-        "shots": 216,
+        "shots": 219,
         "sog": 2.1,
         "toi": 20.0
       },
       {
         "first": "Adam",
-        "gp": 90,
+        "gp": 91,
         "id": 8479323,
         "last": "Fox",
         "pos": "D",
         "role": "defense",
-        "shots": 144,
+        "shots": 145,
         "sog": 1.6,
         "toi": 23.3
       },
       {
         "first": "Vladislav",
-        "gp": 118,
+        "gp": 119,
         "id": 8478882,
         "last": "Gavrikov",
         "pos": "D",
         "role": "defense",
-        "shots": 172,
+        "shots": 173,
         "sog": 1.5,
-        "toi": 23.0
+        "toi": 22.9
       }
     ]
   },
   "keys_OTT": {
-    "fetched": "2026-12-21T00:52:14Z",
+    "fetched": "2026-12-21T12:52:17Z",
     "value": [
       {
         "first": "Dylan",
@@ -20851,7 +20851,7 @@
     ]
   },
   "keys_PHI": {
-    "fetched": "2026-12-21T00:52:14Z",
+    "fetched": "2026-12-21T12:52:17Z",
     "value": [
       {
         "first": "Owen",
@@ -20911,7 +20911,7 @@
     ]
   },
   "keys_PIT": {
-    "fetched": "2026-12-21T00:52:14Z",
+    "fetched": "2026-12-21T12:52:17Z",
     "value": [
       {
         "first": "Rickard",
@@ -20971,44 +20971,44 @@
     ]
   },
   "keys_SEA": {
-    "fetched": "2026-12-21T00:52:14Z",
+    "fetched": "2026-12-21T12:52:17Z",
     "value": [
       {
         "first": "Bobby",
-        "gp": 48,
+        "gp": 49,
         "id": 8482259,
         "last": "McMann",
         "pos": "C",
         "role": "shooter",
-        "shots": 133,
+        "shots": 137,
         "sog": 2.8,
-        "toi": 17.0
+        "toi": 16.9
       },
       {
         "first": "Brandon",
-        "gp": 97,
+        "gp": 98,
         "id": 8477986,
         "last": "Montour",
         "pos": "D",
         "role": "shooter",
-        "shots": 234,
+        "shots": 237,
         "sog": 2.4,
         "toi": 23.2
       },
       {
         "first": "Jared",
-        "gp": 64,
+        "gp": 65,
         "id": 8477955,
         "last": "McCann",
         "pos": "L",
         "role": "shooter",
-        "shots": 147,
+        "shots": 149,
         "sog": 2.3,
         "toi": 16.4
       },
       {
         "first": "Vince",
-        "gp": 115,
+        "gp": 116,
         "id": 8478407,
         "last": "Dunn",
         "pos": "D",
@@ -21020,7 +21020,7 @@
     ]
   },
   "keys_SJS": {
-    "fetched": "2026-12-21T00:52:14Z",
+    "fetched": "2026-12-21T12:52:17Z",
     "value": [
       {
         "first": "Macklin",
@@ -21080,7 +21080,7 @@
     ]
   },
   "keys_STL": {
-    "fetched": "2026-12-21T00:52:14Z",
+    "fetched": "2026-12-21T12:52:17Z",
     "value": [
       {
         "first": "Dylan",
@@ -21140,7 +21140,7 @@
     ]
   },
   "keys_TBL": {
-    "fetched": "2026-12-21T00:52:14Z",
+    "fetched": "2026-12-21T12:52:17Z",
     "value": [
       {
         "first": "Brandon",
@@ -21155,52 +21155,52 @@
       },
       {
         "first": "Nikita",
-        "gp": 104,
+        "gp": 105,
         "id": 8476453,
         "last": "Kucherov",
         "pos": "R",
         "role": "shooter",
-        "shots": 318,
+        "shots": 322,
         "sog": 3.1,
-        "toi": 20.4
+        "toi": 20.5
       },
       {
         "first": "Jake",
-        "gp": 116,
+        "gp": 117,
         "id": 8477404,
         "last": "Guentzel",
         "pos": "C",
         "role": "shooter",
-        "shots": 313,
+        "shots": 314,
         "sog": 2.7,
         "toi": 20.6
       },
       {
         "first": "J.J.",
-        "gp": 114,
+        "gp": 115,
         "id": 8482655,
         "last": "Moser",
         "pos": "D",
         "role": "defense",
-        "shots": 144,
+        "shots": 145,
         "sog": 1.3,
         "toi": 20.8
       },
       {
         "first": "John",
-        "gp": 35,
+        "gp": 36,
         "id": 8474590,
         "last": "Carlson",
         "pos": "D",
         "role": "defense",
-        "shots": 88,
-        "sog": 2.5,
+        "shots": 93,
+        "sog": 2.6,
         "toi": 19.8
       }
     ]
   },
   "keys_TOR": {
-    "fetched": "2026-12-21T00:52:14Z",
+    "fetched": "2026-12-21T12:52:17Z",
     "value": [
       {
         "first": "Auston",
@@ -21249,7 +21249,7 @@
     ]
   },
   "keys_UTA": {
-    "fetched": "2026-12-21T00:52:14Z",
+    "fetched": "2026-12-21T12:52:17Z",
     "value": [
       {
         "first": "Dylan",
@@ -21309,7 +21309,7 @@
     ]
   },
   "keys_VAN": {
-    "fetched": "2026-12-21T00:52:14Z",
+    "fetched": "2026-12-21T12:52:17Z",
     "value": [
       {
         "first": "Jake",
@@ -21369,7 +21369,7 @@
     ]
   },
   "keys_VGK": {
-    "fetched": "2026-12-21T00:52:14Z",
+    "fetched": "2026-12-21T12:52:17Z",
     "value": [
       {
         "first": "Jack",
@@ -21429,67 +21429,67 @@
     ]
   },
   "keys_WPG": {
-    "fetched": "2026-12-21T00:52:14Z",
+    "fetched": "2026-12-21T12:52:17Z",
     "value": [
       {
         "first": "Kyle",
-        "gp": 119,
+        "gp": 120,
         "id": 8478398,
         "last": "Connor",
         "pos": "L",
         "role": "shooter",
-        "shots": 424,
-        "sog": 3.6,
+        "shots": 426,
+        "sog": 3.5,
         "toi": 21.6
       },
       {
         "first": "Cole",
-        "gp": 105,
+        "gp": 106,
         "id": 8482149,
         "last": "Perfetti",
         "pos": "C",
         "role": "shooter",
-        "shots": 226,
+        "shots": 228,
         "sog": 2.2,
         "toi": 16.3
       },
       {
         "first": "Mark",
-        "gp": 119,
+        "gp": 120,
         "id": 8476460,
         "last": "Scheifele",
         "pos": "C",
         "role": "shooter",
-        "shots": 253,
+        "shots": 256,
         "sog": 2.1,
         "toi": 21.5
       },
       {
         "first": "Josh",
-        "gp": 99,
+        "gp": 100,
         "id": 8477504,
         "last": "Morrissey",
         "pos": "D",
         "role": "defense",
-        "shots": 190,
+        "shots": 193,
         "sog": 1.9,
-        "toi": 24.4
+        "toi": 24.5
       },
       {
         "first": "Neal",
-        "gp": 88,
+        "gp": 89,
         "id": 8480145,
         "last": "Pionk",
         "pos": "D",
         "role": "defense",
-        "shots": 167,
+        "shots": 168,
         "sog": 1.9,
         "toi": 23.1
       }
     ]
   },
   "keys_WSH": {
-    "fetched": "2026-12-21T00:52:14Z",
+    "fetched": "2026-12-21T12:52:17Z",
     "value": [
       {
         "first": "Jakob",
