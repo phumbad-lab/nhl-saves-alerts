@@ -1357,6 +1357,12 @@
       },
       "matchup": "Utah Mammoth @ Edmonton Oilers"
     },
+    "0c2638b54e1604842923cc6c8940997a": {
+      "commence_time": "2026-12-23T00:09:00Z",
+      "last_paid_check": null,
+      "lines": {},
+      "matchup": "Toronto Maple Leafs @ Detroit Red Wings"
+    },
     "124c32e5f826762c85287a696d138fc0": {
       "commence_time": "2026-12-21T00:15:00Z",
       "h2h_sent": true,
@@ -23850,7 +23856,7 @@
     ]
   },
   "skaters_NYI": {
-    "fetched": "2026-12-21T12:09:15Z",
+    "fetched": "2026-12-21T18:09:16Z",
     "value": [
       8475151,
       8475170,
