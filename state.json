@@ -19665,6 +19665,23 @@
       "seen": "2026-12-01T23:37:10Z",
       "status": "OUT"
     },
+    "WPG:8478398": {
+      "alerted": false,
+      "out_at": null,
+      "player": {
+        "first": "Kyle",
+        "gp": 119,
+        "id": 8478398,
+        "last": "Connor",
+        "pos": "L",
+        "role": "shooter",
+        "shots": 424,
+        "sog": 3.6,
+        "toi": 21.6
+      },
+      "seen": "2026-12-21T01:48:14Z",
+      "status": "DTD"
+    },
     "WSH:8479345": {
       "alerted": true,
       "out_at": "2026-11-30T15:12:09Z",
