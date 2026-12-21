@@ -339,7 +339,7 @@
       "text": "Askarov (SJS) - SJS@VAN 10:10PM\n\ud83d\udc49 in at DK \u0003https://sportsbook.draftkings.com/?outcomes=0QA398949752%232410997087_13L42133Q1-659212771Q20\u0004o21.5\u0005\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.635675088&selectionId=77385758\u0004o21.5\u0005"
     }
   },
-  "channel_recap_sent": "2026-12-20",
+  "channel_recap_sent": "2026-12-21",
   "channel_record": {
     "026d37181dd4ace0df7565d9b208ce7e|Dustin Wolf": {
       "d": "2026-10-30",
@@ -1274,7 +1274,7 @@
       "r": "W"
     }
   },
-  "corrections_checked": "2026-12-20",
+  "corrections_checked": "2026-12-21",
   "credits_remaining": 15816,
   "events": {
     "06068cec02adbdc76deb0ffdaf3ed39c": {
@@ -6735,7 +6735,7 @@
     ]
   },
   "gl_8478498": {
-    "fetched": "2026-12-19T19:14:13Z",
+    "fetched": "2026-12-21T12:00:31Z",
     "value": [
       "2026-09-29",
       "2026-10-01",
@@ -6856,7 +6856,7 @@
     ]
   },
   "gl_8479345": {
-    "fetched": "2026-12-19T23:08:14Z",
+    "fetched": "2026-12-21T12:00:31Z",
     "value": [
       "2026-10-02",
       "2026-10-03",
@@ -7037,7 +7037,7 @@
     ]
   },
   "gl_8480078": {
-    "fetched": "2026-12-19T19:14:13Z",
+    "fetched": "2026-12-21T12:00:31Z",
     "value": [
       "2026-10-15",
       "2026-10-17",
@@ -7410,7 +7410,7 @@
     ]
   },
   "gl_8484798": {
-    "fetched": "2026-12-19T19:14:13Z",
+    "fetched": "2026-12-21T12:00:31Z",
     "value": [
       "2026-09-29",
       "2026-10-01",
@@ -19737,7 +19737,7 @@
     "WPG",
     "WSH"
   ],
-  "injury_update_sent": "2026-12-20",
+  "injury_update_sent": "2026-12-21",
   "keys_ANA": {
     "fetched": "2026-12-21T00:52:14Z",
     "value": [
