@@ -1275,7 +1275,7 @@
     }
   },
   "corrections_checked": "2026-12-22",
-  "credits_remaining": 15706,
+  "credits_remaining": 15705,
   "events": {
     "06068cec02adbdc76deb0ffdaf3ed39c": {
       "commence_time": "2026-12-21T00:10:00Z",
@@ -1392,8 +1392,19 @@
     },
     "1a16a5553f43a8db58b0709871d52d6b": {
       "commence_time": "2026-12-23T00:07:00Z",
-      "last_paid_check": null,
-      "lines": {},
+      "h2h_sent": true,
+      "last_paid_check": "2026-12-22T15:47:16Z",
+      "lines": {
+        "fanduel": {
+          "Connor Hellebuyck": {
+            "over": -130,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636341940&selectionId=74843125",
+            "point": 22.5,
+            "under": -102,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636341940&selectionId=74843124"
+          }
+        }
+      },
       "matchup": "New Jersey Devils @ New York Rangers"
     },
     "1aead05b4c098ea15084c4a9e2fd2ba0": {
@@ -16430,8 +16441,15 @@
     ]
   },
   "h2h_NJD-NYR": {
-    "fetched": "2026-12-15T15:47:09Z",
+    "fetched": "2026-12-22T15:47:16Z",
     "value": [
+      [
+        "2026-12-15",
+        "NYR",
+        "NJD",
+        31,
+        21
+      ],
       [
         "2026-12-07",
         "NJD",
@@ -16452,13 +16470,6 @@
         "NYR",
         23,
         23
-      ],
-      [
-        "2026-03-18",
-        "NJD",
-        "NYR",
-        39,
-        18
       ]
     ]
   },
@@ -21892,7 +21903,7 @@
     ]
   },
   "roster_NJD": {
-    "fetched": "2026-12-20T14:38:20Z",
+    "fetched": "2026-12-22T15:47:16Z",
     "value": [
       "Jake Allen",
       "Connor Hellebuyck"
@@ -21913,7 +21924,7 @@
     ]
   },
   "roster_NYR": {
-    "fetched": "2026-12-20T16:14:16Z",
+    "fetched": "2026-12-22T15:47:16Z",
     "value": [
       "Dylan Garand",
       "Joonas Korpisalo",
@@ -22428,6 +22439,12 @@
       "book": null,
       "event_id": "a535413087830f38978dedf89f43dde3",
       "goalie": "Andrei Vasilevskiy"
+    },
+    "3224": {
+      "at": "2026-12-22T15:47:16Z",
+      "book": null,
+      "event_id": "1a16a5553f43a8db58b0709871d52d6b",
+      "goalie": "Connor Hellebuyck"
     }
   },
   "shot_stats": {
