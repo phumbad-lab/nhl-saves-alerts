@@ -1623,46 +1623,6 @@
       },
       "matchup": "Boston Bruins @ New York Islanders"
     },
-    "637f2797c6ca6469791faa1ab511cbee": {
-      "commence_time": "2026-12-20T22:15:00Z",
-      "h2h_sent": true,
-      "last_paid_check": "2026-12-20T18:46:25Z",
-      "lines": {
-        "draftkings": {
-          "Casey DeSmith": {
-            "over": -115,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA399050267%232411774432_13L42133Q1-598579072Q20",
-            "point": 22.5,
-            "under": -120,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA399050267%232411774433_15L42133Q1874096526Q20"
-          },
-          "Nico Daws": {
-            "over": -115,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA399048692%232412202896_13L42133Q1-598579072Q20",
-            "point": 22.5,
-            "under": -115,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA399048692%232412202897_15L42133Q1874096526Q20"
-          }
-        },
-        "fanduel": {
-          "Casey DeSmith": {
-            "over": -110,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635891538&selectionId=69574675",
-            "point": 22.5,
-            "under": -120,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635891538&selectionId=69574674"
-          },
-          "Nico Daws": {
-            "over": -104,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635891549&selectionId=79796961",
-            "point": 22.5,
-            "under": -128,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635891549&selectionId=79796960"
-          }
-        }
-      },
-      "matchup": "Dallas Stars @ Winnipeg Jets"
-    },
     "6c5e8b60a463205d64e3a5db96319c13": {
       "commence_time": "2026-12-22T00:10:00Z",
       "h2h_sent": true,
