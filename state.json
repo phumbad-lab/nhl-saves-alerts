@@ -19957,8 +19957,7 @@
       "status": "OUT"
     },
     "CBJ:8484166": {
-      "alerted": false,
-      "missing_since": "2026-12-22T21:53:17Z",
+      "alerted": true,
       "out_at": "2026-12-22T21:48:15Z",
       "player": {
         "first": "Adam",
