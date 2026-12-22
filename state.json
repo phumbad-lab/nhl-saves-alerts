@@ -20112,6 +20112,7 @@
     },
     "WPG:8478398": {
       "alerted": false,
+      "missing_since": "2026-12-22T18:26:16Z",
       "out_at": null,
       "player": {
         "first": "Kyle",
