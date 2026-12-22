@@ -20076,7 +20076,7 @@
       "status": "OUT"
     },
     "PHI:8480015": {
-      "alerted": false,
+      "alerted": true,
       "out_at": "2026-12-22T20:40:19Z",
       "player": {
         "first": "Owen",
