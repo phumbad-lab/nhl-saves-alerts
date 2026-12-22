@@ -1275,7 +1275,7 @@
     }
   },
   "corrections_checked": "2026-12-22",
-  "credits_remaining": 15719,
+  "credits_remaining": 15718,
   "events": {
     "06068cec02adbdc76deb0ffdaf3ed39c": {
       "commence_time": "2026-12-21T00:10:00Z",
@@ -1766,14 +1766,23 @@
     "9fb25b074fb99a8d35adca47db348e82": {
       "commence_time": "2026-12-23T01:08:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-22T11:48:16Z",
+      "last_paid_check": "2026-12-22T15:08:26Z",
       "lines": {
+        "draftkings": {
+          "Jesper Wallstedt": {
+            "over": -125,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA399384007%232414138623_13L42133Q1-598579072Q20",
+            "point": 22.5,
+            "under": -110,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA399384007%232414138624_15L42133Q1874096526Q20"
+          }
+        },
         "fanduel": {
           "Jesper Wallstedt": {
-            "over": -114,
+            "over": -130,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636293043&selectionId=78172460",
             "point": 22.5,
-            "under": -114,
+            "under": -102,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636293043&selectionId=78172459"
           }
         }
@@ -22389,6 +22398,12 @@
       "book": "DK",
       "event_id": "0c2638b54e1604842923cc6c8940997a",
       "goalie": "Michal Postava"
+    },
+    "3221": {
+      "at": "2026-12-22T15:08:26Z",
+      "book": "DK",
+      "event_id": "9fb25b074fb99a8d35adca47db348e82",
+      "goalie": "Jesper Wallstedt"
     }
   },
   "shot_stats": {
