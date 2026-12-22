@@ -1275,7 +1275,7 @@
     }
   },
   "corrections_checked": "2026-12-22",
-  "credits_remaining": 15665,
+  "credits_remaining": 15664,
   "events": {
     "06068cec02adbdc76deb0ffdaf3ed39c": {
       "commence_time": "2026-12-21T00:10:00Z",
@@ -1807,8 +1807,19 @@
     },
     "9466429ee2930e9a47c2b80f1f65f44f": {
       "commence_time": "2026-12-23T01:09:00Z",
-      "last_paid_check": null,
-      "lines": {},
+      "h2h_sent": true,
+      "last_paid_check": "2026-12-22T17:16:17Z",
+      "lines": {
+        "fanduel": {
+          "Juuse Saros": {
+            "over": -122,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636362474&selectionId=74973972",
+            "point": 23.5,
+            "under": -108,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636362474&selectionId=74973971"
+          }
+        }
+      },
       "matchup": "Winnipeg Jets @ Nashville Predators"
     },
     "98ab16981c6f18cf5ff529680ce03413": {
@@ -17271,6 +17282,39 @@
       ]
     ]
   },
+  "h2h_NSH-WPG": {
+    "fetched": "2026-12-22T17:16:17Z",
+    "value": [
+      [
+        "2026-03-17",
+        "NSH",
+        "WPG",
+        23,
+        39
+      ],
+      [
+        "2025-11-29",
+        "WPG",
+        "NSH",
+        27,
+        23
+      ],
+      [
+        "2025-10-18",
+        "NSH",
+        "WPG",
+        31,
+        24
+      ],
+      [
+        "2025-02-27",
+        "WPG",
+        "NSH",
+        23,
+        31
+      ]
+    ]
+  },
   "h2h_NSH-WSH": {
     "fetched": "2026-10-29T16:05:15Z",
     "value": [
@@ -22048,7 +22092,7 @@
     ]
   },
   "roster_NSH": {
-    "fetched": "2026-12-20T14:38:20Z",
+    "fetched": "2026-12-22T17:16:17Z",
     "value": [
       "Justus Annunen",
       "Juuse Saros"
@@ -22149,10 +22193,10 @@
     ]
   },
   "roster_WPG": {
-    "fetched": "2026-12-20T16:12:42Z",
+    "fetched": "2026-12-22T17:16:17Z",
     "value": [
       "Nico Daws",
-      "Isaac Poulter",
+      "Domenic DiVincentiis",
       "Stuart Skinner"
     ]
   },
@@ -22595,6 +22639,12 @@
       "book": null,
       "event_id": "afc1846227e47a2697530a805bc28b0f",
       "goalie": "Colten Ellis"
+    },
+    "3235": {
+      "at": "2026-12-22T17:16:17Z",
+      "book": null,
+      "event_id": "9466429ee2930e9a47c2b80f1f65f44f",
+      "goalie": "Juuse Saros"
     }
   },
   "shot_stats": {
