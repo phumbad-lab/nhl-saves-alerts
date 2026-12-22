@@ -1275,7 +1275,7 @@
     }
   },
   "corrections_checked": "2026-12-22",
-  "credits_remaining": 15628,
+  "credits_remaining": 15626,
   "events": {
     "06068cec02adbdc76deb0ffdaf3ed39c": {
       "commence_time": "2026-12-21T00:10:00Z",
@@ -1758,7 +1758,7 @@
     "939276de7f765940ea4224460b6b93d8": {
       "commence_time": "2026-12-23T02:39:20Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-22T18:30:31Z",
+      "last_paid_check": "2026-12-22T18:46:16Z",
       "lines": {
         "draftkings": {
           "Carter Hart": {
@@ -1767,6 +1767,13 @@
             "point": 23.5,
             "under": -120,
             "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA399405804%232414082994_15L42133Q184490156Q20"
+          },
+          "Ville Husso": {
+            "over": -130,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA399405696%232413962879_13L42133Q1-598579072Q20",
+            "point": 22.5,
+            "under": -105,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA399405696%232413962880_15L42133Q1874096526Q20"
           }
         },
         "fanduel": {
@@ -2034,15 +2041,22 @@
     "e9ce4a9543be82d7b4c60684864c9133": {
       "commence_time": "2026-12-23T01:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-22T18:30:31Z",
+      "last_paid_check": "2026-12-22T18:46:16Z",
       "lines": {
         "draftkings": {
+          "Dustin Wolf": {
+            "over": -125,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA399560364%232414417105_13L42133Q1-389637312Q20",
+            "point": 25.5,
+            "under": -110,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA399560364%232414417106_15L42133Q1458571637Q20"
+          },
           "Jake Oettinger": {
-            "over": -105,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA399393258%232414412475_13L42133Q1-598579072Q20",
-            "point": 22.5,
-            "under": -125,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA399393258%232414412476_15L42133Q1874096526Q20"
+            "over": -130,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA399393258%232414412373_13L42133Q1-659212771Q20",
+            "point": 21.5,
+            "under": -105,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA399393258%232414412374_15L42133Q1888607062Q20"
           }
         },
         "fanduel": {
@@ -6894,7 +6908,7 @@
     ]
   },
   "gl_8478420": {
-    "fetched": "2026-12-22T12:00:31Z",
+    "fetched": "2026-12-22T18:46:16Z",
     "value": [
       "2026-10-02",
       "2026-10-03",
@@ -7413,7 +7427,7 @@
     ]
   },
   "gl_8480860": {
-    "fetched": "2026-12-22T12:00:31Z",
+    "fetched": "2026-12-22T18:46:16Z",
     "value": [
       "2026-10-01",
       "2026-10-03",
@@ -22765,6 +22779,18 @@
       "book": "DK",
       "event_id": "a535413087830f38978dedf89f43dde3",
       "goalie": "Joel Hofer"
+    },
+    "3249": {
+      "at": "2026-12-22T18:46:16Z",
+      "book": null,
+      "event_id": "e9ce4a9543be82d7b4c60684864c9133",
+      "goalie": "Dustin Wolf"
+    },
+    "3250": {
+      "at": "2026-12-22T18:46:16Z",
+      "book": "DK",
+      "event_id": "939276de7f765940ea4224460b6b93d8",
+      "goalie": "Ville Husso"
     }
   },
   "shot_stats": {
