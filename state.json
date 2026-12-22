@@ -1275,7 +1275,7 @@
     }
   },
   "corrections_checked": "2026-12-22",
-  "credits_remaining": 15704,
+  "credits_remaining": 15701,
   "events": {
     "06068cec02adbdc76deb0ffdaf3ed39c": {
       "commence_time": "2026-12-21T00:10:00Z",
@@ -1570,7 +1570,7 @@
     "61b08628b7c2ab5ac507beb7b2991ff8": {
       "commence_time": "2026-12-23T00:08:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-22T15:40:20Z",
+      "last_paid_check": "2026-12-22T15:56:15Z",
       "lines": {
         "fanduel": {
           "Semyon Varlamov": {
@@ -1788,7 +1788,7 @@
     "9fb25b074fb99a8d35adca47db348e82": {
       "commence_time": "2026-12-23T01:08:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-22T15:40:20Z",
+      "last_paid_check": "2026-12-22T15:56:15Z",
       "lines": {
         "draftkings": {
           "Jesper Wallstedt": {
@@ -1870,8 +1870,19 @@
     },
     "afc1846227e47a2697530a805bc28b0f": {
       "commence_time": "2026-12-23T00:10:00Z",
-      "last_paid_check": null,
-      "lines": {},
+      "h2h_sent": true,
+      "last_paid_check": "2026-12-22T15:56:15Z",
+      "lines": {
+        "fanduel": {
+          "Sergei Murashov": {
+            "over": -104,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636345362&selectionId=91004572",
+            "point": 23.5,
+            "under": -128,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636345362&selectionId=91004573"
+          }
+        }
+      },
       "matchup": "Buffalo Sabres @ Pittsburgh Penguins"
     },
     "e96c4d5944e90114f3106aeea7eb74db": {
@@ -9412,8 +9423,15 @@
     ]
   },
   "h2h_BUF-PIT": {
-    "fetched": "2026-11-27T15:33:10Z",
+    "fetched": "2026-12-22T15:56:15Z",
     "value": [
+      [
+        "2026-11-27",
+        "PIT",
+        "BUF",
+        29,
+        23
+      ],
       [
         "2026-03-05",
         "BUF",
@@ -9434,13 +9452,6 @@
         "PIT",
         31,
         19
-      ],
-      [
-        "2025-03-27",
-        "PIT",
-        "BUF",
-        25,
-        30
       ]
     ]
   },
@@ -21805,7 +21816,7 @@
     ]
   },
   "roster_BUF": {
-    "fetched": "2026-12-20T16:11:24Z",
+    "fetched": "2026-12-22T15:56:15Z",
     "value": [
       "Colten Ellis",
       "Ukko-Pekka Luukkonen",
@@ -21947,7 +21958,7 @@
     ]
   },
   "roster_PIT": {
-    "fetched": "2026-12-18T18:52:28Z",
+    "fetched": "2026-12-22T15:56:15Z",
     "value": [
       "Sergei Murashov",
       "Arturs Silovs"
@@ -22439,6 +22450,12 @@
       "book": null,
       "event_id": "1a16a5553f43a8db58b0709871d52d6b",
       "goalie": "Connor Hellebuyck"
+    },
+    "3225": {
+      "at": "2026-12-22T15:56:15Z",
+      "book": null,
+      "event_id": "afc1846227e47a2697530a805bc28b0f",
+      "goalie": "Sergei Murashov"
     }
   },
   "shot_stats": {
