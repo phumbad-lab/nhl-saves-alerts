@@ -1275,7 +1275,7 @@
     }
   },
   "corrections_checked": "2026-12-22",
-  "credits_remaining": 15601,
+  "credits_remaining": 15600,
   "events": {
     "06068cec02adbdc76deb0ffdaf3ed39c": {
       "commence_time": "2026-12-21T00:10:00Z",
@@ -1600,9 +1600,16 @@
     "61b08628b7c2ab5ac507beb7b2991ff8": {
       "commence_time": "2026-12-23T00:08:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-22T22:42:14Z",
+      "last_paid_check": "2026-12-22T22:57:15Z",
       "lines": {
         "draftkings": {
+          "Jeremy Swayman": {
+            "over": -120,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA399379869%232414591213_13L42133Q1-1695742073Q20",
+            "point": 24.5,
+            "under": -115,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA399379869%232414591214_15L42133Q1731448625Q20"
+          },
           "Semyon Varlamov": {
             "over": -130,
             "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA399391862%232414325417_13L42133Q1-1895367418Q20",
@@ -1612,6 +1619,13 @@
           }
         },
         "fanduel": {
+          "Jeremy Swayman": {
+            "over": -132,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636426972&selectionId=74879760",
+            "point": 24.5,
+            "under": 100,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636426972&selectionId=74879759"
+          },
           "Semyon Varlamov": {
             "over": -106,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636336225&selectionId=74880666",
@@ -6378,7 +6392,7 @@
     ]
   },
   "gl_8475151": {
-    "fetched": "2026-12-22T12:00:31Z",
+    "fetched": "2026-12-22T22:57:15Z",
     "value": [
       "2026-09-30",
       "2026-10-03",
@@ -6540,7 +6554,7 @@
     ]
   },
   "gl_8476854": {
-    "fetched": "2026-12-22T12:00:31Z",
+    "fetched": "2026-12-22T22:57:15Z",
     "value": [
       "2026-09-29",
       "2026-10-02",
@@ -6663,7 +6677,7 @@
     ]
   },
   "gl_8477500": {
-    "fetched": "2026-12-22T12:00:31Z",
+    "fetched": "2026-12-22T22:57:15Z",
     "value": [
       "2026-09-30",
       "2026-10-03",
@@ -22737,6 +22751,12 @@
       "book": "DK",
       "event_id": "98ab16981c6f18cf5ff529680ce03413",
       "goalie": "Alex Nedeljkovic"
+    },
+    "3258": {
+      "at": "2026-12-22T22:57:15Z",
+      "book": null,
+      "event_id": "61b08628b7c2ab5ac507beb7b2991ff8",
+      "goalie": "Jeremy Swayman"
     }
   },
   "shot_stats": {
