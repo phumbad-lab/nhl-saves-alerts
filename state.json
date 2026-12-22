@@ -1275,7 +1275,7 @@
     }
   },
   "corrections_checked": "2026-12-22",
-  "credits_remaining": 15654,
+  "credits_remaining": 15653,
   "events": {
     "06068cec02adbdc76deb0ffdaf3ed39c": {
       "commence_time": "2026-12-21T00:10:00Z",
@@ -1934,8 +1934,17 @@
     "a535413087830f38978dedf89f43dde3": {
       "commence_time": "2026-12-23T00:12:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-22T17:24:16Z",
+      "last_paid_check": "2026-12-22T17:39:16Z",
       "lines": {
+        "draftkings": {
+          "Andrei Vasilevskiy": {
+            "over": -105,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA399545929%232414371500_13L42133Q1-1959470774Q20",
+            "point": 20.5,
+            "under": -125,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA399545929%232414371501_15L42133Q1-1449474Q20"
+          }
+        },
         "fanduel": {
           "Andrei Vasilevskiy": {
             "over": 102,
@@ -22707,6 +22716,12 @@
       "book": null,
       "event_id": "9466429ee2930e9a47c2b80f1f65f44f",
       "goalie": "Stuart Skinner"
+    },
+    "3241": {
+      "at": "2026-12-22T17:39:16Z",
+      "book": "DK",
+      "event_id": "a535413087830f38978dedf89f43dde3",
+      "goalie": "Andrei Vasilevskiy"
     }
   },
   "shot_stats": {
@@ -23813,7 +23828,7 @@
     "version": 5
   },
   "skaters_ANA": {
-    "fetched": "2026-12-22T17:19:14Z",
+    "fetched": "2026-12-22T17:39:16Z",
     "value": [
       8473986,
       8475798,
@@ -23841,7 +23856,7 @@
     ]
   },
   "skaters_BOS": {
-    "fetched": "2026-12-22T17:19:14Z",
+    "fetched": "2026-12-22T17:39:16Z",
     "value": [
       8476374,
       8476854,
@@ -23870,7 +23885,7 @@
     ]
   },
   "skaters_BUF": {
-    "fetched": "2026-12-22T17:19:14Z",
+    "fetched": "2026-12-22T17:39:16Z",
     "value": [
       8475722,
       8475842,
@@ -23925,7 +23940,7 @@
     ]
   },
   "skaters_CGY": {
-    "fetched": "2026-12-22T17:19:14Z",
+    "fetched": "2026-12-22T17:39:16Z",
     "value": [
       8474150,
       8476456,
@@ -24007,7 +24022,7 @@
     ]
   },
   "skaters_DAL": {
-    "fetched": "2026-12-22T17:19:14Z",
+    "fetched": "2026-12-22T17:39:16Z",
     "value": [
       8473994,
       8474102,
@@ -24145,7 +24160,7 @@
     ]
   },
   "skaters_NYI": {
-    "fetched": "2026-12-22T17:19:14Z",
+    "fetched": "2026-12-22T17:39:16Z",
     "value": [
       8475151,
       8475170,
@@ -24235,7 +24250,7 @@
     ]
   },
   "skaters_PIT": {
-    "fetched": "2026-12-22T17:19:14Z",
+    "fetched": "2026-12-22T17:39:16Z",
     "value": [
       8471215,
       8471675,
@@ -24347,7 +24362,7 @@
     ]
   },
   "skaters_TBL": {
-    "fetched": "2026-12-22T17:19:14Z",
+    "fetched": "2026-12-22T17:39:16Z",
     "value": [
       8474151,
       8474590,
