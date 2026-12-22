@@ -1983,32 +1983,6 @@
       },
       "matchup": "Buffalo Sabres @ Pittsburgh Penguins"
     },
-    "e96c4d5944e90114f3106aeea7eb74db": {
-      "commence_time": "2026-12-20T23:10:00Z",
-      "h2h_sent": true,
-      "last_paid_check": "2026-12-20T23:06:15Z",
-      "lines": {
-        "draftkings": {
-          "Ukko-Pekka Luukkonen": {
-            "over": -110,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA398901294%232412590828_13L42133Q1-1695742073Q20",
-            "point": 24.5,
-            "under": -125,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA398901294%232412590829_15L42133Q1731448625Q20"
-          }
-        },
-        "fanduel": {
-          "Ukko-Pekka Luukkonen": {
-            "over": -112,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635891319&selectionId=77455874",
-            "point": 23.5,
-            "under": -118,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635891319&selectionId=77455873"
-          }
-        }
-      },
-      "matchup": "Los Angeles Kings @ Buffalo Sabres"
-    },
     "e9ce4a9543be82d7b4c60684864c9133": {
       "commence_time": "2026-12-23T01:10:00Z",
       "h2h_sent": true,
