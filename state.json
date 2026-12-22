@@ -1275,7 +1275,7 @@
     }
   },
   "corrections_checked": "2026-12-22",
-  "credits_remaining": 15668,
+  "credits_remaining": 15665,
   "events": {
     "06068cec02adbdc76deb0ffdaf3ed39c": {
       "commence_time": "2026-12-21T00:10:00Z",
@@ -1593,7 +1593,7 @@
     "61b08628b7c2ab5ac507beb7b2991ff8": {
       "commence_time": "2026-12-23T00:08:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-22T16:58:17Z",
+      "last_paid_check": "2026-12-22T17:14:18Z",
       "lines": {
         "draftkings": {
           "Semyon Varlamov": {
@@ -1820,7 +1820,7 @@
     "9fb25b074fb99a8d35adca47db348e82": {
       "commence_time": "2026-12-23T01:08:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-22T16:58:17Z",
+      "last_paid_check": "2026-12-22T17:14:18Z",
       "lines": {
         "draftkings": {
           "Jesper Wallstedt": {
@@ -1833,10 +1833,10 @@
         },
         "fanduel": {
           "Jesper Wallstedt": {
-            "over": -128,
+            "over": -130,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636293043&selectionId=78172460",
             "point": 22.5,
-            "under": -104,
+            "under": -102,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636293043&selectionId=78172459"
           }
         }
@@ -1910,7 +1910,7 @@
     "afc1846227e47a2697530a805bc28b0f": {
       "commence_time": "2026-12-23T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-22T16:58:17Z",
+      "last_paid_check": "2026-12-22T17:14:18Z",
       "lines": {
         "draftkings": {
           "Sergei Murashov": {
@@ -1922,11 +1922,18 @@
           }
         },
         "fanduel": {
+          "Colten Ellis": {
+            "over": -110,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636359838&selectionId=90265835",
+            "point": 24.5,
+            "under": -120,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636359838&selectionId=90265834"
+          },
           "Sergei Murashov": {
-            "over": 100,
+            "over": -104,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636345362&selectionId=91004572",
             "point": 23.5,
-            "under": -132,
+            "under": -128,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636345362&selectionId=91004573"
           }
         }
@@ -6229,7 +6236,7 @@
     "season": "20262027"
   },
   "gl_8471215": {
-    "fetched": "2026-11-22T12:00:21Z",
+    "fetched": "2026-12-22T17:14:18Z",
     "value": [
       "2026-09-30",
       "2026-10-03",
@@ -6249,7 +6256,19 @@
       "2026-11-08",
       "2026-11-11",
       "2026-11-14",
-      "2026-11-19"
+      "2026-11-19",
+      "2026-11-25",
+      "2026-11-27",
+      "2026-11-28",
+      "2026-11-30",
+      "2026-12-02",
+      "2026-12-05",
+      "2026-12-06",
+      "2026-12-08",
+      "2026-12-10",
+      "2026-12-12",
+      "2026-12-15",
+      "2026-12-17"
     ]
   },
   "gl_8473419": {
@@ -22570,6 +22589,12 @@
       "book": null,
       "event_id": "e9ce4a9543be82d7b4c60684864c9133",
       "goalie": "Jake Oettinger"
+    },
+    "3234": {
+      "at": "2026-12-22T17:14:18Z",
+      "book": null,
+      "event_id": "afc1846227e47a2697530a805bc28b0f",
+      "goalie": "Colten Ellis"
     }
   },
   "shot_stats": {
