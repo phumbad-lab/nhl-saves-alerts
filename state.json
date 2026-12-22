@@ -19849,7 +19849,7 @@
       "status": "DTD"
     },
     "PIT:8471215": {
-      "alerted": false,
+      "alerted": true,
       "out_at": "2026-12-22T16:40:21Z",
       "player": {
         "first": "Evgeni",
