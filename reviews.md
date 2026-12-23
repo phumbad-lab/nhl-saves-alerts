@@ -763,6 +763,7 @@ Owner Dec 9: the daily review now leads with his own bets. Leaks and best spot a
 - 2026-12-20: no bets logged, no notes. First night off after 1-6 on Dec 19. Season, each goalie once: **186-128** (recount); unders 107-60, overs 79-68. Dec 18 now counts 4-4: he logged Ellis u24.5 DK ✅ the evening after the game (he followed the new UNDER tag).
 - 2026-12-21: no bets logged, no notes (second night off). Season, each goalie once: **186-128** (recount); unders 107-60, overs 79-68. Skipped both new tags, which lost (Hill UNDER, Bussi OVER).
 - 2026-12-22: no bets logged, no notes (third night off). Season, each goalie once: **186-128** (recount); unders 107-60, overs 79-68. Skipped all three new tags, which won (Greaves UNDER, Grubauer UNDER, Vasilevskiy OVER).
+- **Owner traveling through Thu Dec 24 (told Dec 23): can't place bets, just watching.** No-bet nights in this stretch are travel, not a choice or a reaction to the Dec 19 1-6, so reviews should say "traveling" rather than count nights off. (NHL Christmas break usually leaves Dec 23 as the only game night before he's back.)
 
 ## Weekly: where your losses are
 ### 2026-12-20 (314 goalies logged Oct 10–Dec 19, each once; week Dec 13–19 alone **20-25**)
