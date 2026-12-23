@@ -19990,8 +19990,6 @@
     "VGK:8478109": {
       "alerted": false,
       "out_at": null,
-      "pending": "OUT",
-      "pending_since": "2026-12-23T02:34:13Z",
       "player": {
         "first": "Victor",
         "gp": 21,
