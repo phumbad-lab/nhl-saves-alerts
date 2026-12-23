@@ -19762,6 +19762,8 @@
     "ANA:8478873": {
       "alerted": true,
       "out_at": "2026-12-10T19:21:11Z",
+      "pending": "DTD",
+      "pending_since": "2026-12-23T12:34:15Z",
       "player": {
         "first": "Troy",
         "gp": 75,
@@ -19812,7 +19814,6 @@
     },
     "CBJ:8484166": {
       "alerted": false,
-      "missing_since": "2026-12-23T12:32:16Z",
       "out_at": null,
       "player": {
         "first": "Adam",
@@ -19984,6 +19985,8 @@
     "PIT:8471215": {
       "alerted": true,
       "out_at": "2026-12-22T16:40:21Z",
+      "pending": "DTD",
+      "pending_since": "2026-12-23T12:34:15Z",
       "player": {
         "first": "Evgeni",
         "gp": 87,
@@ -20086,6 +20089,8 @@
     "VGK:8478109": {
       "alerted": true,
       "out_at": "2026-12-23T02:45:22Z",
+      "pending": "DTD",
+      "pending_since": "2026-12-23T12:34:15Z",
       "player": {
         "first": "Victor",
         "gp": 21,
