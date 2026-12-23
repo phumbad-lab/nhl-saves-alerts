@@ -19819,7 +19819,6 @@
     },
     "DAL:8480027": {
       "alerted": false,
-      "missing_since": "2026-12-23T02:26:15Z",
       "out_at": null,
       "player": {
         "first": "Jason",
