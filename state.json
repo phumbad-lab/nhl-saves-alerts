@@ -19760,7 +19760,7 @@
   },
   "injuries": {
     "ANA:8478873": {
-      "alerted": false,
+      "alerted": true,
       "out_at": "2026-12-23T16:58:18Z",
       "player": {
         "first": "Troy",
