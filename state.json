@@ -19762,6 +19762,8 @@
     "ANA:8478873": {
       "alerted": true,
       "out_at": "2026-12-10T19:21:11Z",
+      "pending": "OUT",
+      "pending_since": "2026-12-23T16:53:14Z",
       "player": {
         "first": "Troy",
         "gp": 75,
