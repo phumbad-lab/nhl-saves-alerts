@@ -1557,32 +1557,6 @@
       },
       "matchup": "Columbus Blue Jackets @ Philadelphia Flyers"
     },
-    "7aa1b5aba0bb154f10d794755bfea518": {
-      "commence_time": "2026-12-21T01:10:00Z",
-      "h2h_sent": true,
-      "last_paid_check": "2026-12-21T01:08:15Z",
-      "lines": {
-        "draftkings": {
-          "Ilya Nabokov": {
-            "over": -115,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA398971768%232411792183_13L42133Q1-1959470774Q20",
-            "point": 20.5,
-            "under": -120,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA398971768%232411792184_15L42133Q1-1449474Q20"
-          }
-        },
-        "fanduel": {
-          "Ilya Nabokov": {
-            "over": -132,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635892486&selectionId=105955448",
-            "point": 20.5,
-            "under": 100,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635892486&selectionId=105955449"
-          }
-        }
-      },
-      "matchup": "Seattle Kraken @ Colorado Avalanche"
-    },
     "939276de7f765940ea4224460b6b93d8": {
       "commence_time": "2026-12-23T02:39:20Z",
       "h2h_sent": true,
