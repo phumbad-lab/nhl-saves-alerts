@@ -19819,7 +19819,6 @@
     },
     "DAL:8480027": {
       "alerted": false,
-      "missing_since": "2026-12-23T02:33:15Z",
       "out_at": null,
       "player": {
         "first": "Jason",
@@ -19991,6 +19990,8 @@
     "VGK:8478109": {
       "alerted": false,
       "out_at": null,
+      "pending": "OUT",
+      "pending_since": "2026-12-23T02:34:13Z",
       "player": {
         "first": "Victor",
         "gp": 21,
