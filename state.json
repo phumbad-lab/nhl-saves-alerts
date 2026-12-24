@@ -1357,46 +1357,6 @@
       },
       "matchup": "New Jersey Devils @ New York Rangers"
     },
-    "257f833b542bd4b78849f950d094b363": {
-      "commence_time": "2026-12-22T02:10:00Z",
-      "h2h_sent": true,
-      "last_paid_check": "2026-12-22T01:40:20Z",
-      "lines": {
-        "draftkings": {
-          "Karel Vejmelka": {
-            "over": -105,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA399267755%232413813129_13L42133Q1-659212771Q20",
-            "point": 21.5,
-            "under": -130,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA399267755%232413813130_15L42133Q1888607062Q20"
-          },
-          "Leevi Merilainen": {
-            "over": -110,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA399267866%232413398351_13L42133Q1-389637312Q20",
-            "point": 25.5,
-            "under": -125,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA399267866%232413398352_15L42133Q1458571637Q20"
-          }
-        },
-        "fanduel": {
-          "Karel Vejmelka": {
-            "over": -125,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636191989&selectionId=75028426",
-            "point": 19.5,
-            "under": -106,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636191989&selectionId=75028425"
-          },
-          "Leevi Merilainen": {
-            "over": -128,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636133770&selectionId=78174825",
-            "point": 24.5,
-            "under": -104,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636133770&selectionId=78174826"
-          }
-        }
-      },
-      "matchup": "Utah Mammoth @ Vancouver Canucks"
-    },
     "61b08628b7c2ab5ac507beb7b2991ff8": {
       "commence_time": "2026-12-23T00:08:00Z",
       "h2h_sent": true,
@@ -24163,7 +24123,7 @@
     ]
   },
   "skaters_VAN": {
-    "fetched": "2026-12-23T20:10:22Z",
+    "fetched": "2026-12-24T02:10:23Z",
     "value": [
       8474568,
       8475848,
