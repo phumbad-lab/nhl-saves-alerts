@@ -1397,46 +1397,6 @@
       },
       "matchup": "Utah Mammoth @ Vancouver Canucks"
     },
-    "5de6d12180d75fba9029f84a5651b836": {
-      "commence_time": "2026-12-22T00:10:00Z",
-      "h2h_sent": true,
-      "last_paid_check": "2026-12-21T17:31:15Z",
-      "lines": {
-        "draftkings": {
-          "Jacob Markstrom": {
-            "over": -105,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA399256856%232413287289_13L42133Q1-598579072Q20",
-            "point": 22.5,
-            "under": -130,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA399256856%232413287290_15L42133Q1874096526Q20"
-          },
-          "Jordan Binnington": {
-            "over": -120,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA399258905%232413338039_13L42133Q1-54034395Q20",
-            "point": 26.5,
-            "under": -115,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA399258905%232413338040_15L42133Q11150106798Q20"
-          }
-        },
-        "fanduel": {
-          "Jacob Markstrom": {
-            "over": -106,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636111249&selectionId=74591079",
-            "point": 22.5,
-            "under": -125,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636111249&selectionId=74591081"
-          },
-          "Jordan Binnington": {
-            "over": -130,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636129766&selectionId=74801977",
-            "point": 25.5,
-            "under": -102,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636129766&selectionId=74801976"
-          }
-        }
-      },
-      "matchup": "St Louis Blues @ Florida Panthers"
-    },
     "61b08628b7c2ab5ac507beb7b2991ff8": {
       "commence_time": "2026-12-23T00:08:00Z",
       "h2h_sent": true,
@@ -1476,46 +1436,6 @@
         }
       },
       "matchup": "Boston Bruins @ New York Islanders"
-    },
-    "6c5e8b60a463205d64e3a5db96319c13": {
-      "commence_time": "2026-12-22T00:10:00Z",
-      "h2h_sent": true,
-      "last_paid_check": "2026-12-21T16:59:16Z",
-      "lines": {
-        "draftkings": {
-          "Cam Talbot": {
-            "over": -110,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA399261281%232412993120_13L42133Q1-1895367418Q20",
-            "point": 23.5,
-            "under": -125,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA399261281%232412993121_15L42133Q184490156Q20"
-          },
-          "Joseph Woll": {
-            "over": -115,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA399261463%232413295671_13L42133Q1-1895367418Q20",
-            "point": 23.5,
-            "under": -115,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA399261463%232413295672_15L42133Q184490156Q20"
-          }
-        },
-        "fanduel": {
-          "Cam Talbot": {
-            "over": -114,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636120501&selectionId=74101477",
-            "point": 23.5,
-            "under": -114,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636120501&selectionId=74101478"
-          },
-          "Joseph Woll": {
-            "over": -120,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636061442&selectionId=75454783",
-            "point": 23.5,
-            "under": -110,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636061442&selectionId=75454784"
-          }
-        }
-      },
-      "matchup": "Columbus Blue Jackets @ Philadelphia Flyers"
     },
     "939276de7f765940ea4224460b6b93d8": {
       "commence_time": "2026-12-23T02:48:20Z",
@@ -23623,7 +23543,7 @@
     ]
   },
   "skaters_BOS": {
-    "fetched": "2026-12-23T18:09:15Z",
+    "fetched": "2026-12-24T00:10:22Z",
     "value": [
       8476374,
       8476854,
@@ -23652,7 +23572,7 @@
     ]
   },
   "skaters_BUF": {
-    "fetched": "2026-12-23T18:09:15Z",
+    "fetched": "2026-12-24T00:10:22Z",
     "value": [
       8475722,
       8475842,
@@ -23954,7 +23874,7 @@
     ]
   },
   "skaters_NYI": {
-    "fetched": "2026-12-23T18:09:15Z",
+    "fetched": "2026-12-24T00:10:22Z",
     "value": [
       8475151,
       8475170,
@@ -24044,7 +23964,7 @@
     ]
   },
   "skaters_PIT": {
-    "fetched": "2026-12-23T18:09:15Z",
+    "fetched": "2026-12-24T00:10:22Z",
     "value": [
       8471215,
       8471675,
@@ -24156,7 +24076,7 @@
     ]
   },
   "skaters_TBL": {
-    "fetched": "2026-12-23T18:09:15Z",
+    "fetched": "2026-12-24T00:10:22Z",
     "value": [
       8474151,
       8474590,
