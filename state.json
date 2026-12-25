@@ -1275,7 +1275,7 @@
     }
   },
   "corrections_checked": "2026-12-25",
-  "credits_remaining": 15568,
+  "credits_remaining": 15567,
   "events": {
     "a8e5bf71e712f21d9f3973c9c69023aa": {
       "commence_time": "2026-12-26T23:00:00Z",
@@ -21562,18 +21562,6 @@
     ]
   },
   "sent": {
-    "3238": {
-      "at": "2026-12-22T17:30:26Z",
-      "book": "DK",
-      "event_id": "afc1846227e47a2697530a805bc28b0f",
-      "goalie": "Colten Ellis"
-    },
-    "3239": {
-      "at": "2026-12-22T17:30:26Z",
-      "book": null,
-      "event_id": "9fb25b074fb99a8d35adca47db348e82",
-      "goalie": "Anton Forsberg"
-    },
     "3240": {
       "at": "2026-12-22T17:32:16Z",
       "book": null,
