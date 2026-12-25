@@ -1516,46 +1516,6 @@
         }
       },
       "matchup": "Calgary Flames @ Dallas Stars"
-    },
-    "ef50e8971b9ce8ebd505fdb998876cb6": {
-      "commence_time": "2026-12-23T00:11:00Z",
-      "h2h_sent": true,
-      "last_paid_check": "2026-12-22T18:37:16Z",
-      "lines": {
-        "draftkings": {
-          "Jacob Fowler": {
-            "over": -105,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA399413149%232414350393_13L42133Q1-1695742073Q20",
-            "point": 24.5,
-            "under": -130,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA399413149%232414350394_15L42133Q1731448625Q20"
-          },
-          "Jet Greaves": {
-            "over": -110,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA399413413%232414411924_13L42133Q1-1695742073Q20",
-            "point": 24.5,
-            "under": -125,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA399413413%232414411925_15L42133Q1731448625Q20"
-          }
-        },
-        "fanduel": {
-          "Jacob Fowler": {
-            "over": -130,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636358311&selectionId=92532103",
-            "point": 23.5,
-            "under": -102,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636358311&selectionId=92532105"
-          },
-          "Jet Greaves": {
-            "over": -114,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636292371&selectionId=77747671",
-            "point": 24.5,
-            "under": -114,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636292371&selectionId=77747672"
-          }
-        }
-      },
-      "matchup": "Montr\u00e9al Canadiens @ Columbus Blue Jackets"
     }
   },
   "game_log": {
