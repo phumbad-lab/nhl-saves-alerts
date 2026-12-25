@@ -21621,14 +21621,7 @@
       "Logan Thompson"
     ]
   },
-  "sent": {
-    "3258": {
-      "at": "2026-12-22T22:57:15Z",
-      "book": null,
-      "event_id": "61b08628b7c2ab5ac507beb7b2991ff8",
-      "goalie": "Jeremy Swayman"
-    }
-  },
+  "sent": {},
   "shot_stats": {
     "adjusted": true,
     "avg_shots": 27.36,
