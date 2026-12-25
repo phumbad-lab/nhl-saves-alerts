@@ -1317,46 +1317,6 @@
       },
       "matchup": "Vegas Golden Knights @ Anaheim Ducks"
     },
-    "9466429ee2930e9a47c2b80f1f65f44f": {
-      "commence_time": "2026-12-23T01:09:00Z",
-      "h2h_sent": true,
-      "last_paid_check": "2026-12-22T18:34:14Z",
-      "lines": {
-        "draftkings": {
-          "Juuse Saros": {
-            "over": -120,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA399400200%232413530509_13L42133Q1-1895367418Q20",
-            "point": 23.5,
-            "under": -115,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA399400200%232413530537_15L42133Q184490156Q20"
-          },
-          "Stuart Skinner": {
-            "over": -105,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA399400170%232413530432_13L42133Q1-389637312Q20",
-            "point": 25.5,
-            "under": -130,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA399400170%232413530461_15L42133Q1458571637Q20"
-          }
-        },
-        "fanduel": {
-          "Juuse Saros": {
-            "over": -122,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636362474&selectionId=74973972",
-            "point": 23.5,
-            "under": -108,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636362474&selectionId=74973971"
-          },
-          "Stuart Skinner": {
-            "over": -128,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636367090&selectionId=74079397",
-            "point": 24.5,
-            "under": -104,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636367090&selectionId=74079396"
-          }
-        }
-      },
-      "matchup": "Winnipeg Jets @ Nashville Predators"
-    },
     "98ab16981c6f18cf5ff529680ce03413": {
       "commence_time": "2026-12-23T02:40:00Z",
       "h2h_sent": true,
