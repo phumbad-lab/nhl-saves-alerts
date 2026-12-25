@@ -1276,7 +1276,14 @@
   },
   "corrections_checked": "2026-12-25",
   "credits_remaining": 15570,
-  "events": {},
+  "events": {
+    "a8e5bf71e712f21d9f3973c9c69023aa": {
+      "commence_time": "2026-12-26T23:00:00Z",
+      "last_paid_check": null,
+      "lines": {},
+      "matchup": "Tampa Bay Lightning @ Florida Panthers"
+    }
+  },
   "game_log": {
     "dates_done": [
       "2026-09-25",
