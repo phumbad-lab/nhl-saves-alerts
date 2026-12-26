@@ -1009,7 +1009,7 @@
     }
   },
   "corrections_checked": "2026-12-26",
-  "credits_remaining": 15433,
+  "credits_remaining": 15432,
   "events": {
     "183d00f3b95fd677662f3e82848834a2": {
       "commence_time": "2026-12-28T00:10:00Z",
@@ -1111,14 +1111,23 @@
     "5f1cdbe314b89155d9de7d41a4d30e41": {
       "commence_time": "2026-12-27T03:00:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-26T18:30:23Z",
+      "last_paid_check": "2026-12-26T18:46:15Z",
       "lines": {
+        "draftkings": {
+          "Alex Nedeljkovic": {
+            "over": -125,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA399823285%232417432609_13L42133Q1-389637312Q20",
+            "point": 25.5,
+            "under": -105,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA399823285%232417432610_15L42133Q1458571637Q20"
+          }
+        },
         "fanduel": {
           "Alex Nedeljkovic": {
-            "over": -108,
+            "over": -110,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637037784&selectionId=75304747",
             "point": 25.5,
-            "under": -122,
+            "under": -120,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637037784&selectionId=75304746"
           }
         }
@@ -22026,6 +22035,12 @@
       "book": null,
       "event_id": "a8e5bf71e712f21d9f3973c9c69023aa",
       "goalie": "Andrei Vasilevskiy"
+    },
+    "3311": {
+      "at": "2026-12-26T18:46:15Z",
+      "book": "DK",
+      "event_id": "5f1cdbe314b89155d9de7d41a4d30e41",
+      "goalie": "Alex Nedeljkovic"
     }
   },
   "shot_stats": {
