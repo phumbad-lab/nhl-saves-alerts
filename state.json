@@ -1275,7 +1275,7 @@
     }
   },
   "corrections_checked": "2026-12-26",
-  "credits_remaining": 15521,
+  "credits_remaining": 15520,
   "events": {
     "20565efdaf22f0c9642cd9ff2475a188": {
       "commence_time": "2026-12-27T03:00:00Z",
@@ -1321,8 +1321,19 @@
     },
     "93c0f4b947b1a354841affcf8e99b8ae": {
       "commence_time": "2026-12-27T00:00:00Z",
-      "last_paid_check": null,
-      "lines": {},
+      "h2h_sent": true,
+      "last_paid_check": "2026-12-26T15:30:24Z",
+      "lines": {
+        "fanduel": {
+          "Jeremy Swayman": {
+            "over": -114,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637007737&selectionId=74879760",
+            "point": 23.5,
+            "under": -114,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637007737&selectionId=74879759"
+          }
+        }
+      },
       "matchup": "New York Islanders @ Boston Bruins"
     },
     "a8e5bf71e712f21d9f3973c9c69023aa": {
@@ -8177,8 +8188,15 @@
     ]
   },
   "h2h_BOS-NYI": {
-    "fetched": "2026-12-22T15:25:17Z",
+    "fetched": "2026-12-26T15:30:24Z",
     "value": [
+      [
+        "2026-12-22",
+        "BOS",
+        "NYI",
+        19,
+        24
+      ],
       [
         "2025-11-26",
         "BOS",
@@ -8199,13 +8217,6 @@
         "BOS",
         35,
         22
-      ],
-      [
-        "2025-02-27",
-        "NYI",
-        "BOS",
-        20,
-        39
       ]
     ]
   },
@@ -21438,7 +21449,7 @@
     ]
   },
   "roster_BOS": {
-    "fetched": "2026-12-22T15:25:17Z",
+    "fetched": "2026-12-26T15:30:24Z",
     "value": [
       "Michael DiPietro",
       "Jeremy Swayman"
@@ -21557,8 +21568,9 @@
     ]
   },
   "roster_NYI": {
-    "fetched": "2026-12-22T15:25:17Z",
+    "fetched": "2026-12-26T15:30:24Z",
     "value": [
+      "Joshua Kotai",
       "Ilya Sorokin",
       "Semyon Varlamov"
     ]
@@ -21672,6 +21684,12 @@
       "book": null,
       "event_id": "f691318dc906e602eb3d1a9e565f7923",
       "goalie": "Pyotr Kochetkov"
+    },
+    "3263": {
+      "at": "2026-12-26T15:30:24Z",
+      "book": null,
+      "event_id": "93c0f4b947b1a354841affcf8e99b8ae",
+      "goalie": "Jeremy Swayman"
     }
   },
   "shot_stats": {
@@ -22806,7 +22824,7 @@
     ]
   },
   "skaters_BOS": {
-    "fetched": "2026-12-26T15:10:20Z",
+    "fetched": "2026-12-26T15:30:24Z",
     "value": [
       8476374,
       8476854,
@@ -22835,7 +22853,7 @@
     ]
   },
   "skaters_BUF": {
-    "fetched": "2026-12-26T15:10:20Z",
+    "fetched": "2026-12-26T15:30:24Z",
     "value": [
       8475722,
       8475842,
@@ -22917,7 +22935,7 @@
     ]
   },
   "skaters_CGY": {
-    "fetched": "2026-12-26T15:10:20Z",
+    "fetched": "2026-12-26T15:30:24Z",
     "value": [
       8474150,
       8476456,
@@ -23137,7 +23155,7 @@
     ]
   },
   "skaters_NYI": {
-    "fetched": "2026-12-26T15:10:20Z",
+    "fetched": "2026-12-26T15:30:24Z",
     "value": [
       8475151,
       8475170,
@@ -23227,7 +23245,7 @@
     ]
   },
   "skaters_PIT": {
-    "fetched": "2026-12-26T15:10:20Z",
+    "fetched": "2026-12-26T15:30:24Z",
     "value": [
       8471215,
       8471675,
@@ -23339,7 +23357,7 @@
     ]
   },
   "skaters_TBL": {
-    "fetched": "2026-12-26T15:10:20Z",
+    "fetched": "2026-12-26T15:30:24Z",
     "value": [
       8474151,
       8474590,
@@ -23426,7 +23444,7 @@
     ]
   },
   "skaters_VAN": {
-    "fetched": "2026-12-26T15:10:20Z",
+    "fetched": "2026-12-26T15:30:24Z",
     "value": [
       8474568,
       8475848,
@@ -23510,7 +23528,7 @@
     ]
   },
   "skaters_WSH": {
-    "fetched": "2026-12-26T15:10:20Z",
+    "fetched": "2026-12-26T15:30:24Z",
     "value": [
       8471214,
       8476432,
