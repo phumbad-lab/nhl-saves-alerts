@@ -985,7 +985,7 @@
     }
   },
   "corrections_checked": "2026-12-26",
-  "credits_remaining": 15480,
+  "credits_remaining": 15479,
   "events": {
     "1e8d56ec5f70293f01479836b0851ced": {
       "commence_time": "2026-12-27T20:10:00Z",
@@ -996,8 +996,17 @@
     "20565efdaf22f0c9642cd9ff2475a188": {
       "commence_time": "2026-12-27T03:00:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-26T16:45:21Z",
+      "last_paid_check": "2026-12-26T17:00:29Z",
       "lines": {
+        "draftkings": {
+          "Dustin Wolf": {
+            "over": -110,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA399832450%232417269559_13L42133Q1-659212771Q20",
+            "point": 21.5,
+            "under": -125,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA399832450%232417269560_15L42133Q1888607062Q20"
+          }
+        },
         "fanduel": {
           "Dustin Wolf": {
             "over": -120,
@@ -21777,6 +21786,12 @@
       "book": null,
       "event_id": "70b95f3850ff4ba8618fb4864097e523",
       "goalie": "Connor Hellebuyck"
+    },
+    "3292": {
+      "at": "2026-12-26T17:00:29Z",
+      "book": "DK",
+      "event_id": "20565efdaf22f0c9642cd9ff2475a188",
+      "goalie": "Dustin Wolf"
     }
   },
   "shot_stats": {
