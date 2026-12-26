@@ -1275,7 +1275,7 @@
     }
   },
   "corrections_checked": "2026-12-26",
-  "credits_remaining": 15517,
+  "credits_remaining": 15515,
   "events": {
     "20565efdaf22f0c9642cd9ff2475a188": {
       "commence_time": "2026-12-27T03:00:00Z",
@@ -1285,8 +1285,19 @@
     },
     "4c52cf54dd18d7bfcf78e8a1dcab9f3f": {
       "commence_time": "2026-12-27T01:00:00Z",
-      "last_paid_check": null,
-      "lines": {},
+      "h2h_sent": true,
+      "last_paid_check": "2026-12-26T15:46:16Z",
+      "lines": {
+        "fanduel": {
+          "Logan Thompson": {
+            "over": -128,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637010102&selectionId=75074479",
+            "point": 22.5,
+            "under": -102,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637010102&selectionId=75074478"
+          }
+        }
+      },
       "matchup": "Columbus Blue Jackets @ Washington Capitals"
     },
     "5f1cdbe314b89155d9de7d41a4d30e41": {
@@ -1333,7 +1344,7 @@
     "93c0f4b947b1a354841affcf8e99b8ae": {
       "commence_time": "2026-12-27T00:00:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-26T15:30:24Z",
+      "last_paid_check": "2026-12-26T15:46:16Z",
       "lines": {
         "fanduel": {
           "Jeremy Swayman": {
@@ -10615,6 +10626,39 @@
         "VGK",
         24,
         26
+      ]
+    ]
+  },
+  "h2h_CBJ-WSH": {
+    "fetched": "2026-12-26T15:46:16Z",
+    "value": [
+      [
+        "2026-04-14",
+        "WSH",
+        "CBJ",
+        21,
+        28
+      ],
+      [
+        "2025-12-07",
+        "CBJ",
+        "WSH",
+        39,
+        38
+      ],
+      [
+        "2025-11-24",
+        "CBJ",
+        "WSH",
+        23,
+        31
+      ],
+      [
+        "2025-10-24",
+        "WSH",
+        "CBJ",
+        30,
+        35
       ]
     ]
   },
@@ -21526,7 +21570,7 @@
     ]
   },
   "roster_CBJ": {
-    "fetched": "2026-12-22T11:47:19Z",
+    "fetched": "2026-12-26T15:46:16Z",
     "value": [
       "Jet Greaves",
       "Cam Talbot"
@@ -21727,7 +21771,7 @@
     ]
   },
   "roster_WSH": {
-    "fetched": "2026-12-21T16:52:29Z",
+    "fetched": "2026-12-26T15:46:16Z",
     "value": [
       "Charlie Lindgren",
       "Logan Thompson"
@@ -21757,6 +21801,12 @@
       "book": null,
       "event_id": "70b95f3850ff4ba8618fb4864097e523",
       "goalie": "Colten Ellis"
+    },
+    "3266": {
+      "at": "2026-12-26T15:46:16Z",
+      "book": null,
+      "event_id": "4c52cf54dd18d7bfcf78e8a1dcab9f3f",
+      "goalie": "Logan Thompson"
     }
   },
   "shot_stats": {
