@@ -49,7 +49,9 @@
       "text": "Markstrom (FLA) - TBL@FLA 6:00PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.637008606&selectionId=74591079\u0004o22.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA399824327%232417244689_13L42133Q1-598579072Q20\u0004o22.5\u0005"
     },
     "cc30631327306a79d55eefb6e8533254|Anton Forsberg": {
-      "alt": {},
+      "alt": {
+        "DK": 23.5
+      },
       "lines": {
         "FD": 23.5
       },
@@ -1019,7 +1021,7 @@
     }
   },
   "corrections_checked": "2026-12-26",
-  "credits_remaining": 15426,
+  "credits_remaining": 15425,
   "events": {
     "183d00f3b95fd677662f3e82848834a2": {
       "commence_time": "2026-12-28T00:10:00Z",
@@ -1406,8 +1408,17 @@
     "cc30631327306a79d55eefb6e8533254": {
       "commence_time": "2026-12-27T03:00:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-26T18:56:15Z",
+      "last_paid_check": "2026-12-26T19:12:15Z",
       "lines": {
+        "draftkings": {
+          "Anton Forsberg": {
+            "over": -125,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA399825843%232417449250_13L42133Q1-1895367418Q20",
+            "point": 23.5,
+            "under": -105,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA399825843%232417449251_15L42133Q184490156Q20"
+          }
+        },
         "fanduel": {
           "Anton Forsberg": {
             "over": -120,
@@ -22084,6 +22095,12 @@
       "book": "DK",
       "event_id": "4c52cf54dd18d7bfcf78e8a1dcab9f3f",
       "goalie": "Jet Greaves"
+    },
+    "3323": {
+      "at": "2026-12-26T19:12:15Z",
+      "book": "DK",
+      "event_id": "cc30631327306a79d55eefb6e8533254",
+      "goalie": "Anton Forsberg"
     }
   },
   "shot_stats": {
