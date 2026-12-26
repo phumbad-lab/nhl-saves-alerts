@@ -1400,7 +1400,7 @@ def build_messages(event, new_pairs, current, m=None, sides=None, abbrevs=None, 
         VGK L5 For: 32LAK, 43TOR, 28@SEA, 28@VAN, 30ANA (2nd most 33.0)
         LAK L4 Against: 32@VGK, 30FLA, 25@SJS, 29@COL (9th most 29.0)
     A goalie already alerted who shows up at the other book gets one line:
-        Kuemper (LAK) 26.5 OVER O/U · 10:10PM (FD added)
+        Kuemper (LAK) @ VGK 26.5 OVER O/U · 10:10PM (FD added)
         DK 25.5 OVER O/U(-125)          <- the other book's line too (owner Dec 10)"""
     sides, abbrevs = sides or {}, abbrevs or {}
     ab = {s: abbrevs.get(team_key(event[f"{s}_team"])) or nickname(event[f"{s}_team"])
@@ -1445,7 +1445,10 @@ def build_messages(event, new_pairs, current, m=None, sides=None, abbrevs=None, 
         g = m[side] if (m and side) else None
         ln = current.get(book, {}).get(player, {})
         tag = target_tag(g["saves"] if g else None, ln.get("point"), g["delta"] if g else None, side, ctx, ln)
-        who_ = (f"{last_name(player)} ({ab[side]})" if side
+        # Owner Dec 26: show the opponent again ("busy days bury the original alert"):
+        # 'DiPietro (BOS) @ NYI' on the road, 'DiPietro (BOS) vs NYI' at home
+        opp = ab["home" if side == "away" else "away"] if side else None
+        who_ = (f"{last_name(player)} ({ab[side]}) {'@' if side == 'away' else 'vs'} {opp}" if side
                 else f"{last_name(player)} ({ab['away']}@{ab['home']})")
         reminder, better, mine = in_other_book(event["id"], player, BOOK_SHORT.get(book, book), ln.get("point"))
         text = (f"{who_} {ln.get('point')}{tag}{' 🍀' if better else ''} · {when} "
