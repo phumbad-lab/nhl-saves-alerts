@@ -3164,6 +3164,7 @@ def run(state, now):
     except Exception as e:
         print(f"Live results skipped ({e}).")
     try:
+        channel_sync(state, load_picks(), now)  # Dec 26: every run, so switches/cash-outs post even if made in one go
         channel_catchup(state)  # results to the picks channel
         channel_record_update(state, load_picks())  # running channel record (owner Oct 28)
         channel_recap(state, now)  # 8 AM: last night + season record in the channel
