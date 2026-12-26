@@ -48,6 +48,16 @@
       "start": "2026-12-26T23:00:00Z",
       "text": "Markstrom (FLA) - TBL@FLA 6:00PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.637008606&selectionId=74591079\u0004o22.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA399824327%232417244689_13L42133Q1-598579072Q20\u0004o22.5\u0005"
     },
+    "cc30631327306a79d55eefb6e8533254|Anton Forsberg": {
+      "alt": {},
+      "lines": {
+        "FD": 23.5
+      },
+      "mid": 752,
+      "side": "OVER",
+      "start": "2026-12-27T03:00:00Z",
+      "text": "Forsberg (LAK) - UTA@LAK 10:00PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.637039395&selectionId=75038726\u0004o23.5\u0005"
+    },
     "f691318dc906e602eb3d1a9e565f7923|Arturs Silovs": {
       "alt": {
         "DK": 29.5
@@ -23943,6 +23953,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088493,
+  "tg_offset": 69088496,
   "watch": {}
 }
