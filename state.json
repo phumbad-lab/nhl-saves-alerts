@@ -1009,6 +1009,12 @@
   "corrections_checked": "2026-12-26",
   "credits_remaining": 15448,
   "events": {
+    "183d00f3b95fd677662f3e82848834a2": {
+      "commence_time": "2026-12-28T00:10:00Z",
+      "last_paid_check": null,
+      "lines": {},
+      "matchup": "Boston Bruins @ New Jersey Devils"
+    },
     "1e8d56ec5f70293f01479836b0851ced": {
       "commence_time": "2026-12-27T20:10:00Z",
       "last_paid_check": null,
@@ -1297,6 +1303,12 @@
       },
       "matchup": "Tampa Bay Lightning @ Florida Panthers"
     },
+    "bb2c0783274699f4f7bed41279165089": {
+      "commence_time": "2026-12-28T00:10:00Z",
+      "last_paid_check": null,
+      "lines": {},
+      "matchup": "Dallas Stars @ Montr\u00e9al Canadiens"
+    },
     "cc30631327306a79d55eefb6e8533254": {
       "commence_time": "2026-12-27T03:00:00Z",
       "last_paid_check": null,
@@ -1335,6 +1347,12 @@
         }
       },
       "matchup": "Pittsburgh Penguins @ Carolina Hurricanes"
+    },
+    "fd30e84081191d7299710432b3f7ca7b": {
+      "commence_time": "2026-12-28T00:10:00Z",
+      "last_paid_check": null,
+      "lines": {},
+      "matchup": "Ottawa Senators @ New York Islanders"
     }
   },
   "game_log": {
