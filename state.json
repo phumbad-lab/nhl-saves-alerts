@@ -1033,7 +1033,7 @@
     }
   },
   "corrections_checked": "2026-12-26",
-  "credits_remaining": 15398,
+  "credits_remaining": 15397,
   "events": {
     "183d00f3b95fd677662f3e82848834a2": {
       "commence_time": "2026-12-28T00:10:00Z",
@@ -1393,7 +1393,7 @@
       "matchup": "New York Islanders @ Boston Bruins"
     },
     "a8e5bf71e712f21d9f3973c9c69023aa": {
-      "commence_time": "2026-12-26T23:06:00Z",
+      "commence_time": "2026-12-26T23:08:00Z",
       "h2h_sent": true,
       "last_paid_check": "2026-12-26T18:44:15Z",
       "lines": {
