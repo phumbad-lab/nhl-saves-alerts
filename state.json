@@ -1019,7 +1019,7 @@
     }
   },
   "corrections_checked": "2026-12-26",
-  "credits_remaining": 15428,
+  "credits_remaining": 15427,
   "events": {
     "183d00f3b95fd677662f3e82848834a2": {
       "commence_time": "2026-12-28T00:10:00Z",
@@ -1088,15 +1088,22 @@
     "4c52cf54dd18d7bfcf78e8a1dcab9f3f": {
       "commence_time": "2026-12-27T01:00:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-26T18:51:15Z",
+      "last_paid_check": "2026-12-26T19:06:23Z",
       "lines": {
         "draftkings": {
+          "Jet Greaves": {
+            "over": -110,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA399842934%232417438092_13L42133Q1-389637312Q20",
+            "point": 25.5,
+            "under": -125,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA399842934%232417438093_15L42133Q1458571637Q20"
+          },
           "Logan Thompson": {
-            "over": -105,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA399842763%232417289719_13L42133Q1-1895367418Q20",
-            "point": 23.5,
-            "under": -130,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA399842763%232417289720_15L42133Q184490156Q20"
+            "over": -125,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA399842763%232416500271_13L42133Q1-598579072Q20",
+            "point": 22.5,
+            "under": -110,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA399842763%232416500272_15L42133Q1874096526Q20"
           }
         },
         "fanduel": {
@@ -22064,6 +22071,12 @@
       "book": null,
       "event_id": "62a4b244f1e462dd282a30f5a2bf255d",
       "goalie": "Michal Postava"
+    },
+    "3322": {
+      "at": "2026-12-26T19:06:23Z",
+      "book": "DK",
+      "event_id": "4c52cf54dd18d7bfcf78e8a1dcab9f3f",
+      "goalie": "Jet Greaves"
     }
   },
   "shot_stats": {
