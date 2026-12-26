@@ -24,6 +24,18 @@
       "start": "2026-12-27T03:00:00Z",
       "text": "Hill (VGK) - VGK@SJS 10:00PM\n\ud83d\udc49 in at DK \u0003https://sportsbook.draftkings.com/?outcomes=0QA400163923%232417467105_15L42133Q184490156Q20\u0004u23.5\u0005\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.637045913&selectionId=74843649\u0004u22.5\u0005"
     },
+    "62a4b244f1e462dd282a30f5a2bf255d|Michal Postava": {
+      "alt": {
+        "DK": 23.5
+      },
+      "lines": {
+        "FD": 23.5
+      },
+      "mid": 756,
+      "side": "UNDER",
+      "start": "2026-12-27T00:00:00Z",
+      "text": "Postava (DET) - DET@NSH 7:00PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.637044056&selectionId=104349736\u0004u23.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA399843908%232416529017_15L42133Q184490156Q20\u0004u23.5\u0005"
+    },
     "7188f7b47ab2edcafc4395f30da31e56|Jesper Wallstedt": {
       "alt": {
         "FD": 21.5
@@ -1033,7 +1045,7 @@
     }
   },
   "corrections_checked": "2026-12-26",
-  "credits_remaining": 15378,
+  "credits_remaining": 15377,
   "events": {
     "183d00f3b95fd677662f3e82848834a2": {
       "commence_time": "2026-12-28T00:10:00Z",
@@ -24031,6 +24043,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088498,
+  "tg_offset": 69088499,
   "watch": {}
 }
