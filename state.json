@@ -973,7 +973,7 @@
     }
   },
   "corrections_checked": "2026-12-26",
-  "credits_remaining": 15489,
+  "credits_remaining": 15487,
   "events": {
     "1e8d56ec5f70293f01479836b0851ced": {
       "commence_time": "2026-12-27T20:10:00Z",
@@ -983,8 +983,19 @@
     },
     "20565efdaf22f0c9642cd9ff2475a188": {
       "commence_time": "2026-12-27T03:00:00Z",
-      "last_paid_check": null,
-      "lines": {},
+      "h2h_sent": true,
+      "last_paid_check": "2026-12-26T16:45:21Z",
+      "lines": {
+        "fanduel": {
+          "Dustin Wolf": {
+            "over": -120,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637017506&selectionId=74079401",
+            "point": 21.5,
+            "under": -110,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637017506&selectionId=74079383"
+          }
+        }
+      },
       "matchup": "Vancouver Canucks @ Calgary Flames"
     },
     "355849e1e3a022cc75735a884a18499e": {
@@ -1097,9 +1108,16 @@
     "9128196a21d38371bc9caae9e2b5c446": {
       "commence_time": "2026-12-27T00:00:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-26T16:29:25Z",
+      "last_paid_check": "2026-12-26T16:45:21Z",
       "lines": {
         "draftkings": {
+          "Anthony Stolarz": {
+            "over": -120,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA399834415%232417259395_13L42133Q1-389637312Q20",
+            "point": 25.5,
+            "under": -110,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA399834415%232417259396_15L42133Q1458571637Q20"
+          },
           "Jakub Dobes": {
             "over": -110,
             "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA399835926%232416528032_13L42133Q1-1895367418Q20",
@@ -1109,6 +1127,13 @@
           }
         },
         "fanduel": {
+          "Anthony Stolarz": {
+            "over": -118,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637015773&selectionId=74842534",
+            "point": 25.5,
+            "under": -112,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637015773&selectionId=74842533"
+          },
           "Jakub Dobes": {
             "over": -114,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637013092&selectionId=78840903",
@@ -11105,6 +11130,39 @@
         "TOR",
         "CGY",
         30,
+        26
+      ]
+    ]
+  },
+  "h2h_CGY-VAN": {
+    "fetched": "2026-12-26T16:45:21Z",
+    "value": [
+      [
+        "2026-10-03",
+        "CGY",
+        "VAN",
+        24,
+        26
+      ],
+      [
+        "2026-03-28",
+        "VAN",
+        "CGY",
+        34,
+        23
+      ],
+      [
+        "2025-11-23",
+        "CGY",
+        "VAN",
+        21,
+        31
+      ],
+      [
+        "2025-10-09",
+        "CGY",
+        "VAN",
+        18,
         26
       ]
     ]
@@ -21398,7 +21456,7 @@
     ]
   },
   "roster_CGY": {
-    "fetched": "2026-12-22T17:12:16Z",
+    "fetched": "2026-12-26T16:45:21Z",
     "value": [
       "Devin Cooley",
       "Dustin Wolf"
@@ -21569,7 +21627,7 @@
     ]
   },
   "roster_VAN": {
-    "fetched": "2026-12-21T17:48:16Z",
+    "fetched": "2026-12-26T16:45:21Z",
     "value": [
       "Thatcher Demko",
       "Kevin Lankinen",
@@ -21700,6 +21758,18 @@
       "book": "DK",
       "event_id": "7188f7b47ab2edcafc4395f30da31e56",
       "goalie": "Jesper Wallstedt"
+    },
+    "3282": {
+      "at": "2026-12-26T16:45:21Z",
+      "book": null,
+      "event_id": "9128196a21d38371bc9caae9e2b5c446",
+      "goalie": "Anthony Stolarz"
+    },
+    "3283": {
+      "at": "2026-12-26T16:45:21Z",
+      "book": null,
+      "event_id": "20565efdaf22f0c9642cd9ff2475a188",
+      "goalie": "Dustin Wolf"
     }
   },
   "shot_stats": {
