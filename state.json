@@ -1033,7 +1033,7 @@
     }
   },
   "corrections_checked": "2026-12-26",
-  "credits_remaining": 15394,
+  "credits_remaining": 15393,
   "events": {
     "183d00f3b95fd677662f3e82848834a2": {
       "commence_time": "2026-12-28T00:10:00Z",
@@ -23346,7 +23346,7 @@
     ]
   },
   "skaters_CBJ": {
-    "fetched": "2026-12-26T22:46:16Z",
+    "fetched": "2026-12-26T23:06:16Z",
     "value": [
       8475745,
       8475790,
