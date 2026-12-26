@@ -1007,7 +1007,7 @@
     }
   },
   "corrections_checked": "2026-12-26",
-  "credits_remaining": 15446,
+  "credits_remaining": 15444,
   "events": {
     "183d00f3b95fd677662f3e82848834a2": {
       "commence_time": "2026-12-28T00:10:00Z",
@@ -1024,7 +1024,7 @@
     "20565efdaf22f0c9642cd9ff2475a188": {
       "commence_time": "2026-12-27T03:00:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-26T18:04:24Z",
+      "last_paid_check": "2026-12-26T18:20:21Z",
       "lines": {
         "draftkings": {
           "Dustin Wolf": {
@@ -1042,6 +1042,13 @@
             "point": 21.5,
             "under": -110,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637017506&selectionId=74079383"
+          },
+          "Leevi Merilainen": {
+            "over": -122,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637033922&selectionId=78174825",
+            "point": 25.5,
+            "under": -106,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637033922&selectionId=78174826"
           }
         }
       },
@@ -1318,7 +1325,7 @@
     "f691318dc906e602eb3d1a9e565f7923": {
       "commence_time": "2026-12-27T00:00:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-26T18:04:24Z",
+      "last_paid_check": "2026-12-26T18:20:21Z",
       "lines": {
         "draftkings": {
           "Pyotr Kochetkov": {
@@ -6324,7 +6331,7 @@
     ]
   },
   "gl_8478498": {
-    "fetched": "2026-12-26T12:00:31Z",
+    "fetched": "2026-12-26T18:20:21Z",
     "value": [
       "2026-09-29",
       "2026-10-01",
@@ -6626,7 +6633,7 @@
     ]
   },
   "gl_8480078": {
-    "fetched": "2026-12-26T12:00:31Z",
+    "fetched": "2026-12-26T18:20:21Z",
     "value": [
       "2026-10-15",
       "2026-10-17",
@@ -6751,7 +6758,7 @@
     ]
   },
   "gl_8480860": {
-    "fetched": "2026-12-26T12:00:31Z",
+    "fetched": "2026-12-26T18:20:21Z",
     "value": [
       "2026-10-01",
       "2026-10-03",
@@ -6999,7 +7006,7 @@
     ]
   },
   "gl_8484798": {
-    "fetched": "2026-12-26T12:00:31Z",
+    "fetched": "2026-12-26T18:20:21Z",
     "value": [
       "2026-09-29",
       "2026-10-01",
@@ -21905,6 +21912,12 @@
       "book": null,
       "event_id": "f691318dc906e602eb3d1a9e565f7923",
       "goalie": "Arturs Silovs"
+    },
+    "3303": {
+      "at": "2026-12-26T18:20:21Z",
+      "book": null,
+      "event_id": "20565efdaf22f0c9642cd9ff2475a188",
+      "goalie": "Leevi Merilainen"
     }
   },
   "shot_stats": {
