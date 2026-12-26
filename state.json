@@ -19467,7 +19467,7 @@
       "status": "OUT"
     },
     "DAL:8480027": {
-      "alerted": false,
+      "alerted": true,
       "out_at": "2026-12-26T17:48:14Z",
       "player": {
         "first": "Jason",
