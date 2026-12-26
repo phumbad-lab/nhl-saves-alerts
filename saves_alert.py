@@ -2418,7 +2418,21 @@ def channel_sync(state, rows, now):
     for event_id, goalie in sorted(taken):
         key = f"{event_id}|{goalie}"
         if key in posts:
-            if not posts[key].get("cashed"):
+            post = posts[key]
+            if not post.get("cashed"):
+                # Owner Dec 26 (Silovs): "I was cashing out Silovs at 28 and grabbing the 29".
+                # The play you're in changed before puck drop: reply under the post so followers know.
+                if post.get("mid") and parse_iso(post["start"]) > now:
+                    lines, side, first = channel_lines(rows, state, event_id, goalie)
+                    new = {b: v["point"] for b, v in lines.items()}
+                    if first and (new != {b: float(v) for b, v in (post.get("lines") or {}).items()}
+                                  or side != post.get("side")):
+                        name = f"{last_name(goalie)} ({first['team']})" if first.get("team") else last_name(goalie)
+                        s_old = (post.get("side") or "U")[0].lower()
+                        old = " · ".join(f"{b} {s_old}{float(pt):g}" for b, pt in (post.get("lines") or {}).items())
+                        if send_push("", f"{name} {old}: cashed out · 👉 now in at {channel_book_parts(lines, side)}",
+                                     chat_id=ch["id"], reply_to=post["mid"]):
+                            post.update(lines=new, side=side)
                 continue
             posts.pop(key)  # cashed out, then back in before puck drop: post the play again
         if paused:  # logged while paused: never posted, even after you resume
