@@ -1007,7 +1007,7 @@
     }
   },
   "corrections_checked": "2026-12-26",
-  "credits_remaining": 15460,
+  "credits_remaining": 15459,
   "events": {
     "1e8d56ec5f70293f01479836b0851ced": {
       "commence_time": "2026-12-27T20:10:00Z",
@@ -1274,7 +1274,7 @@
     "a8e5bf71e712f21d9f3973c9c69023aa": {
       "commence_time": "2026-12-26T23:00:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-26T17:26:16Z",
+      "last_paid_check": "2026-12-26T17:42:16Z",
       "lines": {
         "draftkings": {
           "Jacob Markstrom": {
@@ -19469,6 +19469,8 @@
     "DAL:8480027": {
       "alerted": false,
       "out_at": null,
+      "pending": "OUT",
+      "pending_since": "2026-12-26T17:42:16Z",
       "player": {
         "first": "Jason",
         "gp": 118,
