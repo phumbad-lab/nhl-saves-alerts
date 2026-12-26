@@ -1275,7 +1275,7 @@
     }
   },
   "corrections_checked": "2026-12-26",
-  "credits_remaining": 15518,
+  "credits_remaining": 15517,
   "events": {
     "20565efdaf22f0c9642cd9ff2475a188": {
       "commence_time": "2026-12-27T03:00:00Z",
@@ -1373,7 +1373,7 @@
     "f691318dc906e602eb3d1a9e565f7923": {
       "commence_time": "2026-12-27T00:00:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-26T15:29:12Z",
+      "last_paid_check": "2026-12-26T15:44:14Z",
       "lines": {
         "fanduel": {
           "Pyotr Kochetkov": {
