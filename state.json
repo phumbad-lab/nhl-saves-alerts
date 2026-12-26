@@ -1009,7 +1009,7 @@
     }
   },
   "corrections_checked": "2026-12-26",
-  "credits_remaining": 15435,
+  "credits_remaining": 15434,
   "events": {
     "183d00f3b95fd677662f3e82848834a2": {
       "commence_time": "2026-12-28T00:10:00Z",
@@ -1352,8 +1352,19 @@
     },
     "cc30631327306a79d55eefb6e8533254": {
       "commence_time": "2026-12-27T03:00:00Z",
-      "last_paid_check": null,
-      "lines": {},
+      "h2h_sent": true,
+      "last_paid_check": "2026-12-26T18:40:20Z",
+      "lines": {
+        "fanduel": {
+          "Anton Forsberg": {
+            "over": -120,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637039395&selectionId=75038726",
+            "point": 23.5,
+            "under": -110,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637039395&selectionId=75038727"
+          }
+        }
+      },
       "matchup": "Utah Mammoth @ Los Angeles Kings"
     },
     "f691318dc906e602eb3d1a9e565f7923": {
@@ -15089,8 +15100,15 @@
     ]
   },
   "h2h_LAK-UTA": {
-    "fetched": "2026-12-05T19:35:14Z",
+    "fetched": "2026-12-26T18:40:20Z",
     "value": [
+      [
+        "2026-12-05",
+        "UTA",
+        "LAK",
+        24,
+        36
+      ],
       [
         "2026-03-28",
         "UTA",
@@ -15111,13 +15129,6 @@
         "UTA",
         27,
         21
-      ],
-      [
-        "2025-04-03",
-        "LAK",
-        "UTA",
-        20,
-        30
       ]
     ]
   },
@@ -21651,7 +21662,7 @@
     ]
   },
   "roster_LAK": {
-    "fetched": "2026-12-22T11:48:16Z",
+    "fetched": "2026-12-26T18:40:20Z",
     "value": [
       "Anton Forsberg",
       "Carter George",
@@ -21761,7 +21772,7 @@
     ]
   },
   "roster_UTA": {
-    "fetched": "2026-12-21T17:48:16Z",
+    "fetched": "2026-12-26T18:40:20Z",
     "value": [
       "Sebastian Cossa",
       "Karel Vejmelka"
@@ -21989,6 +22000,12 @@
       "book": "DK",
       "event_id": "20565efdaf22f0c9642cd9ff2475a188",
       "goalie": "Leevi Merilainen"
+    },
+    "3309": {
+      "at": "2026-12-26T18:40:20Z",
+      "book": null,
+      "event_id": "cc30631327306a79d55eefb6e8533254",
+      "goalie": "Anton Forsberg"
     }
   },
   "shot_stats": {
