@@ -48,6 +48,16 @@
       "start": "2026-12-26T23:00:00Z",
       "text": "Markstrom (FLA) - TBL@FLA 6:00PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.637008606&selectionId=74591079\u0004o22.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA399824327%232417244689_13L42133Q1-598579072Q20\u0004o22.5\u0005"
     },
+    "f691318dc906e602eb3d1a9e565f7923|Arturs Silovs": {
+      "alt": {},
+      "lines": {
+        "FD": 28.5
+      },
+      "mid": 750,
+      "side": "UNDER",
+      "start": "2026-12-27T00:00:00Z",
+      "text": "Silovs (PIT) - PIT@CAR 7:00PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.637024480&selectionId=74843680\u0004u28.5\u0005"
+    },
     "f691318dc906e602eb3d1a9e565f7923|Pyotr Kochetkov": {
       "alt": {
         "DK": 20.5
@@ -23779,6 +23789,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088490,
+  "tg_offset": 69088491,
   "watch": {}
 }
