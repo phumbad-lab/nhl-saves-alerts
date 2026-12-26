@@ -949,7 +949,7 @@
     }
   },
   "corrections_checked": "2026-12-26",
-  "credits_remaining": 15504,
+  "credits_remaining": 15502,
   "events": {
     "1e8d56ec5f70293f01479836b0851ced": {
       "commence_time": "2026-12-27T20:10:00Z",
@@ -972,14 +972,14 @@
     "4c52cf54dd18d7bfcf78e8a1dcab9f3f": {
       "commence_time": "2026-12-27T01:00:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-26T16:02:12Z",
+      "last_paid_check": "2026-12-26T16:17:13Z",
       "lines": {
         "fanduel": {
           "Logan Thompson": {
             "over": -128,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637010102&selectionId=75074479",
             "point": 22.5,
-            "under": -102,
+            "under": -104,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637010102&selectionId=75074478"
           }
         }
@@ -1052,8 +1052,17 @@
     "93c0f4b947b1a354841affcf8e99b8ae": {
       "commence_time": "2026-12-27T00:00:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-26T16:02:12Z",
+      "last_paid_check": "2026-12-26T16:17:13Z",
       "lines": {
+        "draftkings": {
+          "Michael DiPietro": {
+            "over": -120,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA400122563%232417245248_13L42133Q1-1895367418Q20",
+            "point": 23.5,
+            "under": -110,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA400122563%232417245249_15L42133Q184490156Q20"
+          }
+        },
         "fanduel": {
           "Jeremy Swayman": {
             "over": -114,
@@ -1063,10 +1072,10 @@
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637007737&selectionId=74879759"
           },
           "Michael DiPietro": {
-            "over": -114,
+            "over": -112,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637011191&selectionId=103992256",
             "point": 23.5,
-            "under": -114,
+            "under": -118,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637011191&selectionId=103992255"
           }
         }
@@ -21555,6 +21564,12 @@
       "book": "DK",
       "event_id": "f691318dc906e602eb3d1a9e565f7923",
       "goalie": "Pyotr Kochetkov"
+    },
+    "3272": {
+      "at": "2026-12-26T16:17:13Z",
+      "book": "DK",
+      "event_id": "93c0f4b947b1a354841affcf8e99b8ae",
+      "goalie": "Michael DiPietro"
     }
   },
   "shot_stats": {
