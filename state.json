@@ -12,6 +12,18 @@
       "start": "2026-12-27T03:00:00Z",
       "text": "Wolf (CGY) - VAN@CGY 10:00PM\n\ud83d\udc49 in at DK \u0003https://sportsbook.draftkings.com/?outcomes=0QA399832450%232417269559_13L42133Q1-659212771Q20\u0004o21.5\u0005\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.637017506&selectionId=74079401\u0004o21.5\u0005"
     },
+    "5f1cdbe314b89155d9de7d41a4d30e41|Adin Hill": {
+      "alt": {
+        "FD": 22.5
+      },
+      "lines": {
+        "DK": 23.5
+      },
+      "mid": 754,
+      "side": "UNDER",
+      "start": "2026-12-27T03:00:00Z",
+      "text": "Hill (VGK) - VGK@SJS 10:00PM\n\ud83d\udc49 in at DK \u0003https://sportsbook.draftkings.com/?outcomes=0QA400163923%232417467105_15L42133Q184490156Q20\u0004u23.5\u0005\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.637045913&selectionId=74843649\u0004u22.5\u0005"
+    },
     "7188f7b47ab2edcafc4395f30da31e56|Jesper Wallstedt": {
       "alt": {
         "FD": 21.5
@@ -24018,6 +24030,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088496,
+  "tg_offset": 69088497,
   "watch": {}
 }
