@@ -2708,7 +2708,14 @@ def alert_new_lines(event, rec, new_pairs, known_before, m, stats, state, injuri
             event, new_pairs, rec["lines"], m, sides, abbrevs, h2h, known_before, show_h2h,
             (stats or {}).get("raw"), (state.get("game_log") or {}).get("games"),
             injuries, state, now):
-        mid = send_push("", text)
+        # Owner Dec 26: "(DK added)" goes out as a reply to the goalie's first alert, so tapping
+        # the quote at the top jumps back up to it (Telegram can't link to a message in a private chat)
+        orig = None
+        if book:
+            mids = [int(k) for k, v in state.get("sent", {}).items()
+                    if v.get("event_id") == event["id"] and v.get("goalie") == player and k.isdigit()]
+            orig = min(mids) if mids else None
+        mid = send_push("", text, reply_to=orig) if orig else send_push("", text)
         if mid:
             state["sent"][str(mid)] = {"event_id": event["id"], "goalie": player,
                                        "book": BOOK_SHORT.get(book, book) if book else None,
