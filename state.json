@@ -1,5 +1,17 @@
 {
   "channel_posts": {
+    "7188f7b47ab2edcafc4395f30da31e56|Jesper Wallstedt": {
+      "alt": {
+        "FD": 21.5
+      },
+      "lines": {
+        "DK": 21.5
+      },
+      "mid": 747,
+      "side": "OVER",
+      "start": "2026-12-27T00:00:00Z",
+      "text": "Wallstedt (MIN) - WPG@MIN 7:00PM\n\ud83d\udc49 in at DK \u0003https://sportsbook.draftkings.com/?outcomes=0QA399838345%232416493020_13L42133Q1-659212771Q20\u0004o21.5\u0005\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.637014947&selectionId=78172460\u0004o21.5\u0005"
+    },
     "9128196a21d38371bc9caae9e2b5c446|Jakub Dobes": {
       "alt": {
         "DK": 23.5
@@ -23590,6 +23602,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088484,
+  "tg_offset": 69088485,
   "watch": {}
 }
