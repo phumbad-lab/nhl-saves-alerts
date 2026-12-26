@@ -1021,7 +1021,7 @@
     }
   },
   "corrections_checked": "2026-12-26",
-  "credits_remaining": 15425,
+  "credits_remaining": 15424,
   "events": {
     "183d00f3b95fd677662f3e82848834a2": {
       "commence_time": "2026-12-28T00:10:00Z",
@@ -1130,7 +1130,7 @@
     "5f1cdbe314b89155d9de7d41a4d30e41": {
       "commence_time": "2026-12-27T03:00:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-26T19:01:15Z",
+      "last_paid_check": "2026-12-26T19:17:16Z",
       "lines": {
         "draftkings": {
           "Alex Nedeljkovic": {
@@ -23428,7 +23428,7 @@
     ]
   },
   "skaters_DAL": {
-    "fetched": "2026-12-26T13:16:29Z",
+    "fetched": "2026-12-26T19:17:16Z",
     "value": [
       8473994,
       8474102,
