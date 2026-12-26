@@ -1007,7 +1007,7 @@
     }
   },
   "corrections_checked": "2026-12-26",
-  "credits_remaining": 15461,
+  "credits_remaining": 15460,
   "events": {
     "1e8d56ec5f70293f01479836b0851ced": {
       "commence_time": "2026-12-27T20:10:00Z",
@@ -1088,7 +1088,7 @@
     "62a4b244f1e462dd282a30f5a2bf255d": {
       "commence_time": "2026-12-27T00:00:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-26T17:20:28Z",
+      "last_paid_check": "2026-12-26T17:36:15Z",
       "lines": {
         "draftkings": {
           "Juuse Saros": {
