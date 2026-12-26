@@ -1,5 +1,17 @@
 {
   "channel_posts": {
+    "20565efdaf22f0c9642cd9ff2475a188|Dustin Wolf": {
+      "alt": {
+        "FD": 21.5
+      },
+      "lines": {
+        "DK": 21.5
+      },
+      "mid": 749,
+      "side": "OVER",
+      "start": "2026-12-27T03:00:00Z",
+      "text": "Wolf (CGY) - VAN@CGY 10:00PM\n\ud83d\udc49 in at DK \u0003https://sportsbook.draftkings.com/?outcomes=0QA399832450%232417269559_13L42133Q1-659212771Q20\u0004o21.5\u0005\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.637017506&selectionId=74079401\u0004o21.5\u0005"
+    },
     "7188f7b47ab2edcafc4395f30da31e56|Jesper Wallstedt": {
       "alt": {
         "FD": 21.5
@@ -22960,7 +22972,7 @@
     ]
   },
   "skaters_BOS": {
-    "fetched": "2026-12-26T16:53:14Z",
+    "fetched": "2026-12-26T17:13:14Z",
     "value": [
       8476374,
       8476854,
@@ -22989,7 +23001,7 @@
     ]
   },
   "skaters_BUF": {
-    "fetched": "2026-12-26T16:53:14Z",
+    "fetched": "2026-12-26T17:13:14Z",
     "value": [
       8475722,
       8475842,
@@ -23071,7 +23083,7 @@
     ]
   },
   "skaters_CGY": {
-    "fetched": "2026-12-26T16:53:14Z",
+    "fetched": "2026-12-26T17:13:14Z",
     "value": [
       8474150,
       8476456,
@@ -23291,7 +23303,7 @@
     ]
   },
   "skaters_NYI": {
-    "fetched": "2026-12-26T16:53:14Z",
+    "fetched": "2026-12-26T17:13:14Z",
     "value": [
       8475151,
       8475170,
@@ -23381,7 +23393,7 @@
     ]
   },
   "skaters_PIT": {
-    "fetched": "2026-12-26T16:53:14Z",
+    "fetched": "2026-12-26T17:13:14Z",
     "value": [
       8471215,
       8471675,
@@ -23581,7 +23593,7 @@
     ]
   },
   "skaters_VAN": {
-    "fetched": "2026-12-26T16:53:14Z",
+    "fetched": "2026-12-26T17:13:14Z",
     "value": [
       8474568,
       8475848,
@@ -23665,7 +23677,7 @@
     ]
   },
   "skaters_WSH": {
-    "fetched": "2026-12-26T16:53:14Z",
+    "fetched": "2026-12-26T17:13:14Z",
     "value": [
       8471214,
       8476432,
@@ -23728,6 +23740,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088488,
+  "tg_offset": 69088489,
   "watch": {}
 }
