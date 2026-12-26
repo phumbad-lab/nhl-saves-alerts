@@ -985,7 +985,7 @@
     }
   },
   "corrections_checked": "2026-12-26",
-  "credits_remaining": 15476,
+  "credits_remaining": 15475,
   "events": {
     "1e8d56ec5f70293f01479836b0851ced": {
       "commence_time": "2026-12-27T20:10:00Z",
@@ -1060,8 +1060,17 @@
     "62a4b244f1e462dd282a30f5a2bf255d": {
       "commence_time": "2026-12-27T00:00:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-26T16:49:15Z",
+      "last_paid_check": "2026-12-26T17:04:16Z",
       "lines": {
+        "draftkings": {
+          "Juuse Saros": {
+            "over": -105,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA399844178%232417268477_13L42133Q1-389637312Q20",
+            "point": 25.5,
+            "under": -130,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA399844178%232417268478_15L42133Q1458571637Q20"
+          }
+        },
         "fanduel": {
           "Juuse Saros": {
             "over": -118,
@@ -21792,6 +21801,12 @@
       "book": "DK",
       "event_id": "20565efdaf22f0c9642cd9ff2475a188",
       "goalie": "Dustin Wolf"
+    },
+    "3293": {
+      "at": "2026-12-26T17:04:16Z",
+      "book": "DK",
+      "event_id": "62a4b244f1e462dd282a30f5a2bf255d",
+      "goalie": "Juuse Saros"
     }
   },
   "shot_stats": {
@@ -22898,7 +22913,7 @@
     "version": 5
   },
   "skaters_ANA": {
-    "fetched": "2026-12-26T11:04:15Z",
+    "fetched": "2026-12-26T17:04:16Z",
     "value": [
       8473986,
       8475798,
