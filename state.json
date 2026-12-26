@@ -19468,9 +19468,7 @@
     },
     "DAL:8480027": {
       "alerted": false,
-      "out_at": null,
-      "pending": "OUT",
-      "pending_since": "2026-12-26T17:42:16Z",
+      "out_at": "2026-12-26T17:48:14Z",
       "player": {
         "first": "Jason",
         "gp": 118,
@@ -19483,7 +19481,7 @@
         "toi": 20.0
       },
       "seen": "2026-12-23T02:24:15Z",
-      "status": "DTD"
+      "status": "OUT"
     },
     "NYI:8475151": {
       "alerted": true,
