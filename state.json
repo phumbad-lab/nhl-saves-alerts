@@ -949,7 +949,7 @@
     }
   },
   "corrections_checked": "2026-12-26",
-  "credits_remaining": 15501,
+  "credits_remaining": 15499,
   "events": {
     "1e8d56ec5f70293f01479836b0851ced": {
       "commence_time": "2026-12-27T20:10:00Z",
@@ -1012,8 +1012,17 @@
     "70b95f3850ff4ba8618fb4864097e523": {
       "commence_time": "2026-12-27T00:00:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-26T16:07:14Z",
+      "last_paid_check": "2026-12-26T16:22:20Z",
       "lines": {
+        "draftkings": {
+          "Colten Ellis": {
+            "over": -110,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA400119630%232417236407_13L42133Q1-389637312Q20",
+            "point": 25.5,
+            "under": -120,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA400119630%232417236408_15L42133Q1458571637Q20"
+          }
+        },
         "fanduel": {
           "Colten Ellis": {
             "over": -125,
@@ -1085,14 +1094,23 @@
     "a8e5bf71e712f21d9f3973c9c69023aa": {
       "commence_time": "2026-12-26T23:00:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-26T16:07:14Z",
+      "last_paid_check": "2026-12-26T16:22:20Z",
       "lines": {
+        "draftkings": {
+          "Jacob Markstrom": {
+            "over": -130,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA399824327%232417244689_13L42133Q1-598579072Q20",
+            "point": 22.5,
+            "under": -105,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA399824327%232417244690_15L42133Q1874096526Q20"
+          }
+        },
         "fanduel": {
           "Jacob Markstrom": {
-            "over": -132,
+            "over": -125,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637008606&selectionId=74591079",
             "point": 22.5,
-            "under": 100,
+            "under": -106,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637008606&selectionId=74591081"
           }
         }
@@ -21571,6 +21589,18 @@
       "book": "DK",
       "event_id": "93c0f4b947b1a354841affcf8e99b8ae",
       "goalie": "Michael DiPietro"
+    },
+    "3273": {
+      "at": "2026-12-26T16:22:20Z",
+      "book": "DK",
+      "event_id": "a8e5bf71e712f21d9f3973c9c69023aa",
+      "goalie": "Jacob Markstrom"
+    },
+    "3274": {
+      "at": "2026-12-26T16:22:20Z",
+      "book": "DK",
+      "event_id": "70b95f3850ff4ba8618fb4864097e523",
+      "goalie": "Colten Ellis"
     }
   },
   "shot_stats": {
