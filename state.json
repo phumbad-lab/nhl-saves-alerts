@@ -985,7 +985,7 @@
     }
   },
   "corrections_checked": "2026-12-26",
-  "credits_remaining": 15475,
+  "credits_remaining": 15473,
   "events": {
     "1e8d56ec5f70293f01479836b0851ced": {
       "commence_time": "2026-12-27T20:10:00Z",
@@ -1018,6 +1018,12 @@
         }
       },
       "matchup": "Vancouver Canucks @ Calgary Flames"
+    },
+    "33001d208175dc426f1199592aa64173": {
+      "commence_time": "2026-12-27T23:10:00Z",
+      "last_paid_check": null,
+      "lines": {},
+      "matchup": "Edmonton Oilers @ Columbus Blue Jackets"
     },
     "355849e1e3a022cc75735a884a18499e": {
       "commence_time": "2026-12-27T22:10:00Z",
@@ -1086,7 +1092,7 @@
     "70b95f3850ff4ba8618fb4864097e523": {
       "commence_time": "2026-12-27T00:00:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-26T16:54:15Z",
+      "last_paid_check": "2026-12-26T17:10:24Z",
       "lines": {
         "draftkings": {
           "Colten Ellis": {
@@ -1095,6 +1101,13 @@
             "point": 25.5,
             "under": -120,
             "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA400119630%232417236408_15L42133Q1458571637Q20"
+          },
+          "Connor Hellebuyck": {
+            "over": -125,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA399831447%232416490055_13L42133Q1-1895367418Q20",
+            "point": 23.5,
+            "under": -110,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA399831447%232416490056_15L42133Q184490156Q20"
           }
         },
         "fanduel": {
@@ -1225,7 +1238,7 @@
     "a8e5bf71e712f21d9f3973c9c69023aa": {
       "commence_time": "2026-12-26T23:00:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-26T16:54:15Z",
+      "last_paid_check": "2026-12-26T17:10:24Z",
       "lines": {
         "draftkings": {
           "Jacob Markstrom": {
@@ -21807,6 +21820,12 @@
       "book": "DK",
       "event_id": "62a4b244f1e462dd282a30f5a2bf255d",
       "goalie": "Juuse Saros"
+    },
+    "3294": {
+      "at": "2026-12-26T17:10:24Z",
+      "book": "DK",
+      "event_id": "70b95f3850ff4ba8618fb4864097e523",
+      "goalie": "Connor Hellebuyck"
     }
   },
   "shot_stats": {
