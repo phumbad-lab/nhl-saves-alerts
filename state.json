@@ -985,7 +985,7 @@
     }
   },
   "corrections_checked": "2026-12-26",
-  "credits_remaining": 15478,
+  "credits_remaining": 15476,
   "events": {
     "1e8d56ec5f70293f01479836b0851ced": {
       "commence_time": "2026-12-27T20:10:00Z",
@@ -1028,7 +1028,7 @@
     "4c52cf54dd18d7bfcf78e8a1dcab9f3f": {
       "commence_time": "2026-12-27T01:00:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-26T16:48:13Z",
+      "last_paid_check": "2026-12-26T17:03:30Z",
       "lines": {
         "draftkings": {
           "Logan Thompson": {
@@ -1176,7 +1176,7 @@
     "93c0f4b947b1a354841affcf8e99b8ae": {
       "commence_time": "2026-12-27T00:00:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-26T16:48:13Z",
+      "last_paid_check": "2026-12-26T17:03:30Z",
       "lines": {
         "draftkings": {
           "Michael DiPietro": {
@@ -1196,10 +1196,10 @@
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637007737&selectionId=74879759"
           },
           "Michael DiPietro": {
-            "over": -112,
+            "over": -114,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637011191&selectionId=103992256",
             "point": 23.5,
-            "under": -118,
+            "under": -114,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637011191&selectionId=103992255"
           },
           "Semyon Varlamov": {
