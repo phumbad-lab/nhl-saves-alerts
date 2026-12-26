@@ -961,7 +961,7 @@
     }
   },
   "corrections_checked": "2026-12-26",
-  "credits_remaining": 15496,
+  "credits_remaining": 15495,
   "events": {
     "1e8d56ec5f70293f01479836b0851ced": {
       "commence_time": "2026-12-27T20:10:00Z",
@@ -1158,7 +1158,7 @@
     "f691318dc906e602eb3d1a9e565f7923": {
       "commence_time": "2026-12-27T00:00:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-26T16:15:21Z",
+      "last_paid_check": "2026-12-26T16:30:24Z",
       "lines": {
         "draftkings": {
           "Pyotr Kochetkov": {
