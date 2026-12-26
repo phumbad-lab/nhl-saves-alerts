@@ -1007,7 +1007,7 @@
     }
   },
   "corrections_checked": "2026-12-26",
-  "credits_remaining": 15455,
+  "credits_remaining": 15454,
   "events": {
     "1e8d56ec5f70293f01479836b0851ced": {
       "commence_time": "2026-12-27T20:10:00Z",
@@ -1088,7 +1088,7 @@
     "62a4b244f1e462dd282a30f5a2bf255d": {
       "commence_time": "2026-12-27T00:00:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-26T17:36:15Z",
+      "last_paid_check": "2026-12-26T17:51:26Z",
       "lines": {
         "draftkings": {
           "Juuse Saros": {
@@ -21892,7 +21892,7 @@
   "shot_stats": {
     "adjusted": true,
     "avg_shots": 27.36,
-    "fetched": "2026-12-26T11:50:20Z",
+    "fetched": "2026-12-26T17:51:26Z",
     "raw": {
       "anaheimducks": {
         "sa": 25.256410256410255,
