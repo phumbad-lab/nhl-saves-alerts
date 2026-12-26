@@ -1007,7 +1007,7 @@
     }
   },
   "corrections_checked": "2026-12-26",
-  "credits_remaining": 15441,
+  "credits_remaining": 15440,
   "events": {
     "183d00f3b95fd677662f3e82848834a2": {
       "commence_time": "2026-12-28T00:10:00Z",
@@ -1101,8 +1101,19 @@
     },
     "5f1cdbe314b89155d9de7d41a4d30e41": {
       "commence_time": "2026-12-27T03:00:00Z",
-      "last_paid_check": null,
-      "lines": {},
+      "h2h_sent": true,
+      "last_paid_check": "2026-12-26T18:30:23Z",
+      "lines": {
+        "fanduel": {
+          "Alex Nedeljkovic": {
+            "over": -108,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637037784&selectionId=75304747",
+            "point": 25.5,
+            "under": -122,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637037784&selectionId=75304746"
+          }
+        }
+      },
       "matchup": "Vegas Golden Knights @ San Jose Sharks"
     },
     "62a4b244f1e462dd282a30f5a2bf255d": {
@@ -18586,8 +18597,15 @@
     ]
   },
   "h2h_SJS-VGK": {
-    "fetched": "2026-12-16T19:05:15Z",
+    "fetched": "2026-12-26T18:30:23Z",
     "value": [
+      [
+        "2026-12-16",
+        "SJS",
+        "VGK",
+        18,
+        33
+      ],
       [
         "2026-11-27",
         "VGK",
@@ -18608,13 +18626,6 @@
         "VGK",
         23,
         26
-      ],
-      [
-        "2025-11-29",
-        "SJS",
-        "VGK",
-        21,
-        24
       ]
     ]
   },
@@ -21698,7 +21709,7 @@
     ]
   },
   "roster_SJS": {
-    "fetched": "2026-12-22T18:36:16Z",
+    "fetched": "2026-12-26T18:30:23Z",
     "value": [
       "Yaroslav Askarov",
       "Eric Comrie",
@@ -21742,7 +21753,7 @@
     ]
   },
   "roster_VGK": {
-    "fetched": "2026-12-22T11:50:19Z",
+    "fetched": "2026-12-26T18:30:23Z",
     "value": [
       "Carter Hart",
       "Adin Hill"
@@ -21931,6 +21942,12 @@
       "book": null,
       "event_id": "4c52cf54dd18d7bfcf78e8a1dcab9f3f",
       "goalie": "Jet Greaves"
+    },
+    "3305": {
+      "at": "2026-12-26T18:30:23Z",
+      "book": null,
+      "event_id": "5f1cdbe314b89155d9de7d41a4d30e41",
+      "goalie": "Alex Nedeljkovic"
     }
   },
   "shot_stats": {
