@@ -19706,6 +19706,8 @@
     "PIT:8471215": {
       "alerted": true,
       "out_at": "2026-12-22T16:40:21Z",
+      "pending": "OUT",
+      "pending_since": "2026-12-26T23:44:16Z",
       "player": {
         "first": "Evgeni",
         "gp": 87,
