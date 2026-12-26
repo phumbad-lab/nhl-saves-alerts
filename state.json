@@ -19475,24 +19475,6 @@
       "seen": "2026-12-18T02:36:13Z",
       "status": "OUT"
     },
-    "TBL:8479542": {
-      "alerted": true,
-      "missing_since": "2026-12-26T16:21:17Z",
-      "out_at": "2026-12-05T16:21:10Z",
-      "player": {
-        "first": "Brandon",
-        "gp": 93,
-        "id": 8479542,
-        "last": "Hagel",
-        "pos": "L",
-        "role": "shooter",
-        "shots": 298,
-        "sog": 3.2,
-        "toi": 19.9
-      },
-      "seen": "2026-11-28T21:48:11Z",
-      "status": "OUT"
-    },
     "VAN:8478498": {
       "alerted": true,
       "out_at": "2026-12-12T20:50:14Z",
