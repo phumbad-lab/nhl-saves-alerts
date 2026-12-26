@@ -947,7 +947,7 @@
     }
   },
   "corrections_checked": "2026-12-26",
-  "credits_remaining": 15511,
+  "credits_remaining": 15509,
   "events": {
     "20565efdaf22f0c9642cd9ff2475a188": {
       "commence_time": "2026-12-27T03:00:00Z",
@@ -958,7 +958,7 @@
     "4c52cf54dd18d7bfcf78e8a1dcab9f3f": {
       "commence_time": "2026-12-27T01:00:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-26T15:46:16Z",
+      "last_paid_check": "2026-12-26T16:02:12Z",
       "lines": {
         "fanduel": {
           "Logan Thompson": {
@@ -1027,7 +1027,7 @@
     "93c0f4b947b1a354841affcf8e99b8ae": {
       "commence_time": "2026-12-27T00:00:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-26T15:46:16Z",
+      "last_paid_check": "2026-12-26T16:02:12Z",
       "lines": {
         "fanduel": {
           "Jeremy Swayman": {
@@ -1036,6 +1036,13 @@
             "point": 23.5,
             "under": -114,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637007737&selectionId=74879759"
+          },
+          "Michael DiPietro": {
+            "over": -114,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637011191&selectionId=103992256",
+            "point": 23.5,
+            "under": -114,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637011191&selectionId=103992255"
           }
         }
       },
@@ -21496,6 +21503,12 @@
       "book": null,
       "event_id": "62a4b244f1e462dd282a30f5a2bf255d",
       "goalie": "Juuse Saros"
+    },
+    "3269": {
+      "at": "2026-12-26T16:02:12Z",
+      "book": null,
+      "event_id": "93c0f4b947b1a354841affcf8e99b8ae",
+      "goalie": "Michael DiPietro"
     }
   },
   "shot_stats": {
