@@ -961,7 +961,7 @@
     }
   },
   "corrections_checked": "2026-12-26",
-  "credits_remaining": 15495,
+  "credits_remaining": 15493,
   "events": {
     "1e8d56ec5f70293f01479836b0851ced": {
       "commence_time": "2026-12-27T20:10:00Z",
@@ -984,8 +984,17 @@
     "4c52cf54dd18d7bfcf78e8a1dcab9f3f": {
       "commence_time": "2026-12-27T01:00:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-26T16:17:13Z",
+      "last_paid_check": "2026-12-26T16:32:16Z",
       "lines": {
+        "draftkings": {
+          "Logan Thompson": {
+            "over": -130,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA399842763%232416500271_13L42133Q1-598579072Q20",
+            "point": 22.5,
+            "under": -105,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA399842763%232416500272_15L42133Q1874096526Q20"
+          }
+        },
         "fanduel": {
           "Logan Thompson": {
             "over": -128,
@@ -1093,7 +1102,7 @@
     "93c0f4b947b1a354841affcf8e99b8ae": {
       "commence_time": "2026-12-27T00:00:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-26T16:17:13Z",
+      "last_paid_check": "2026-12-26T16:32:16Z",
       "lines": {
         "draftkings": {
           "Michael DiPietro": {
@@ -1118,6 +1127,13 @@
             "point": 23.5,
             "under": -118,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637011191&selectionId=103992255"
+          },
+          "Semyon Varlamov": {
+            "over": -104,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637015246&selectionId=74880666",
+            "point": 24.5,
+            "under": -128,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637015246&selectionId=74880667"
           }
         }
       },
@@ -21645,6 +21661,18 @@
       "book": null,
       "event_id": "7188f7b47ab2edcafc4395f30da31e56",
       "goalie": "Jesper Wallstedt"
+    },
+    "3278": {
+      "at": "2026-12-26T16:32:16Z",
+      "book": null,
+      "event_id": "93c0f4b947b1a354841affcf8e99b8ae",
+      "goalie": "Semyon Varlamov"
+    },
+    "3279": {
+      "at": "2026-12-26T16:32:16Z",
+      "book": "DK",
+      "event_id": "4c52cf54dd18d7bfcf78e8a1dcab9f3f",
+      "goalie": "Logan Thompson"
     }
   },
   "shot_stats": {
@@ -22779,7 +22807,7 @@
     ]
   },
   "skaters_BOS": {
-    "fetched": "2026-12-26T16:11:20Z",
+    "fetched": "2026-12-26T16:32:16Z",
     "value": [
       8476374,
       8476854,
@@ -22808,7 +22836,7 @@
     ]
   },
   "skaters_BUF": {
-    "fetched": "2026-12-26T16:11:20Z",
+    "fetched": "2026-12-26T16:32:16Z",
     "value": [
       8475722,
       8475842,
@@ -22890,7 +22918,7 @@
     ]
   },
   "skaters_CGY": {
-    "fetched": "2026-12-26T16:11:20Z",
+    "fetched": "2026-12-26T16:32:16Z",
     "value": [
       8474150,
       8476456,
@@ -23110,7 +23138,7 @@
     ]
   },
   "skaters_NYI": {
-    "fetched": "2026-12-26T16:11:20Z",
+    "fetched": "2026-12-26T16:32:16Z",
     "value": [
       8475151,
       8475170,
@@ -23200,7 +23228,7 @@
     ]
   },
   "skaters_PIT": {
-    "fetched": "2026-12-26T16:11:20Z",
+    "fetched": "2026-12-26T16:32:16Z",
     "value": [
       8471215,
       8471675,
@@ -23313,7 +23341,7 @@
     ]
   },
   "skaters_TBL": {
-    "fetched": "2026-12-26T16:11:20Z",
+    "fetched": "2026-12-26T16:32:16Z",
     "value": [
       8474151,
       8474590,
@@ -23400,7 +23428,7 @@
     ]
   },
   "skaters_VAN": {
-    "fetched": "2026-12-26T16:11:20Z",
+    "fetched": "2026-12-26T16:32:16Z",
     "value": [
       8474568,
       8475848,
@@ -23484,7 +23512,7 @@
     ]
   },
   "skaters_WSH": {
-    "fetched": "2026-12-26T16:11:20Z",
+    "fetched": "2026-12-26T16:32:16Z",
     "value": [
       8471214,
       8476432,
