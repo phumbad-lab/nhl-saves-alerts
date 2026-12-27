@@ -1126,7 +1126,7 @@
     }
   },
   "corrections_checked": "2026-12-27",
-  "credits_remaining": 15093,
+  "credits_remaining": 15092,
   "events": {
     "183d00f3b95fd677662f3e82848834a2": {
       "commence_time": "2026-12-28T00:10:00Z",
@@ -1719,15 +1719,24 @@
     "fd30e84081191d7299710432b3f7ca7b": {
       "commence_time": "2026-12-28T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-27T17:05:19Z",
+      "last_paid_check": "2026-12-27T17:20:20Z",
       "lines": {
         "draftkings": {
           "Linus Ullmark": {
+            "over": -130,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA400123543%232418042556_13L42133Q1-598579072Q20",
+            "point": 22.5,
+            "under": -105,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA400123543%232418042557_15L42133Q1874096526Q20"
+          }
+        },
+        "fanduel": {
+          "Linus Ullmark": {
             "over": -125,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA400123543%232418255658_13L42133Q1-1895367418Q20",
-            "point": 23.5,
-            "under": -110,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA400123543%232418255659_15L42133Q184490156Q20"
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637176594&selectionId=74880127",
+            "point": 22.5,
+            "under": -106,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637176594&selectionId=74880126"
           }
         }
       },
@@ -22688,6 +22697,12 @@
       "book": "DK",
       "event_id": "bb2c0783274699f4f7bed41279165089",
       "goalie": "Jacob Fowler"
+    },
+    "3371": {
+      "at": "2026-12-27T17:20:20Z",
+      "book": "FD",
+      "event_id": "fd30e84081191d7299710432b3f7ca7b",
+      "goalie": "Linus Ullmark"
     }
   },
   "shot_stats": {
