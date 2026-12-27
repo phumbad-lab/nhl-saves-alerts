@@ -33,6 +33,18 @@
       "start": "2026-12-27T03:00:00Z",
       "text": "Wolf (CGY) - VAN@CGY 10:00PM\n\ud83d\udc49 in at DK \u0003https://sportsbook.draftkings.com/?outcomes=0QA399832450%232417269559_13L42133Q1-659212771Q20\u0004o21.5\u0005\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.637017506&selectionId=74079401\u0004o21.5\u0005"
     },
+    "33001d208175dc426f1199592aa64173|Devon Levi": {
+      "alt": {
+        "DK": 23.5
+      },
+      "lines": {
+        "FD": 23.5
+      },
+      "mid": 770,
+      "side": "UNDER",
+      "start": "2026-12-27T23:10:00Z",
+      "text": "Levi (EDM) - EDM@CBJ 6:10PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.637161327&selectionId=74676066\u0004u23.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA400132908%232417274613_15L42133Q184490156Q20\u0004u23.5\u0005"
+    },
     "5f1cdbe314b89155d9de7d41a4d30e41|Adin Hill": {
       "alt": {
         "FD": 22.5
@@ -24474,6 +24486,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088502,
+  "tg_offset": 69088503,
   "watch": {}
 }
