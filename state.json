@@ -138,7 +138,7 @@
       "text": "Kochetkov (CAR) - PIT@CAR 7:00PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.637007642&selectionId=75074342\u0004o20.5\u0005"
     }
   },
-  "channel_recap_sent": "2026-12-26",
+  "channel_recap_sent": "2026-12-27",
   "channel_record": {
     "026d37181dd4ace0df7565d9b208ce7e|Dustin Wolf": {
       "d": "2026-10-30",
@@ -1109,8 +1109,8 @@
       "r": "W"
     }
   },
-  "corrections_checked": "2026-12-26",
-  "credits_remaining": 15207,
+  "corrections_checked": "2026-12-27",
+  "credits_remaining": 15153,
   "events": {
     "183d00f3b95fd677662f3e82848834a2": {
       "commence_time": "2026-12-28T00:10:00Z",
@@ -6103,7 +6103,7 @@
     ]
   },
   "gl_8475151": {
-    "fetched": "2026-12-26T12:00:31Z",
+    "fetched": "2026-12-27T12:00:33Z",
     "value": [
       "2026-09-30",
       "2026-10-03",
@@ -6388,7 +6388,7 @@
     ]
   },
   "gl_8477500": {
-    "fetched": "2026-12-26T12:00:31Z",
+    "fetched": "2026-12-27T12:00:33Z",
     "value": [
       "2026-09-30",
       "2026-10-03",
@@ -6784,7 +6784,7 @@
     ]
   },
   "gl_8478873": {
-    "fetched": "2026-12-22T18:30:31Z",
+    "fetched": "2026-12-27T12:00:33Z",
     "value": [
       "2026-11-11",
       "2026-11-14",
@@ -6899,7 +6899,7 @@
     ]
   },
   "gl_8480015": {
-    "fetched": "2026-12-21T11:10:20Z",
+    "fetched": "2026-12-27T12:00:33Z",
     "value": [
       "2026-09-30",
       "2026-10-01",
@@ -7197,7 +7197,7 @@
     ]
   },
   "gl_8481524": {
-    "fetched": "2026-12-20T12:00:28Z",
+    "fetched": "2026-12-27T12:00:33Z",
     "value": [
       "2026-09-29",
       "2026-10-01",
@@ -7356,7 +7356,7 @@
     ]
   },
   "gl_8484144": {
-    "fetched": "2026-12-20T12:00:28Z",
+    "fetched": "2026-12-27T12:00:33Z",
     "value": [
       "2026-10-13",
       "2026-10-15",
@@ -20202,7 +20202,7 @@
     "WPG",
     "WSH"
   ],
-  "injury_update_sent": "2026-12-26",
+  "injury_update_sent": "2026-12-27",
   "keys_ANA": {
     "fetched": "2026-12-27T01:00:45Z",
     "value": [
@@ -22003,19 +22003,7 @@
     ]
   },
   "low_credit_warned": false,
-  "night_graded": {
-    "2026-12-26": [
-      "a8e5bf71e712f21d9f3973c9c69023aa|Jacob Markstrom",
-      "f691318dc906e602eb3d1a9e565f7923|Arturs Silovs",
-      "f691318dc906e602eb3d1a9e565f7923|Pyotr Kochetkov",
-      "62a4b244f1e462dd282a30f5a2bf255d|Michal Postava",
-      "7188f7b47ab2edcafc4395f30da31e56|Jesper Wallstedt",
-      "9128196a21d38371bc9caae9e2b5c446|Jakub Dobes",
-      "20565efdaf22f0c9642cd9ff2475a188|Dustin Wolf",
-      "cc30631327306a79d55eefb6e8533254|Anton Forsberg",
-      "5f1cdbe314b89155d9de7d41a4d30e41|Adin Hill"
-    ]
-  },
+  "night_graded": {},
   "picks_channel": {
     "id": -1004494282683,
     "title": "TheSaveMan"
