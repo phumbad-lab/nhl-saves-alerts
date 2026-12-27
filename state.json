@@ -28,6 +28,7 @@
       "alt": {
         "FD": 20.5
       },
+      "done": true,
       "lines": {
         "DK": 20.5
       },
@@ -40,6 +41,7 @@
       "alt": {
         "DK": 24.5
       },
+      "done": true,
       "lines": {
         "FD": 23.5
       },
@@ -323,6 +325,10 @@
     "1d1338a5a4c07d81b0447543512eebc0|Daniil Tarasov": {
       "d": "2026-12-09",
       "r": "W"
+    },
+    "1e8d56ec5f70293f01479836b0851ced|Spencer Knight": {
+      "d": "2026-12-27",
+      "r": "L"
     },
     "1f21bf798afede04880e7a391f3990ed|Jake Oettinger": {
       "d": "2026-11-07",
@@ -22320,7 +22326,12 @@
     ]
   },
   "low_credit_warned": false,
-  "night_graded": {},
+  "night_graded": {
+    "2026-12-27": [
+      "1e8d56ec5f70293f01479836b0851ced|Dan Vladar",
+      "1e8d56ec5f70293f01479836b0851ced|Spencer Knight"
+    ]
+  },
   "picks_channel": {
     "id": -1004494282683,
     "title": "TheSaveMan"
