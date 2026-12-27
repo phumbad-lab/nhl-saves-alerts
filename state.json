@@ -89,6 +89,7 @@
       "alt": {
         "DK": 29.5
       },
+      "done": true,
       "lines": {
         "DK": 29.5
       },
@@ -101,6 +102,7 @@
       "alt": {
         "DK": 20.5
       },
+      "done": true,
       "lines": {
         "FD": 20.5
       },
@@ -1006,6 +1008,14 @@
     },
     "f5f6ac810876c8f95af2db0717fdce20|Dustin Wolf": {
       "d": "2026-12-10",
+      "r": "L"
+    },
+    "f691318dc906e602eb3d1a9e565f7923|Arturs Silovs": {
+      "d": "2026-12-26",
+      "r": "W"
+    },
+    "f691318dc906e602eb3d1a9e565f7923|Pyotr Kochetkov": {
+      "d": "2026-12-26",
       "r": "L"
     },
     "f7510932dec00855b611e3685080819c|Philipp Grubauer": {
@@ -21682,7 +21692,9 @@
   "low_credit_warned": false,
   "night_graded": {
     "2026-12-26": [
-      "a8e5bf71e712f21d9f3973c9c69023aa|Jacob Markstrom"
+      "a8e5bf71e712f21d9f3973c9c69023aa|Jacob Markstrom",
+      "f691318dc906e602eb3d1a9e565f7923|Arturs Silovs",
+      "f691318dc906e602eb3d1a9e565f7923|Pyotr Kochetkov"
     ]
   },
   "picks_channel": {
