@@ -1126,7 +1126,7 @@
     }
   },
   "corrections_checked": "2026-12-27",
-  "credits_remaining": 15086,
+  "credits_remaining": 15085,
   "events": {
     "183d00f3b95fd677662f3e82848834a2": {
       "commence_time": "2026-12-28T00:10:00Z",
@@ -1171,15 +1171,38 @@
     "1e8d56ec5f70293f01479836b0851ced": {
       "commence_time": "2026-12-27T20:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-27T17:23:15Z",
+      "last_paid_check": "2026-12-27T17:39:15Z",
       "lines": {
         "draftkings": {
+          "Dan Vladar": {
+            "over": -120,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA400322304%232418278033_13L42133Q1-1959470774Q20",
+            "point": 20.5,
+            "under": -110,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA400322304%232418278034_15L42133Q1-1449474Q20"
+          },
           "Spencer Knight": {
             "over": -120,
             "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA400131700%232418258619_13L42133Q1-1695742073Q20",
             "point": 24.5,
             "under": -110,
             "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA400131700%232418258621_15L42133Q1731448625Q20"
+          }
+        },
+        "fanduel": {
+          "Dan Vladar": {
+            "over": -125,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637179607&selectionId=74843681",
+            "point": 20.5,
+            "under": -106,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637179607&selectionId=74843678"
+          },
+          "Spencer Knight": {
+            "over": -122,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637178839&selectionId=74973970",
+            "point": 23.5,
+            "under": -108,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637178839&selectionId=74973969"
           }
         }
       },
@@ -22731,6 +22754,18 @@
       "book": null,
       "event_id": "bb2c0783274699f4f7bed41279165089",
       "goalie": "Jake Oettinger"
+    },
+    "3373": {
+      "at": "2026-12-27T17:39:15Z",
+      "book": null,
+      "event_id": "1e8d56ec5f70293f01479836b0851ced",
+      "goalie": "Dan Vladar"
+    },
+    "3374": {
+      "at": "2026-12-27T17:39:15Z",
+      "book": "FD",
+      "event_id": "1e8d56ec5f70293f01479836b0851ced",
+      "goalie": "Spencer Knight"
     }
   },
   "shot_stats": {
