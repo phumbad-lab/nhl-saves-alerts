@@ -41,6 +41,7 @@
       "alt": {
         "FD": 21.5
       },
+      "done": true,
       "lines": {
         "DK": 21.5
       },
@@ -577,6 +578,10 @@
     },
     "6f96012d11d189a02761d58e0c314906|Jake Allen": {
       "d": "2026-11-07",
+      "r": "W"
+    },
+    "7188f7b47ab2edcafc4395f30da31e56|Jesper Wallstedt": {
+      "d": "2026-12-26",
       "r": "W"
     },
     "71d674d1a6ac60893018bd115d42d624|Tristan Jarry": {
@@ -21714,7 +21719,8 @@
       "a8e5bf71e712f21d9f3973c9c69023aa|Jacob Markstrom",
       "f691318dc906e602eb3d1a9e565f7923|Arturs Silovs",
       "f691318dc906e602eb3d1a9e565f7923|Pyotr Kochetkov",
-      "62a4b244f1e462dd282a30f5a2bf255d|Michal Postava"
+      "62a4b244f1e462dd282a30f5a2bf255d|Michal Postava",
+      "7188f7b47ab2edcafc4395f30da31e56|Jesper Wallstedt"
     ]
   },
   "picks_channel": {
