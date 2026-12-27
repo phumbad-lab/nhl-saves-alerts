@@ -52,3 +52,5 @@ noted_at,date,goalie,team,game,tag,line,expected_saves,note,event_id
 2026-12-26T17:17:15Z,2026-12-26,Dustin Wolf,CGY,Canucks @ Flames,OVER,21.5,23.7,CGY allows a ton of shots,20565efdaf22f0c9642cd9ff2475a188
 2026-12-26T17:35:17Z,2026-12-26,Arturs Silovs,PIT,Penguins @ Hurricanes,UNDER,28.5,27.5,silly is road goalie.  Hopefully he gets pulled,f691318dc906e602eb3d1a9e565f7923
 2026-12-26T19:51:14Z,2026-12-26,Adin Hill,VGK,Knights @ Sharks,FADE,23.5,25.3,SJ not shooting and at home,5f1cdbe314b89155d9de7d41a4d30e41
+2026-12-27T11:31:16Z,2026-12-27,Jeremy Swayman,BOS,Bruins @ Devils,UNDER,28.5,26.9,nj not shooting,183d00f3b95fd677662f3e82848834a2
+2026-12-27T11:31:16Z,2026-12-27,Jake Allen,NJD,Bruins @ Devils,FADE,21.5,22.9,last same matchup in NJ 29 shots,183d00f3b95fd677662f3e82848834a2

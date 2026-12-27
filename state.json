@@ -1,5 +1,25 @@
 {
   "channel_posts": {
+    "183d00f3b95fd677662f3e82848834a2|Jake Allen": {
+      "alt": {},
+      "lines": {
+        "FD": 21.5
+      },
+      "mid": 766,
+      "side": "OVER",
+      "start": "2026-12-28T00:10:00Z",
+      "text": "Allen (NJD) - BOS@NJD 7:10PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.637130606&selectionId=74675853\u0004o21.5\u0005"
+    },
+    "183d00f3b95fd677662f3e82848834a2|Jeremy Swayman": {
+      "alt": {},
+      "lines": {
+        "FD": 28.5
+      },
+      "mid": 767,
+      "side": "UNDER",
+      "start": "2026-12-28T00:10:00Z",
+      "text": "Swayman (BOS) - BOS@NJD 7:10PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.637130492&selectionId=74879759\u0004u28.5\u0005"
+    },
     "20565efdaf22f0c9642cd9ff2475a188|Dustin Wolf": {
       "alt": {
         "FD": 21.5
@@ -24438,6 +24458,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088499,
+  "tg_offset": 69088501,
   "watch": {}
 }
