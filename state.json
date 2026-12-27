@@ -1045,7 +1045,7 @@
     }
   },
   "corrections_checked": "2026-12-26",
-  "credits_remaining": 15282,
+  "credits_remaining": 15281,
   "events": {
     "183d00f3b95fd677662f3e82848834a2": {
       "commence_time": "2026-12-28T00:10:00Z",
@@ -1453,7 +1453,7 @@
     "cc30631327306a79d55eefb6e8533254": {
       "commence_time": "2026-12-27T03:00:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-27T00:40:22Z",
+      "last_paid_check": "2026-12-27T00:56:14Z",
       "lines": {
         "draftkings": {
           "Anton Forsberg": {
@@ -1466,10 +1466,10 @@
         },
         "fanduel": {
           "Anton Forsberg": {
-            "over": -120,
+            "over": -122,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637039395&selectionId=75038726",
             "point": 23.5,
-            "under": -110,
+            "under": -108,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637039395&selectionId=75038727"
           }
         }
