@@ -64,6 +64,7 @@
       "alt": {
         "DK": 22.5
       },
+      "done": true,
       "lines": {
         "FD": 22.5
       },
@@ -750,6 +751,10 @@
     "a837b9f2f6922e8208a6ccbb1534bb85|Jake Oettinger": {
       "d": "2026-11-12",
       "r": "W"
+    },
+    "a8e5bf71e712f21d9f3973c9c69023aa|Jacob Markstrom": {
+      "d": "2026-12-26",
+      "r": "L"
     },
     "a9d633ad4335af2e4abfae217304bf20|Nico Daws": {
       "d": "2026-12-08",
@@ -21675,7 +21680,11 @@
     ]
   },
   "low_credit_warned": false,
-  "night_graded": {},
+  "night_graded": {
+    "2026-12-26": [
+      "a8e5bf71e712f21d9f3973c9c69023aa|Jacob Markstrom"
+    ]
+  },
   "picks_channel": {
     "id": -1004494282683,
     "title": "TheSaveMan"
