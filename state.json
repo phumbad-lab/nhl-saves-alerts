@@ -1110,7 +1110,7 @@
     }
   },
   "corrections_checked": "2026-12-27",
-  "credits_remaining": 15147,
+  "credits_remaining": 15146,
   "events": {
     "183d00f3b95fd677662f3e82848834a2": {
       "commence_time": "2026-12-28T00:10:00Z",
@@ -1185,7 +1185,7 @@
     "33001d208175dc426f1199592aa64173": {
       "commence_time": "2026-12-27T23:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-27T13:10:21Z",
+      "last_paid_check": "2026-12-27T13:26:14Z",
       "lines": {
         "fanduel": {
           "Cam Talbot": {
