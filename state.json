@@ -1168,7 +1168,7 @@
     }
   },
   "corrections_checked": "2026-12-27",
-  "credits_remaining": 15020,
+  "credits_remaining": 15018,
   "events": {
     "183d00f3b95fd677662f3e82848834a2": {
       "commence_time": "2026-12-28T00:10:00Z",
@@ -1591,7 +1591,7 @@
     "903eac20c92f817eacf35a864df3740e": {
       "commence_time": "2026-12-28T01:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-27T22:37:16Z",
+      "last_paid_check": "2026-12-27T22:53:14Z",
       "lines": {
         "draftkings": {
           "Scott Wedgewood": {
@@ -1602,11 +1602,11 @@
             "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA400135217%232418045681_15L42133Q1731448625Q20"
           },
           "Ville Husso": {
-            "over": -125,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA400135259%232418333178_13L42133Q1-389637312Q20",
-            "point": 25.5,
-            "under": -105,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA400135259%232418333179_15L42133Q1458571637Q20"
+            "over": -120,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA400135259%232417281307_13L42133Q1-54034395Q20",
+            "point": 26.5,
+            "under": -115,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA400135259%232417281324_15L42133Q11150106798Q20"
           }
         }
       },
@@ -1886,14 +1886,14 @@
     "fd30e84081191d7299710432b3f7ca7b": {
       "commence_time": "2026-12-28T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-27T22:37:16Z",
+      "last_paid_check": "2026-12-27T22:53:14Z",
       "lines": {
         "draftkings": {
           "Linus Ullmark": {
-            "over": -130,
+            "over": -125,
             "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA400123543%232418042556_13L42133Q1-598579072Q20",
             "point": 22.5,
-            "under": -105,
+            "under": -110,
             "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA400123543%232418042557_15L42133Q1874096526Q20"
           },
           "Semyon Varlamov": {
@@ -1906,10 +1906,10 @@
         },
         "fanduel": {
           "Linus Ullmark": {
-            "over": -130,
+            "over": -125,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637176594&selectionId=74880127",
             "point": 22.5,
-            "under": -102,
+            "under": -106,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637176594&selectionId=74880126"
           }
         }
