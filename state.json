@@ -1075,7 +1075,7 @@
     }
   },
   "corrections_checked": "2026-12-26",
-  "credits_remaining": 15225,
+  "credits_remaining": 15222,
   "events": {
     "183d00f3b95fd677662f3e82848834a2": {
       "commence_time": "2026-12-28T00:10:00Z",
@@ -1090,7 +1090,7 @@
       "matchup": "Philadelphia Flyers @ Chicago Blackhawks"
     },
     "20565efdaf22f0c9642cd9ff2475a188": {
-      "commence_time": "2026-12-27T03:14:00Z",
+      "commence_time": "2026-12-27T03:16:00Z",
       "h2h_sent": true,
       "last_paid_check": "2026-12-26T23:07:26Z",
       "lines": {
@@ -19850,7 +19850,7 @@
       "status": "OUT"
     },
     "VGK:8478109": {
-      "alerted": false,
+      "alerted": true,
       "out_at": "2026-12-27T03:06:13Z",
       "player": {
         "first": "Victor",
