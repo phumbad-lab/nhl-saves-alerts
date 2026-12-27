@@ -1122,7 +1122,7 @@
     }
   },
   "corrections_checked": "2026-12-27",
-  "credits_remaining": 15100,
+  "credits_remaining": 15099,
   "events": {
     "183d00f3b95fd677662f3e82848834a2": {
       "commence_time": "2026-12-28T00:10:00Z",
@@ -1150,8 +1150,19 @@
     },
     "1e8d56ec5f70293f01479836b0851ced": {
       "commence_time": "2026-12-27T20:10:00Z",
-      "last_paid_check": null,
-      "lines": {},
+      "h2h_sent": true,
+      "last_paid_check": "2026-12-27T17:08:15Z",
+      "lines": {
+        "draftkings": {
+          "Spencer Knight": {
+            "over": -130,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA400131700%232418258619_13L42133Q1-1695742073Q20",
+            "point": 24.5,
+            "under": -105,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA400131700%232418258621_15L42133Q1731448625Q20"
+          }
+        }
+      },
       "matchup": "Philadelphia Flyers @ Chicago Blackhawks"
     },
     "20565efdaf22f0c9642cd9ff2475a188": {
@@ -12264,6 +12275,39 @@
       ]
     ]
   },
+  "h2h_CHI-PHI": {
+    "fetched": "2026-12-27T17:08:15Z",
+    "value": [
+      [
+        "2026-03-26",
+        "CHI",
+        "PHI",
+        26,
+        42
+      ],
+      [
+        "2025-12-23",
+        "PHI",
+        "CHI",
+        26,
+        21
+      ],
+      [
+        "2025-03-23",
+        "PHI",
+        "CHI",
+        29,
+        29
+      ],
+      [
+        "2024-11-23",
+        "CHI",
+        "PHI",
+        21,
+        37
+      ]
+    ]
+  },
   "h2h_CHI-PIT": {
     "fetched": "2026-12-08T16:05:14Z",
     "value": [
@@ -22098,11 +22142,10 @@
     ]
   },
   "roster_CHI": {
-    "fetched": "2026-12-20T12:35:17Z",
+    "fetched": "2026-12-27T17:08:15Z",
     "value": [
       "Drew Commesso",
-      "Spencer Knight",
-      "Spencer Martin"
+      "Spencer Knight"
     ]
   },
   "roster_COL": {
@@ -22204,7 +22247,7 @@
     ]
   },
   "roster_PHI": {
-    "fetched": "2026-12-21T11:10:20Z",
+    "fetched": "2026-12-27T17:08:15Z",
     "value": [
       "Aleksei Kolosov",
       "Dan Vladar",
@@ -22579,6 +22622,12 @@
       "book": null,
       "event_id": "fd30e84081191d7299710432b3f7ca7b",
       "goalie": "Linus Ullmark"
+    },
+    "3366": {
+      "at": "2026-12-27T17:08:15Z",
+      "book": null,
+      "event_id": "1e8d56ec5f70293f01479836b0851ced",
+      "goalie": "Spencer Knight"
     }
   },
   "shot_stats": {
