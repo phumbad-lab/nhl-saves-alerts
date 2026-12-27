@@ -28,6 +28,7 @@
       "alt": {
         "DK": 23.5
       },
+      "done": true,
       "lines": {
         "FD": 23.5
       },
@@ -521,6 +522,10 @@
     "627813427faf8d3b73ff1fe4be6bc7d6|Jacob Markstrom": {
       "d": "2026-11-21",
       "r": "W"
+    },
+    "62a4b244f1e462dd282a30f5a2bf255d|Michal Postava": {
+      "d": "2026-12-26",
+      "r": "L"
     },
     "64955eccc864e1b34e23754d71319db4|Philipp Grubauer": {
       "d": "2026-11-19",
@@ -21708,7 +21713,8 @@
     "2026-12-26": [
       "a8e5bf71e712f21d9f3973c9c69023aa|Jacob Markstrom",
       "f691318dc906e602eb3d1a9e565f7923|Arturs Silovs",
-      "f691318dc906e602eb3d1a9e565f7923|Pyotr Kochetkov"
+      "f691318dc906e602eb3d1a9e565f7923|Pyotr Kochetkov",
+      "62a4b244f1e462dd282a30f5a2bf255d|Michal Postava"
     ]
   },
   "picks_channel": {
