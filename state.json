@@ -4,6 +4,7 @@
       "alt": {
         "FD": 21.5
       },
+      "done": true,
       "lines": {
         "DK": 21.5
       },
@@ -263,6 +264,10 @@
     },
     "20277c97a62bde35c5494acdb5912a68|Sergei Bobrovsky": {
       "d": "2026-10-26",
+      "r": "W"
+    },
+    "20565efdaf22f0c9642cd9ff2475a188|Dustin Wolf": {
+      "d": "2026-12-26",
       "r": "W"
     },
     "21cd36d8c877a851efe2016178ff0bd1|Adin Hill": {
@@ -21743,7 +21748,8 @@
       "f691318dc906e602eb3d1a9e565f7923|Pyotr Kochetkov",
       "62a4b244f1e462dd282a30f5a2bf255d|Michal Postava",
       "7188f7b47ab2edcafc4395f30da31e56|Jesper Wallstedt",
-      "9128196a21d38371bc9caae9e2b5c446|Jakub Dobes"
+      "9128196a21d38371bc9caae9e2b5c446|Jakub Dobes",
+      "20565efdaf22f0c9642cd9ff2475a188|Dustin Wolf"
     ]
   },
   "picks_channel": {
