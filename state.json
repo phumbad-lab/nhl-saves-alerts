@@ -1126,7 +1126,7 @@
     }
   },
   "corrections_checked": "2026-12-27",
-  "credits_remaining": 15082,
+  "credits_remaining": 15081,
   "events": {
     "183d00f3b95fd677662f3e82848834a2": {
       "commence_time": "2026-12-28T00:10:00Z",
@@ -1636,15 +1636,22 @@
     "bb2c0783274699f4f7bed41279165089": {
       "commence_time": "2026-12-28T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-27T17:32:15Z",
+      "last_paid_check": "2026-12-27T17:47:18Z",
       "lines": {
         "draftkings": {
           "Jacob Fowler": {
-            "over": -125,
+            "over": -120,
             "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA400164713%232418253443_13L42133Q1-659212771Q20",
             "point": 21.5,
-            "under": -110,
+            "under": -115,
             "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA400164713%232418253444_15L42133Q1888607062Q20"
+          },
+          "Jake Oettinger": {
+            "over": -130,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA400133801%232418277308_13L42133Q1-598579072Q20",
+            "point": 22.5,
+            "under": -105,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA400133801%232418277309_15L42133Q1874096526Q20"
           }
         },
         "fanduel": {
@@ -22766,6 +22773,12 @@
       "book": "FD",
       "event_id": "1e8d56ec5f70293f01479836b0851ced",
       "goalie": "Spencer Knight"
+    },
+    "3375": {
+      "at": "2026-12-27T17:47:18Z",
+      "book": "DK",
+      "event_id": "bb2c0783274699f4f7bed41279165089",
+      "goalie": "Jake Oettinger"
     }
   },
   "shot_stats": {
