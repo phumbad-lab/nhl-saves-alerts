@@ -1162,7 +1162,7 @@
     }
   },
   "corrections_checked": "2026-12-27",
-  "credits_remaining": 15032,
+  "credits_remaining": 15030,
   "events": {
     "183d00f3b95fd677662f3e82848834a2": {
       "commence_time": "2026-12-28T00:10:00Z",
@@ -1585,7 +1585,7 @@
     "903eac20c92f817eacf35a864df3740e": {
       "commence_time": "2026-12-28T01:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-27T21:03:15Z",
+      "last_paid_check": "2026-12-27T21:18:16Z",
       "lines": {
         "draftkings": {
           "Scott Wedgewood": {
@@ -1880,7 +1880,7 @@
     "fd30e84081191d7299710432b3f7ca7b": {
       "commence_time": "2026-12-28T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-27T21:03:15Z",
+      "last_paid_check": "2026-12-27T21:18:16Z",
       "lines": {
         "draftkings": {
           "Linus Ullmark": {
@@ -24415,7 +24415,7 @@
     ]
   },
   "skaters_MTL": {
-    "fetched": "2026-12-27T20:57:28Z",
+    "fetched": "2026-12-27T21:18:16Z",
     "value": [
       8475184,
       8476479,
