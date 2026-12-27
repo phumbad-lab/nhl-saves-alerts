@@ -1110,12 +1110,12 @@
     }
   },
   "corrections_checked": "2026-12-27",
-  "credits_remaining": 15120,
+  "credits_remaining": 15117,
   "events": {
     "183d00f3b95fd677662f3e82848834a2": {
       "commence_time": "2026-12-28T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-27T15:59:15Z",
+      "last_paid_check": "2026-12-27T16:14:15Z",
       "lines": {
         "fanduel": {
           "Jake Allen": {
@@ -1185,15 +1185,15 @@
     "33001d208175dc426f1199592aa64173": {
       "commence_time": "2026-12-27T23:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-27T15:59:15Z",
+      "last_paid_check": "2026-12-27T16:14:15Z",
       "lines": {
         "draftkings": {
           "Devon Levi": {
-            "over": -130,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA400132908%232417457701_13L42133Q1-598579072Q20",
-            "point": 22.5,
-            "under": -105,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA400132908%232417457702_15L42133Q1874096526Q20"
+            "over": -105,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA400132908%232417274595_13L42133Q1-1895367418Q20",
+            "point": 23.5,
+            "under": -125,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA400132908%232417274613_15L42133Q184490156Q20"
           }
         },
         "fanduel": {
@@ -1557,7 +1557,7 @@
     "bb2c0783274699f4f7bed41279165089": {
       "commence_time": "2026-12-28T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-27T15:59:15Z",
+      "last_paid_check": "2026-12-27T16:14:15Z",
       "lines": {
         "fanduel": {
           "Jacob Fowler": {
