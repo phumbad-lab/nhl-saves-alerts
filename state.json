@@ -1162,7 +1162,7 @@
     }
   },
   "corrections_checked": "2026-12-27",
-  "credits_remaining": 15035,
+  "credits_remaining": 15032,
   "events": {
     "183d00f3b95fd677662f3e82848834a2": {
       "commence_time": "2026-12-28T00:10:00Z",
@@ -1339,7 +1339,7 @@
     "355849e1e3a022cc75735a884a18499e": {
       "commence_time": "2026-12-27T22:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-27T20:48:15Z",
+      "last_paid_check": "2026-12-27T21:03:15Z",
       "lines": {
         "draftkings": {
           "Joel Hofer": {
@@ -1358,6 +1358,13 @@
           }
         },
         "fanduel": {
+          "Joel Hofer": {
+            "over": -106,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637202572&selectionId=74882014",
+            "point": 23.5,
+            "under": -125,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637202572&selectionId=74882015"
+          },
           "Joonas Korpisalo": {
             "over": -104,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637194707&selectionId=74802630",
@@ -1578,7 +1585,7 @@
     "903eac20c92f817eacf35a864df3740e": {
       "commence_time": "2026-12-28T01:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-27T20:48:15Z",
+      "last_paid_check": "2026-12-27T21:03:15Z",
       "lines": {
         "draftkings": {
           "Scott Wedgewood": {
@@ -1873,7 +1880,7 @@
     "fd30e84081191d7299710432b3f7ca7b": {
       "commence_time": "2026-12-28T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-27T20:48:15Z",
+      "last_paid_check": "2026-12-27T21:03:15Z",
       "lines": {
         "draftkings": {
           "Linus Ullmark": {
@@ -22941,6 +22948,12 @@
       "book": "FD",
       "event_id": "355849e1e3a022cc75735a884a18499e",
       "goalie": "Joonas Korpisalo"
+    },
+    "3389": {
+      "at": "2026-12-27T21:03:15Z",
+      "book": "FD",
+      "event_id": "355849e1e3a022cc75735a884a18499e",
+      "goalie": "Joel Hofer"
     }
   },
   "shot_stats": {
