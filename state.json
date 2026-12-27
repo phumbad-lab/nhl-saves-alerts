@@ -1110,12 +1110,12 @@
     }
   },
   "corrections_checked": "2026-12-27",
-  "credits_remaining": 15129,
+  "credits_remaining": 15126,
   "events": {
     "183d00f3b95fd677662f3e82848834a2": {
       "commence_time": "2026-12-28T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-27T15:12:29Z",
+      "last_paid_check": "2026-12-27T15:28:16Z",
       "lines": {
         "fanduel": {
           "Jake Allen": {
@@ -1185,7 +1185,7 @@
     "33001d208175dc426f1199592aa64173": {
       "commence_time": "2026-12-27T23:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-27T15:12:29Z",
+      "last_paid_check": "2026-12-27T15:28:16Z",
       "lines": {
         "fanduel": {
           "Cam Talbot": {
@@ -1548,7 +1548,7 @@
     "bb2c0783274699f4f7bed41279165089": {
       "commence_time": "2026-12-28T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-27T15:12:29Z",
+      "last_paid_check": "2026-12-27T15:28:16Z",
       "lines": {
         "fanduel": {
           "Jacob Fowler": {
@@ -24459,6 +24459,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088501,
+  "tg_offset": 69088502,
   "watch": {}
 }
