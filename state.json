@@ -54,6 +54,7 @@
       "alt": {
         "DK": 23.5
       },
+      "done": true,
       "lines": {
         "FD": 23.5
       },
@@ -712,6 +713,10 @@
       "d": "2026-11-07",
       "r": "W"
     },
+    "9128196a21d38371bc9caae9e2b5c446|Jakub Dobes": {
+      "d": "2026-12-26",
+      "r": "L"
+    },
     "9374d22f89ae34b8218d8c85399c96bf|Andrei Vasilevskiy": {
       "d": "2026-12-15",
       "r": "W"
@@ -1070,7 +1075,7 @@
     }
   },
   "corrections_checked": "2026-12-26",
-  "credits_remaining": 15258,
+  "credits_remaining": 15255,
   "events": {
     "183d00f3b95fd677662f3e82848834a2": {
       "commence_time": "2026-12-28T00:10:00Z",
@@ -19847,6 +19852,8 @@
     "VGK:8478109": {
       "alerted": true,
       "out_at": "2026-12-23T02:45:22Z",
+      "pending": "OUT",
+      "pending_since": "2026-12-27T03:00:27Z",
       "player": {
         "first": "Victor",
         "gp": 21,
@@ -21720,7 +21727,8 @@
       "f691318dc906e602eb3d1a9e565f7923|Arturs Silovs",
       "f691318dc906e602eb3d1a9e565f7923|Pyotr Kochetkov",
       "62a4b244f1e462dd282a30f5a2bf255d|Michal Postava",
-      "7188f7b47ab2edcafc4395f30da31e56|Jesper Wallstedt"
+      "7188f7b47ab2edcafc4395f30da31e56|Jesper Wallstedt",
+      "9128196a21d38371bc9caae9e2b5c446|Jakub Dobes"
     ]
   },
   "picks_channel": {
