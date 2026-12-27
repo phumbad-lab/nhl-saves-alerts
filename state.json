@@ -20011,6 +20011,8 @@
     "MTL:8477946": {
       "alerted": false,
       "out_at": null,
+      "pending": "OUT",
+      "pending_since": "2026-12-27T16:47:14Z",
       "player": {
         "first": "Dylan",
         "gp": 15,
