@@ -36,6 +36,18 @@
       "start": "2026-12-27T20:10:00Z",
       "text": "Vladar (PHI) - PHI@CHI 3:10PM\n\ud83d\udc49 in at DK \u0003https://sportsbook.draftkings.com/?outcomes=0QA400322304%232418278033_13L42133Q1-1959470774Q20\u0004o20.5\u0005\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.637179607&selectionId=74843681\u0004o20.5\u0005"
     },
+    "1e8d56ec5f70293f01479836b0851ced|Spencer Knight": {
+      "alt": {
+        "DK": 24.5
+      },
+      "lines": {
+        "FD": 23.5
+      },
+      "mid": 774,
+      "side": "OVER",
+      "start": "2026-12-27T20:10:00Z",
+      "text": "Knight (CHI) - PHI@CHI 3:10PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.637178839&selectionId=74973970\u0004o23.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA400131700%232418258619_13L42133Q1-1695742073Q20\u0004o24.5\u0005"
+    },
     "20565efdaf22f0c9642cd9ff2475a188|Dustin Wolf": {
       "alt": {
         "FD": 21.5
@@ -24822,6 +24834,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088505,
+  "tg_offset": 69088506,
   "watch": {}
 }
