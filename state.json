@@ -1070,7 +1070,7 @@
     }
   },
   "corrections_checked": "2026-12-26",
-  "credits_remaining": 15267,
+  "credits_remaining": 15264,
   "events": {
     "183d00f3b95fd677662f3e82848834a2": {
       "commence_time": "2026-12-28T00:10:00Z",
@@ -1085,7 +1085,7 @@
       "matchup": "Philadelphia Flyers @ Chicago Blackhawks"
     },
     "20565efdaf22f0c9642cd9ff2475a188": {
-      "commence_time": "2026-12-27T03:00:00Z",
+      "commence_time": "2026-12-27T03:02:00Z",
       "h2h_sent": true,
       "last_paid_check": "2026-12-26T23:07:26Z",
       "lines": {
@@ -1177,7 +1177,7 @@
       "matchup": "Columbus Blue Jackets @ Washington Capitals"
     },
     "5f1cdbe314b89155d9de7d41a4d30e41": {
-      "commence_time": "2026-12-27T03:00:00Z",
+      "commence_time": "2026-12-27T03:02:00Z",
       "h2h_sent": true,
       "last_paid_check": "2026-12-26T23:07:26Z",
       "lines": {
@@ -1476,7 +1476,7 @@
       "matchup": "Dallas Stars @ Montr\u00e9al Canadiens"
     },
     "cc30631327306a79d55eefb6e8533254": {
-      "commence_time": "2026-12-27T03:00:00Z",
+      "commence_time": "2026-12-27T03:02:00Z",
       "h2h_sent": true,
       "last_paid_check": "2026-12-27T02:40:33Z",
       "lines": {
