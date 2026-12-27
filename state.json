@@ -1162,7 +1162,7 @@
     }
   },
   "corrections_checked": "2026-12-27",
-  "credits_remaining": 15024,
+  "credits_remaining": 15022,
   "events": {
     "183d00f3b95fd677662f3e82848834a2": {
       "commence_time": "2026-12-28T00:10:00Z",
@@ -1585,7 +1585,7 @@
     "903eac20c92f817eacf35a864df3740e": {
       "commence_time": "2026-12-28T01:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-27T22:06:16Z",
+      "last_paid_check": "2026-12-27T22:22:14Z",
       "lines": {
         "draftkings": {
           "Scott Wedgewood": {
@@ -1880,7 +1880,7 @@
     "fd30e84081191d7299710432b3f7ca7b": {
       "commence_time": "2026-12-28T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-27T22:06:16Z",
+      "last_paid_check": "2026-12-27T22:22:14Z",
       "lines": {
         "draftkings": {
           "Linus Ullmark": {
@@ -1891,10 +1891,10 @@
             "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA400123543%232418042557_15L42133Q1874096526Q20"
           },
           "Semyon Varlamov": {
-            "over": -115,
+            "over": -120,
             "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA400229248%232417849840_13L42133Q1-1695742073Q20",
             "point": 24.5,
-            "under": -120,
+            "under": -115,
             "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA400229248%232417849841_15L42133Q1731448625Q20"
           }
         },
