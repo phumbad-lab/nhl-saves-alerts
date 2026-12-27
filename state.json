@@ -61,6 +61,18 @@
       "start": "2026-12-27T03:00:00Z",
       "text": "Wolf (CGY) - VAN@CGY 10:00PM\n\ud83d\udc49 in at DK \u0003https://sportsbook.draftkings.com/?outcomes=0QA399832450%232417269559_13L42133Q1-659212771Q20\u0004o21.5\u0005\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.637017506&selectionId=74079401\u0004o21.5\u0005"
     },
+    "33001d208175dc426f1199592aa64173|Cam Talbot": {
+      "alt": {
+        "DK": 24.5
+      },
+      "lines": {
+        "FD": 24.5
+      },
+      "mid": 775,
+      "side": "UNDER",
+      "start": "2026-12-27T23:10:00Z",
+      "text": "Talbot (CBJ) - EDM@CBJ 6:10PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.637130482&selectionId=74101478\u0004u24.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA400132888%232417274593_15L42133Q1731448625Q20\u0004u24.5\u0005"
+    },
     "33001d208175dc426f1199592aa64173|Devon Levi": {
       "alt": {
         "DK": 23.5
@@ -24369,7 +24381,7 @@
     ]
   },
   "skaters_MTL": {
-    "fetched": "2026-12-27T19:15:21Z",
+    "fetched": "2026-12-27T19:36:13Z",
     "value": [
       8475184,
       8476479,
@@ -24834,6 +24846,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088506,
+  "tg_offset": 69088507,
   "watch": {}
 }
