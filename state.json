@@ -19864,6 +19864,8 @@
     "CBJ:8484166": {
       "alerted": true,
       "out_at": "2026-12-26T21:04:15Z",
+      "pending": "DTD",
+      "pending_since": "2026-12-27T14:34:23Z",
       "player": {
         "first": "Adam",
         "gp": 117,
@@ -19966,6 +19968,8 @@
     "DET:8478042": {
       "alerted": true,
       "out_at": "2026-12-26T23:59:14Z",
+      "pending": "DTD",
+      "pending_since": "2026-12-27T14:34:23Z",
       "player": {
         "first": "Viktor",
         "gp": 37,
@@ -20051,6 +20055,8 @@
     "PIT:8471215": {
       "alerted": true,
       "out_at": "2026-12-26T23:50:24Z",
+      "pending": "DTD",
+      "pending_since": "2026-12-27T14:34:23Z",
       "player": {
         "first": "Evgeni",
         "gp": 87,
@@ -20136,6 +20142,8 @@
     "VGK:8478109": {
       "alerted": true,
       "out_at": "2026-12-27T03:06:13Z",
+      "pending": "DTD",
+      "pending_since": "2026-12-27T14:34:23Z",
       "player": {
         "first": "Victor",
         "gp": 21,
