@@ -1122,7 +1122,7 @@
     }
   },
   "corrections_checked": "2026-12-27",
-  "credits_remaining": 15108,
+  "credits_remaining": 15107,
   "events": {
     "183d00f3b95fd677662f3e82848834a2": {
       "commence_time": "2026-12-28T00:10:00Z",
@@ -20010,9 +20010,7 @@
     },
     "MTL:8477946": {
       "alerted": false,
-      "out_at": null,
-      "pending": "OUT",
-      "pending_since": "2026-12-27T16:47:14Z",
+      "out_at": "2026-12-27T16:52:16Z",
       "player": {
         "first": "Dylan",
         "gp": 15,
@@ -20025,7 +20023,7 @@
         "toi": 17.5
       },
       "seen": "2026-12-27T03:45:18Z",
-      "status": "DTD"
+      "status": "OUT"
     },
     "NYI:8475151": {
       "alerted": true,
@@ -24021,7 +24019,7 @@
     ]
   },
   "skaters_MTL": {
-    "fetched": "2026-12-10T16:51:14Z",
+    "fetched": "2026-12-27T16:52:16Z",
     "value": [
       8475184,
       8476479,
@@ -24042,9 +24040,7 @@
       8483424,
       8483457,
       8483515,
-      8483686,
       8484220,
-      8484403,
       8484984
     ]
   },
