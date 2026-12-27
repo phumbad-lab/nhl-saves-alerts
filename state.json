@@ -20304,7 +20304,7 @@
       "status": "DTD"
     },
     "LAK:8479998": {
-      "alerted": false,
+      "alerted": true,
       "out_at": "2026-12-27T22:50:19Z",
       "player": {
         "first": "Mikey",
