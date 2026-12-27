@@ -19713,6 +19713,23 @@
       "seen": "2026-12-26T23:59:14Z",
       "status": "OUT"
     },
+    "MTL:8477946": {
+      "alerted": false,
+      "out_at": null,
+      "player": {
+        "first": "Dylan",
+        "gp": 14,
+        "id": 8477946,
+        "last": "Larkin",
+        "pos": "C",
+        "role": "shooter",
+        "shots": 42,
+        "sog": 3.0,
+        "toi": 17.5
+      },
+      "seen": "2026-12-27T03:45:18Z",
+      "status": "DTD"
+    },
     "NYI:8475151": {
       "alerted": true,
       "out_at": "2026-11-24T20:09:11Z",
