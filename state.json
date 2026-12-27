@@ -81,6 +81,7 @@
       "alt": {
         "DK": 23.5
       },
+      "done": true,
       "lines": {
         "FD": 23.5
       },
@@ -904,6 +905,10 @@
     },
     "cc139bd079840111d83d62bc353b6f46|Yaroslav Askarov": {
       "d": "2026-12-01",
+      "r": "W"
+    },
+    "cc30631327306a79d55eefb6e8533254|Anton Forsberg": {
+      "d": "2026-12-26",
       "r": "W"
     },
     "ccdee466b63a2accb1d804d5ca9e4bdc|Joey Daccord": {
@@ -21749,7 +21754,8 @@
       "62a4b244f1e462dd282a30f5a2bf255d|Michal Postava",
       "7188f7b47ab2edcafc4395f30da31e56|Jesper Wallstedt",
       "9128196a21d38371bc9caae9e2b5c446|Jakub Dobes",
-      "20565efdaf22f0c9642cd9ff2475a188|Dustin Wolf"
+      "20565efdaf22f0c9642cd9ff2475a188|Dustin Wolf",
+      "cc30631327306a79d55eefb6e8533254|Anton Forsberg"
     ]
   },
   "picks_channel": {
