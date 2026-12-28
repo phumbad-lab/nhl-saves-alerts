@@ -1244,6 +1244,12 @@
   "corrections_checked": "2026-12-28",
   "credits_remaining": 14854,
   "events": {
+    "13517b835ce722c42b965a7fad917f75": {
+      "commence_time": "2026-12-30T00:10:00Z",
+      "last_paid_check": null,
+      "lines": {},
+      "matchup": "Dallas Stars @ Ottawa Senators"
+    },
     "183d00f3b95fd677662f3e82848834a2": {
       "commence_time": "2026-12-28T00:10:00Z",
       "h2h_sent": true,
@@ -1283,6 +1289,12 @@
         }
       },
       "matchup": "Boston Bruins @ New Jersey Devils"
+    },
+    "1aeb9d5e195d1cea9881837f6ec2f450": {
+      "commence_time": "2026-12-30T00:10:00Z",
+      "last_paid_check": null,
+      "lines": {},
+      "matchup": "Detroit Red Wings @ New York Rangers"
     },
     "1e8d56ec5f70293f01479836b0851ced": {
       "commence_time": "2026-12-27T20:10:00Z",
@@ -1735,6 +1747,24 @@
         }
       },
       "matchup": "Winnipeg Jets @ Minnesota Wild"
+    },
+    "7403b7533f0b37572dcc9e58e54b7bff": {
+      "commence_time": "2026-12-30T00:10:00Z",
+      "last_paid_check": null,
+      "lines": {},
+      "matchup": "Nashville Predators @ Tampa Bay Lightning"
+    },
+    "798ea98ccb0a87fbaea66490a44c118d": {
+      "commence_time": "2026-12-30T00:10:00Z",
+      "last_paid_check": null,
+      "lines": {},
+      "matchup": "Carolina Hurricanes @ Pittsburgh Penguins"
+    },
+    "8956e9f16efb08b6d85b85283cf29ca1": {
+      "commence_time": "2026-12-30T00:10:00Z",
+      "last_paid_check": null,
+      "lines": {},
+      "matchup": "Columbus Blue Jackets @ Montr\u00e9al Canadiens"
     },
     "903eac20c92f817eacf35a864df3740e": {
       "commence_time": "2026-12-28T01:10:00Z",
