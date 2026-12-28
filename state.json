@@ -67,6 +67,7 @@
       "alt": {
         "DK": 24.5
       },
+      "done": true,
       "lines": {
         "FD": 24.5
       },
@@ -79,6 +80,7 @@
       "alt": {
         "DK": 23.5
       },
+      "done": true,
       "lines": {
         "FD": 23.5
       },
@@ -424,6 +426,14 @@
     },
     "2f982585216f41d72d1cdb65bc842f25|Scott Wedgewood": {
       "d": "2026-12-18",
+      "r": "L"
+    },
+    "33001d208175dc426f1199592aa64173|Cam Talbot": {
+      "d": "2026-12-27",
+      "r": "L"
+    },
+    "33001d208175dc426f1199592aa64173|Devon Levi": {
+      "d": "2026-12-27",
       "r": "L"
     },
     "335e0828d32c0c78646ed876d6ca4555|Devon Levi": {
@@ -22386,7 +22396,9 @@
   "night_graded": {
     "2026-12-27": [
       "1e8d56ec5f70293f01479836b0851ced|Dan Vladar",
-      "1e8d56ec5f70293f01479836b0851ced|Spencer Knight"
+      "1e8d56ec5f70293f01479836b0851ced|Spencer Knight",
+      "33001d208175dc426f1199592aa64173|Cam Talbot",
+      "33001d208175dc426f1199592aa64173|Devon Levi"
     ]
   },
   "picks_channel": {
