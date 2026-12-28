@@ -20673,6 +20673,23 @@
       "seen": "2026-11-07T00:56:11Z",
       "status": "OUT"
     },
+    "CHI:8474141": {
+      "alerted": false,
+      "out_at": null,
+      "player": {
+        "first": "Patrick",
+        "gp": 23,
+        "id": 8474141,
+        "last": "Kane",
+        "pos": "R",
+        "role": "shooter",
+        "shots": 50,
+        "sog": 2.2,
+        "toi": 18.0
+      },
+      "seen": "2026-12-28T17:59:26Z",
+      "status": "DTD"
+    },
     "CHI:8481524": {
       "alerted": true,
       "out_at": "2026-11-02T18:01:12Z",
@@ -20742,10 +20759,8 @@
       "status": "OUT"
     },
     "DET:8478042": {
-      "alerted": true,
-      "out_at": "2026-12-26T23:59:14Z",
-      "pending": "OUT",
-      "pending_since": "2026-12-28T17:54:15Z",
+      "alerted": false,
+      "out_at": "2026-12-28T17:59:26Z",
       "player": {
         "first": "Viktor",
         "gp": 37,
@@ -20758,7 +20773,7 @@
         "toi": 17.8
       },
       "seen": "2026-12-26T23:59:14Z",
-      "status": "DTD"
+      "status": "OUT"
     },
     "LAK:8479998": {
       "alerted": true,
@@ -24739,7 +24754,7 @@
     ]
   },
   "skaters_BUF": {
-    "fetched": "2026-12-28T17:38:16Z",
+    "fetched": "2026-12-28T17:59:26Z",
     "value": [
       8475722,
       8475842,
@@ -24933,7 +24948,7 @@
     ]
   },
   "skaters_DET": {
-    "fetched": "2026-12-27T11:59:29Z",
+    "fetched": "2026-12-28T17:59:26Z",
     "value": [
       8475279,
       8475753,
@@ -25358,7 +25373,7 @@
     ]
   },
   "skaters_VAN": {
-    "fetched": "2026-12-28T17:38:16Z",
+    "fetched": "2026-12-28T17:59:26Z",
     "value": [
       8474568,
       8475848,
