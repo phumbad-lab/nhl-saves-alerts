@@ -1238,7 +1238,7 @@
     }
   },
   "corrections_checked": "2026-12-28",
-  "credits_remaining": 14888,
+  "credits_remaining": 14882,
   "events": {
     "183d00f3b95fd677662f3e82848834a2": {
       "commence_time": "2026-12-28T00:10:00Z",
@@ -1369,7 +1369,7 @@
     "25b713fba7117a73a8bc7aa6d4c2f4f4": {
       "commence_time": "2026-12-28T19:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-28T16:38:18Z",
+      "last_paid_check": "2026-12-28T16:54:16Z",
       "lines": {
         "draftkings": {
           "Filip Gustavsson": {
@@ -1475,7 +1475,7 @@
     "48793bcb274ba526dc7fcec8f236566c": {
       "commence_time": "2026-12-29T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-28T16:38:18Z",
+      "last_paid_check": "2026-12-28T16:54:16Z",
       "lines": {
         "draftkings": {
           "Tristan Jarry": {
@@ -1835,7 +1835,7 @@
     "9bd3d6ead60b2da1986273290a6a5975": {
       "commence_time": "2026-12-29T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-28T16:38:18Z",
+      "last_paid_check": "2026-12-28T16:54:16Z",
       "lines": {
         "fanduel": {
           "Pyotr Kochetkov": {
@@ -1892,7 +1892,7 @@
     "adacbf80f8e838205af348bb486af4ea": {
       "commence_time": "2026-12-29T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-28T16:38:18Z",
+      "last_paid_check": "2026-12-28T16:54:16Z",
       "lines": {
         "fanduel": {
           "Colten Ellis": {
@@ -1989,7 +1989,7 @@
     "ddda2bd7af9441513bebe7d0814792ea": {
       "commence_time": "2026-12-29T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-28T16:38:18Z",
+      "last_paid_check": "2026-12-28T16:54:16Z",
       "lines": {
         "draftkings": {
           "Akira Schmid": {
@@ -2015,7 +2015,7 @@
     "ef02c612fcf65755e297bc367ff2f1d4": {
       "commence_time": "2026-12-29T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-28T16:38:18Z",
+      "last_paid_check": "2026-12-28T16:54:16Z",
       "lines": {
         "draftkings": {
           "Stuart Skinner": {
@@ -25166,7 +25166,7 @@
     ]
   },
   "skaters_TBL": {
-    "fetched": "2026-12-28T16:33:16Z",
+    "fetched": "2026-12-28T16:54:16Z",
     "value": [
       8474151,
       8474590,
