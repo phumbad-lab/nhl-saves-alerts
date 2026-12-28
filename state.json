@@ -20675,6 +20675,7 @@
     },
     "CHI:8474141": {
       "alerted": false,
+      "missing_since": "2026-12-28T18:07:15Z",
       "out_at": null,
       "player": {
         "first": "Patrick",
