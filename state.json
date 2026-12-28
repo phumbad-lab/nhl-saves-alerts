@@ -1218,7 +1218,7 @@
     }
   },
   "corrections_checked": "2026-12-27",
-  "credits_remaining": 14981,
+  "credits_remaining": 14980,
   "events": {
     "183d00f3b95fd677662f3e82848834a2": {
       "commence_time": "2026-12-28T00:10:00Z",
@@ -1348,8 +1348,19 @@
     },
     "25b713fba7117a73a8bc7aa6d4c2f4f4": {
       "commence_time": "2026-12-28T19:10:00Z",
-      "last_paid_check": null,
-      "lines": {},
+      "h2h_sent": true,
+      "last_paid_check": "2026-12-28T10:00:30Z",
+      "lines": {
+        "fanduel": {
+          "Filip Gustavsson": {
+            "over": -106,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637288523&selectionId=74880672",
+            "point": 24.5,
+            "under": -125,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637288523&selectionId=74880673"
+          }
+        }
+      },
       "matchup": "Vegas Golden Knights @ Minnesota Wild"
     },
     "33001d208175dc426f1199592aa64173": {
@@ -16421,8 +16432,15 @@
     ]
   },
   "h2h_MIN-VGK": {
-    "fetched": "2026-10-12T16:19:10Z",
+    "fetched": "2026-12-28T10:00:30Z",
     "value": [
+      [
+        "2026-10-12",
+        "VGK",
+        "MIN",
+        23,
+        28
+      ],
       [
         "2026-03-06",
         "MIN",
@@ -16443,13 +16461,6 @@
         "MIN",
         25,
         28
-      ],
-      [
-        "2025-05-01",
-        "VGK",
-        "MIN",
-        24,
-        31
       ]
     ]
   },
@@ -22574,7 +22585,7 @@
     ]
   },
   "roster_MIN": {
-    "fetched": "2026-12-26T16:27:15Z",
+    "fetched": "2026-12-28T10:00:30Z",
     "value": [
       "Filip Gustavsson",
       "Jesper Wallstedt"
@@ -22691,7 +22702,7 @@
     ]
   },
   "roster_VGK": {
-    "fetched": "2026-12-26T18:30:23Z",
+    "fetched": "2026-12-28T10:00:30Z",
     "value": [
       "Carter Hart",
       "Adin Hill"
@@ -23114,6 +23125,12 @@
       "book": "FD",
       "event_id": "903eac20c92f817eacf35a864df3740e",
       "goalie": "Ville Husso"
+    },
+    "3407": {
+      "at": "2026-12-28T10:00:30Z",
+      "book": null,
+      "event_id": "25b713fba7117a73a8bc7aa6d4c2f4f4",
+      "goalie": "Filip Gustavsson"
     }
   },
   "shot_stats": {
