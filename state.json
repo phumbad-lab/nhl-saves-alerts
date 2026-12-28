@@ -1242,7 +1242,7 @@
     }
   },
   "corrections_checked": "2026-12-28",
-  "credits_remaining": 14845,
+  "credits_remaining": 14844,
   "events": {
     "13517b835ce722c42b965a7fad917f75": {
       "commence_time": "2026-12-30T00:10:00Z",
@@ -1405,23 +1405,37 @@
     "25b713fba7117a73a8bc7aa6d4c2f4f4": {
       "commence_time": "2026-12-28T19:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-28T18:25:18Z",
+      "last_paid_check": "2026-12-28T18:40:21Z",
       "lines": {
         "draftkings": {
+          "Carter Hart": {
+            "over": -130,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA400315289%232419277055_13L42133Q1-1695742073Q20",
+            "point": 24.5,
+            "under": -105,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA400315289%232419277056_15L42133Q1731448625Q20"
+          },
           "Filip Gustavsson": {
-            "over": -105,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA400336763%232418927221_13L42133Q1-1895367418Q20",
-            "point": 23.5,
-            "under": -130,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA400336763%232418927222_15L42133Q184490156Q20"
+            "over": -130,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA400336763%232418359185_13L42133Q1-598579072Q20",
+            "point": 22.5,
+            "under": -105,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA400336763%232418359187_15L42133Q1874096526Q20"
           }
         },
         "fanduel": {
+          "Carter Hart": {
+            "over": -122,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637351926&selectionId=92390270",
+            "point": 23.5,
+            "under": -108,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637351926&selectionId=92390272"
+          },
           "Filip Gustavsson": {
-            "over": -106,
+            "over": -112,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637288523&selectionId=74880672",
             "point": 23.5,
-            "under": -125,
+            "under": -118,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637288523&selectionId=74880673"
           }
         }
@@ -23616,6 +23630,12 @@
       "book": "DK",
       "event_id": "adacbf80f8e838205af348bb486af4ea",
       "goalie": "Michal Postava"
+    },
+    "3437": {
+      "at": "2026-12-28T18:40:21Z",
+      "book": null,
+      "event_id": "25b713fba7117a73a8bc7aa6d4c2f4f4",
+      "goalie": "Carter Hart"
     }
   },
   "shot_stats": {
@@ -24779,7 +24799,7 @@
     ]
   },
   "skaters_BUF": {
-    "fetched": "2026-12-28T18:19:26Z",
+    "fetched": "2026-12-28T18:40:21Z",
     "value": [
       8475722,
       8475842,
@@ -24973,7 +24993,7 @@
     ]
   },
   "skaters_DET": {
-    "fetched": "2026-12-28T18:19:26Z",
+    "fetched": "2026-12-28T18:40:21Z",
     "value": [
       8475279,
       8475753,
@@ -25398,7 +25418,7 @@
     ]
   },
   "skaters_VAN": {
-    "fetched": "2026-12-28T18:19:26Z",
+    "fetched": "2026-12-28T18:40:21Z",
     "value": [
       8474568,
       8475848,
