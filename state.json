@@ -20430,8 +20430,6 @@
     "CBJ:8484166": {
       "alerted": true,
       "out_at": "2026-12-27T21:06:14Z",
-      "pending": "DTD",
-      "pending_since": "2026-12-28T14:42:21Z",
       "player": {
         "first": "Adam",
         "gp": 117,
