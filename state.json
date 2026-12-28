@@ -1218,7 +1218,7 @@
     }
   },
   "corrections_checked": "2026-12-28",
-  "credits_remaining": 14939,
+  "credits_remaining": 14933,
   "events": {
     "183d00f3b95fd677662f3e82848834a2": {
       "commence_time": "2026-12-28T00:10:00Z",
@@ -20430,6 +20430,8 @@
     "CBJ:8484166": {
       "alerted": true,
       "out_at": "2026-12-27T21:06:14Z",
+      "pending": "DTD",
+      "pending_since": "2026-12-28T14:42:21Z",
       "player": {
         "first": "Adam",
         "gp": 117,
