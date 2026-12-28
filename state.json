@@ -1276,7 +1276,7 @@
     }
   },
   "corrections_checked": "2026-12-28",
-  "credits_remaining": 14772,
+  "credits_remaining": 14771,
   "events": {
     "13517b835ce722c42b965a7fad917f75": {
       "commence_time": "2026-12-30T00:10:00Z",
@@ -1975,9 +1975,16 @@
     "9bd3d6ead60b2da1986273290a6a5975": {
       "commence_time": "2026-12-29T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-28T23:47:16Z",
+      "last_paid_check": "2026-12-28T23:48:15Z",
       "lines": {
         "draftkings": {
+          "Andrei Vasilevskiy": {
+            "over": -115,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA400317215%232419508588_13L42133Q11884129982Q20",
+            "point": 27.5,
+            "under": -120,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA400317215%232419508589_15L42133Q1-941301704Q20"
+          },
           "Pyotr Kochetkov": {
             "over": -120,
             "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA400317162%232418261589_13L42133Q1-1959470774Q20",
@@ -23711,6 +23718,12 @@
     "3448": {
       "at": "2026-12-28T23:40:35Z",
       "book": null,
+      "event_id": "9bd3d6ead60b2da1986273290a6a5975",
+      "goalie": "Andrei Vasilevskiy"
+    },
+    "3454": {
+      "at": "2026-12-28T23:48:15Z",
+      "book": "DK",
       "event_id": "9bd3d6ead60b2da1986273290a6a5975",
       "goalie": "Andrei Vasilevskiy"
     }
