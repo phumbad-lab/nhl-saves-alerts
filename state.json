@@ -1218,7 +1218,7 @@
     }
   },
   "corrections_checked": "2026-12-28",
-  "credits_remaining": 14905,
+  "credits_remaining": 14904,
   "events": {
     "183d00f3b95fd677662f3e82848834a2": {
       "commence_time": "2026-12-28T00:10:00Z",
@@ -1349,7 +1349,7 @@
     "25b713fba7117a73a8bc7aa6d4c2f4f4": {
       "commence_time": "2026-12-28T19:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-28T15:56:23Z",
+      "last_paid_check": "2026-12-28T16:12:31Z",
       "lines": {
         "draftkings": {
           "Filip Gustavsson": {
@@ -20787,6 +20787,23 @@
       "seen": "2026-12-18T02:36:13Z",
       "status": "OUT"
     },
+    "TBL:8479542": {
+      "alerted": false,
+      "out_at": "2026-12-28T16:12:31Z",
+      "player": {
+        "first": "Brandon",
+        "gp": 94,
+        "id": 8479542,
+        "last": "Hagel",
+        "pos": "L",
+        "role": "shooter",
+        "shots": 298,
+        "sog": 3.2,
+        "toi": 19.8
+      },
+      "seen": "2026-12-28T16:12:31Z",
+      "status": "OUT"
+    },
     "VAN:8478498": {
       "alerted": true,
       "out_at": "2026-12-12T20:50:14Z",
@@ -25112,7 +25129,7 @@
     ]
   },
   "skaters_TBL": {
-    "fetched": "2026-12-26T16:32:16Z",
+    "fetched": "2026-12-28T16:12:31Z",
     "value": [
       8474151,
       8474590,
