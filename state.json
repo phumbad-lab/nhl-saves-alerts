@@ -20728,6 +20728,8 @@
     "DET:8478042": {
       "alerted": true,
       "out_at": "2026-12-26T23:59:14Z",
+      "pending": "OUT",
+      "pending_since": "2026-12-28T17:54:15Z",
       "player": {
         "first": "Viktor",
         "gp": 37,
@@ -20829,6 +20831,7 @@
     },
     "PIT:8471215": {
       "alerted": true,
+      "missing_since": "2026-12-28T17:54:15Z",
       "out_at": "2026-12-26T23:50:24Z",
       "player": {
         "first": "Evgeni",
