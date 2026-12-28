@@ -1242,7 +1242,7 @@
     }
   },
   "corrections_checked": "2026-12-28",
-  "credits_remaining": 14823,
+  "credits_remaining": 14820,
   "events": {
     "13517b835ce722c42b965a7fad917f75": {
       "commence_time": "2026-12-30T00:10:00Z",
@@ -1379,7 +1379,7 @@
     "2351c7f3eb58e0c620551c74f201849a": {
       "commence_time": "2026-12-29T02:40:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-28T20:18:14Z",
+      "last_paid_check": "2026-12-28T20:33:14Z",
       "lines": {
         "draftkings": {
           "Anton Forsberg": {
@@ -1929,7 +1929,7 @@
     "9bd3d6ead60b2da1986273290a6a5975": {
       "commence_time": "2026-12-29T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-28T20:18:14Z",
+      "last_paid_check": "2026-12-28T20:33:14Z",
       "lines": {
         "draftkings": {
           "Pyotr Kochetkov": {
@@ -2127,7 +2127,7 @@
     "ddda2bd7af9441513bebe7d0814792ea": {
       "commence_time": "2026-12-29T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-28T20:18:14Z",
+      "last_paid_check": "2026-12-28T20:33:14Z",
       "lines": {
         "draftkings": {
           "Akira Schmid": {
