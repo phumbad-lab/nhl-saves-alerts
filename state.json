@@ -1933,6 +1933,12 @@
       },
       "matchup": "Tampa Bay Lightning @ Carolina Hurricanes"
     },
+    "9f1c73bed52bcba35c3f83212e78f3e5": {
+      "commence_time": "2026-12-30T01:10:00Z",
+      "last_paid_check": null,
+      "lines": {},
+      "matchup": "Vegas Golden Knights @ Chicago Blackhawks"
+    },
     "a8e5bf71e712f21d9f3973c9c69023aa": {
       "commence_time": "2026-12-26T23:14:00Z",
       "h2h_sent": true,
@@ -2092,6 +2098,12 @@
         }
       },
       "matchup": "Utah Mammoth @ Los Angeles Kings"
+    },
+    "cf3589e758deb68e44f918cd909db615": {
+      "commence_time": "2026-12-30T01:10:00Z",
+      "last_paid_check": null,
+      "lines": {},
+      "matchup": "San Jose Sharks @ Calgary Flames"
     },
     "ddda2bd7af9441513bebe7d0814792ea": {
       "commence_time": "2026-12-29T00:10:00Z",
