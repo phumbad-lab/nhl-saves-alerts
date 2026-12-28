@@ -2214,6 +2214,12 @@ def process_replies(state, now):
             target = state["sent"].get(str((msg.get("reply_to_message") or {}).get("message_id")))
             watch_command(msg, words, rows, state, target, now)
             continue
+        pm = PARLAY_RE.match(low)
+        if pm:
+            rows = rows if rows is not None else load_picks()
+            send_push(None, parlay_message(rows, state, now, (pm.group(2) or pm.group(4)).upper()), silent=True,
+                      reply_to=msg["message_id"])
+            continue
         if low in LATEST_WORDS:
             rows = rows if rows is not None else load_picks()
             for part in latest_lines(rows, state, now):
@@ -2922,6 +2928,73 @@ def handle_manual_lines(requests, events, state, stats, abbrevs, injuries, now):
 
 
 LATEST_WORDS = ("latest lines", "latest line", "latest", "lines")
+PARLAY_RE = re.compile(r"^(play|parlay)\s+(dk|fd)(\s+all)?$|^(dk|fd)\s+parlay$")
+
+
+def _american(dec):
+    return f"+{round((dec - 1) * 100)}" if dec >= 2 else f"-{round(100 / (dec - 1))}"
+
+
+def parlay_message(rows, state, now, book):
+    """'play DK all' / 'play FD all' (owner Dec 28: "parlays all the goalies I've taken into each
+    book"). Today's bets at that book on games not started yet, one leg per goalie (first bet),
+    one link that tries to load them all on the slip, plus each leg's own link as a backup.
+    Legs whose number has moved since you bet show the new number and stay out of the link.
+    Prices are the bot's newest saved odds (no credits)."""
+    if book not in ("DK", "FD"):
+        return "Try: play DK all  or  play FD all"
+    full = next(f for f, sh in BOOK_SHORT.items() if sh == book)
+    bets = {}
+    for r in sorted(rows, key=lambda r: r.get("taken_at", "")):
+        if (r.get("book") == book and r.get("taken") in ("OVER", "UNDER") and r.get("taken_line")
+                and r.get("commence_time") and parse_iso(r["commence_time"]) > now):
+            bets.setdefault((r["event_id"], r["goalie"]), r)
+    if not bets:
+        return f"No {book} bets logged for games that haven't started."
+    legs, ids, out, dec = [], [], [], 1.0
+    games = {}
+    for (eid, g), r in sorted(bets.items(), key=lambda kv: kv[1]["commence_time"]):
+        side, mine = r["taken"], float(r["taken_line"])
+        ln = (state.get("events", {}).get(eid, {}).get("lines", {}).get(full) or {}).get(g) or {}
+        name = f"{last_name(g)} ({r['team']})" if r.get("team") else last_name(g)
+        play = f"{side[0].lower()}{mine:g}"
+        if ln.get("point") is None or float(ln["point"]) != mine:
+            now_pt = f" (now {side[0].lower()}{float(ln['point']):g})" if ln.get("point") is not None else " (off the board)"
+            out.append(f"❌ {name} {play}{now_pt} · left out")
+            continue
+        url = ln.get(side.lower() + "_link")
+        price = ln.get(side.lower())
+        if price is not None:
+            dec *= 1 + (price / 100 if price > 0 else 100 / -price)
+        out.append(f"{name} {link(play, url)}" + (f" ({fmt_odds(price)})" if price is not None else ""))
+        games[eid] = games.get(eid, 0) + 1
+        if url:
+            q = urllib.parse.urlparse(url).query
+            qs = urllib.parse.parse_qs(q)
+            if book == "DK" and qs.get("outcomes"):
+                ids.append(urllib.parse.quote(qs["outcomes"][0], safe=""))
+            elif book == "FD" and qs.get("marketId") and qs.get("selectionId"):
+                ids.append((qs["marketId"][0], qs["selectionId"][0]))
+        legs.append(r)
+    if not legs:
+        return f"🎟 {book} parlay: every line you took has moved.\n" + "\n".join(out)
+    if book == "DK":
+        all_url = "https://sportsbook.draftkings.com/?outcomes=" + "+".join(ids) if ids else None
+    else:
+        all_url = ("https://sportsbook.fanduel.com/addToBetslip?" + "&".join(
+            f"marketId[{i}]={m}&selectionId[{i}]={sel}" for i, (m, sel) in enumerate(ids))) if ids else None
+    head = f"🎟 {book} parlay · {len(legs)} leg{'s' if len(legs) != 1 else ''}"
+    if len(legs) > 1 and dec > 1:
+        head += f" ≈ {_american(dec)}"
+    lines = [head]
+    if all_url and len(ids) > 1:
+        lines.append(link("Load all on the slip", all_url))
+    lines += out
+    if any(n > 1 for n in games.values()):
+        lines.append("Both goalies in one game: the book may only take that as a same-game parlay.")
+    if len(legs) > 1:
+        lines.append("If the slip doesn't fill, tap each leg.")
+    return "\n".join(lines)
 
 
 def latest_lines(rows, state, now):
