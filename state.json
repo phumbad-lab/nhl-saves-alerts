@@ -75,6 +75,18 @@
       "start": "2026-12-29T02:40:00Z",
       "text": "Forsberg (LAK) - LAK@VAN 9:40PM\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA400320601%232418935164_13L42133Q1-659212771Q20\u0004o21.5\u0005"
     },
+    "2351c7f3eb58e0c620551c74f201849a|Kevin Lankinen": {
+      "alt": {
+        "DK": 24.5
+      },
+      "lines": {
+        "FD": 24.5
+      },
+      "mid": 795,
+      "side": "OVER",
+      "start": "2026-12-29T02:40:00Z",
+      "text": "Lankinen (VAN) - LAK@VAN 9:40PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.637340652&selectionId=74923651\u0004o24.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA400511923%232419247313_13L42133Q1-1695742073Q20\u0004o24.5\u0005"
+    },
     "33001d208175dc426f1199592aa64173|Cam Talbot": {
       "alt": {
         "DK": 24.5
@@ -1264,7 +1276,7 @@
     }
   },
   "corrections_checked": "2026-12-28",
-  "credits_remaining": 14775,
+  "credits_remaining": 14774,
   "events": {
     "13517b835ce722c42b965a7fad917f75": {
       "commence_time": "2026-12-30T00:10:00Z",
@@ -1963,7 +1975,7 @@
     "9bd3d6ead60b2da1986273290a6a5975": {
       "commence_time": "2026-12-29T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-28T23:44:16Z",
+      "last_paid_check": "2026-12-28T23:45:23Z",
       "lines": {
         "draftkings": {
           "Pyotr Kochetkov": {
@@ -24864,7 +24876,7 @@
     ]
   },
   "skaters_BUF": {
-    "fetched": "2026-12-28T23:25:17Z",
+    "fetched": "2026-12-28T23:45:23Z",
     "value": [
       8475722,
       8475842,
@@ -25058,7 +25070,7 @@
     ]
   },
   "skaters_DET": {
-    "fetched": "2026-12-28T23:25:17Z",
+    "fetched": "2026-12-28T23:45:23Z",
     "value": [
       8475279,
       8475753,
@@ -25396,7 +25408,7 @@
     ]
   },
   "skaters_TBL": {
-    "fetched": "2026-12-28T23:25:17Z",
+    "fetched": "2026-12-28T23:45:23Z",
     "value": [
       8474151,
       8474590,
@@ -25483,7 +25495,7 @@
     ]
   },
   "skaters_VAN": {
-    "fetched": "2026-12-28T23:25:17Z",
+    "fetched": "2026-12-28T23:45:23Z",
     "value": [
       8474568,
       8475848,
@@ -25633,6 +25645,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088517,
+  "tg_offset": 69088518,
   "watch": {}
 }
