@@ -126,6 +126,18 @@
       "start": "2026-12-27T00:00:00Z",
       "text": "Wallstedt (MIN) - WPG@MIN 7:00PM\n\ud83d\udc49 in at DK \u0003https://sportsbook.draftkings.com/?outcomes=0QA399838345%232416493020_13L42133Q1-659212771Q20\u0004o21.5\u0005\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.637014947&selectionId=78172460\u0004o21.5\u0005"
     },
+    "903eac20c92f817eacf35a864df3740e|Scott Wedgewood": {
+      "alt": {
+        "FD": 24.5
+      },
+      "lines": {
+        "DK": 25.5
+      },
+      "mid": 780,
+      "side": "UNDER",
+      "start": "2026-12-28T01:10:00Z",
+      "text": "Wedgewood (COL) - COL@ANA 8:10PM\n\ud83d\udc49 in at DK \u0003https://sportsbook.draftkings.com/?outcomes=0QA400135217%232418523191_15L42133Q1458571637Q20\u0004u25.5\u0005\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.637228008&selectionId=74880668\u0004u24.5\u0005"
+    },
     "903eac20c92f817eacf35a864df3740e|Ville Husso": {
       "alt": {
         "FD": 26.5
@@ -24950,6 +24962,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088509,
+  "tg_offset": 69088510,
   "watch": {}
 }
