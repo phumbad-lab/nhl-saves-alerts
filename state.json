@@ -1218,7 +1218,7 @@
     }
   },
   "corrections_checked": "2026-12-27",
-  "credits_remaining": 14974,
+  "credits_remaining": 14973,
   "events": {
     "183d00f3b95fd677662f3e82848834a2": {
       "commence_time": "2026-12-28T00:10:00Z",
@@ -1349,8 +1349,17 @@
     "25b713fba7117a73a8bc7aa6d4c2f4f4": {
       "commence_time": "2026-12-28T19:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-28T10:46:16Z",
+      "last_paid_check": "2026-12-28T11:02:14Z",
       "lines": {
+        "draftkings": {
+          "Filip Gustavsson": {
+            "over": -105,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA400336763%232419029597_13L42133Q1-1695742073Q20",
+            "point": 24.5,
+            "under": -130,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA400336763%232419029598_15L42133Q1731448625Q20"
+          }
+        },
         "fanduel": {
           "Filip Gustavsson": {
             "over": -108,
@@ -23215,6 +23224,12 @@
       "book": null,
       "event_id": "48793bcb274ba526dc7fcec8f236566c",
       "goalie": "Tristan Jarry"
+    },
+    "3411": {
+      "at": "2026-12-28T11:02:14Z",
+      "book": "DK",
+      "event_id": "25b713fba7117a73a8bc7aa6d4c2f4f4",
+      "goalie": "Filip Gustavsson"
     }
   },
   "shot_stats": {
