@@ -20788,7 +20788,7 @@
       "status": "OUT"
     },
     "TBL:8479542": {
-      "alerted": false,
+      "alerted": true,
       "out_at": "2026-12-28T16:12:31Z",
       "player": {
         "first": "Brandon",
