@@ -1242,7 +1242,7 @@
     }
   },
   "corrections_checked": "2026-12-28",
-  "credits_remaining": 14849,
+  "credits_remaining": 14848,
   "events": {
     "13517b835ce722c42b965a7fad917f75": {
       "commence_time": "2026-12-30T00:10:00Z",
@@ -1405,7 +1405,7 @@
     "25b713fba7117a73a8bc7aa6d4c2f4f4": {
       "commence_time": "2026-12-28T19:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-28T18:13:15Z",
+      "last_paid_check": "2026-12-28T18:25:18Z",
       "lines": {
         "draftkings": {
           "Filip Gustavsson": {
