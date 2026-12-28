@@ -20931,6 +20931,7 @@
     },
     "WSH:8479345": {
       "alerted": true,
+      "missing_since": "2026-12-28T17:23:14Z",
       "out_at": "2026-11-30T15:12:09Z",
       "player": {
         "first": "Jakob",
