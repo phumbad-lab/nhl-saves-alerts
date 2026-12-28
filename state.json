@@ -21081,6 +21081,7 @@
     },
     "WSH:8478911": {
       "alerted": false,
+      "missing_since": "2026-12-28T23:54:16Z",
       "out_at": null,
       "player": {
         "first": "Matt",
