@@ -4,6 +4,7 @@
       "alt": {
         "DK": 22.5
       },
+      "done": true,
       "lines": {
         "FD": 21.5
       },
@@ -16,6 +17,7 @@
       "alt": {
         "DK": 27.5
       },
+      "done": true,
       "lines": {
         "FD": 28.5
       },
@@ -319,6 +321,10 @@
     "163f3d9c74e7bf5c3fdb08bbd93ce315|Joonas Korpisalo": {
       "d": "2026-12-15",
       "r": "W"
+    },
+    "183d00f3b95fd677662f3e82848834a2|Jake Allen": {
+      "d": "2026-12-27",
+      "r": "L"
     },
     "18590d9ee1c5a859dfbbdd91312f400b|Ukko-Pekka Luukkonen": {
       "d": "2026-12-15",
@@ -22398,7 +22404,9 @@
       "1e8d56ec5f70293f01479836b0851ced|Dan Vladar",
       "1e8d56ec5f70293f01479836b0851ced|Spencer Knight",
       "33001d208175dc426f1199592aa64173|Cam Talbot",
-      "33001d208175dc426f1199592aa64173|Devon Levi"
+      "33001d208175dc426f1199592aa64173|Devon Levi",
+      "183d00f3b95fd677662f3e82848834a2|Jake Allen",
+      "183d00f3b95fd677662f3e82848834a2|Jeremy Swayman"
     ]
   },
   "picks_channel": {
