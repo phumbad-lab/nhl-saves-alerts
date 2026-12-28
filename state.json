@@ -91,6 +91,16 @@
       "start": "2026-12-27T23:10:00Z",
       "text": "Levi (EDM) - EDM@CBJ 6:10PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.637161327&selectionId=74676066\u0004u23.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA400132908%232417274613_15L42133Q184490156Q20\u0004u23.5\u0005"
     },
+    "48793bcb274ba526dc7fcec8f236566c|Logan Thompson": {
+      "alt": {},
+      "lines": {
+        "FD": 21.5
+      },
+      "mid": 789,
+      "side": "OVER",
+      "start": "2026-12-29T00:10:00Z",
+      "text": "Thompson (WSH) - EDM@WSH 7:10PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.637325202&selectionId=75074479\u0004o21.5\u0005"
+    },
     "5f1cdbe314b89155d9de7d41a4d30e41|Adin Hill": {
       "alt": {
         "FD": 22.5
@@ -168,6 +178,16 @@
       "side": "UNDER",
       "start": "2026-12-27T00:00:00Z",
       "text": "Dobes (MTL) - TOR@MTL 7:00PM\n\ud83d\udc49 in at FD u23.5\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA399835926%232416528033_15L42133Q184490156Q20\u0004u23.5\u0005"
+    },
+    "9bd3d6ead60b2da1986273290a6a5975|Pyotr Kochetkov": {
+      "alt": {},
+      "lines": {
+        "FD": 21.5
+      },
+      "mid": 790,
+      "side": "UNDER",
+      "start": "2026-12-29T00:10:00Z",
+      "text": "Kochetkov (CAR) - TBL@CAR 7:10PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.637290516&selectionId=75074343\u0004u21.5\u0005"
     },
     "a8e5bf71e712f21d9f3973c9c69023aa|Jacob Markstrom": {
       "alt": {
@@ -25366,6 +25386,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088511,
+  "tg_offset": 69088513,
   "watch": {}
 }
