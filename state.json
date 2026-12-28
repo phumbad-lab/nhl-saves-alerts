@@ -65,6 +65,16 @@
       "start": "2026-12-27T03:00:00Z",
       "text": "Wolf (CGY) - VAN@CGY 10:00PM\n\ud83d\udc49 in at DK \u0003https://sportsbook.draftkings.com/?outcomes=0QA399832450%232417269559_13L42133Q1-659212771Q20\u0004o21.5\u0005\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.637017506&selectionId=74079401\u0004o21.5\u0005"
     },
+    "2351c7f3eb58e0c620551c74f201849a|Anton Forsberg": {
+      "alt": {},
+      "lines": {
+        "DK": 21.5
+      },
+      "mid": 793,
+      "side": "OVER",
+      "start": "2026-12-29T02:40:00Z",
+      "text": "Forsberg (LAK) - LAK@VAN 9:40PM\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA400320601%232418935164_13L42133Q1-659212771Q20\u0004o21.5\u0005"
+    },
     "33001d208175dc426f1199592aa64173|Cam Talbot": {
       "alt": {
         "DK": 24.5
@@ -205,6 +215,18 @@
       "side": "OVER",
       "start": "2026-12-26T23:00:00Z",
       "text": "Markstrom (FLA) - TBL@FLA 6:00PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.637008606&selectionId=74591079\u0004o22.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA399824327%232417244689_13L42133Q1-598579072Q20\u0004o22.5\u0005"
+    },
+    "adacbf80f8e838205af348bb486af4ea|Michal Postava": {
+      "alt": {
+        "DK": 22.5
+      },
+      "lines": {
+        "FD": 22.5
+      },
+      "mid": 794,
+      "side": "OVER",
+      "start": "2026-12-29T00:10:00Z",
+      "text": "Postava (DET) - DET@BUF 7:10PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.637343589&selectionId=104349737\u0004o22.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA400315784%232418906371_13L42133Q1-598579072Q20\u0004o22.5\u0005"
     },
     "cc30631327306a79d55eefb6e8533254|Anton Forsberg": {
       "alt": {
@@ -25617,6 +25639,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088514,
+  "tg_offset": 69088516,
   "watch": {}
 }
