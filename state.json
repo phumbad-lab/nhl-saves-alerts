@@ -1218,7 +1218,7 @@
     }
   },
   "corrections_checked": "2026-12-28",
-  "credits_remaining": 14950,
+  "credits_remaining": 14947,
   "events": {
     "183d00f3b95fd677662f3e82848834a2": {
       "commence_time": "2026-12-28T00:10:00Z",
@@ -1455,14 +1455,14 @@
     "48793bcb274ba526dc7fcec8f236566c": {
       "commence_time": "2026-12-29T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-28T10:19:15Z",
+      "last_paid_check": "2026-12-28T14:10:38Z",
       "lines": {
         "fanduel": {
           "Tristan Jarry": {
-            "over": -114,
+            "over": -112,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637291363&selectionId=74843127",
             "point": 24.5,
-            "under": -114,
+            "under": -118,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637291363&selectionId=74843126"
           }
         }
@@ -1799,7 +1799,7 @@
     "9bd3d6ead60b2da1986273290a6a5975": {
       "commence_time": "2026-12-29T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-28T10:09:17Z",
+      "last_paid_check": "2026-12-28T14:10:38Z",
       "lines": {
         "fanduel": {
           "Pyotr Kochetkov": {
@@ -1856,7 +1856,7 @@
     "adacbf80f8e838205af348bb486af4ea": {
       "commence_time": "2026-12-29T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-28T10:07:15Z",
+      "last_paid_check": "2026-12-28T14:10:38Z",
       "lines": {
         "fanduel": {
           "Colten Ellis": {
