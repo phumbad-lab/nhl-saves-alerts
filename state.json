@@ -20675,7 +20675,6 @@
     },
     "CHI:8474141": {
       "alerted": false,
-      "missing_since": "2026-12-28T18:01:15Z",
       "out_at": null,
       "player": {
         "first": "Patrick",
@@ -20760,7 +20759,7 @@
       "status": "OUT"
     },
     "DET:8478042": {
-      "alerted": false,
+      "alerted": true,
       "out_at": "2026-12-28T17:59:26Z",
       "player": {
         "first": "Viktor",
