@@ -1375,7 +1375,7 @@
     }
   },
   "corrections_checked": "2026-12-29",
-  "credits_remaining": 14625,
+  "credits_remaining": 14624,
   "events": {
     "07ccd6d514e65a8a31a3dd41323b6560": {
       "commence_time": "2026-12-31T00:10:00Z",
@@ -1466,7 +1466,7 @@
     "1aeb9d5e195d1cea9881837f6ec2f450": {
       "commence_time": "2026-12-30T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-29T18:48:24Z",
+      "last_paid_check": "2026-12-29T19:04:14Z",
       "lines": {
         "draftkings": {
           "Dylan Garand": {
@@ -21045,6 +21045,7 @@
     },
     "CBJ:8484166": {
       "alerted": true,
+      "missing_since": "2026-12-29T19:04:14Z",
       "out_at": "2026-12-27T21:06:14Z",
       "player": {
         "first": "Adam",
