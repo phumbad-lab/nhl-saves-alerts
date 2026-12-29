@@ -20887,6 +20887,8 @@
     "CHI:8474141": {
       "alerted": false,
       "out_at": null,
+      "pending": "OUT",
+      "pending_since": "2026-12-29T17:26:33Z",
       "player": {
         "first": "Patrick",
         "gp": 23,
