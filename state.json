@@ -304,6 +304,18 @@
       "start": "2026-12-27T03:00:00Z",
       "text": "Forsberg (LAK) - UTA@LAK 10:00PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.637039395&selectionId=75038726\u0004o23.5\u0005"
     },
+    "cf3589e758deb68e44f918cd909db615|Dustin Wolf": {
+      "alt": {
+        "FD": 24.5
+      },
+      "lines": {
+        "DK": 25.5
+      },
+      "mid": 810,
+      "side": "UNDER",
+      "start": "2026-12-30T01:10:00Z",
+      "text": "Wolf (CGY) - SJS@CGY 8:10PM\n\ud83d\udc49 in at DK \u0003https://sportsbook.draftkings.com/?outcomes=0QA400504662%232419213602_15L42133Q1458571637Q20\u0004u25.5\u0005\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.637522524&selectionId=74079383\u0004u24.5\u0005"
+    },
     "f691318dc906e602eb3d1a9e565f7923|Arturs Silovs": {
       "alt": {
         "DK": 29.5
@@ -25734,6 +25746,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088522,
+  "tg_offset": 69088523,
   "watch": {}
 }
