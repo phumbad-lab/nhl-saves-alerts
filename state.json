@@ -21136,8 +21136,6 @@
     "DET:8478042": {
       "alerted": true,
       "out_at": "2026-12-28T17:59:26Z",
-      "pending": "OUT",
-      "pending_since": "2026-12-29T20:38:36Z",
       "player": {
         "first": "Viktor",
         "gp": 37,
