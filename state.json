@@ -1335,7 +1335,7 @@
     }
   },
   "corrections_checked": "2026-12-29",
-  "credits_remaining": 14700,
+  "credits_remaining": 14699,
   "events": {
     "13517b835ce722c42b965a7fad917f75": {
       "commence_time": "2026-12-30T00:10:00Z",
@@ -1742,8 +1742,19 @@
     },
     "8956e9f16efb08b6d85b85283cf29ca1": {
       "commence_time": "2026-12-30T00:10:00Z",
-      "last_paid_check": null,
-      "lines": {},
+      "h2h_sent": true,
+      "last_paid_check": "2026-12-29T16:02:17Z",
+      "lines": {
+        "fanduel": {
+          "Jakub Dobes": {
+            "over": -125,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637518416&selectionId=78840903",
+            "point": 23.5,
+            "under": -106,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637518416&selectionId=78840902"
+          }
+        }
+      },
       "matchup": "Columbus Blue Jackets @ Montr\u00e9al Canadiens"
     },
     "8c4290a778a296857e993e9afd56a4ce": {
@@ -11384,8 +11395,15 @@
     ]
   },
   "h2h_CBJ-MTL": {
-    "fetched": "2026-12-22T11:47:19Z",
+    "fetched": "2026-12-29T16:02:17Z",
     "value": [
+      [
+        "2026-12-22",
+        "MTL",
+        "CBJ",
+        20,
+        28
+      ],
       [
         "2026-12-12",
         "MTL",
@@ -11406,13 +11424,6 @@
         "MTL",
         26,
         20
-      ],
-      [
-        "2025-11-17",
-        "MTL",
-        "CBJ",
-        32,
-        23
       ]
     ]
   },
@@ -22920,7 +22931,7 @@
     ]
   },
   "roster_CBJ": {
-    "fetched": "2026-12-27T10:38:16Z",
+    "fetched": "2026-12-29T16:02:17Z",
     "value": [
       "Jet Greaves",
       "Cam Talbot"
@@ -22996,7 +23007,7 @@
     ]
   },
   "roster_MTL": {
-    "fetched": "2026-12-27T10:33:16Z",
+    "fetched": "2026-12-29T16:02:17Z",
     "value": [
       "Jakub Dobes",
       "Jacob Fowler"
@@ -23127,12 +23138,6 @@
     ]
   },
   "sent": {
-    "3269": {
-      "at": "2026-12-26T16:02:12Z",
-      "book": null,
-      "event_id": "93c0f4b947b1a354841affcf8e99b8ae",
-      "goalie": "Michael DiPietro"
-    },
     "3270": {
       "at": "2026-12-26T16:10:20Z",
       "book": null,
@@ -23708,6 +23713,12 @@
       "book": null,
       "event_id": "7403b7533f0b37572dcc9e58e54b7bff",
       "goalie": "Andrei Vasilevskiy"
+    },
+    "3477": {
+      "at": "2026-12-29T16:02:17Z",
+      "book": null,
+      "event_id": "8956e9f16efb08b6d85b85283cf29ca1",
+      "goalie": "Jakub Dobes"
     }
   },
   "shot_stats": {
