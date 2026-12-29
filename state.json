@@ -1363,7 +1363,7 @@
     }
   },
   "corrections_checked": "2026-12-29",
-  "credits_remaining": 14645,
+  "credits_remaining": 14644,
   "events": {
     "07ccd6d514e65a8a31a3dd41323b6560": {
       "commence_time": "2026-12-31T00:10:00Z",
@@ -2094,7 +2094,7 @@
     "cf3589e758deb68e44f918cd909db615": {
       "commence_time": "2026-12-30T01:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-29T17:56:15Z",
+      "last_paid_check": "2026-12-29T18:12:19Z",
       "lines": {
         "draftkings": {
           "Dustin Wolf": {
@@ -25022,7 +25022,7 @@
     ]
   },
   "skaters_BOS": {
-    "fetched": "2026-12-29T12:12:15Z",
+    "fetched": "2026-12-29T18:12:19Z",
     "value": [
       8476374,
       8476854,
@@ -25381,7 +25381,7 @@
     ]
   },
   "skaters_NYI": {
-    "fetched": "2026-12-29T12:12:15Z",
+    "fetched": "2026-12-29T18:12:19Z",
     "value": [
       8475151,
       8475170,
