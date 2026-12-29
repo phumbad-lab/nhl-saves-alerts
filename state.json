@@ -20708,8 +20708,7 @@
       "status": "OUT"
     },
     "TBL:8477404": {
-      "alerted": false,
-      "missing_since": "2026-12-29T01:39:28Z",
+      "alerted": true,
       "out_at": "2026-12-29T01:35:18Z",
       "player": {
         "first": "Jake",
