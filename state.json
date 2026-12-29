@@ -1363,7 +1363,7 @@
     }
   },
   "corrections_checked": "2026-12-29",
-  "credits_remaining": 14644,
+  "credits_remaining": 14643,
   "events": {
     "07ccd6d514e65a8a31a3dd41323b6560": {
       "commence_time": "2026-12-31T00:10:00Z",
@@ -1895,8 +1895,19 @@
     },
     "8c4290a778a296857e993e9afd56a4ce": {
       "commence_time": "2026-12-30T02:10:00Z",
-      "last_paid_check": null,
-      "lines": {},
+      "h2h_sent": true,
+      "last_paid_check": "2026-12-29T18:14:16Z",
+      "lines": {
+        "fanduel": {
+          "Karel Vejmelka": {
+            "over": -118,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637541842&selectionId=75028426",
+            "point": 25.5,
+            "under": -112,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637541842&selectionId=75028425"
+          }
+        }
+      },
       "matchup": "New Jersey Devils @ Utah Mammoth"
     },
     "903eac20c92f817eacf35a864df3740e": {
@@ -17836,6 +17847,39 @@
       ]
     ]
   },
+  "h2h_NJD-UTA": {
+    "fetched": "2026-12-29T18:14:16Z",
+    "value": [
+      [
+        "2026-10-06",
+        "UTA",
+        "NJD",
+        31,
+        33
+      ],
+      [
+        "2026-01-03",
+        "UTA",
+        "NJD",
+        31,
+        30
+      ],
+      [
+        "2025-12-19",
+        "NJD",
+        "UTA",
+        22,
+        33
+      ],
+      [
+        "2025-03-01",
+        "NJD",
+        "UTA",
+        29,
+        25
+      ]
+    ]
+  },
   "h2h_NJD-VAN": {
     "fetched": "2026-10-10T17:40:15Z",
     "value": [
@@ -23219,7 +23263,7 @@
     ]
   },
   "roster_NJD": {
-    "fetched": "2026-12-27T10:39:15Z",
+    "fetched": "2026-12-29T18:14:16Z",
     "value": [
       "Jake Allen",
       "Connor Hellebuyck"
@@ -23306,7 +23350,7 @@
     ]
   },
   "roster_UTA": {
-    "fetched": "2026-12-26T18:40:20Z",
+    "fetched": "2026-12-29T18:14:16Z",
     "value": [
       "Sebastian Cossa",
       "Karel Vejmelka"
@@ -23888,6 +23932,12 @@
       "book": null,
       "event_id": "8956e9f16efb08b6d85b85283cf29ca1",
       "goalie": "Jet Greaves"
+    },
+    "3494": {
+      "at": "2026-12-29T18:14:16Z",
+      "book": null,
+      "event_id": "8c4290a778a296857e993e9afd56a4ce",
+      "goalie": "Karel Vejmelka"
     }
   },
   "shot_stats": {
