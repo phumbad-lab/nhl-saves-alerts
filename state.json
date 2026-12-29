@@ -21218,7 +21218,7 @@
       "status": "OUT"
     },
     "NJD:8482684": {
-      "alerted": false,
+      "alerted": true,
       "out_at": "2026-12-29T19:53:14Z",
       "player": {
         "first": "Luke",
