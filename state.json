@@ -209,6 +209,7 @@
       "alt": {
         "DK": 20.5
       },
+      "done": true,
       "lines": {
         "FD": 21.5
       },
@@ -936,6 +937,10 @@
       "d": "2026-12-12",
       "r": "W"
     },
+    "9bd3d6ead60b2da1986273290a6a5975|Pyotr Kochetkov": {
+      "d": "2026-12-28",
+      "r": "W"
+    },
     "9d1fd3f54c81ab258ef6e2ffb752b346|Darcy Kuemper": {
       "d": "2026-12-09",
       "r": "W"
@@ -1278,7 +1283,7 @@
     }
   },
   "corrections_checked": "2026-12-28",
-  "credits_remaining": 14734,
+  "credits_remaining": 14733,
   "events": {
     "13517b835ce722c42b965a7fad917f75": {
       "commence_time": "2026-12-30T00:10:00Z",
@@ -22654,7 +22659,11 @@
     ]
   },
   "low_credit_warned": false,
-  "night_graded": {},
+  "night_graded": {
+    "2026-12-28": [
+      "9bd3d6ead60b2da1986273290a6a5975|Pyotr Kochetkov"
+    ]
+  },
   "picks_channel": {
     "id": -1004494282683,
     "title": "TheSaveMan"
