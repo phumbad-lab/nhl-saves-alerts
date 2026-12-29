@@ -1387,7 +1387,7 @@
     }
   },
   "corrections_checked": "2026-12-29",
-  "credits_remaining": 14562,
+  "credits_remaining": 14561,
   "events": {
     "07ccd6d514e65a8a31a3dd41323b6560": {
       "commence_time": "2026-12-31T00:10:00Z",
@@ -1955,23 +1955,23 @@
     "99963cbce951c324031e7dbb76847ad9": {
       "commence_time": "2026-12-30T03:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-29T22:35:22Z",
+      "last_paid_check": "2026-12-29T22:51:28Z",
       "lines": {
         "draftkings": {
           "Lukas Dostal": {
-            "over": -110,
+            "over": -115,
             "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA400540411%232420226352_13L42133Q1-598579072Q20",
             "point": 22.5,
-            "under": -125,
+            "under": -115,
             "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA400540411%232420226353_15L42133Q1874096526Q20"
           }
         },
         "fanduel": {
           "Lukas Dostal": {
-            "over": -106,
+            "over": -104,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637548128&selectionId=74979813",
             "point": 22.5,
-            "under": -125,
+            "under": -128,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637548128&selectionId=74979814"
           }
         }
@@ -25300,7 +25300,7 @@
     ]
   },
   "skaters_DET": {
-    "fetched": "2026-12-29T22:30:26Z",
+    "fetched": "2026-12-29T22:51:28Z",
     "value": [
       8475279,
       8475753,
