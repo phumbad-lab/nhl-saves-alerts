@@ -217,6 +217,16 @@
       "start": "2026-12-30T00:10:00Z",
       "text": "Murashov (PIT) - CAR@PIT 7:10PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.637517570&selectionId=91004572\u0004o26.5\u0005"
     },
+    "8c4290a778a296857e993e9afd56a4ce|Karel Vejmelka": {
+      "alt": {},
+      "lines": {
+        "FD": 25.5
+      },
+      "mid": 813,
+      "side": "UNDER",
+      "start": "2026-12-30T02:10:00Z",
+      "text": "Vejmelka (UTA) - NJD@UTA 9:10PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.637541842&selectionId=75028425\u0004u25.5\u0005"
+    },
     "903eac20c92f817eacf35a864df3740e|Scott Wedgewood": {
       "alt": {
         "FD": 24.5
@@ -1363,7 +1373,7 @@
     }
   },
   "corrections_checked": "2026-12-29",
-  "credits_remaining": 14643,
+  "credits_remaining": 14642,
   "events": {
     "07ccd6d514e65a8a31a3dd41323b6560": {
       "commence_time": "2026-12-31T00:10:00Z",
@@ -1454,7 +1464,7 @@
     "1aeb9d5e195d1cea9881837f6ec2f450": {
       "commence_time": "2026-12-30T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-29T18:00:30Z",
+      "last_paid_check": "2026-12-29T18:16:18Z",
       "lines": {
         "draftkings": {
           "Dylan Garand": {
@@ -25872,6 +25882,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088523,
+  "tg_offset": 69088524,
   "watch": {}
 }
