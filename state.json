@@ -1387,7 +1387,7 @@
     }
   },
   "corrections_checked": "2026-12-29",
-  "credits_remaining": 14617,
+  "credits_remaining": 14616,
   "events": {
     "07ccd6d514e65a8a31a3dd41323b6560": {
       "commence_time": "2026-12-31T00:10:00Z",
@@ -2022,8 +2022,17 @@
     "99963cbce951c324031e7dbb76847ad9": {
       "commence_time": "2026-12-30T03:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-29T19:15:31Z",
+      "last_paid_check": "2026-12-29T19:31:15Z",
       "lines": {
+        "draftkings": {
+          "Lukas Dostal": {
+            "over": -115,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA400540411%232420226352_13L42133Q1-598579072Q20",
+            "point": 22.5,
+            "under": -115,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA400540411%232420226353_15L42133Q1874096526Q20"
+          }
+        },
         "fanduel": {
           "Lukas Dostal": {
             "over": -106,
@@ -23997,6 +24006,12 @@
       "book": null,
       "event_id": "8c4290a778a296857e993e9afd56a4ce",
       "goalie": "Connor Hellebuyck"
+    },
+    "3506": {
+      "at": "2026-12-29T19:31:15Z",
+      "book": "DK",
+      "event_id": "99963cbce951c324031e7dbb76847ad9",
+      "goalie": "Lukas Dostal"
     }
   },
   "shot_stats": {
