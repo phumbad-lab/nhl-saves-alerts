@@ -20707,6 +20707,23 @@
       "seen": "2026-12-18T02:36:13Z",
       "status": "OUT"
     },
+    "TBL:8477404": {
+      "alerted": false,
+      "out_at": "2026-12-29T01:35:18Z",
+      "player": {
+        "first": "Jake",
+        "gp": 119,
+        "id": 8477404,
+        "last": "Guentzel",
+        "pos": "C",
+        "role": "shooter",
+        "shots": 319,
+        "sog": 2.7,
+        "toi": 20.6
+      },
+      "seen": "2026-12-29T01:35:18Z",
+      "status": "OUT"
+    },
     "TBL:8479542": {
       "alerted": true,
       "out_at": "2026-12-28T16:12:31Z",
