@@ -201,6 +201,16 @@
       "start": "2026-12-30T00:10:00Z",
       "text": "Bussi (CAR) - CAR@PIT 7:10PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.637456102&selectionId=89960227\u0004u23.5\u0005"
     },
+    "798ea98ccb0a87fbaea66490a44c118d|Sergei Murashov": {
+      "alt": {},
+      "lines": {
+        "FD": 26.5
+      },
+      "mid": 808,
+      "side": "OVER",
+      "start": "2026-12-30T00:10:00Z",
+      "text": "Murashov (PIT) - CAR@PIT 7:10PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.637517570&selectionId=91004572\u0004o26.5\u0005"
+    },
     "903eac20c92f817eacf35a864df3740e|Scott Wedgewood": {
       "alt": {
         "FD": 24.5
@@ -25643,6 +25653,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088521,
+  "tg_offset": 69088522,
   "watch": {}
 }
