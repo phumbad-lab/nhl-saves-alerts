@@ -236,6 +236,7 @@
       "alt": {
         "DK": 22.5
       },
+      "done": true,
       "lines": {
         "FD": 22.5
       },
@@ -992,6 +993,10 @@
     },
     "acc75cbc94e4d331aecc8fbaef409406|Karel Vejmelka": {
       "d": "2026-12-02",
+      "r": "W"
+    },
+    "adacbf80f8e838205af348bb486af4ea|Michal Postava": {
+      "d": "2026-12-28",
       "r": "W"
     },
     "af8d9e2567d44dcbb4a548272d876b6b|Sebastian Cossa": {
@@ -22667,7 +22672,8 @@
   "night_graded": {
     "2026-12-28": [
       "9bd3d6ead60b2da1986273290a6a5975|Pyotr Kochetkov",
-      "48793bcb274ba526dc7fcec8f236566c|Logan Thompson"
+      "48793bcb274ba526dc7fcec8f236566c|Logan Thompson",
+      "adacbf80f8e838205af348bb486af4ea|Michal Postava"
     ]
   },
   "picks_channel": {
