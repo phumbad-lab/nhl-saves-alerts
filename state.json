@@ -1387,7 +1387,7 @@
     }
   },
   "corrections_checked": "2026-12-29",
-  "credits_remaining": 14561,
+  "credits_remaining": 14560,
   "events": {
     "07ccd6d514e65a8a31a3dd41323b6560": {
       "commence_time": "2026-12-31T00:10:00Z",
@@ -1484,23 +1484,37 @@
     "1aeb9d5e195d1cea9881837f6ec2f450": {
       "commence_time": "2026-12-30T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-29T22:39:16Z",
+      "last_paid_check": "2026-12-29T22:55:29Z",
       "lines": {
         "draftkings": {
+          "Daniil Tarasov": {
+            "over": -130,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA400515227%232420435532_13L42133Q1-1895367418Q20",
+            "point": 23.5,
+            "under": -105,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA400515227%232420435533_15L42133Q184490156Q20"
+          },
           "Dylan Garand": {
             "over": 100,
             "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA400677243%232420090152_13L42133Q1-1895367418Q20",
             "point": 23.5,
-            "under": -135,
+            "under": -130,
             "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA400677243%232420090153_15L42133Q184490156Q20"
           }
         },
         "fanduel": {
+          "Daniil Tarasov": {
+            "over": -118,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637584568&selectionId=74979849",
+            "point": 23.5,
+            "under": -112,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637584568&selectionId=74979848"
+          },
           "Dylan Garand": {
-            "over": -125,
+            "over": -128,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637514614&selectionId=96675312",
             "point": 22.5,
-            "under": -106,
+            "under": -104,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637514614&selectionId=96675313"
           }
         }
@@ -7374,7 +7388,7 @@
     ]
   },
   "gl_8478042": {
-    "fetched": "2026-12-29T12:00:33Z",
+    "fetched": "2026-12-29T22:55:29Z",
     "value": [
       "2026-10-02",
       "2026-10-04",
@@ -23944,6 +23958,12 @@
       "book": "FD",
       "event_id": "8c4290a778a296857e993e9afd56a4ce",
       "goalie": "Connor Hellebuyck"
+    },
+    "3515": {
+      "at": "2026-12-29T22:55:29Z",
+      "book": null,
+      "event_id": "1aeb9d5e195d1cea9881837f6ec2f450",
+      "goalie": "Daniil Tarasov"
     }
   },
   "shot_stats": {
