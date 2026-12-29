@@ -69,6 +69,7 @@
       "alt": {
         "FD": 22.5
       },
+      "done": true,
       "lines": {
         "DK": 21.5
       },
@@ -81,6 +82,7 @@
       "alt": {
         "DK": 24.5
       },
+      "done": true,
       "lines": {
         "FD": 24.5
       },
@@ -458,6 +460,14 @@
     "231cef77d1401706afff447bf9c025f5|Carter Hart": {
       "d": "2026-12-18",
       "r": "W"
+    },
+    "2351c7f3eb58e0c620551c74f201849a|Anton Forsberg": {
+      "d": "2026-12-28",
+      "r": "L"
+    },
+    "2351c7f3eb58e0c620551c74f201849a|Kevin Lankinen": {
+      "d": "2026-12-28",
+      "r": "L"
     },
     "255113db19ec8c1f5e1c45d16b7e2469|Justus Annunen": {
       "d": "2026-12-06",
@@ -22553,7 +22563,9 @@
     "2026-12-28": [
       "9bd3d6ead60b2da1986273290a6a5975|Pyotr Kochetkov",
       "48793bcb274ba526dc7fcec8f236566c|Logan Thompson",
-      "adacbf80f8e838205af348bb486af4ea|Michal Postava"
+      "adacbf80f8e838205af348bb486af4ea|Michal Postava",
+      "2351c7f3eb58e0c620551c74f201849a|Anton Forsberg",
+      "2351c7f3eb58e0c620551c74f201849a|Kevin Lankinen"
     ]
   },
   "picks_channel": {
