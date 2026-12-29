@@ -1363,7 +1363,7 @@
     }
   },
   "corrections_checked": "2026-12-29",
-  "credits_remaining": 14651,
+  "credits_remaining": 14650,
   "events": {
     "13517b835ce722c42b965a7fad917f75": {
       "commence_time": "2026-12-30T00:10:00Z",
@@ -2081,7 +2081,7 @@
     "cf3589e758deb68e44f918cd909db615": {
       "commence_time": "2026-12-30T01:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-29T17:40:24Z",
+      "last_paid_check": "2026-12-29T17:56:15Z",
       "lines": {
         "draftkings": {
           "Dustin Wolf": {
