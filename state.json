@@ -1387,7 +1387,7 @@
     }
   },
   "corrections_checked": "2026-12-29",
-  "credits_remaining": 14598,
+  "credits_remaining": 14597,
   "events": {
     "07ccd6d514e65a8a31a3dd41323b6560": {
       "commence_time": "2026-12-31T00:10:00Z",
@@ -1989,7 +1989,7 @@
     "99963cbce951c324031e7dbb76847ad9": {
       "commence_time": "2026-12-30T03:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-29T20:17:32Z",
+      "last_paid_check": "2026-12-29T20:33:14Z",
       "lines": {
         "draftkings": {
           "Lukas Dostal": {
