@@ -21140,10 +21140,8 @@
       "status": "OUT"
     },
     "DET:8478042": {
-      "alerted": true,
-      "out_at": "2026-12-28T17:59:26Z",
-      "pending": "OUT",
-      "pending_since": "2026-12-29T20:41:26Z",
+      "alerted": false,
+      "out_at": "2026-12-29T20:47:15Z",
       "player": {
         "first": "Viktor",
         "gp": 37,
@@ -21156,7 +21154,7 @@
         "toi": 17.8
       },
       "seen": "2026-12-26T23:59:14Z",
-      "status": "DTD"
+      "status": "OUT"
     },
     "LAK:8479998": {
       "alerted": true,
@@ -25336,7 +25334,7 @@
     ]
   },
   "skaters_DET": {
-    "fetched": "2026-12-29T14:39:29Z",
+    "fetched": "2026-12-29T20:47:15Z",
     "value": [
       8475279,
       8475753,
