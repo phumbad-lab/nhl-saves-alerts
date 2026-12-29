@@ -1363,7 +1363,7 @@
     }
   },
   "corrections_checked": "2026-12-29",
-  "credits_remaining": 14654,
+  "credits_remaining": 14651,
   "events": {
     "13517b835ce722c42b965a7fad917f75": {
       "commence_time": "2026-12-30T00:10:00Z",
@@ -1731,7 +1731,7 @@
     "53f76d19454a095c52d3b5e40e43f9e5": {
       "commence_time": "2026-12-30T02:50:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-29T17:36:16Z",
+      "last_paid_check": "2026-12-29T17:52:15Z",
       "lines": {
         "draftkings": {
           "Dan Vladar": {
@@ -1749,6 +1749,13 @@
             "point": 21.5,
             "under": 100,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637471890&selectionId=74843678"
+          },
+          "Philipp Grubauer": {
+            "over": -106,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637535029&selectionId=74802625",
+            "point": 23.5,
+            "under": -125,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637535029&selectionId=74802624"
           }
         }
       },
@@ -1850,7 +1857,7 @@
     "8956e9f16efb08b6d85b85283cf29ca1": {
       "commence_time": "2026-12-30T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-29T17:36:16Z",
+      "last_paid_check": "2026-12-29T17:52:15Z",
       "lines": {
         "draftkings": {
           "Jakub Dobes": {
@@ -1968,7 +1975,7 @@
     "9f1c73bed52bcba35c3f83212e78f3e5": {
       "commence_time": "2026-12-30T01:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-29T17:36:16Z",
+      "last_paid_check": "2026-12-29T17:52:15Z",
       "lines": {
         "draftkings": {
           "Spencer Knight": {
@@ -7744,7 +7751,7 @@
     ]
   },
   "gl_8480015": {
-    "fetched": "2026-12-29T11:18:14Z",
+    "fetched": "2026-12-29T17:52:15Z",
     "value": [
       "2026-09-30",
       "2026-10-01",
@@ -23856,6 +23863,12 @@
       "book": null,
       "event_id": "13517b835ce722c42b965a7fad917f75",
       "goalie": "Jake Oettinger"
+    },
+    "3492": {
+      "at": "2026-12-29T17:52:15Z",
+      "book": null,
+      "event_id": "53f76d19454a095c52d3b5e40e43f9e5",
+      "goalie": "Philipp Grubauer"
     }
   },
   "shot_stats": {
