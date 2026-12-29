@@ -1347,12 +1347,12 @@
     }
   },
   "corrections_checked": "2026-12-29",
-  "credits_remaining": 14687,
+  "credits_remaining": 14685,
   "events": {
     "13517b835ce722c42b965a7fad917f75": {
       "commence_time": "2026-12-30T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-29T16:22:17Z",
+      "last_paid_check": "2026-12-29T16:38:15Z",
       "lines": {
         "draftkings": {
           "Linus Ullmark": {
@@ -1988,14 +1988,30 @@
     "cf3589e758deb68e44f918cd909db615": {
       "commence_time": "2026-12-30T01:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-29T16:22:17Z",
+      "last_paid_check": "2026-12-29T16:38:15Z",
       "lines": {
+        "draftkings": {
+          "Dustin Wolf": {
+            "over": -105,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA400504662%232419213555_13L42133Q1-389637312Q20",
+            "point": 25.5,
+            "under": -130,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA400504662%232419213602_15L42133Q1458571637Q20"
+          }
+        },
         "fanduel": {
+          "Dustin Wolf": {
+            "over": -125,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637522524&selectionId=74079401",
+            "point": 24.5,
+            "under": -106,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637522524&selectionId=74079383"
+          },
           "Eric Comrie": {
-            "over": -130,
+            "over": -132,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637465467&selectionId=75304113",
             "point": 25.5,
-            "under": -102,
+            "under": 100,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637465467&selectionId=75304114"
           }
         }
@@ -23733,6 +23749,12 @@
       "book": null,
       "event_id": "7403b7533f0b37572dcc9e58e54b7bff",
       "goalie": "Dennis Hildeby"
+    },
+    "3482": {
+      "at": "2026-12-29T16:38:15Z",
+      "book": null,
+      "event_id": "cf3589e758deb68e44f918cd909db615",
+      "goalie": "Dustin Wolf"
     }
   },
   "shot_stats": {
