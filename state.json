@@ -1375,7 +1375,7 @@
     }
   },
   "corrections_checked": "2026-12-29",
-  "credits_remaining": 14635,
+  "credits_remaining": 14634,
   "events": {
     "07ccd6d514e65a8a31a3dd41323b6560": {
       "commence_time": "2026-12-31T00:10:00Z",
@@ -1612,8 +1612,17 @@
     "3082078e6a56568eb27e7a87b641c9da": {
       "commence_time": "2026-12-30T02:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-29T18:19:34Z",
+      "last_paid_check": "2026-12-29T18:35:20Z",
       "lines": {
+        "draftkings": {
+          "Scott Wedgewood": {
+            "over": -125,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA400517251%232419869074_13L42133Q1-659212771Q20",
+            "point": 21.5,
+            "under": -110,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA400517251%232419869082_15L42133Q1888607062Q20"
+          }
+        },
         "fanduel": {
           "Scott Wedgewood": {
             "over": 102,
@@ -23967,6 +23976,12 @@
       "book": "DK",
       "event_id": "8c4290a778a296857e993e9afd56a4ce",
       "goalie": "Karel Vejmelka"
+    },
+    "3499": {
+      "at": "2026-12-29T18:35:20Z",
+      "book": "DK",
+      "event_id": "3082078e6a56568eb27e7a87b641c9da",
+      "goalie": "Scott Wedgewood"
     }
   },
   "shot_stats": {
