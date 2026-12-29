@@ -1359,7 +1359,7 @@
     }
   },
   "corrections_checked": "2026-12-29",
-  "credits_remaining": 14670,
+  "credits_remaining": 14669,
   "events": {
     "13517b835ce722c42b965a7fad917f75": {
       "commence_time": "2026-12-30T00:10:00Z",
@@ -1719,7 +1719,7 @@
     "7403b7533f0b37572dcc9e58e54b7bff": {
       "commence_time": "2026-12-30T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-29T17:01:16Z",
+      "last_paid_check": "2026-12-29T17:17:14Z",
       "lines": {
         "draftkings": {
           "Dennis Hildeby": {
@@ -1746,10 +1746,10 @@
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637522377&selectionId=74486095"
           },
           "Juuse Saros": {
-            "over": -132,
+            "over": -120,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637456184&selectionId=74973972",
             "point": 25.5,
-            "under": 100,
+            "under": -110,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637456184&selectionId=74973971"
           }
         }
