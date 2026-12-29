@@ -1375,7 +1375,7 @@
     }
   },
   "corrections_checked": "2026-12-29",
-  "credits_remaining": 14629,
+  "credits_remaining": 14628,
   "events": {
     "07ccd6d514e65a8a31a3dd41323b6560": {
       "commence_time": "2026-12-31T00:10:00Z",
@@ -1612,7 +1612,7 @@
     "3082078e6a56568eb27e7a87b641c9da": {
       "commence_time": "2026-12-30T02:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-29T18:35:20Z",
+      "last_paid_check": "2026-12-29T18:50:22Z",
       "lines": {
         "draftkings": {
           "Scott Wedgewood": {
