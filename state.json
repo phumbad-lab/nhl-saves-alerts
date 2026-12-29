@@ -1345,7 +1345,7 @@
     }
   },
   "corrections_checked": "2026-12-29",
-  "credits_remaining": 14697,
+  "credits_remaining": 14696,
   "events": {
     "13517b835ce722c42b965a7fad917f75": {
       "commence_time": "2026-12-30T00:10:00Z",
@@ -1407,7 +1407,7 @@
     "1aeb9d5e195d1cea9881837f6ec2f450": {
       "commence_time": "2026-12-30T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-29T15:57:31Z",
+      "last_paid_check": "2026-12-29T16:13:14Z",
       "lines": {
         "draftkings": {
           "Dylan Garand": {
