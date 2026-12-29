@@ -1363,7 +1363,7 @@
     }
   },
   "corrections_checked": "2026-12-29",
-  "credits_remaining": 14648,
+  "credits_remaining": 14645,
   "events": {
     "13517b835ce722c42b965a7fad917f75": {
       "commence_time": "2026-12-30T00:10:00Z",
@@ -1731,7 +1731,7 @@
     "53f76d19454a095c52d3b5e40e43f9e5": {
       "commence_time": "2026-12-30T02:50:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-29T17:52:15Z",
+      "last_paid_check": "2026-12-29T18:07:16Z",
       "lines": {
         "draftkings": {
           "Dan Vladar": {
@@ -1857,14 +1857,14 @@
     "8956e9f16efb08b6d85b85283cf29ca1": {
       "commence_time": "2026-12-30T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-29T17:52:15Z",
+      "last_paid_check": "2026-12-29T18:07:16Z",
       "lines": {
         "draftkings": {
           "Jakub Dobes": {
             "over": -125,
             "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA400683704%232420113182_13L42133Q1-1895367418Q20",
             "point": 23.5,
-            "under": -110,
+            "under": -105,
             "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA400683704%232420113183_15L42133Q184490156Q20"
           }
         },
@@ -1875,6 +1875,13 @@
             "point": 23.5,
             "under": -106,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637518416&selectionId=78840902"
+          },
+          "Jet Greaves": {
+            "over": -112,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637537977&selectionId=77747671",
+            "point": 24.5,
+            "under": -118,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637537977&selectionId=77747672"
           }
         }
       },
@@ -1975,7 +1982,7 @@
     "9f1c73bed52bcba35c3f83212e78f3e5": {
       "commence_time": "2026-12-30T01:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-29T17:52:15Z",
+      "last_paid_check": "2026-12-29T18:07:16Z",
       "lines": {
         "draftkings": {
           "Spencer Knight": {
@@ -7196,7 +7203,7 @@
     "value": []
   },
   "gl_8477946": {
-    "fetched": "2026-12-29T12:00:33Z",
+    "fetched": "2026-12-29T18:07:16Z",
     "value": [
       "2026-10-06",
       "2026-10-09",
@@ -23869,6 +23876,12 @@
       "book": null,
       "event_id": "53f76d19454a095c52d3b5e40e43f9e5",
       "goalie": "Philipp Grubauer"
+    },
+    "3493": {
+      "at": "2026-12-29T18:07:16Z",
+      "book": null,
+      "event_id": "8956e9f16efb08b6d85b85283cf29ca1",
+      "goalie": "Jet Greaves"
     }
   },
   "shot_stats": {
@@ -25032,7 +25045,7 @@
     ]
   },
   "skaters_BUF": {
-    "fetched": "2026-12-29T12:06:16Z",
+    "fetched": "2026-12-29T18:07:16Z",
     "value": [
       8475722,
       8475842,
