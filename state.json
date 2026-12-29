@@ -1335,7 +1335,7 @@
     }
   },
   "corrections_checked": "2026-12-29",
-  "credits_remaining": 14708,
+  "credits_remaining": 14707,
   "events": {
     "13517b835ce722c42b965a7fad917f75": {
       "commence_time": "2026-12-30T00:10:00Z",
@@ -1385,8 +1385,19 @@
     },
     "1aeb9d5e195d1cea9881837f6ec2f450": {
       "commence_time": "2026-12-30T00:10:00Z",
-      "last_paid_check": null,
-      "lines": {},
+      "h2h_sent": true,
+      "last_paid_check": "2026-12-29T15:42:25Z",
+      "lines": {
+        "fanduel": {
+          "Dylan Garand": {
+            "over": -128,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637514614&selectionId=96675312",
+            "point": 22.5,
+            "under": -104,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637514614&selectionId=96675313"
+          }
+        }
+      },
       "matchup": "Detroit Red Wings @ New York Rangers"
     },
     "1e8d56ec5f70293f01479836b0851ced": {
@@ -14529,8 +14540,15 @@
     ]
   },
   "h2h_DET-NYR": {
-    "fetched": "2026-12-11T14:14:11Z",
+    "fetched": "2026-12-29T15:42:25Z",
     "value": [
+      [
+        "2026-12-11",
+        "NYR",
+        "DET",
+        20,
+        31
+      ],
       [
         "2026-10-02",
         "NYR",
@@ -14551,13 +14569,6 @@
         "NYR",
         42,
         19
-      ],
-      [
-        "2025-11-07",
-        "NYR",
-        "DET",
-        26,
-        33
       ]
     ]
   },
@@ -22867,7 +22878,7 @@
     ]
   },
   "roster_DET": {
-    "fetched": "2026-12-28T10:07:15Z",
+    "fetched": "2026-12-29T15:42:25Z",
     "value": [
       "John Gibson",
       "Samuel Montembeault",
@@ -22935,7 +22946,7 @@
     ]
   },
   "roster_NYR": {
-    "fetched": "2026-12-27T18:13:13Z",
+    "fetched": "2026-12-29T15:42:25Z",
     "value": [
       "Dylan Garand",
       "Joonas Korpisalo",
@@ -23594,6 +23605,12 @@
       "book": "DK",
       "event_id": "798ea98ccb0a87fbaea66490a44c118d",
       "goalie": "Brandon Bussi"
+    },
+    "3471": {
+      "at": "2026-12-29T15:42:25Z",
+      "book": null,
+      "event_id": "1aeb9d5e195d1cea9881837f6ec2f450",
+      "goalie": "Dylan Garand"
     }
   },
   "shot_stats": {
@@ -24700,7 +24717,7 @@
     "version": 5
   },
   "skaters_ANA": {
-    "fetched": "2026-12-29T15:21:15Z",
+    "fetched": "2026-12-29T15:42:25Z",
     "value": [
       8473986,
       8475798,
@@ -24839,7 +24856,7 @@
     ]
   },
   "skaters_CGY": {
-    "fetched": "2026-12-29T15:21:15Z",
+    "fetched": "2026-12-29T15:42:25Z",
     "value": [
       8474150,
       8476456,
@@ -24867,7 +24884,7 @@
     ]
   },
   "skaters_CHI": {
-    "fetched": "2026-12-29T15:21:15Z",
+    "fetched": "2026-12-29T15:42:25Z",
     "value": [
       8474013,
       8474141,
@@ -24921,7 +24938,7 @@
     ]
   },
   "skaters_DAL": {
-    "fetched": "2026-12-29T15:21:15Z",
+    "fetched": "2026-12-29T15:42:25Z",
     "value": [
       8473994,
       8474102,
@@ -25058,7 +25075,7 @@
     ]
   },
   "skaters_MTL": {
-    "fetched": "2026-12-29T15:21:15Z",
+    "fetched": "2026-12-29T15:42:25Z",
     "value": [
       8475184,
       8476479,
@@ -25148,7 +25165,7 @@
     ]
   },
   "skaters_PHI": {
-    "fetched": "2026-12-29T15:21:15Z",
+    "fetched": "2026-12-29T15:42:25Z",
     "value": [
       8476372,
       8476461,
@@ -25176,7 +25193,7 @@
     ]
   },
   "skaters_PIT": {
-    "fetched": "2026-12-29T15:21:15Z",
+    "fetched": "2026-12-29T15:42:25Z",
     "value": [
       8471215,
       8471675,
@@ -25188,7 +25205,6 @@
       8478438,
       8479398,
       8480980,
-      8481019,
       8481056,
       8481481,
       8481527,
@@ -25201,7 +25217,6 @@
       8483487,
       8483565,
       8483833,
-      8485019,
       8485351,
       8485414
     ]
@@ -25289,7 +25304,7 @@
     ]
   },
   "skaters_TBL": {
-    "fetched": "2026-12-29T15:21:15Z",
+    "fetched": "2026-12-29T15:42:25Z",
     "value": [
       8474151,
       8474590,
