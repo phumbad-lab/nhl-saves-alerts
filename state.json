@@ -20741,8 +20741,6 @@
     "DET:8478042": {
       "alerted": true,
       "out_at": "2026-12-28T17:59:26Z",
-      "pending": "DTD",
-      "pending_since": "2026-12-29T14:44:16Z",
       "player": {
         "first": "Viktor",
         "gp": 37,
@@ -20879,8 +20877,6 @@
     "TBL:8479542": {
       "alerted": true,
       "out_at": "2026-12-28T16:12:31Z",
-      "pending": "DTD",
-      "pending_since": "2026-12-29T14:44:16Z",
       "player": {
         "first": "Brandon",
         "gp": 94,
@@ -20949,8 +20945,6 @@
     "VGK:8478109": {
       "alerted": true,
       "out_at": "2026-12-28T18:58:15Z",
-      "pending": "DTD",
-      "pending_since": "2026-12-29T14:44:16Z",
       "player": {
         "first": "Victor",
         "gp": 21,
