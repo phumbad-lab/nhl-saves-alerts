@@ -1335,7 +1335,7 @@
     }
   },
   "corrections_checked": "2026-12-29",
-  "credits_remaining": 14703,
+  "credits_remaining": 14702,
   "events": {
     "13517b835ce722c42b965a7fad917f75": {
       "commence_time": "2026-12-30T00:10:00Z",
@@ -1397,8 +1397,17 @@
     "1aeb9d5e195d1cea9881837f6ec2f450": {
       "commence_time": "2026-12-30T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-29T15:42:25Z",
+      "last_paid_check": "2026-12-29T15:57:31Z",
       "lines": {
+        "draftkings": {
+          "Dylan Garand": {
+            "over": -105,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA400677243%232420090152_13L42133Q1-1895367418Q20",
+            "point": 23.5,
+            "under": -130,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA400677243%232420090153_15L42133Q184490156Q20"
+          }
+        },
         "fanduel": {
           "Dylan Garand": {
             "over": -128,
@@ -23667,6 +23676,12 @@
       "book": null,
       "event_id": "cf3589e758deb68e44f918cd909db615",
       "goalie": "Eric Comrie"
+    },
+    "3474": {
+      "at": "2026-12-29T15:57:31Z",
+      "book": "DK",
+      "event_id": "1aeb9d5e195d1cea9881837f6ec2f450",
+      "goalie": "Dylan Garand"
     }
   },
   "shot_stats": {
