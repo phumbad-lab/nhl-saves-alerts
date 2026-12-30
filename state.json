@@ -1322,7 +1322,7 @@
     }
   },
   "corrections_checked": "2026-12-30",
-  "credits_remaining": 14462,
+  "credits_remaining": 14461,
   "events": {
     "07ccd6d514e65a8a31a3dd41323b6560": {
       "commence_time": "2026-12-31T00:10:00Z",
@@ -1579,7 +1579,7 @@
     "52c5f49ae1d74d56519ccc29c09e94ce": {
       "commence_time": "2026-12-31T00:40:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-30T15:27:33Z",
+      "last_paid_check": "2026-12-30T15:43:18Z",
       "lines": {
         "draftkings": {
           "Michael DiPietro": {
