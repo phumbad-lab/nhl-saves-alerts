@@ -1334,7 +1334,7 @@
     }
   },
   "corrections_checked": "2026-12-30",
-  "credits_remaining": 14441,
+  "credits_remaining": 14440,
   "events": {
     "07ccd6d514e65a8a31a3dd41323b6560": {
       "commence_time": "2026-12-31T00:10:00Z",
@@ -1631,9 +1631,16 @@
     "52c5f49ae1d74d56519ccc29c09e94ce": {
       "commence_time": "2026-12-31T00:40:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-30T17:06:16Z",
+      "last_paid_check": "2026-12-30T17:22:32Z",
       "lines": {
         "draftkings": {
+          "Devon Levi": {
+            "over": -105,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA400680017%232421309957_13L42133Q1-1895367418Q20",
+            "point": 23.5,
+            "under": -125,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA400680017%232421309958_15L42133Q184490156Q20"
+          },
           "Michael DiPietro": {
             "over": -105,
             "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA400681787%232421080656_13L42133Q1-1895367418Q20",
@@ -1651,10 +1658,10 @@
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637734746&selectionId=74676066"
           },
           "Michael DiPietro": {
-            "over": -102,
+            "over": 100,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637686486&selectionId=103992256",
             "point": 23.5,
-            "under": -130,
+            "under": -132,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637686486&selectionId=103992255"
           }
         }
@@ -24051,6 +24058,12 @@
       "book": "DK",
       "event_id": "82accebb69088402498766087ab25628",
       "goalie": "Ilya Sorokin"
+    },
+    "3548": {
+      "at": "2026-12-30T17:22:32Z",
+      "book": "DK",
+      "event_id": "52c5f49ae1d74d56519ccc29c09e94ce",
+      "goalie": "Devon Levi"
     }
   },
   "shot_stats": {
