@@ -2094,6 +2094,12 @@
           }
         },
         "fanduel": {
+          "Anton Forsberg": {
+            "manual": true,
+            "over": null,
+            "point": 21.5,
+            "under": null
+          },
           "Sergei Bobrovsky": {
             "over": -120,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637709445&selectionId=74802629",
@@ -7836,7 +7842,7 @@
     ]
   },
   "gl_8479998": {
-    "fetched": "2026-12-30T12:00:31Z",
+    "fetched": "2026-12-30T19:08:14Z",
     "value": [
       "2026-09-30",
       "2026-10-03",
@@ -24057,6 +24063,12 @@
       "book": "DK",
       "event_id": "0b27e75fa01799a7ccb12fc471360ca3",
       "goalie": "Leevi Merilainen"
+    },
+    "3558": {
+      "at": "2026-12-30T19:08:14Z",
+      "book": null,
+      "event_id": "a0fd3f9821500a51ecf57afc386f6547",
+      "goalie": "Anton Forsberg"
     }
   },
   "shot_stats": {
@@ -26019,6 +26031,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088533,
+  "tg_offset": 69088534,
   "watch": {}
 }
