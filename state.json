@@ -1334,7 +1334,7 @@
     }
   },
   "corrections_checked": "2026-12-30",
-  "credits_remaining": 14440,
+  "credits_remaining": 14439,
   "events": {
     "07ccd6d514e65a8a31a3dd41323b6560": {
       "commence_time": "2026-12-31T00:10:00Z",
@@ -2062,7 +2062,7 @@
     "a0fd3f9821500a51ecf57afc386f6547": {
       "commence_time": "2026-12-31T03:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-30T17:10:34Z",
+      "last_paid_check": "2026-12-30T17:25:35Z",
       "lines": {
         "fanduel": {
           "Sergei Bobrovsky": {
