@@ -52,19 +52,6 @@
       "start": "2026-12-27T20:10:00Z",
       "text": "Knight (CHI) - PHI@CHI 3:10PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.637178839&selectionId=74973970\u0004o23.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA400131700%232418258619_13L42133Q1-1695742073Q20\u0004o24.5\u0005"
     },
-    "20565efdaf22f0c9642cd9ff2475a188|Dustin Wolf": {
-      "alt": {
-        "FD": 21.5
-      },
-      "done": true,
-      "lines": {
-        "DK": 21.5
-      },
-      "mid": 749,
-      "side": "OVER",
-      "start": "2026-12-27T03:00:00Z",
-      "text": "Wolf (CGY) - VAN@CGY 10:00PM\n\ud83d\udc49 in at DK \u0003https://sportsbook.draftkings.com/?outcomes=0QA399832450%232417269559_13L42133Q1-659212771Q20\u0004o21.5\u0005\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.637017506&selectionId=74079401\u0004o21.5\u0005"
-    },
     "2351c7f3eb58e0c620551c74f201849a|Anton Forsberg": {
       "alt": {
         "FD": 22.5
@@ -141,19 +128,6 @@
       "side": "OVER",
       "start": "2026-12-30T02:50:00Z",
       "text": "Vladar (PHI) - PHI@SEA 9:50PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.637471890&selectionId=74843681\u0004o21.5\u0005"
-    },
-    "5f1cdbe314b89155d9de7d41a4d30e41|Adin Hill": {
-      "alt": {
-        "FD": 22.5
-      },
-      "done": true,
-      "lines": {
-        "DK": 23.5
-      },
-      "mid": 754,
-      "side": "UNDER",
-      "start": "2026-12-27T03:00:00Z",
-      "text": "Hill (VGK) - VGK@SJS 10:00PM\n\ud83d\udc49 in at DK \u0003https://sportsbook.draftkings.com/?outcomes=0QA400163923%232417467105_15L42133Q184490156Q20\u0004u23.5\u0005\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.637045913&selectionId=74843649\u0004u22.5\u0005"
     },
     "7403b7533f0b37572dcc9e58e54b7bff|Juuse Saros": {
       "alt": {
@@ -268,19 +242,6 @@
       "side": "OVER",
       "start": "2026-12-29T00:10:00Z",
       "text": "Postava (DET) - DET@BUF 7:10PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.637343589&selectionId=104349737\u0004o22.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA400315784%232418906371_13L42133Q1-598579072Q20\u0004o22.5\u0005"
-    },
-    "cc30631327306a79d55eefb6e8533254|Anton Forsberg": {
-      "alt": {
-        "DK": 23.5
-      },
-      "done": true,
-      "lines": {
-        "FD": 23.5
-      },
-      "mid": 752,
-      "side": "OVER",
-      "start": "2026-12-27T03:00:00Z",
-      "text": "Forsberg (LAK) - UTA@LAK 10:00PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.637039395&selectionId=75038726\u0004o23.5\u0005"
     },
     "cf3589e758deb68e44f918cd909db615|Dustin Wolf": {
       "alt": {
@@ -24870,7 +24831,7 @@
     "version": 5
   },
   "skaters_ANA": {
-    "fetched": "2026-12-30T02:39:16Z",
+    "fetched": "2026-12-30T03:00:30Z",
     "value": [
       8473986,
       8475798,
