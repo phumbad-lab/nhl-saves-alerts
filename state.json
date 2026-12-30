@@ -248,6 +248,7 @@
       "alt": {
         "FD": 24.5
       },
+      "done": true,
       "lines": {
         "DK": 25.5
       },
@@ -260,6 +261,7 @@
       "alt": {
         "FD": 25.5
       },
+      "done": true,
       "lines": {
         "DK": 26.5
       },
@@ -1129,6 +1131,14 @@
     },
     "cd4d6c252dcada028532b63ea337796f|Connor Hellebuyck": {
       "d": "2026-12-12",
+      "r": "W"
+    },
+    "cf3589e758deb68e44f918cd909db615|Dustin Wolf": {
+      "d": "2026-12-29",
+      "r": "W"
+    },
+    "cf3589e758deb68e44f918cd909db615|Eric Comrie": {
+      "d": "2026-12-29",
       "r": "W"
     },
     "d2834086e817eeb75c1ea2cd312f62c5|Dan Vladar": {
@@ -22940,7 +22950,9 @@
     "2026-12-29": [
       "798ea98ccb0a87fbaea66490a44c118d|Brandon Bussi",
       "798ea98ccb0a87fbaea66490a44c118d|Sergei Murashov",
-      "7403b7533f0b37572dcc9e58e54b7bff|Juuse Saros"
+      "7403b7533f0b37572dcc9e58e54b7bff|Juuse Saros",
+      "cf3589e758deb68e44f918cd909db615|Dustin Wolf",
+      "cf3589e758deb68e44f918cd909db615|Eric Comrie"
     ]
   },
   "picks_channel": {
