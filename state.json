@@ -1334,7 +1334,7 @@
     }
   },
   "corrections_checked": "2026-12-30",
-  "credits_remaining": 14439,
+  "credits_remaining": 14437,
   "events": {
     "07ccd6d514e65a8a31a3dd41323b6560": {
       "commence_time": "2026-12-31T00:10:00Z",
@@ -1378,8 +1378,19 @@
     },
     "0b27e75fa01799a7ccb12fc471360ca3": {
       "commence_time": "2026-12-31T02:40:00Z",
-      "last_paid_check": null,
-      "lines": {},
+      "h2h_sent": true,
+      "last_paid_check": "2026-12-30T17:40:36Z",
+      "lines": {
+        "fanduel": {
+          "Leevi Merilainen": {
+            "over": -114,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637746096&selectionId=78174825",
+            "point": 22.5,
+            "under": -114,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637746096&selectionId=78174826"
+          }
+        }
+      },
       "matchup": "Seattle Kraken @ Vancouver Canucks"
     },
     "13517b835ce722c42b965a7fad917f75": {
@@ -2062,8 +2073,17 @@
     "a0fd3f9821500a51ecf57afc386f6547": {
       "commence_time": "2026-12-31T03:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-30T17:25:35Z",
+      "last_paid_check": "2026-12-30T17:40:36Z",
       "lines": {
+        "draftkings": {
+          "Sergei Bobrovsky": {
+            "over": -130,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA400728420%232421264474_13L42133Q1-54034395Q20",
+            "point": 26.5,
+            "under": -105,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA400728420%232421264475_15L42133Q11150106798Q20"
+          }
+        },
         "fanduel": {
           "Sergei Bobrovsky": {
             "over": -122,
@@ -20099,8 +20119,15 @@
     ]
   },
   "h2h_SEA-VAN": {
-    "fetched": "2026-11-19T17:47:11Z",
+    "fetched": "2026-12-30T17:40:36Z",
     "value": [
+      [
+        "2026-11-19",
+        "VAN",
+        "SEA",
+        23,
+        44
+      ],
       [
         "2026-03-14",
         "SEA",
@@ -20121,13 +20148,6 @@
         "VAN",
         28,
         24
-      ],
-      [
-        "2025-12-29",
-        "VAN",
-        "SEA",
-        24,
-        39
       ]
     ]
   },
@@ -23452,7 +23472,7 @@
     ]
   },
   "roster_SEA": {
-    "fetched": "2026-12-29T11:18:14Z",
+    "fetched": "2026-12-30T17:40:36Z",
     "value": [
       "Joey Daccord",
       "Philipp Grubauer"
@@ -23495,7 +23515,7 @@
     ]
   },
   "roster_VAN": {
-    "fetched": "2026-12-28T17:27:12Z",
+    "fetched": "2026-12-30T17:40:36Z",
     "value": [
       "Thatcher Demko",
       "Kevin Lankinen",
@@ -23525,18 +23545,6 @@
     ]
   },
   "sent": {
-    "3373": {
-      "at": "2026-12-27T17:39:15Z",
-      "book": null,
-      "event_id": "1e8d56ec5f70293f01479836b0851ced",
-      "goalie": "Dan Vladar"
-    },
-    "3374": {
-      "at": "2026-12-27T17:39:15Z",
-      "book": "FD",
-      "event_id": "1e8d56ec5f70293f01479836b0851ced",
-      "goalie": "Spencer Knight"
-    },
     "3375": {
       "at": "2026-12-27T17:47:18Z",
       "book": "DK",
@@ -24058,6 +24066,18 @@
       "book": "DK",
       "event_id": "52c5f49ae1d74d56519ccc29c09e94ce",
       "goalie": "Devon Levi"
+    },
+    "3549": {
+      "at": "2026-12-30T17:40:36Z",
+      "book": null,
+      "event_id": "0b27e75fa01799a7ccb12fc471360ca3",
+      "goalie": "Leevi Merilainen"
+    },
+    "3550": {
+      "at": "2026-12-30T17:40:36Z",
+      "book": "DK",
+      "event_id": "a0fd3f9821500a51ecf57afc386f6547",
+      "goalie": "Sergei Bobrovsky"
     }
   },
   "shot_stats": {
@@ -25192,7 +25212,7 @@
     ]
   },
   "skaters_BOS": {
-    "fetched": "2026-12-30T17:19:15Z",
+    "fetched": "2026-12-30T17:40:36Z",
     "value": [
       8476374,
       8476854,
@@ -25221,7 +25241,7 @@
     ]
   },
   "skaters_BUF": {
-    "fetched": "2026-12-30T17:19:15Z",
+    "fetched": "2026-12-30T17:40:36Z",
     "value": [
       8475722,
       8475842,
@@ -25468,7 +25488,7 @@
     ]
   },
   "skaters_LAK": {
-    "fetched": "2026-12-30T17:19:15Z",
+    "fetched": "2026-12-30T17:40:36Z",
     "value": [
       8470621,
       8474563,
@@ -25578,7 +25598,7 @@
     ]
   },
   "skaters_NYI": {
-    "fetched": "2026-12-30T17:19:15Z",
+    "fetched": "2026-12-30T17:40:36Z",
     "value": [
       8475151,
       8475170,
@@ -25870,7 +25890,7 @@
     ]
   },
   "skaters_VAN": {
-    "fetched": "2026-12-30T17:19:15Z",
+    "fetched": "2026-12-30T17:40:36Z",
     "value": [
       8474568,
       8475848,
