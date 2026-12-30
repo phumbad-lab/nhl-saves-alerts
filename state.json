@@ -1322,7 +1322,7 @@
     }
   },
   "corrections_checked": "2026-12-29",
-  "credits_remaining": 14488,
+  "credits_remaining": 14487,
   "events": {
     "07ccd6d514e65a8a31a3dd41323b6560": {
       "commence_time": "2026-12-31T00:10:00Z",
@@ -1578,8 +1578,19 @@
     },
     "52c5f49ae1d74d56519ccc29c09e94ce": {
       "commence_time": "2026-12-31T00:40:00Z",
-      "last_paid_check": null,
-      "lines": {},
+      "h2h_sent": true,
+      "last_paid_check": "2026-12-30T11:09:15Z",
+      "lines": {
+        "fanduel": {
+          "Michael DiPietro": {
+            "over": -102,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637686486&selectionId=103992256",
+            "point": 23.5,
+            "under": -130,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637686486&selectionId=103992255"
+          }
+        }
+      },
       "matchup": "Edmonton Oilers @ Boston Bruins"
     },
     "53f76d19454a095c52d3b5e40e43f9e5": {
@@ -6902,7 +6913,7 @@
     ]
   },
   "gl_8476854": {
-    "fetched": "2026-12-27T10:39:15Z",
+    "fetched": "2026-12-30T11:09:15Z",
     "value": [
       "2026-09-29",
       "2026-10-02",
@@ -9227,6 +9238,39 @@
         "DET",
         38,
         32
+      ]
+    ]
+  },
+  "h2h_BOS-EDM": {
+    "fetched": "2026-12-30T11:09:15Z",
+    "value": [
+      [
+        "2025-12-31",
+        "BOS",
+        "EDM",
+        29,
+        36
+      ],
+      [
+        "2025-12-18",
+        "EDM",
+        "BOS",
+        25,
+        26
+      ],
+      [
+        "2025-01-07",
+        "EDM",
+        "BOS",
+        39,
+        26
+      ],
+      [
+        "2024-12-19",
+        "BOS",
+        "EDM",
+        26,
+        26
       ]
     ]
   },
@@ -23115,11 +23159,10 @@
     ]
   },
   "roster_BOS": {
-    "fetched": "2026-12-27T10:39:15Z",
+    "fetched": "2026-12-30T11:09:15Z",
     "value": [
       "Michael DiPietro",
-      "Jeremy Swayman",
-      "Simon Zajicek"
+      "Jeremy Swayman"
     ]
   },
   "roster_BUF": {
@@ -23184,7 +23227,7 @@
     ]
   },
   "roster_EDM": {
-    "fetched": "2026-12-28T10:19:15Z",
+    "fetched": "2026-12-30T11:09:15Z",
     "value": [
       "Frederik Andersen",
       "Tristan Jarry",
@@ -23877,6 +23920,12 @@
       "book": null,
       "event_id": "82accebb69088402498766087ab25628",
       "goalie": "Logan Thompson"
+    },
+    "3532": {
+      "at": "2026-12-30T11:09:15Z",
+      "book": null,
+      "event_id": "52c5f49ae1d74d56519ccc29c09e94ce",
+      "goalie": "Michael DiPietro"
     }
   },
   "shot_stats": {
@@ -25011,7 +25060,7 @@
     ]
   },
   "skaters_BOS": {
-    "fetched": "2026-12-30T10:49:14Z",
+    "fetched": "2026-12-30T11:09:15Z",
     "value": [
       8476374,
       8476854,
@@ -25040,7 +25089,7 @@
     ]
   },
   "skaters_BUF": {
-    "fetched": "2026-12-30T10:49:14Z",
+    "fetched": "2026-12-30T11:09:15Z",
     "value": [
       8475722,
       8475842,
@@ -25287,7 +25336,7 @@
     ]
   },
   "skaters_LAK": {
-    "fetched": "2026-12-30T10:49:14Z",
+    "fetched": "2026-12-30T11:09:15Z",
     "value": [
       8470621,
       8474563,
@@ -25397,7 +25446,7 @@
     ]
   },
   "skaters_NYI": {
-    "fetched": "2026-12-30T10:49:14Z",
+    "fetched": "2026-12-30T11:09:15Z",
     "value": [
       8475151,
       8475170,
@@ -25689,7 +25738,7 @@
     ]
   },
   "skaters_VAN": {
-    "fetched": "2026-12-30T10:49:14Z",
+    "fetched": "2026-12-30T11:09:15Z",
     "value": [
       8474568,
       8475848,
