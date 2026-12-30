@@ -1309,7 +1309,7 @@
     }
   },
   "corrections_checked": "2026-12-29",
-  "credits_remaining": 14527,
+  "credits_remaining": 14526,
   "events": {
     "07ccd6d514e65a8a31a3dd41323b6560": {
       "commence_time": "2026-12-31T00:10:00Z",
@@ -1877,7 +1877,7 @@
     "9f1c73bed52bcba35c3f83212e78f3e5": {
       "commence_time": "2026-12-30T01:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-30T00:05:37Z",
+      "last_paid_check": "2026-12-30T00:21:32Z",
       "lines": {
         "draftkings": {
           "Spencer Knight": {
@@ -25226,7 +25226,7 @@
     ]
   },
   "skaters_NJD": {
-    "fetched": "2026-12-30T00:00:33Z",
+    "fetched": "2026-12-30T00:21:32Z",
     "value": [
       8475455,
       8476462,
