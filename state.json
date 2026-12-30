@@ -121,6 +121,7 @@
       "alt": {
         "DK": 23.5
       },
+      "done": true,
       "lines": {
         "FD": 24.5
       },
@@ -854,6 +855,10 @@
     },
     "8261a14ac1f636f0b382af43b97ef915|Spencer Knight": {
       "d": "2026-11-17",
+      "r": "W"
+    },
+    "82accebb69088402498766087ab25628|Logan Thompson": {
+      "d": "2026-12-30",
       "r": "W"
     },
     "84d6f3a55d9aac25cd001f3d94aab44b|Samuel Ersson": {
@@ -23306,7 +23311,11 @@
     ]
   },
   "low_credit_warned": false,
-  "night_graded": {},
+  "night_graded": {
+    "2026-12-30": [
+      "82accebb69088402498766087ab25628|Logan Thompson"
+    ]
+  },
   "picks_channel": {
     "id": -1004494282683,
     "title": "TheSaveMan"
