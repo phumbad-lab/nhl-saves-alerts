@@ -172,6 +172,7 @@
       "alt": {
         "DK": 25.5
       },
+      "done": true,
       "lines": {
         "FD": 25.5
       },
@@ -903,6 +904,10 @@
     },
     "8b83d890c678327027f602ee80fe58cb|Logan Thompson": {
       "d": "2026-11-12",
+      "r": "W"
+    },
+    "8c4290a778a296857e993e9afd56a4ce|Karel Vejmelka": {
+      "d": "2026-12-29",
       "r": "W"
     },
     "8c681e403be2a64a5d683474c05c3487|Yaroslav Askarov": {
@@ -22952,7 +22957,8 @@
       "798ea98ccb0a87fbaea66490a44c118d|Sergei Murashov",
       "7403b7533f0b37572dcc9e58e54b7bff|Juuse Saros",
       "cf3589e758deb68e44f918cd909db615|Dustin Wolf",
-      "cf3589e758deb68e44f918cd909db615|Eric Comrie"
+      "cf3589e758deb68e44f918cd909db615|Eric Comrie",
+      "8c4290a778a296857e993e9afd56a4ce|Karel Vejmelka"
     ]
   },
   "picks_channel": {
