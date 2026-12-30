@@ -21100,6 +21100,23 @@
       "seen": "2026-12-05T00:14:12Z",
       "status": "OUT"
     },
+    "BUF:8482097": {
+      "alerted": false,
+      "out_at": "2026-12-30T17:12:13Z",
+      "player": {
+        "first": "Jack",
+        "gp": 121,
+        "id": 8482097,
+        "last": "Quinn",
+        "pos": "R",
+        "role": "shooter",
+        "shots": 301,
+        "sog": 2.5,
+        "toi": 16.7
+      },
+      "seen": "2026-12-30T17:12:13Z",
+      "status": "OUT"
+    },
     "CGY:8480860": {
       "alerted": true,
       "out_at": "2026-11-08T15:56:10Z",
