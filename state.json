@@ -21101,7 +21101,7 @@
       "status": "OUT"
     },
     "BUF:8482097": {
-      "alerted": false,
+      "alerted": true,
       "out_at": "2026-12-30T17:12:13Z",
       "player": {
         "first": "Jack",
@@ -23518,30 +23518,6 @@
     ]
   },
   "sent": {
-    "3367": {
-      "at": "2026-12-27T17:16:19Z",
-      "book": "DK",
-      "event_id": "33001d208175dc426f1199592aa64173",
-      "goalie": "Cam Talbot"
-    },
-    "3368": {
-      "at": "2026-12-27T17:16:19Z",
-      "book": "DK",
-      "event_id": "183d00f3b95fd677662f3e82848834a2",
-      "goalie": "Jake Allen"
-    },
-    "3369": {
-      "at": "2026-12-27T17:16:19Z",
-      "book": "DK",
-      "event_id": "183d00f3b95fd677662f3e82848834a2",
-      "goalie": "Jeremy Swayman"
-    },
-    "3370": {
-      "at": "2026-12-27T17:16:19Z",
-      "book": "DK",
-      "event_id": "bb2c0783274699f4f7bed41279165089",
-      "goalie": "Jacob Fowler"
-    },
     "3371": {
       "at": "2026-12-27T17:20:20Z",
       "book": "FD",
