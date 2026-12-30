@@ -212,6 +212,7 @@
       "alt": {
         "FD": 26.5
       },
+      "done": true,
       "lines": {
         "DK": 27.5
       },
@@ -954,6 +955,10 @@
     "9600ca13a787cb4772bf21e6e61bdf07|John Gibson": {
       "d": "2026-11-10",
       "r": "W"
+    },
+    "99963cbce951c324031e7dbb76847ad9|Anthony Stolarz": {
+      "d": "2026-12-29",
+      "r": "L"
     },
     "9b364c91baaa73e1c8f6e30294dcaf0e|Devon Levi": {
       "d": "2026-12-12",
@@ -22964,7 +22969,8 @@
       "cf3589e758deb68e44f918cd909db615|Dustin Wolf",
       "cf3589e758deb68e44f918cd909db615|Eric Comrie",
       "8c4290a778a296857e993e9afd56a4ce|Karel Vejmelka",
-      "53f76d19454a095c52d3b5e40e43f9e5|Dan Vladar"
+      "53f76d19454a095c52d3b5e40e43f9e5|Dan Vladar",
+      "99963cbce951c324031e7dbb76847ad9|Anthony Stolarz"
     ]
   },
   "picks_channel": {
