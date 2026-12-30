@@ -21127,8 +21127,6 @@
     "VGK:8478109": {
       "alerted": true,
       "out_at": "2026-12-28T18:58:15Z",
-      "pending": "OUT",
-      "pending_since": "2026-12-30T00:40:23Z",
       "player": {
         "first": "Victor",
         "gp": 21,
@@ -25249,7 +25247,7 @@
     ]
   },
   "skaters_NJD": {
-    "fetched": "2026-12-30T00:21:32Z",
+    "fetched": "2026-12-30T00:42:17Z",
     "value": [
       8475455,
       8476462,
