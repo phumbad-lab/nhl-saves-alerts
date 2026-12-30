@@ -21126,6 +21126,7 @@
     },
     "VGK:8478109": {
       "alerted": true,
+      "missing_since": "2026-12-30T00:43:30Z",
       "out_at": "2026-12-28T18:58:15Z",
       "player": {
         "first": "Victor",
