@@ -21159,8 +21159,6 @@
     "CHI:8474141": {
       "alerted": true,
       "out_at": "2026-12-29T17:32:30Z",
-      "pending": "DTD",
-      "pending_since": "2026-12-30T21:48:15Z",
       "player": {
         "first": "Patrick",
         "gp": 23,
@@ -21173,7 +21171,7 @@
         "toi": 18.0
       },
       "seen": "2026-12-28T17:59:26Z",
-      "status": "OUT"
+      "status": "DTD"
     },
     "CHI:8481524": {
       "alerted": true,
@@ -21297,8 +21295,6 @@
     "NJD:8482684": {
       "alerted": true,
       "out_at": "2026-12-29T19:53:14Z",
-      "pending": "DTD",
-      "pending_since": "2026-12-30T21:48:15Z",
       "player": {
         "first": "Luke",
         "gp": 108,
@@ -21311,7 +21307,7 @@
         "toi": 23.6
       },
       "seen": "2026-12-29T19:53:14Z",
-      "status": "OUT"
+      "status": "DTD"
     },
     "NYI:8475151": {
       "alerted": true,
