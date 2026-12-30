@@ -1309,7 +1309,7 @@
     }
   },
   "corrections_checked": "2026-12-29",
-  "credits_remaining": 14522,
+  "credits_remaining": 14521,
   "events": {
     "07ccd6d514e65a8a31a3dd41323b6560": {
       "commence_time": "2026-12-31T00:10:00Z",
@@ -1877,18 +1877,32 @@
     "9f1c73bed52bcba35c3f83212e78f3e5": {
       "commence_time": "2026-12-30T01:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-30T00:25:18Z",
+      "last_paid_check": "2026-12-30T00:40:23Z",
       "lines": {
         "draftkings": {
+          "Adin Hill": {
+            "over": -110,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA400502956%232419842414_13L42133Q1-659212771Q20",
+            "point": 21.5,
+            "under": -125,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA400502956%232419842415_15L42133Q1888607062Q20"
+          },
           "Spencer Knight": {
-            "over": -120,
+            "over": -125,
             "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA400503471%232420153095_13L42133Q1-1695742073Q20",
             "point": 24.5,
-            "under": -115,
+            "under": -110,
             "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA400503471%232420153096_15L42133Q1731448625Q20"
           }
         },
         "fanduel": {
+          "Adin Hill": {
+            "over": -118,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637600325&selectionId=74843647",
+            "point": 21.5,
+            "under": -112,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637600325&selectionId=74843649"
+          },
           "Spencer Knight": {
             "over": -110,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637526093&selectionId=74973970",
@@ -6588,7 +6602,7 @@
     ]
   },
   "gl_8474141": {
-    "fetched": "2026-12-20T12:00:28Z",
+    "fetched": "2026-12-30T00:40:23Z",
     "value": [
       "2026-09-29",
       "2026-10-01",
@@ -6611,7 +6625,8 @@
       "2026-11-19",
       "2026-11-21",
       "2026-11-22",
-      "2026-11-25"
+      "2026-11-25",
+      "2026-12-27"
     ]
   },
   "gl_8474150": {
@@ -7891,7 +7906,7 @@
     ]
   },
   "gl_8481524": {
-    "fetched": "2026-12-29T12:00:33Z",
+    "fetched": "2026-12-30T00:40:23Z",
     "value": [
       "2026-09-29",
       "2026-10-01",
@@ -8050,7 +8065,7 @@
     ]
   },
   "gl_8484144": {
-    "fetched": "2026-12-29T12:00:33Z",
+    "fetched": "2026-12-30T00:40:23Z",
     "value": [
       "2026-10-13",
       "2026-10-15",
@@ -21112,6 +21127,8 @@
     "VGK:8478109": {
       "alerted": true,
       "out_at": "2026-12-28T18:58:15Z",
+      "pending": "OUT",
+      "pending_since": "2026-12-30T00:40:23Z",
       "player": {
         "first": "Victor",
         "gp": 21,
@@ -23733,6 +23750,12 @@
       "book": null,
       "event_id": "1aeb9d5e195d1cea9881837f6ec2f450",
       "goalie": "Daniil Tarasov"
+    },
+    "3517": {
+      "at": "2026-12-30T00:40:23Z",
+      "book": null,
+      "event_id": "9f1c73bed52bcba35c3f83212e78f3e5",
+      "goalie": "Adin Hill"
     }
   },
   "shot_stats": {
