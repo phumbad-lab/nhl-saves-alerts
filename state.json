@@ -21159,6 +21159,8 @@
     "CHI:8474141": {
       "alerted": true,
       "out_at": "2026-12-29T17:32:30Z",
+      "pending": "DTD",
+      "pending_since": "2026-12-30T21:48:15Z",
       "player": {
         "first": "Patrick",
         "gp": 23,
@@ -21295,6 +21297,8 @@
     "NJD:8482684": {
       "alerted": true,
       "out_at": "2026-12-29T19:53:14Z",
+      "pending": "DTD",
+      "pending_since": "2026-12-30T21:48:15Z",
       "player": {
         "first": "Luke",
         "gp": 108,
@@ -21482,6 +21486,23 @@
       },
       "seen": "2026-12-01T23:37:10Z",
       "status": "OUT"
+    },
+    "VGK:8478109": {
+      "alerted": false,
+      "out_at": null,
+      "player": {
+        "first": "Victor",
+        "gp": 21,
+        "id": 8478109,
+        "last": "Olofsson",
+        "pos": "L",
+        "role": "shooter",
+        "shots": 47,
+        "sog": 2.2,
+        "toi": 15.8
+      },
+      "seen": "2026-12-30T21:48:15Z",
+      "status": "DTD"
     }
   },
   "injury_teams": [
