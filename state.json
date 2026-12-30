@@ -169,6 +169,18 @@
       "start": "2026-12-30T00:10:00Z",
       "text": "Murashov (PIT) - CAR@PIT 7:10PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.637517570&selectionId=91004572\u0004o26.5\u0005"
     },
+    "82accebb69088402498766087ab25628|Logan Thompson": {
+      "alt": {
+        "DK": 23.5
+      },
+      "lines": {
+        "FD": 24.5
+      },
+      "mid": 828,
+      "side": "UNDER",
+      "start": "2026-12-30T21:10:00Z",
+      "text": "Thompson (WSH) - WSH@NYI 4:10PM\n\ud83d\udc49 in at FD u24.5\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA400679461%232421083654_15L42133Q184490156Q20\u0004u23.5\u0005"
+    },
     "8c4290a778a296857e993e9afd56a4ce|Karel Vejmelka": {
       "alt": {
         "DK": 25.5
@@ -1322,12 +1334,12 @@
     }
   },
   "corrections_checked": "2026-12-30",
-  "credits_remaining": 14450,
+  "credits_remaining": 14447,
   "events": {
     "07ccd6d514e65a8a31a3dd41323b6560": {
       "commence_time": "2026-12-31T00:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-30T16:20:20Z",
+      "last_paid_check": "2026-12-30T16:36:15Z",
       "lines": {
         "draftkings": {
           "Jacob Markstrom": {
@@ -1345,6 +1357,13 @@
             "point": 22.5,
             "under": -102,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637726625&selectionId=74591081"
+          },
+          "Ukko-Pekka Luukkonen": {
+            "over": -130,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637733966&selectionId=77455874",
+            "point": 24.5,
+            "under": -102,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637733966&selectionId=77455873"
           }
         }
       },
@@ -1605,7 +1624,7 @@
     "52c5f49ae1d74d56519ccc29c09e94ce": {
       "commence_time": "2026-12-31T00:40:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-30T16:20:20Z",
+      "last_paid_check": "2026-12-30T16:36:15Z",
       "lines": {
         "draftkings": {
           "Michael DiPietro": {
@@ -1770,7 +1789,7 @@
     "82accebb69088402498766087ab25628": {
       "commence_time": "2026-12-30T21:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-30T16:20:20Z",
+      "last_paid_check": "2026-12-30T16:36:15Z",
       "lines": {
         "draftkings": {
           "Logan Thompson": {
@@ -24006,6 +24025,12 @@
       "book": null,
       "event_id": "07ccd6d514e65a8a31a3dd41323b6560",
       "goalie": "Jacob Markstrom"
+    },
+    "3543": {
+      "at": "2026-12-30T16:36:15Z",
+      "book": null,
+      "event_id": "07ccd6d514e65a8a31a3dd41323b6560",
+      "goalie": "Ukko-Pekka Luukkonen"
     }
   },
   "shot_stats": {
@@ -25968,6 +25993,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088530,
+  "tg_offset": 69088531,
   "watch": {}
 }
