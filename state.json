@@ -133,6 +133,7 @@
       "alt": {
         "DK": 26.5
       },
+      "done": true,
       "lines": {
         "FD": 27.5
       },
@@ -788,6 +789,10 @@
     },
     "73f5b6d09294aee7eca8a4fa6e6d4edf|Logan Thompson": {
       "d": "2026-12-01",
+      "r": "W"
+    },
+    "7403b7533f0b37572dcc9e58e54b7bff|Juuse Saros": {
+      "d": "2026-12-29",
       "r": "W"
     },
     "7420ee046067516712007d7236f11e93|Juuse Saros": {
@@ -22934,7 +22939,8 @@
   "night_graded": {
     "2026-12-29": [
       "798ea98ccb0a87fbaea66490a44c118d|Brandon Bussi",
-      "798ea98ccb0a87fbaea66490a44c118d|Sergei Murashov"
+      "798ea98ccb0a87fbaea66490a44c118d|Sergei Murashov",
+      "7403b7533f0b37572dcc9e58e54b7bff|Juuse Saros"
     ]
   },
   "picks_channel": {
