@@ -274,7 +274,7 @@
       "text": "Comrie (SJS) - SJS@CGY 8:10PM\n\ud83d\udc49 in at DK \u0003https://sportsbook.draftkings.com/?outcomes=0QA400504534%232419851468_15L42133Q11150106798Q20\u0004u26.5\u0005\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.637465467&selectionId=75304114\u0004u25.5\u0005"
     }
   },
-  "channel_recap_sent": "2026-12-29",
+  "channel_recap_sent": "2026-12-30",
   "channel_record": {
     "026d37181dd4ace0df7565d9b208ce7e|Dustin Wolf": {
       "d": "2026-10-30",
@@ -1321,7 +1321,7 @@
       "r": "W"
     }
   },
-  "corrections_checked": "2026-12-29",
+  "corrections_checked": "2026-12-30",
   "credits_remaining": 14484,
   "events": {
     "07ccd6d514e65a8a31a3dd41323b6560": {
@@ -7473,7 +7473,7 @@
     ]
   },
   "gl_8478498": {
-    "fetched": "2026-12-28T20:02:16Z",
+    "fetched": "2026-12-30T12:00:31Z",
     "value": [
       "2026-09-29",
       "2026-10-01",
@@ -7684,7 +7684,7 @@
     ]
   },
   "gl_8479998": {
-    "fetched": "2026-12-28T20:02:16Z",
+    "fetched": "2026-12-30T12:00:31Z",
     "value": [
       "2026-09-30",
       "2026-10-03",
@@ -7858,7 +7858,7 @@
     ]
   },
   "gl_8480078": {
-    "fetched": "2026-12-28T20:02:16Z",
+    "fetched": "2026-12-30T12:00:31Z",
     "value": [
       "2026-10-15",
       "2026-10-17",
@@ -7907,7 +7907,7 @@
     ]
   },
   "gl_8480807": {
-    "fetched": "2026-12-28T17:57:26Z",
+    "fetched": "2026-12-30T12:00:31Z",
     "value": [
       "2026-10-01",
       "2026-10-03",
@@ -8271,7 +8271,7 @@
     ]
   },
   "gl_8484798": {
-    "fetched": "2026-12-28T20:02:16Z",
+    "fetched": "2026-12-30T12:00:31Z",
     "value": [
       "2026-09-29",
       "2026-10-01",
@@ -21342,7 +21342,7 @@
     "WPG",
     "WSH"
   ],
-  "injury_update_sent": "2026-12-29",
+  "injury_update_sent": "2026-12-30",
   "keys_ANA": {
     "fetched": "2026-12-30T01:03:15Z",
     "value": [
@@ -23143,18 +23143,7 @@
     ]
   },
   "low_credit_warned": false,
-  "night_graded": {
-    "2026-12-29": [
-      "798ea98ccb0a87fbaea66490a44c118d|Brandon Bussi",
-      "798ea98ccb0a87fbaea66490a44c118d|Sergei Murashov",
-      "7403b7533f0b37572dcc9e58e54b7bff|Juuse Saros",
-      "cf3589e758deb68e44f918cd909db615|Dustin Wolf",
-      "cf3589e758deb68e44f918cd909db615|Eric Comrie",
-      "8c4290a778a296857e993e9afd56a4ce|Karel Vejmelka",
-      "53f76d19454a095c52d3b5e40e43f9e5|Dan Vladar",
-      "99963cbce951c324031e7dbb76847ad9|Anthony Stolarz"
-    ]
-  },
+  "night_graded": {},
   "picks_channel": {
     "id": -1004494282683,
     "title": "TheSaveMan"
