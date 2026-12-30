@@ -229,6 +229,16 @@
       "start": "2026-12-28T01:10:00Z",
       "text": "Husso (ANA) - COL@ANA 8:10PM\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA400135259%232417281324_15L42133Q11150106798Q20\u0004u26.5\u0005"
     },
+    "99963cbce951c324031e7dbb76847ad9|Anthony Stolarz": {
+      "alt": {},
+      "lines": {
+        "DK": 27.5
+      },
+      "mid": 816,
+      "side": "UNDER",
+      "start": "2026-12-30T03:10:00Z",
+      "text": "Stolarz (TOR) - TOR@ANA 10:10PM\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA400518544%232419835787_15L42133Q1-941301704Q20\u0004u27.5\u0005"
+    },
     "9bd3d6ead60b2da1986273290a6a5975|Pyotr Kochetkov": {
       "alt": {
         "DK": 20.5
@@ -25690,6 +25700,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088528,
+  "tg_offset": 69088529,
   "watch": {}
 }
