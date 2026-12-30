@@ -171,6 +171,7 @@
       "alt": {
         "DK": 23.5
       },
+      "done": true,
       "lines": {
         "FD": 23.5
       },
@@ -183,6 +184,7 @@
       "alt": {
         "DK": 27.5
       },
+      "done": true,
       "lines": {
         "FD": 26.5
       },
@@ -857,6 +859,14 @@
       "d": "2026-11-11",
       "r": "W"
     },
+    "798ea98ccb0a87fbaea66490a44c118d|Brandon Bussi": {
+      "d": "2026-12-29",
+      "r": "W"
+    },
+    "798ea98ccb0a87fbaea66490a44c118d|Sergei Murashov": {
+      "d": "2026-12-29",
+      "r": "L"
+    },
     "7ba233f382e63016355e276684b26426|Yaroslav Askarov": {
       "d": "2026-12-14",
       "r": "W"
@@ -1319,7 +1329,7 @@
     }
   },
   "corrections_checked": "2026-12-29",
-  "credits_remaining": 14501,
+  "credits_remaining": 14500,
   "events": {
     "07ccd6d514e65a8a31a3dd41323b6560": {
       "commence_time": "2026-12-31T00:10:00Z",
@@ -1795,7 +1805,7 @@
     "99963cbce951c324031e7dbb76847ad9": {
       "commence_time": "2026-12-30T03:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-30T02:25:17Z",
+      "last_paid_check": "2026-12-30T02:40:23Z",
       "lines": {
         "draftkings": {
           "Anthony Stolarz": {
@@ -22951,7 +22961,12 @@
     ]
   },
   "low_credit_warned": false,
-  "night_graded": {},
+  "night_graded": {
+    "2026-12-29": [
+      "798ea98ccb0a87fbaea66490a44c118d|Brandon Bussi",
+      "798ea98ccb0a87fbaea66490a44c118d|Sergei Murashov"
+    ]
+  },
   "picks_channel": {
     "id": -1004494282683,
     "title": "TheSaveMan"
