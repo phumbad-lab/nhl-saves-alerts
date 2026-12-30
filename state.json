@@ -21379,6 +21379,7 @@
     },
     "TBL:8476453": {
       "alerted": false,
+      "missing_since": "2026-12-30T21:14:16Z",
       "out_at": "2026-12-30T21:13:15Z",
       "player": {
         "first": "Nikita",
