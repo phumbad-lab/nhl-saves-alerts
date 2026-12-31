@@ -156,6 +156,18 @@
       "start": "2026-12-31T03:10:00Z",
       "text": "Forsberg (LAK) - TOR@LAK 10:10PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.637761134&selectionId=75038726\u0004o21.5\u0005"
     },
+    "a2c4b2d6dca9176a28784f7708b9082d|Casey DeSmith": {
+      "alt": {
+        "DK": 20.5
+      },
+      "lines": {
+        "FD": 19.5
+      },
+      "mid": 839,
+      "side": "OVER",
+      "start": "2027-01-01T02:10:00Z",
+      "text": "DeSmith (DAL) - NYR@DAL 9:10PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.637918388&selectionId=69574675\u0004o19.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA400946628%232421543554_13L42133Q1-1959470774Q20\u0004o20.5\u0005"
+    },
     "adacbf80f8e838205af348bb486af4ea|Michal Postava": {
       "alt": {
         "DK": 22.5
@@ -25301,7 +25313,7 @@
     ]
   },
   "skaters_BUF": {
-    "fetched": "2026-12-31T11:50:22Z",
+    "fetched": "2026-12-31T17:51:21Z",
     "value": [
       8475722,
       8475842,
@@ -26099,6 +26111,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088541,
+  "tg_offset": 69088542,
   "watch": {}
 }
