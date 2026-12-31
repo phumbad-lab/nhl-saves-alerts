@@ -23053,7 +23053,8 @@
   "night_graded": {
     "2026-12-30": [
       "82accebb69088402498766087ab25628|Logan Thompson",
-      "a0fd3f9821500a51ecf57afc386f6547|Anton Forsberg"
+      "a0fd3f9821500a51ecf57afc386f6547|Anton Forsberg",
+      "07ccd6d514e65a8a31a3dd41323b6560|Ukko-Pekka Luukkonen"
     ]
   },
   "picks_channel": {
@@ -25755,6 +25756,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088536,
+  "tg_offset": 69088537,
   "watch": {}
 }
