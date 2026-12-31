@@ -1300,7 +1300,7 @@
     }
   },
   "corrections_checked": "2026-12-31",
-  "credits_remaining": 14358,
+  "credits_remaining": 14357,
   "events": {
     "07ccd6d514e65a8a31a3dd41323b6560": {
       "commence_time": "2026-12-31T00:10:00Z",
@@ -2112,7 +2112,7 @@
     "beeb3b029b1b138857f81fde05503439": {
       "commence_time": "2027-01-01T01:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-31T17:46:11Z",
+      "last_paid_check": "2026-12-31T18:01:11Z",
       "lines": {
         "draftkings": {
           "Stuart Skinner": {
@@ -2125,10 +2125,10 @@
         },
         "fanduel": {
           "Dustin Wolf": {
-            "over": -118,
+            "over": -114,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637921054&selectionId=74079401",
             "point": 24.5,
-            "under": -112,
+            "under": -114,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637921054&selectionId=74079383"
           },
           "Stuart Skinner": {
@@ -24143,7 +24143,7 @@
   "shot_stats": {
     "adjusted": true,
     "avg_shots": 27.37,
-    "fetched": "2026-12-31T12:00:30Z",
+    "fetched": "2026-12-31T18:01:11Z",
     "raw": {
       "anaheimducks": {
         "sa": 25.658536585365855,
