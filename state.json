@@ -20950,8 +20950,6 @@
     "BUF:8482097": {
       "alerted": true,
       "out_at": "2026-12-30T17:12:13Z",
-      "pending": "DTD",
-      "pending_since": "2026-12-31T13:36:26Z",
       "player": {
         "first": "Jack",
         "gp": 121,
