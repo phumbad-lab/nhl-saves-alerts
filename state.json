@@ -1300,7 +1300,7 @@
     }
   },
   "corrections_checked": "2026-12-31",
-  "credits_remaining": 14352,
+  "credits_remaining": 14351,
   "events": {
     "07ccd6d514e65a8a31a3dd41323b6560": {
       "commence_time": "2026-12-31T00:10:00Z",
@@ -2042,7 +2042,7 @@
     "a2c4b2d6dca9176a28784f7708b9082d": {
       "commence_time": "2027-01-01T02:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-31T18:14:15Z",
+      "last_paid_check": "2026-12-31T18:30:37Z",
       "lines": {
         "draftkings": {
           "Casey DeSmith": {
@@ -2051,6 +2051,13 @@
             "point": 20.5,
             "under": -115,
             "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA400946628%232421543555_15L42133Q1-1449474Q20"
+          },
+          "Joonas Korpisalo": {
+            "over": -115,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA400946326%232422148394_13L42133Q1-598579072Q20",
+            "point": 22.5,
+            "under": -120,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA400946326%232422148395_15L42133Q1874096526Q20"
           }
         },
         "fanduel": {
@@ -24161,6 +24168,12 @@
       "book": "FD",
       "event_id": "9a7c53c18b811a8aff90aaea0aff9b3f",
       "goalie": "Pyotr Kochetkov"
+    },
+    "3598": {
+      "at": "2026-12-31T18:30:37Z",
+      "book": "DK",
+      "event_id": "a2c4b2d6dca9176a28784f7708b9082d",
+      "goalie": "Joonas Korpisalo"
     }
   },
   "shot_stats": {
