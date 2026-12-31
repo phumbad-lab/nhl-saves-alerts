@@ -1522,7 +1522,7 @@
       "matchup": "St Louis Blues @ Colorado Avalanche"
     },
     "52c5f49ae1d74d56519ccc29c09e94ce": {
-      "commence_time": "2026-12-31T00:40:00Z",
+      "commence_time": "2026-12-31T00:42:00Z",
       "h2h_sent": true,
       "last_paid_check": "2026-12-30T18:58:14Z",
       "lines": {
@@ -23332,18 +23332,6 @@
     ]
   },
   "sent": {
-    "3397": {
-      "at": "2026-12-28T00:40:26Z",
-      "book": "FD",
-      "event_id": "903eac20c92f817eacf35a864df3740e",
-      "goalie": "Scott Wedgewood"
-    },
-    "3398": {
-      "at": "2026-12-28T00:40:26Z",
-      "book": "FD",
-      "event_id": "903eac20c92f817eacf35a864df3740e",
-      "goalie": "Ville Husso"
-    },
     "3407": {
       "at": "2026-12-28T10:00:30Z",
       "book": null,
