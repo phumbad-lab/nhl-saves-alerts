@@ -170,7 +170,9 @@
       "text": "Postava (DET) - DET@BUF 7:10PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.637343589&selectionId=104349737\u0004o22.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA400315784%232418906371_13L42133Q1-598579072Q20\u0004o22.5\u0005"
     },
     "b99000fb6de5782563a48e05c5a88e8c|Charlie Lindgren": {
-      "alt": {},
+      "alt": {
+        "DK": 23.5
+      },
       "lines": {
         "FD": 24.5
       },
@@ -1262,7 +1264,7 @@
     }
   },
   "corrections_checked": "2026-12-31",
-  "credits_remaining": 14392,
+  "credits_remaining": 14391,
   "events": {
     "07ccd6d514e65a8a31a3dd41323b6560": {
       "commence_time": "2026-12-31T00:10:00Z",
@@ -1928,8 +1930,17 @@
     "b99000fb6de5782563a48e05c5a88e8c": {
       "commence_time": "2026-12-31T19:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-31T13:45:32Z",
+      "last_paid_check": "2026-12-31T14:01:15Z",
       "lines": {
+        "draftkings": {
+          "Charlie Lindgren": {
+            "over": -120,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA400939239%232422192627_13L42133Q1-1895367418Q20",
+            "point": 23.5,
+            "under": -115,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA400939239%232422192628_15L42133Q184490156Q20"
+          }
+        },
         "fanduel": {
           "Charlie Lindgren": {
             "over": 100,
@@ -23885,6 +23896,12 @@
       "book": null,
       "event_id": "beeb3b029b1b138857f81fde05503439",
       "goalie": "Stuart Skinner"
+    },
+    "3579": {
+      "at": "2026-12-31T14:01:15Z",
+      "book": "DK",
+      "event_id": "b99000fb6de5782563a48e05c5a88e8c",
+      "goalie": "Charlie Lindgren"
     }
   },
   "shot_stats": {
