@@ -1276,7 +1276,7 @@
     }
   },
   "corrections_checked": "2026-12-31",
-  "credits_remaining": 14371,
+  "credits_remaining": 14370,
   "events": {
     "07ccd6d514e65a8a31a3dd41323b6560": {
       "commence_time": "2026-12-31T00:10:00Z",
@@ -1963,8 +1963,19 @@
     },
     "a2c4b2d6dca9176a28784f7708b9082d": {
       "commence_time": "2027-01-01T02:10:00Z",
-      "last_paid_check": null,
-      "lines": {},
+      "h2h_sent": true,
+      "last_paid_check": "2026-12-31T16:57:12Z",
+      "lines": {
+        "fanduel": {
+          "Casey DeSmith": {
+            "over": -102,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637918388&selectionId=69574675",
+            "point": 20.5,
+            "under": -130,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637918388&selectionId=69574674"
+          }
+        }
+      },
       "matchup": "New York Rangers @ Dallas Stars"
     },
     "b602c18b40d6e46d9e9b4f1dff9b4d03": {
@@ -14282,6 +14293,39 @@
       ]
     ]
   },
+  "h2h_DAL-NYR": {
+    "fetched": "2026-12-31T16:57:12Z",
+    "value": [
+      [
+        "2026-04-11",
+        "NYR",
+        "DAL",
+        22,
+        19
+      ],
+      [
+        "2025-12-02",
+        "DAL",
+        "NYR",
+        26,
+        41
+      ],
+      [
+        "2025-01-07",
+        "DAL",
+        "NYR",
+        39,
+        26
+      ],
+      [
+        "2024-12-20",
+        "NYR",
+        "DAL",
+        30,
+        42
+      ]
+    ]
+  },
   "h2h_DAL-OTT": {
     "fetched": "2026-12-29T15:50:21Z",
     "value": [
@@ -23298,10 +23342,9 @@
     ]
   },
   "roster_DAL": {
-    "fetched": "2026-12-29T15:50:21Z",
+    "fetched": "2026-12-31T16:57:12Z",
     "value": [
       "Casey DeSmith",
-      "Brandon Halverson",
       "Jake Oettinger"
     ]
   },
@@ -23373,7 +23416,7 @@
     ]
   },
   "roster_NYR": {
-    "fetched": "2026-12-29T15:42:25Z",
+    "fetched": "2026-12-31T16:57:12Z",
     "value": [
       "Dylan Garand",
       "Joonas Korpisalo",
@@ -23971,6 +24014,12 @@
       "book": "DK",
       "event_id": "b99000fb6de5782563a48e05c5a88e8c",
       "goalie": "Cam Talbot"
+    },
+    "3586": {
+      "at": "2026-12-31T16:57:12Z",
+      "book": null,
+      "event_id": "a2c4b2d6dca9176a28784f7708b9082d",
+      "goalie": "Casey DeSmith"
     }
   },
   "shot_stats": {
