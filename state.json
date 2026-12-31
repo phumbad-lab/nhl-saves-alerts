@@ -181,6 +181,18 @@
       "start": "2026-12-31T19:10:00Z",
       "text": "Lindgren (WSH) - WSH@CBJ 2:10PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.637894024&selectionId=74975034\u0004u24.5\u0005"
     },
+    "beeb3b029b1b138857f81fde05503439|Stuart Skinner": {
+      "alt": {
+        "FD": 25.5
+      },
+      "lines": {
+        "DK": 26.5
+      },
+      "mid": 837,
+      "side": "UNDER",
+      "start": "2027-01-01T01:10:00Z",
+      "text": "Skinner (WPG) - WPG@CGY 8:10PM\n\ud83d\udc49 in at DK \u0003https://sportsbook.draftkings.com/?outcomes=0QA400945131%232422257814_15L42133Q11150106798Q20\u0004u26.5\u0005\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.637895365&selectionId=74079396\u0004u25.5\u0005"
+    },
     "cf3589e758deb68e44f918cd909db615|Dustin Wolf": {
       "alt": {
         "FD": 24.5
@@ -25894,6 +25906,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088539,
+  "tg_offset": 69088540,
   "watch": {}
 }
