@@ -1312,7 +1312,7 @@
     }
   },
   "corrections_checked": "2026-12-31",
-  "credits_remaining": 14329,
+  "credits_remaining": 14328,
   "events": {
     "07ccd6d514e65a8a31a3dd41323b6560": {
       "commence_time": "2026-12-31T00:10:00Z",
@@ -1776,7 +1776,7 @@
     "7f574a0b266a333e413928b1db45dea6": {
       "commence_time": "2026-12-31T20:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-31T19:42:16Z",
+      "last_paid_check": "2026-12-31T19:43:10Z",
       "lines": {
         "draftkings": {
           "Carter Hart": {
@@ -25550,7 +25550,7 @@
     ]
   },
   "skaters_CGY": {
-    "fetched": "2026-12-31T19:22:17Z",
+    "fetched": "2026-12-31T19:43:10Z",
     "value": [
       8474150,
       8476456,
@@ -25631,7 +25631,7 @@
     ]
   },
   "skaters_DAL": {
-    "fetched": "2026-12-31T19:22:17Z",
+    "fetched": "2026-12-31T19:43:10Z",
     "value": [
       8473994,
       8474102,
