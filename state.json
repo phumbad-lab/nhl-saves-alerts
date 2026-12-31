@@ -196,7 +196,7 @@
       "text": "Comrie (SJS) - SJS@CGY 8:10PM\n\ud83d\udc49 in at DK \u0003https://sportsbook.draftkings.com/?outcomes=0QA400504534%232419851468_15L42133Q11150106798Q20\u0004u26.5\u0005\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.637465467&selectionId=75304114\u0004u25.5\u0005"
     }
   },
-  "channel_recap_sent": "2026-12-30",
+  "channel_recap_sent": "2026-12-31",
   "channel_record": {
     "026d37181dd4ace0df7565d9b208ce7e|Dustin Wolf": {
       "d": "2026-10-30",
@@ -1251,7 +1251,7 @@
       "r": "W"
     }
   },
-  "corrections_checked": "2026-12-30",
+  "corrections_checked": "2026-12-31",
   "credits_remaining": 14407,
   "events": {
     "07ccd6d514e65a8a31a3dd41323b6560": {
@@ -6718,7 +6718,7 @@
     ]
   },
   "gl_8476453": {
-    "fetched": "2026-12-15T22:42:13Z",
+    "fetched": "2026-12-31T12:00:30Z",
     "value": [
       "2026-10-01",
       "2026-10-03",
@@ -6745,11 +6745,18 @@
       "2026-11-22",
       "2026-11-25",
       "2026-11-27",
-      "2026-11-28"
+      "2026-11-28",
+      "2026-12-17",
+      "2026-12-19",
+      "2026-12-20",
+      "2026-12-22",
+      "2026-12-26",
+      "2026-12-28",
+      "2026-12-29"
     ]
   },
   "gl_8476483": {
-    "fetched": "2026-12-29T15:58:32Z",
+    "fetched": "2026-12-31T12:00:30Z",
     "value": [
       "2026-09-30",
       "2026-10-03",
@@ -7036,7 +7043,7 @@
     "value": []
   },
   "gl_8477946": {
-    "fetched": "2026-12-29T18:07:16Z",
+    "fetched": "2026-12-31T12:00:30Z",
     "value": [
       "2026-10-06",
       "2026-10-09",
@@ -7155,7 +7162,7 @@
     ]
   },
   "gl_8478042": {
-    "fetched": "2026-12-29T22:55:29Z",
+    "fetched": "2026-12-31T12:00:30Z",
     "value": [
       "2026-10-02",
       "2026-10-04",
@@ -7247,7 +7254,7 @@
     ]
   },
   "gl_8478420": {
-    "fetched": "2026-12-29T12:00:33Z",
+    "fetched": "2026-12-31T12:00:30Z",
     "value": [
       "2026-10-02",
       "2026-10-03",
@@ -7639,7 +7646,7 @@
     ]
   },
   "gl_8480027": {
-    "fetched": "2026-12-29T12:00:33Z",
+    "fetched": "2026-12-31T12:00:30Z",
     "value": [
       "2026-10-02",
       "2026-10-03",
@@ -7849,7 +7856,7 @@
     ]
   },
   "gl_8480860": {
-    "fetched": "2026-12-29T12:00:33Z",
+    "fetched": "2026-12-31T12:00:30Z",
     "value": [
       "2026-10-01",
       "2026-10-03",
@@ -21260,7 +21267,7 @@
     "WPG",
     "WSH"
   ],
-  "injury_update_sent": "2026-12-30",
+  "injury_update_sent": "2026-12-31",
   "keys_ANA": {
     "fetched": "2026-12-31T01:06:19Z",
     "value": [
@@ -23050,13 +23057,7 @@
     ]
   },
   "low_credit_warned": false,
-  "night_graded": {
-    "2026-12-30": [
-      "82accebb69088402498766087ab25628|Logan Thompson",
-      "a0fd3f9821500a51ecf57afc386f6547|Anton Forsberg",
-      "07ccd6d514e65a8a31a3dd41323b6560|Ukko-Pekka Luukkonen"
-    ]
-  },
+  "night_graded": {},
   "picks_channel": {
     "id": -1004494282683,
     "title": "TheSaveMan"
@@ -23770,7 +23771,7 @@
   "shot_stats": {
     "adjusted": true,
     "avg_shots": 27.37,
-    "fetched": "2026-12-31T05:59:28Z",
+    "fetched": "2026-12-31T12:00:30Z",
     "raw": {
       "anaheimducks": {
         "sa": 25.658536585365855,
