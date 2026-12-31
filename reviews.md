@@ -6,7 +6,8 @@ Nothing here changes the model by itself (owner's rule: no rules on hunches; tes
 
 ## Read accuracy (season to date, from Oct 12)
 Judges the read on shot volume, not just the bet result.
-- **Through Dec 29:** Right reads ✅ 141 · Lucky wins 🍀 11 · Unlucky losses 😬 20 · Wrong reads ❌ 135 (volume read right ✅+😬 = 161/307 = 52%). (Dec 26–29 entries added Dec 30, rebuilt from picks.csv/state.json after the Dec 27–30 push pause.)
+- **Through Dec 30:** Right reads ✅ 143 · Lucky wins 🍀 11 · Unlucky losses 😬 20 · Wrong reads ❌ 136 (volume read right ✅+😬 = 163/310 = 53%).
+- Dec 30 (5 games, 3 new tags by first line): ✅2 ❌1. Right: Luukkonen road OVER FD 24.5 (FLA **37** vs 31.6 exp shots, ~27.7 needed; 34 saves), Forsberg home OVER FD 21.5 (TOR 31 vs 26.6, ~24.3 needed; 29 saves). Wrong: Daccord road OVER DK 22.5 (VAN **21** vs 28.0, ~25.4 needed; 18 saves; VAN without DeBrusk, Chytil, Buium). Shots vs the model: home goalies +5.5, road −3.5. NO EDGE **5 over / 2 under**. No early exits.
 - Dec 29 (11 games, 3 new tags by first line; Vasilevskiy void, Hildeby started): ✅2 ❌1. Right: Vladar road OVER FD 21.5 (SEA **35** vs 27.0 exp shots, ~24.3 needed; 32 saves), Hofer road UNDER DK 29.5 (COL 31 vs 31.6, ~33.3 allowed; 26 saves). Wrong: Stolarz road UNDER DK 27.5 (ANA **33** vs 29.6, ~31.0 allowed; 31 saves). Shots vs the model: home goalies −1.1, road +1.2. NO EDGE **8 over / 11 under**. Murashov 24 saves on CAR 31 (7 goals or early exit).
 - Dec 28 (7 games, 3 new tags): ✅2 ❌1. Right: Gustavsson home UNDER FD 24.5 (VGK **20** vs 25.4, ~27.7 allowed; 17 saves), Postava road OVER FD 22.5 (BUF 29 vs 28.4, ~25.4 needed; 27 saves). Wrong: Forsberg road OVER DK 21.5 (VAN **18** vs 26.7, ~24.3 needed; 16 saves). Home goalies −2.5, road +0.6. NO EDGE **5 over / 6 under**. Early exits: Skinner (4 saves on SJS 19), Vasilevskiy (8 on CAR 31).
 - Dec 27 (7 games, 1 graded new tag; Vladar OVER and Swayman UNDER void): ❌1. Wrong: Talbot home UNDER FD 23.5 (EDM **29** vs 25.1, ~26.5 allowed; 25 saves). Home goalies −2.2, road +0.2. NO EDGE **5 over / 6 under**. Husso 25 saves on COL 38 (likely early exit).
@@ -83,7 +84,8 @@ Judges the read on shot volume, not just the bet result.
 
 ## New tags vs old (from Dec 5; each goalie once, first line)
 New = live `tag` from Dec 5 (UNDER: line ≥ expected + 1 and ≥ 23.5; OVER: line ≤ expected − 2.5, or − 2 at home / line ≤ 22.5; else NO EDGE). Old = shadow `old_tag` (OVER+LEAN OVER / UNDER+LEAN UNDER). Baselines (Dec 4 retro, Oct 7–Dec 3, 777 goalie-games): new UNDER 100-58 (63%), OVER 62-41 (60%), together 62%; old 128-138 (48%). Cutoffs were fit on that data → expect ~57–60%. Owner's first bets (retro): new tag agreed 42-27, no tag 85-50, disagreed 9-10.
-- **Season (from Dec 5, recount from picks.csv first lines, through Dec 29):** new OVER **24-20** · UNDER **19-9** (43-29) · old shadow 59-42 · disagreed on 151 of 333 goalies. Owner's first bets (by first line): new tag agreed **19-13** · no tag **42-40** · disagreed **4-0**. New OVER tags vs short-handed opponent 8-12, none out 16-8. (Dec 26–29 entries added Dec 30, rebuilt from picks.csv/state.json after the Dec 27–30 push pause.)
+- **Season (from Dec 5, recount from picks.csv first lines, through Dec 30):** new OVER **26-21** · UNDER **19-9** (45-30) · old shadow 60-43 · disagreed on 154 of 343 goalies. Owner's first bets (by first line): new tag agreed **21-13** · no tag **43-40** · disagreed **4-0**. New OVER tags vs short-handed opponent 8-13, none out 18-8.
+- Dec 30: new **2-1** — OVER Luukkonen FD 24.5 ✅ (34; FLA 37), Forsberg FD 21.5 ✅ (29; TOR 31), Daccord DK 22.5 ❌ (18; VAN 21, three key players out). Markstrom's later FD 23.5 UNDER (31 saves) not counted (first line DK 22.5 NO EDGE). Old shadow **1-1** — OVER Luukkonen ✅, Bobrovsky ❌ (19). Disagreed on 3 of 10. Owner: agreed 2-0 (Luukkonen, Forsberg), no tag 1-0 (Thompson u24.5); skipped Daccord ❌.
 - Dec 29: new **2-1** — OVER Vladar FD 21.5 ✅ (32; SEA 35); UNDER Hofer DK 29.5 ✅ (26; COL 31), Stolarz DK 27.5 ❌ (31; ANA 33). Old shadow **1-3** — OVER Greaves FD 24.5 ✅ (35); Saros FD 27.5, Comrie FD 25.5, Murashov FD 26.5 ❌ (all under). Disagreed on 7 of 22. Owner: agreed 1-1 (Vladar ✅, Stolarz ❌), no tag 5-1; skipped Hofer ✅.
 - Dec 28: new **2-1** — UNDER Gustavsson FD 24.5 ✅ (17; VGK 20); OVER Postava FD 22.5 ✅ (27; BUF 29), Forsberg DK 21.5 ❌ (16; VAN 18 without DeBrusk, Chytil). Old shadow **3-2** — LEAN UNDER Kochetkov ✅ (15), Thompson ❌ (22); LEAN OVER Nedeljkovic ✅ (29), Vasilevskiy ❌ (8, early exit); OVER Annunen ✅ (41; FLA 44). Disagreed on 8 of 14. Owner: agreed 1-1 (Postava ✅, Forsberg ❌), no tag 2-1; skipped Gustavsson ✅.
 - Dec 27: new **0-1** — UNDER Talbot FD 23.5 ❌ (25; EDM 29). Vladar OVER DK 20.5 and Swayman UNDER FD 28.5 void. Old shadow **0-1** (Talbot UNDER too). Disagreed on 0 of 12. Owner: agreed 0-1 (Talbot u24.5), no tag 2-3.
@@ -173,6 +175,7 @@ Backtest baseline Oct 7–23: 🎯 unders 14-6, 🎯 overs 12-14; model tags wit
 - Dec 27 (7 games): no 🎯, no ⚠️. 📍 **2-2** — OVER Talbot ✅ (EDM 29); UNDER Wedgewood ✅, Levi ❌ (CBJ 28), Oettinger ❌ (MTL 31) → 76-95. No old OVER tags.
 - Dec 28 (7 games): 🎯 under **0-1** — Thompson FD u21.5 ❌ (22; EDM 24) → 40-29. 🎯 over **0-1** — Lankinen ❌ (24; LAK 27) → 47-45. ⚠️ Vasilevskiy (TBL 5th least against) on a NO EDGE goalie, not counted. 📍 **1-2** — UNDER Forsberg ✅ (VAN 18); OVER Lankinen ❌, UNDER Jarry ❌ (WSH 30) → 77-97. Under on old OVER/LEAN OVER **1-2** (Vasilevskiy ✅, early exit; Nedeljkovic, Annunen ❌) → 99-107; none ≥28.5.
 - Dec 29 (11 games): 🎯 under **2-0** — Oettinger ✅ (20), Tarasov ✅ (21) → 42-29. 🎯 over **0-2** — Knight ❌ (15; VGK 20), Hofer ❌ (26; new UNDER tag won) → 47-47. No ⚠️. 📍 **2-1** — OVER Grubauer ✅ (PHI 25); UNDER Wolf ✅ (SJS 21), Vladar ❌ (SEA 35) → 79-98. Under on old OVER tags **3-1** (Saros, Comrie, Murashov ✅; Greaves ❌) → 102-108; none ≥28.5.
+- Dec 30 (5 games): no 🎯 under. 🎯 over **1-1** — Sorokin ✅ (35; WSH 39), Bobrovsky ❌ (19; LAK 22) → 48-48. No ⚠️. 📍 **1-0** — UNDER Thompson ✅ (venue L5 25.4 vs 27.4; NYI 20) → 80-98. Under on old OVER tags **1-1** (Bobrovsky ✅; Luukkonen ❌) → 103-109; none ≥28.5.
 
 
 ## Playbook ⬇️⬆️ (from Nov 6; each goalie once, first row with a `play` value)
@@ -230,11 +233,12 @@ Baselines (Nov 5 study): ⬇️ (a) road goalie with OVER/LEAN OVER tag 27-9 sin
 - Dec 27: no ⬆️ spot, no road ⬇️ spot. Thin old UNDER → over **1-0** — Talbot FD 23.5 vs 22.2 (25) → 32-27.
 - Dec 28: would-have-been ⬆️ **1-1** — Postava FD o22.5 ✅ (27), Forsberg DK o21.5 ❌ (16) → 18-17. Road ⬇️ **1-2** — Vasilevskiy ✅ (early exit); Nedeljkovic, Annunen ❌ → 52-66. Thin old UNDER → over **0-1** — Kochetkov FD 21.5 vs 21.5 (15) → 32-28.
 - Dec 29: would-have-been ⬆️ **1-0** — Vladar FD o21.5 ✅ (32) → 19-17 (3+ 9-6, 2–3 10-11). Road ⬇️ **2-1** — Saros, Comrie ✅; Greaves ❌ → 54-67. No thin UNDER.
+- Dec 30: would-have-been ⬆️ **1-1** — Forsberg FD o21.5 ✅ (29), Daccord DK o22.5 ❌ (18), both 2–3 cushion → 20-18 (3+ 9-6, 2–3 11-12). Road ⬇️ **1-1** — Bobrovsky ✅ (19); Luukkonen ❌ (34) → 55-68. No thin UNDER.
 
 
 ## Closing line (from Nov 6; his bets with `close_line`)
 Beat = under taken_line > close_line, over taken_line < close_line; same line → cheaper price than the close.
-- **Season (through Dec 29; recount from picks.csv):** beat 149 · tie 38 · lost 36 · avg saves gained +0.53 (n=223). By timing: 6h+ 97-13-19 · 2–6h 35-10-10 · under 2h 17-14-7 (beat-tie-lost). Unders 77-23-15 · overs 72-15-21. Losses on the number: Silovs o23.5 Nov 22, Sorokin u23.5 Dec 3 (both closed 22.5), Stolarz o24.5 Dec 12 (closed 23.5; won anyway), Talbot o22.5 Dec 17 (closed 21.5; won anyway). (Dec 26–29 entries added Dec 30, rebuilt from picks.csv/state.json after the Dec 27–30 push pause.)
+- **Season (through Dec 30; recount from picks.csv):** beat 151 · tie 38 · lost 36 · avg saves gained +0.53 (n=225). By timing: 6h+ 98-13-19 · 2–6h 36-10-10 · under 2h 17-14-7 (beat-tie-lost). Unders 78-23-15 · overs 73-15-21. Losses on the number: Silovs o23.5 Nov 22, Sorokin u23.5 Dec 3 (both closed 22.5), Stolarz o24.5 Dec 12 (closed 23.5; won anyway), Talbot o22.5 Dec 17 (closed 21.5; won anyway). (Dec 26–29 entries added Dec 30, rebuilt from picks.csv/state.json after the Dec 27–30 push pause.)
 - Nov 6: Askarov u27.5 DK (4.8h before puck drop) closed 27.5, under −105 → tie on the line; his price wasn't logged (taken_odds went live at 5:07 PM, after his bet). Guess: DK's under was −115 at the alert, so he likely paid a bit more than the close. Luukkonen o22.5 FD was logged after the game, no close.
 - Nov 7: beat 2 of 5, avg +0.2 saves (all 6h+). Beat: Allen u24.5 DK → closed 23.5 (+1.0 save); Oettinger o22.5 FD → closed 22.5, over −122 → −130 (price). Lost on price at the same line: Knight u28.5 FD (−128 → −114), Levi u21.5 DK (−130 → −125), Fowler u25.5 FD (−128 → −125). Merilainen o24.5 FD and Tarasov u27.5 DK were logged the next morning, no close.
 - Nov 8: beat 3 of 3, avg **+2.0 saves**, all logged ~10.5h before puck drop (8:32–8:35 AM ET). Stolarz o24.5 FD → closed 27.5 (+3.0); Hellebuyck u25.5 FD → closed 23.5 (+2.0); Vladar u25.5 FD → closed 24.5 (+1.0). All three won; the early number mattered on Stolarz (25 saves: over at 24.5, under at the 27.5 close).
@@ -280,6 +284,7 @@ Beat = under taken_line > close_line, over taken_line < close_line; same line �
 - Dec 27: beat 5 of 6, +0.3 saves (Swayman, Vladar void). Talbot u24.5 → 23.5 and Wedgewood u25.5 → 24.5 on the line (Talbot lost at both); Allen, Levi, Knight on price; Husso tie.
 - Dec 28: beat 5 of 5, +0.2 saves. Forsberg o21.5 → 22.5 on the line (lost anyway); Kochetkov, Thompson, Postava, Lankinen on price.
 - Dec 29: beat 5 of 8, +0.75 saves. Bussi u23.5 → 21.5, Saros u27.5 → 25.5 (+2 each), Wolf u25.5 → 24.5, Vejmelka u25.5 → 24.5 (+1), Murashov on price; Vladar, Comrie, Stolarz tie. The early number didn't decide any.
+- Dec 30: beat 2 of 2, +0.5 saves. Thompson u24.5 FD (4.6h out) → closed 23.5 (+1; 18 saves, won either way); Forsberg o21.5 FD (8h out) on price (−122 vs −130 close). Luukkonen o24.5 logged at 1:12 AM ET, after the game, so no close.
 
 
 ## Your spots (from Dec 9; his first bet per goalie per game, recounted from picks.csv)
@@ -313,6 +318,7 @@ Owner Dec 9: the daily review now leads with his own bets. Leaks and best spot a
 - Dec 27: **2-4** (Swayman, Vladar void). Road overs none · low-line overs 0-1 (Allen) · low-line unders none · unders 25.5+ **2-0** (Husso, Wedgewood). Season **193-136**: road overs 24-31 · low-line overs 37-34 · low-line unders 24-19 · unders 25.5+ 58-22.
 - Dec 28: **3-2**. Road overs 1-1 (Postava ✅, Forsberg ❌) · low-line overs **2-1** (Thompson, Postava ✅; Forsberg ❌) · low-line unders 1-0 (Kochetkov) · unders 25.5+ none. Season **196-138**: road overs 25-32 · low-line overs 39-35 · low-line unders 25-19 · unders 25.5+ 58-22.
 - Dec 29: **6-2**. Road overs 1-0 (Vladar) · low-line overs 1-0 (Vladar) · low-line unders none · unders 25.5+ **4-1** (Saros, Wolf, Vejmelka, Comrie ✅; Stolarz ❌). Season **202-140** (59%; unders 117-65, overs 85-75): road overs 26-32 (home overs 59-43) · low-line overs 40-35 · low-line unders 25-19 · unders 25.5+ **62-23** (73%). Since the break (Dec 26–29) 16-12: unders 25.5+ 7-1 (after 2-8 Dec 12–19), overs 23.5+ 1-3, unders 23.5–24.5 2-4.
+- Dec 30: **3-0**. Road overs 1-0 (Luukkonen 24.5) · low-line overs 1-0 (Forsberg 21.5, home) · low-line unders none · unders 25.5+ none (Thompson u24.5 ✅ mid-line). Season **205-140** (59%; unders 118-65, overs 87-75): road overs 27-32 (home overs 60-43) · low-line overs 41-35 · low-line unders 25-19 · unders 25.5+ **62-23** (73%). Since the break (Dec 26–30) 19-12: unders 11-5 (25.5+ 7-1, 23.5–24.5 3-4), overs 8-7 (road 3-1, home 5-6); last two nights 9-2.
 
 
 ## Patterns to watch (update as evidence builds; note game count)
@@ -791,6 +797,7 @@ Owner Dec 9: the daily review now leads with his own bets. Leaks and best spot a
 - 2026-12-27: 8 bets, 2 void (Swayman u28.5, Vladar o20.5), **2-4**; shots his way on 1 of 6. Notes: Swayman "nj not shooting" → NJD took 34 (void, read wrong). Allen o21.5 "last same matchup in NJ 29 shots" → BOS **16**, 12 saves (L). Levi u23.5 (CBJ 28 ❌), Knight o23.5 (PHI 21 ❌), Talbot u24.5 (EDM 29 ❌; followed new UNDER tag), Husso u26.5 (COL **38** but 25 saves, likely early exit — lucky W), Wedgewood u25.5 (ANA 25 ✅). Season **193-136**.
 - 2026-12-28: 5 bets, **3-2**; shots his way on 2 of 5. No notes. Kochetkov u21.5 (TBL 17 ✅), Thompson o21.5 (EDM 24 ≈ 24.3 needed, won on saves 22), Postava o22.5 (BUF 29 ✅; followed new OVER tag), Forsberg o21.5 (VAN **18** ❌; followed new OVER tag), Lankinen o24.5 (LAK 27 vs ~27.7 needed, 24 saves ❌). Season **196-138**.
 - 2026-12-29: 8 bets, **6-2** (unders 5-1, overs 1-1); shots his way on 7 of 8. No notes. Bussi u23.5 (PIT 21 ✅), Saros u27.5 (TBL 29 ✅), Vladar o21.5 (SEA 35 ✅; new OVER tag), Wolf u25.5 (SJS 21 ✅), Vejmelka u25.5 (NJD 17 ✅), Comrie u26.5 (CGY 25 ✅), Murashov o26.5 (CAR 31 ✅ volume, but 24 saves — 7 goals or early exit, unlucky ❌), Stolarz u27.5 (ANA 33 ❌; new UNDER tag). Skipped Hofer UNDER 29.5 ✅. Season **202-140** (59%; unders 117-65, overs 85-75).
+- 2026-12-30: 3 bets, **3-0** (unders 1-0, overs 2-0); shots his way on 3 of 3. No notes. Thompson u24.5 (NYI **20** ✅, Horvat and Palmieri out), Luukkonen o24.5 (FLA **37** ✅; new OVER tag; logged 1:12 AM ET, after the game), Forsberg o21.5 (TOR 31 ✅; new OVER tag). Season, each goalie once: **205-140** (recount); unders 118-65, overs 87-75.
 - **Owner traveling through Thu Dec 24 (told Dec 23): can't place bets, just watching.** No-bet nights in this stretch are travel, not a choice or a reaction to the Dec 19 1-6, so reviews should say "traveling" rather than count nights off. (NHL Christmas break usually leaves Dec 23 as the only game night before he's back.)
 
 ## Weekly: where your losses are
@@ -2148,3 +2155,25 @@ Model (FYI): new tags 2-1. You followed Vladar OVER (W) and Stolarz UNDER (L) an
 - ❌ Stolarz (TOR) road UNDER DK 27.5 — exp 26.2 / 29.6; ANA 33 (~31.0 allowed), 31 saves.
 - NO EDGE: over — Ullmark 25 vs 20.5, Hildeby 32 vs 22.5 (NSH 36), Wedgewood 24 vs 22.5, Grubauer 24 vs 23.5, Greaves 35 vs 24.5 (MTL 38), Dostal 24 vs 22.5, Hellebuyck 28 vs 24.5 (UTA 33), Hill 28 vs 21.5; under — Bussi 17, Saros 25, Garand 22, Comrie 20, Murashov 24 (CAR 31), Dobes 23, Wolf 20, Knight 15 (VGK 20), Oettinger 20, Vejmelka 15 (NJD 17), Tarasov 21.
 - Correction to the Dec 29 reply's "not saved" notes: 📍 that night was Grubauer ✅, Wolf ✅, Vladar ❌ (the reply listed the road ⬇️ / old OVER goalies by mistake).
+
+### 2026-12-30
+**As sent:**
+Dec 30 · You 3-0 (unders 1-0, overs 2-0) · Season 205-140 (59%)
+The shots went your way on 3 of 3.
+✅ Luukkonen o24.5: FLA 37 shots (~27.7 needed), 34 saves. Model OVER tag. Logged at 1:12 AM, after the game.
+✅ Forsberg o21.5: TOR 31 (~24.3 needed), 29 saves. Model OVER tag.
+✅ Thompson u24.5: NYI only 20 (~27.7 allowed; Horvat, Palmieri out), 18 saves.
+Closing line: beat it on 2 of 2, +0.5 saves · season 151 of 225.
+Your leaks: road overs 1-0 → 27-32 · low-line overs 1-0 → 41-35 · low-line unders none → 25-19.
+Your best spot: unders 25.5+ none → 62-23 (73%).
+Recent trend: 9-2 the last two nights and 19-12 since the break (Dec 26–30). Unders 11-5, with 25.5+ lines 7-1; overs 8-7. Small samples.
+Model (FYI): new tags 2-1. You followed Luukkonen and Forsberg OVER (both W) and skipped Daccord OVER 22.5 (L; VAN 21 shots without DeBrusk, Chytil, Buium). 45-30 since Dec 5.
+
+**Model detail:** 5 games, 10 graded goalies, 3 new tags → **2-1**; ✅2 ❌1. Old shadow 1-1; disagreed on 3 of 10. Shots vs the model: home goalies +5.5, road −3.5. No early exits.
+- ✅ Luukkonen (BUF) road OVER FD 24.5 — exp 28.0 sv / 31.6 shots; FLA 37 (~27.7 needed), 34 saves.
+- ✅ Forsberg (LAK) home OVER FD 21.5 — exp 23.6 / 26.6; TOR 31 (~24.3 needed), 29 saves.
+- ❌ Daccord (SEA) road OVER DK 22.5 — exp 24.8 / 28.0; VAN 21 (~25.4 needed), 18 saves; VAN without DeBrusk, Chytil, Buium.
+- NO EDGE: over — Sorokin 35 vs FD 24.5 (WSH 39; 🎯 over), Markstrom 31 vs DK 22.5 (BUF 34), Merilainen 28 vs 22.5 (SEA 29), Levi 27 vs 23.5, DiPietro 24 vs 23.5; under — Thompson 18 vs 24.5 (NYI 20), Bobrovsky 19 vs 26.5 (LAK 22; old OVER, 🎯 over wrong).
+- Markers: 🎯 over 1-1 → 48-48; no 🎯 under, no ⚠️; 📍 1-0 (Thompson) → 80-98; under on old OVER tags 1-1 → 103-109.
+- Playbook: would-have-been ⬆️ 1-1 (Forsberg ✅, Daccord ❌) → 20-18; road ⬇️ 1-1 → 55-68.
+- Key shooter out: 2 support (NYI without Horvat, Palmieri: 20 vs 27.4 exp; VAN without DeBrusk, Chytil: 21 vs 28.0). LAK (Anderson), BOS (Lindholm), BUF (Samuelsson) missing D only, not counted.
