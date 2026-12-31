@@ -1300,7 +1300,7 @@
     }
   },
   "corrections_checked": "2026-12-31",
-  "credits_remaining": 14354,
+  "credits_remaining": 14353,
   "events": {
     "07ccd6d514e65a8a31a3dd41323b6560": {
       "commence_time": "2026-12-31T00:10:00Z",
@@ -1936,7 +1936,7 @@
     "9a7c53c18b811a8aff90aaea0aff9b3f": {
       "commence_time": "2026-12-31T19:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-31T18:06:14Z",
+      "last_paid_check": "2026-12-31T18:21:14Z",
       "lines": {
         "draftkings": {
           "Pyotr Kochetkov": {
@@ -1945,6 +1945,15 @@
             "point": 22.5,
             "under": -130,
             "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA400941648%232422030300_15L42133Q1874096526Q20"
+          }
+        },
+        "fanduel": {
+          "Pyotr Kochetkov": {
+            "over": -110,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637928862&selectionId=75074342",
+            "point": 21.5,
+            "under": -120,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637928862&selectionId=75074343"
           }
         }
       },
@@ -21502,6 +21511,8 @@
     "TBL:8479542": {
       "alerted": true,
       "out_at": "2026-12-29T23:44:16Z",
+      "pending": "OUT",
+      "pending_since": "2026-12-31T18:21:14Z",
       "player": {
         "first": "Brandon",
         "gp": 94,
@@ -24146,6 +24157,12 @@
       "book": null,
       "event_id": "a2c4b2d6dca9176a28784f7708b9082d",
       "goalie": "Joonas Korpisalo"
+    },
+    "3597": {
+      "at": "2026-12-31T18:21:14Z",
+      "book": "FD",
+      "event_id": "9a7c53c18b811a8aff90aaea0aff9b3f",
+      "goalie": "Pyotr Kochetkov"
     }
   },
   "shot_stats": {
@@ -25391,7 +25408,7 @@
     ]
   },
   "skaters_CGY": {
-    "fetched": "2026-12-31T18:00:25Z",
+    "fetched": "2026-12-31T18:21:14Z",
     "value": [
       8474150,
       8476456,
@@ -25472,7 +25489,7 @@
     ]
   },
   "skaters_DAL": {
-    "fetched": "2026-12-31T18:00:25Z",
+    "fetched": "2026-12-31T18:21:14Z",
     "value": [
       8473994,
       8474102,
@@ -25502,7 +25519,7 @@
     ]
   },
   "skaters_DET": {
-    "fetched": "2026-12-31T18:00:25Z",
+    "fetched": "2026-12-31T18:21:14Z",
     "value": [
       8475279,
       8475753,
@@ -25610,7 +25627,7 @@
     ]
   },
   "skaters_MTL": {
-    "fetched": "2026-12-31T18:00:25Z",
+    "fetched": "2026-12-31T18:21:14Z",
     "value": [
       8475184,
       8476479,
@@ -25757,7 +25774,7 @@
     ]
   },
   "skaters_PIT": {
-    "fetched": "2026-12-31T18:00:25Z",
+    "fetched": "2026-12-31T18:21:14Z",
     "value": [
       8471215,
       8471675,
@@ -25868,7 +25885,7 @@
     ]
   },
   "skaters_TBL": {
-    "fetched": "2026-12-31T18:00:25Z",
+    "fetched": "2026-12-31T18:21:14Z",
     "value": [
       8474151,
       8474590,
