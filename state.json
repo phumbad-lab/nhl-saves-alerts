@@ -146,6 +146,7 @@
       "alt": {
         "DK": 26.5
       },
+      "done": true,
       "lines": {
         "FD": 25.5
       },
@@ -959,6 +960,10 @@
     "99963cbce951c324031e7dbb76847ad9|Anthony Stolarz": {
       "d": "2026-12-29",
       "r": "L"
+    },
+    "9a7c53c18b811a8aff90aaea0aff9b3f|Michal Postava": {
+      "d": "2026-12-31",
+      "r": "W"
     },
     "9b364c91baaa73e1c8f6e30294dcaf0e|Devon Levi": {
       "d": "2026-12-12",
@@ -23523,7 +23528,8 @@
   "night_graded": {
     "2026-12-31": [
       "b99000fb6de5782563a48e05c5a88e8c|Cam Talbot",
-      "b99000fb6de5782563a48e05c5a88e8c|Charlie Lindgren"
+      "b99000fb6de5782563a48e05c5a88e8c|Charlie Lindgren",
+      "9a7c53c18b811a8aff90aaea0aff9b3f|Michal Postava"
     ]
   },
   "picks_channel": {
