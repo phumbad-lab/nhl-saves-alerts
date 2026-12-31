@@ -1312,7 +1312,7 @@
     }
   },
   "corrections_checked": "2026-12-31",
-  "credits_remaining": 14327,
+  "credits_remaining": 14326,
   "events": {
     "07ccd6d514e65a8a31a3dd41323b6560": {
       "commence_time": "2026-12-31T00:10:00Z",
@@ -1776,7 +1776,7 @@
     "7f574a0b266a333e413928b1db45dea6": {
       "commence_time": "2026-12-31T20:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-31T19:44:10Z",
+      "last_paid_check": "2026-12-31T19:45:18Z",
       "lines": {
         "draftkings": {
           "Carter Hart": {
@@ -1789,10 +1789,10 @@
         },
         "fanduel": {
           "Carter Hart": {
-            "over": -132,
+            "over": -130,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637937502&selectionId=92390270",
             "point": 20.5,
-            "under": 100,
+            "under": -102,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637937502&selectionId=92390272"
           },
           "Joel Hofer": {
