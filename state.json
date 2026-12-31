@@ -1276,7 +1276,7 @@
     }
   },
   "corrections_checked": "2026-12-31",
-  "credits_remaining": 14368,
+  "credits_remaining": 14367,
   "events": {
     "07ccd6d514e65a8a31a3dd41323b6560": {
       "commence_time": "2026-12-31T00:10:00Z",
@@ -1975,14 +1975,23 @@
     "a2c4b2d6dca9176a28784f7708b9082d": {
       "commence_time": "2027-01-01T02:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-31T16:57:12Z",
+      "last_paid_check": "2026-12-31T17:12:12Z",
       "lines": {
+        "draftkings": {
+          "Casey DeSmith": {
+            "over": -125,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA400946628%232421543554_13L42133Q1-1959470774Q20",
+            "point": 20.5,
+            "under": -105,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA400946628%232421543555_15L42133Q1-1449474Q20"
+          }
+        },
         "fanduel": {
           "Casey DeSmith": {
-            "over": -102,
+            "over": -132,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637918388&selectionId=69574675",
-            "point": 20.5,
-            "under": -130,
+            "point": 19.5,
+            "under": 100,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637918388&selectionId=69574674"
           }
         }
@@ -24031,6 +24040,12 @@
       "book": null,
       "event_id": "66a76c7f11627c9a53b23b6e705da200",
       "goalie": "Linus Ullmark"
+    },
+    "3588": {
+      "at": "2026-12-31T17:12:12Z",
+      "book": "DK",
+      "event_id": "a2c4b2d6dca9176a28784f7708b9082d",
+      "goalie": "Casey DeSmith"
     }
   },
   "shot_stats": {
