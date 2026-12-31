@@ -169,6 +169,18 @@
       "start": "2026-12-29T00:10:00Z",
       "text": "Postava (DET) - DET@BUF 7:10PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.637343589&selectionId=104349737\u0004o22.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA400315784%232418906371_13L42133Q1-598579072Q20\u0004o22.5\u0005"
     },
+    "b99000fb6de5782563a48e05c5a88e8c|Cam Talbot": {
+      "alt": {
+        "DK": 24.5
+      },
+      "lines": {
+        "FD": 24.5
+      },
+      "mid": 838,
+      "side": "OVER",
+      "start": "2026-12-31T19:10:00Z",
+      "text": "Talbot (CBJ) - WSH@CBJ 2:10PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.637916245&selectionId=74101477\u0004o24.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA401079762%232422260300_13L42133Q1-1695742073Q20\u0004o24.5\u0005"
+    },
     "b99000fb6de5782563a48e05c5a88e8c|Charlie Lindgren": {
       "alt": {
         "DK": 23.5
@@ -25327,7 +25339,7 @@
     ]
   },
   "skaters_CGY": {
-    "fetched": "2026-12-31T17:19:14Z",
+    "fetched": "2026-12-31T17:40:17Z",
     "value": [
       8474150,
       8476456,
@@ -25408,7 +25420,7 @@
     ]
   },
   "skaters_DAL": {
-    "fetched": "2026-12-31T17:19:14Z",
+    "fetched": "2026-12-31T17:40:17Z",
     "value": [
       8473994,
       8474102,
@@ -25438,7 +25450,7 @@
     ]
   },
   "skaters_DET": {
-    "fetched": "2026-12-31T17:19:14Z",
+    "fetched": "2026-12-31T17:40:17Z",
     "value": [
       8475279,
       8475753,
@@ -25546,7 +25558,7 @@
     ]
   },
   "skaters_MTL": {
-    "fetched": "2026-12-31T17:19:14Z",
+    "fetched": "2026-12-31T17:40:17Z",
     "value": [
       8475184,
       8476479,
@@ -25693,7 +25705,7 @@
     ]
   },
   "skaters_PIT": {
-    "fetched": "2026-12-31T17:19:14Z",
+    "fetched": "2026-12-31T17:40:17Z",
     "value": [
       8471215,
       8471675,
@@ -25804,7 +25816,7 @@
     ]
   },
   "skaters_TBL": {
-    "fetched": "2026-12-31T17:19:14Z",
+    "fetched": "2026-12-31T17:40:17Z",
     "value": [
       8474151,
       8474590,
@@ -26043,6 +26055,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088540,
+  "tg_offset": 69088541,
   "watch": {}
 }
