@@ -130,6 +130,18 @@
       "start": "2026-12-30T03:10:00Z",
       "text": "Stolarz (TOR) - TOR@ANA 10:10PM\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA400518544%232419835787_15L42133Q1-941301704Q20\u0004u27.5\u0005"
     },
+    "9a7c53c18b811a8aff90aaea0aff9b3f|Michal Postava": {
+      "alt": {
+        "DK": 26.5
+      },
+      "lines": {
+        "FD": 25.5
+      },
+      "mid": 840,
+      "side": "OVER",
+      "start": "2026-12-31T19:10:00Z",
+      "text": "Postava (DET) - CAR@DET 2:10PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.637930522&selectionId=104349737\u0004o25.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA400941109%232422329821_13L42133Q1-54034395Q20\u0004o26.5\u0005"
+    },
     "9bd3d6ead60b2da1986273290a6a5975|Pyotr Kochetkov": {
       "alt": {
         "DK": 20.5
@@ -23677,12 +23689,6 @@
     ]
   },
   "sent": {
-    "3437": {
-      "at": "2026-12-28T18:40:21Z",
-      "book": null,
-      "event_id": "25b713fba7117a73a8bc7aa6d4c2f4f4",
-      "goalie": "Carter Hart"
-    },
     "3439": {
       "at": "2026-12-28T20:02:16Z",
       "book": null,
@@ -25449,7 +25455,7 @@
     ]
   },
   "skaters_CGY": {
-    "fetched": "2026-12-31T18:21:14Z",
+    "fetched": "2026-12-31T18:41:20Z",
     "value": [
       8474150,
       8476456,
@@ -25530,7 +25536,7 @@
     ]
   },
   "skaters_DAL": {
-    "fetched": "2026-12-31T18:21:14Z",
+    "fetched": "2026-12-31T18:41:20Z",
     "value": [
       8473994,
       8474102,
@@ -25560,7 +25566,7 @@
     ]
   },
   "skaters_DET": {
-    "fetched": "2026-12-31T18:21:14Z",
+    "fetched": "2026-12-31T18:41:20Z",
     "value": [
       8475279,
       8475753,
@@ -25668,7 +25674,7 @@
     ]
   },
   "skaters_MTL": {
-    "fetched": "2026-12-31T18:21:14Z",
+    "fetched": "2026-12-31T18:41:20Z",
     "value": [
       8475184,
       8476479,
@@ -25815,7 +25821,7 @@
     ]
   },
   "skaters_PIT": {
-    "fetched": "2026-12-31T18:21:14Z",
+    "fetched": "2026-12-31T18:41:20Z",
     "value": [
       8471215,
       8471675,
@@ -25926,7 +25932,7 @@
     ]
   },
   "skaters_TBL": {
-    "fetched": "2026-12-31T18:21:14Z",
+    "fetched": "2026-12-31T18:41:20Z",
     "value": [
       8474151,
       8474590,
@@ -25945,7 +25951,6 @@
       8481592,
       8481624,
       8481719,
-      8481720,
       8482201,
       8482518,
       8482655,
@@ -26165,6 +26170,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088542,
+  "tg_offset": 69088543,
   "watch": {}
 }
