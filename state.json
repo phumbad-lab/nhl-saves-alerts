@@ -147,6 +147,7 @@
       "alt": {
         "DK": 22.5
       },
+      "done": true,
       "lines": {
         "FD": 21.5
       },
@@ -903,6 +904,10 @@
     },
     "9df5283f800c7d4c2d0bd38b7c5f4846|Daniil Tarasov": {
       "d": "2026-11-14",
+      "r": "W"
+    },
+    "a0fd3f9821500a51ecf57afc386f6547|Anton Forsberg": {
+      "d": "2026-12-30",
       "r": "W"
     },
     "a3066dd507a75c9412afe7c8c369591b|Nico Daws": {
@@ -23011,7 +23016,8 @@
   "low_credit_warned": false,
   "night_graded": {
     "2026-12-30": [
-      "82accebb69088402498766087ab25628|Logan Thompson"
+      "82accebb69088402498766087ab25628|Logan Thompson",
+      "a0fd3f9821500a51ecf57afc386f6547|Anton Forsberg"
     ]
   },
   "picks_channel": {
