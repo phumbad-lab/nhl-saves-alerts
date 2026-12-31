@@ -1252,7 +1252,7 @@
     }
   },
   "corrections_checked": "2026-12-31",
-  "credits_remaining": 14396,
+  "credits_remaining": 14395,
   "events": {
     "07ccd6d514e65a8a31a3dd41323b6560": {
       "commence_time": "2026-12-31T00:10:00Z",
@@ -1761,8 +1761,26 @@
     },
     "91d9b5450820012394d4b3a0bd87590e": {
       "commence_time": "2026-12-31T23:10:00Z",
-      "last_paid_check": null,
-      "lines": {},
+      "h2h_sent": true,
+      "last_paid_check": "2026-12-31T13:34:10Z",
+      "lines": {
+        "fanduel": {
+          "Karel Vejmelka": {
+            "over": 100,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637894976&selectionId=75028426",
+            "point": 25.5,
+            "under": -132,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637894976&selectionId=75028425"
+          },
+          "Scott Wedgewood": {
+            "over": -104,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637894978&selectionId=74880670",
+            "point": 24.5,
+            "under": -128,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637894978&selectionId=74880668"
+          }
+        }
+      },
       "matchup": "Colorado Avalanche @ Utah Mammoth"
     },
     "99963cbce951c324031e7dbb76847ad9": {
@@ -13861,8 +13879,15 @@
     ]
   },
   "h2h_COL-UTA": {
-    "fetched": "2026-12-14T17:37:10Z",
+    "fetched": "2026-12-31T13:34:10Z",
     "value": [
+      [
+        "2026-12-14",
+        "UTA",
+        "COL",
+        18,
+        22
+      ],
       [
         "2026-11-18",
         "COL",
@@ -13883,13 +13908,6 @@
         "COL",
         32,
         26
-      ],
-      [
-        "2025-10-21",
-        "COL",
-        "UTA",
-        33,
-        33
       ]
     ]
   },
@@ -23132,7 +23150,7 @@
     ]
   },
   "roster_COL": {
-    "fetched": "2026-12-29T17:33:15Z",
+    "fetched": "2026-12-31T13:34:10Z",
     "value": [
       "Mackenzie Blackwood",
       "Ilya Nabokov",
@@ -23280,7 +23298,7 @@
     ]
   },
   "roster_UTA": {
-    "fetched": "2026-12-29T18:14:16Z",
+    "fetched": "2026-12-31T13:34:10Z",
     "value": [
       "Sebastian Cossa",
       "Karel Vejmelka"
@@ -23796,6 +23814,18 @@
       "book": null,
       "event_id": "b99000fb6de5782563a48e05c5a88e8c",
       "goalie": "Jet Greaves"
+    },
+    "3575": {
+      "at": "2026-12-31T13:34:10Z",
+      "book": null,
+      "event_id": "91d9b5450820012394d4b3a0bd87590e",
+      "goalie": "Karel Vejmelka"
+    },
+    "3576": {
+      "at": "2026-12-31T13:34:10Z",
+      "book": null,
+      "event_id": "91d9b5450820012394d4b3a0bd87590e",
+      "goalie": "Scott Wedgewood"
     }
   },
   "shot_stats": {
@@ -25041,7 +25071,7 @@
     ]
   },
   "skaters_CGY": {
-    "fetched": "2026-12-31T13:13:15Z",
+    "fetched": "2026-12-31T13:34:10Z",
     "value": [
       8474150,
       8476456,
@@ -25122,7 +25152,7 @@
     ]
   },
   "skaters_DAL": {
-    "fetched": "2026-12-31T13:13:15Z",
+    "fetched": "2026-12-31T13:34:10Z",
     "value": [
       8473994,
       8474102,
@@ -25152,7 +25182,7 @@
     ]
   },
   "skaters_DET": {
-    "fetched": "2026-12-31T13:13:15Z",
+    "fetched": "2026-12-31T13:34:10Z",
     "value": [
       8475279,
       8475753,
@@ -25260,7 +25290,7 @@
     ]
   },
   "skaters_MTL": {
-    "fetched": "2026-12-31T13:13:15Z",
+    "fetched": "2026-12-31T13:34:10Z",
     "value": [
       8475184,
       8476479,
@@ -25407,7 +25437,7 @@
     ]
   },
   "skaters_PIT": {
-    "fetched": "2026-12-31T13:13:15Z",
+    "fetched": "2026-12-31T13:34:10Z",
     "value": [
       8471215,
       8471675,
@@ -25518,7 +25548,7 @@
     ]
   },
   "skaters_TBL": {
-    "fetched": "2026-12-31T13:13:15Z",
+    "fetched": "2026-12-31T13:34:10Z",
     "value": [
       8474151,
       8474590,
