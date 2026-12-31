@@ -1264,7 +1264,7 @@
     }
   },
   "corrections_checked": "2026-12-31",
-  "credits_remaining": 14376,
+  "credits_remaining": 14375,
   "events": {
     "07ccd6d514e65a8a31a3dd41323b6560": {
       "commence_time": "2026-12-31T00:10:00Z",
@@ -1964,7 +1964,7 @@
     "b99000fb6de5782563a48e05c5a88e8c": {
       "commence_time": "2026-12-31T19:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-31T16:05:19Z",
+      "last_paid_check": "2026-12-31T16:20:22Z",
       "lines": {
         "draftkings": {
           "Charlie Lindgren": {
