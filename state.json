@@ -1276,7 +1276,7 @@
     }
   },
   "corrections_checked": "2026-12-31",
-  "credits_remaining": 14367,
+  "credits_remaining": 14366,
   "events": {
     "07ccd6d514e65a8a31a3dd41323b6560": {
       "commence_time": "2026-12-31T00:10:00Z",
@@ -2054,7 +2054,7 @@
     "beeb3b029b1b138857f81fde05503439": {
       "commence_time": "2027-01-01T01:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-31T16:59:13Z",
+      "last_paid_check": "2026-12-31T17:15:18Z",
       "lines": {
         "draftkings": {
           "Stuart Skinner": {
@@ -2066,6 +2066,13 @@
           }
         },
         "fanduel": {
+          "Dustin Wolf": {
+            "over": -118,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637921054&selectionId=74079401",
+            "point": 24.5,
+            "under": -112,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637921054&selectionId=74079383"
+          },
           "Stuart Skinner": {
             "over": -130,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637895365&selectionId=74079397",
@@ -24046,6 +24053,12 @@
       "book": "DK",
       "event_id": "a2c4b2d6dca9176a28784f7708b9082d",
       "goalie": "Casey DeSmith"
+    },
+    "3589": {
+      "at": "2026-12-31T17:15:18Z",
+      "book": null,
+      "event_id": "beeb3b029b1b138857f81fde05503439",
+      "goalie": "Dustin Wolf"
     }
   },
   "shot_stats": {
