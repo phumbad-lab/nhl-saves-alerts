@@ -1276,7 +1276,7 @@
     }
   },
   "corrections_checked": "2026-12-31",
-  "credits_remaining": 14369,
+  "credits_remaining": 14368,
   "events": {
     "07ccd6d514e65a8a31a3dd41323b6560": {
       "commence_time": "2026-12-31T00:10:00Z",
@@ -1578,8 +1578,19 @@
     },
     "66a76c7f11627c9a53b23b6e705da200": {
       "commence_time": "2026-12-31T19:10:00Z",
-      "last_paid_check": null,
-      "lines": {},
+      "h2h_sent": true,
+      "last_paid_check": "2026-12-31T17:03:14Z",
+      "lines": {
+        "fanduel": {
+          "Linus Ullmark": {
+            "over": -112,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637919156&selectionId=74880127",
+            "point": 22.5,
+            "under": -118,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637919156&selectionId=74880126"
+          }
+        }
+      },
       "matchup": "Pittsburgh Penguins @ Ottawa Senators"
     },
     "7403b7533f0b37572dcc9e58e54b7bff": {
@@ -19244,8 +19255,15 @@
     ]
   },
   "h2h_OTT-PIT": {
-    "fetched": "2026-11-14T15:54:11Z",
+    "fetched": "2026-12-31T17:03:14Z",
     "value": [
+      [
+        "2026-11-14",
+        "OTT",
+        "PIT",
+        35,
+        17
+      ],
       [
         "2026-03-26",
         "PIT",
@@ -19266,13 +19284,6 @@
         "OTT",
         25,
         26
-      ],
-      [
-        "2025-03-30",
-        "OTT",
-        "PIT",
-        31,
-        35
       ]
     ]
   },
@@ -23424,7 +23435,7 @@
     ]
   },
   "roster_OTT": {
-    "fetched": "2026-12-29T15:50:21Z",
+    "fetched": "2026-12-31T17:03:14Z",
     "value": [
       "Samuel Ersson",
       "Linus Ullmark"
@@ -23438,7 +23449,7 @@
     ]
   },
   "roster_PIT": {
-    "fetched": "2026-12-29T09:44:15Z",
+    "fetched": "2026-12-31T17:03:14Z",
     "value": [
       "Sergei Murashov",
       "Arturs Silovs"
@@ -24020,6 +24031,12 @@
       "book": null,
       "event_id": "a2c4b2d6dca9176a28784f7708b9082d",
       "goalie": "Casey DeSmith"
+    },
+    "3587": {
+      "at": "2026-12-31T17:03:14Z",
+      "book": null,
+      "event_id": "66a76c7f11627c9a53b23b6e705da200",
+      "goalie": "Linus Ullmark"
     }
   },
   "shot_stats": {
