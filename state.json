@@ -209,6 +209,7 @@
       "alt": {
         "DK": 24.5
       },
+      "done": true,
       "lines": {
         "FD": 24.5
       },
@@ -221,6 +222,7 @@
       "alt": {
         "DK": 23.5
       },
+      "done": true,
       "lines": {
         "FD": 24.5
       },
@@ -1072,6 +1074,14 @@
     },
     "b8f3c483149e46a5f7c24ea941be8649|Arturs Silovs": {
       "d": "2026-10-29",
+      "r": "W"
+    },
+    "b99000fb6de5782563a48e05c5a88e8c|Cam Talbot": {
+      "d": "2026-12-31",
+      "r": "L"
+    },
+    "b99000fb6de5782563a48e05c5a88e8c|Charlie Lindgren": {
+      "d": "2026-12-31",
       "r": "W"
     },
     "ba7995c240b676a7ac8ac4db60d3b397|Anthony Stolarz": {
@@ -23510,7 +23520,12 @@
     ]
   },
   "low_credit_warned": false,
-  "night_graded": {},
+  "night_graded": {
+    "2026-12-31": [
+      "b99000fb6de5782563a48e05c5a88e8c|Cam Talbot",
+      "b99000fb6de5782563a48e05c5a88e8c|Charlie Lindgren"
+    ]
+  },
   "picks_channel": {
     "id": -1004494282683,
     "title": "TheSaveMan"
