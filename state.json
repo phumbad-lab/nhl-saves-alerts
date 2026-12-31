@@ -1264,7 +1264,7 @@
     }
   },
   "corrections_checked": "2026-12-31",
-  "credits_remaining": 14379,
+  "credits_remaining": 14378,
   "events": {
     "07ccd6d514e65a8a31a3dd41323b6560": {
       "commence_time": "2026-12-31T00:10:00Z",
@@ -1979,7 +1979,7 @@
     "beeb3b029b1b138857f81fde05503439": {
       "commence_time": "2027-01-01T01:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-31T15:41:15Z",
+      "last_paid_check": "2026-12-31T15:57:15Z",
       "lines": {
         "fanduel": {
           "Stuart Skinner": {
@@ -25145,7 +25145,7 @@
     ]
   },
   "skaters_CGY": {
-    "fetched": "2026-12-31T15:36:14Z",
+    "fetched": "2026-12-31T15:57:15Z",
     "value": [
       8474150,
       8476456,
@@ -25226,7 +25226,7 @@
     ]
   },
   "skaters_DAL": {
-    "fetched": "2026-12-31T15:36:14Z",
+    "fetched": "2026-12-31T15:57:15Z",
     "value": [
       8473994,
       8474102,
@@ -25256,7 +25256,7 @@
     ]
   },
   "skaters_DET": {
-    "fetched": "2026-12-31T15:36:14Z",
+    "fetched": "2026-12-31T15:57:15Z",
     "value": [
       8475279,
       8475753,
@@ -25364,7 +25364,7 @@
     ]
   },
   "skaters_MTL": {
-    "fetched": "2026-12-31T15:36:14Z",
+    "fetched": "2026-12-31T15:57:15Z",
     "value": [
       8475184,
       8476479,
@@ -25511,7 +25511,7 @@
     ]
   },
   "skaters_PIT": {
-    "fetched": "2026-12-31T15:36:14Z",
+    "fetched": "2026-12-31T15:57:15Z",
     "value": [
       8471215,
       8471675,
@@ -25622,7 +25622,7 @@
     ]
   },
   "skaters_TBL": {
-    "fetched": "2026-12-31T15:36:14Z",
+    "fetched": "2026-12-31T15:57:15Z",
     "value": [
       8474151,
       8474590,
