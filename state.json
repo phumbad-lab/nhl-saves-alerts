@@ -1264,7 +1264,7 @@
     }
   },
   "corrections_checked": "2026-12-31",
-  "credits_remaining": 14391,
+  "credits_remaining": 14390,
   "events": {
     "07ccd6d514e65a8a31a3dd41323b6560": {
       "commence_time": "2026-12-31T00:10:00Z",
@@ -1774,7 +1774,7 @@
     "91d9b5450820012394d4b3a0bd87590e": {
       "commence_time": "2026-12-31T23:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-31T13:49:10Z",
+      "last_paid_check": "2026-12-31T14:04:13Z",
       "lines": {
         "fanduel": {
           "Karel Vejmelka": {
