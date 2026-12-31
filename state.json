@@ -95,6 +95,7 @@
       "alt": {
         "FD": 20.5
       },
+      "done": true,
       "lines": {
         "DK": 20.5
       },
@@ -872,6 +873,10 @@
     "7f07a205e325038963274f255cb856cc|Devon Levi": {
       "d": "2026-11-14",
       "r": "L"
+    },
+    "7f574a0b266a333e413928b1db45dea6|Carter Hart": {
+      "d": "2026-12-31",
+      "r": "W"
     },
     "81a0c36038e6d89ebe4df0fcce190466|Jacob Fowler": {
       "d": "2026-12-02",
@@ -23529,7 +23534,8 @@
     "2026-12-31": [
       "b99000fb6de5782563a48e05c5a88e8c|Cam Talbot",
       "b99000fb6de5782563a48e05c5a88e8c|Charlie Lindgren",
-      "9a7c53c18b811a8aff90aaea0aff9b3f|Michal Postava"
+      "9a7c53c18b811a8aff90aaea0aff9b3f|Michal Postava",
+      "7f574a0b266a333e413928b1db45dea6|Carter Hart"
     ]
   },
   "picks_channel": {
