@@ -1264,7 +1264,7 @@
     }
   },
   "corrections_checked": "2026-12-31",
-  "credits_remaining": 14388,
+  "credits_remaining": 14387,
   "events": {
     "07ccd6d514e65a8a31a3dd41323b6560": {
       "commence_time": "2026-12-31T00:10:00Z",
@@ -1946,7 +1946,7 @@
     "b99000fb6de5782563a48e05c5a88e8c": {
       "commence_time": "2026-12-31T19:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2026-12-31T14:17:32Z",
+      "last_paid_check": "2026-12-31T14:33:10Z",
       "lines": {
         "draftkings": {
           "Charlie Lindgren": {
@@ -1959,17 +1959,17 @@
         },
         "fanduel": {
           "Charlie Lindgren": {
-            "over": 100,
+            "over": -122,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637894024&selectionId=74975035",
-            "point": 24.5,
-            "under": -132,
+            "point": 23.5,
+            "under": -108,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637894024&selectionId=74975034"
           },
           "Jet Greaves": {
-            "over": 100,
+            "over": -102,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637894023&selectionId=77747671",
             "point": 24.5,
-            "under": -132,
+            "under": -130,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637894023&selectionId=77747672"
           }
         }
