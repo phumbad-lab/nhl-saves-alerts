@@ -1289,7 +1289,7 @@
     }
   },
   "corrections_checked": "2027-01-01",
-  "credits_remaining": 19962,
+  "credits_remaining": 19961,
   "events": {
     "07ccd6d514e65a8a31a3dd41323b6560": {
       "commence_time": "2026-12-31T00:10:00Z",
@@ -1899,14 +1899,14 @@
     "f40f7bd395573df6789eb2a286f9ea4f": {
       "commence_time": "2027-01-01T19:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2027-01-01T15:14:11Z",
+      "last_paid_check": "2027-01-01T15:30:23Z",
       "lines": {
         "fanduel": {
           "Justus Annunen": {
-            "over": -114,
+            "over": -112,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.638051485&selectionId=75313419",
             "point": 25.5,
-            "under": -114,
+            "under": -118,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.638051485&selectionId=75313420"
           }
         }
