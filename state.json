@@ -21206,6 +21206,7 @@
     },
     "CHI:8474141": {
       "alerted": true,
+      "missing_since": "2027-01-01T19:00:24Z",
       "out_at": "2026-12-29T17:32:30Z",
       "player": {
         "first": "Patrick",
@@ -21446,6 +21447,8 @@
     "TBL:8479542": {
       "alerted": true,
       "out_at": "2026-12-31T18:27:17Z",
+      "pending": "OUT",
+      "pending_since": "2027-01-01T19:00:24Z",
       "player": {
         "first": "Brandon",
         "gp": 94,
