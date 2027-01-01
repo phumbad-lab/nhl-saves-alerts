@@ -1305,7 +1305,7 @@
     }
   },
   "corrections_checked": "2026-12-31",
-  "credits_remaining": 19976,
+  "credits_remaining": 19975,
   "events": {
     "07ccd6d514e65a8a31a3dd41323b6560": {
       "commence_time": "2026-12-31T00:10:00Z",
@@ -1426,46 +1426,6 @@
         }
       },
       "matchup": "Montr\u00e9al Canadiens @ Tampa Bay Lightning"
-    },
-    "3082078e6a56568eb27e7a87b641c9da": {
-      "commence_time": "2026-12-30T02:10:00Z",
-      "h2h_sent": true,
-      "last_paid_check": "2026-12-30T01:17:15Z",
-      "lines": {
-        "draftkings": {
-          "Joel Hofer": {
-            "over": -110,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA400517432%232419870362_13L42133Q1833536087Q20",
-            "point": 29.5,
-            "under": -120,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA400517432%232419870369_15L42133Q11580205260Q20"
-          },
-          "Scott Wedgewood": {
-            "over": -125,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA400517251%232419869074_13L42133Q1-659212771Q20",
-            "point": 21.5,
-            "under": -110,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA400517251%232419869082_15L42133Q1888607062Q20"
-          }
-        },
-        "fanduel": {
-          "Joel Hofer": {
-            "over": -110,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637605122&selectionId=74882014",
-            "point": 29.5,
-            "under": -120,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637605122&selectionId=74882015"
-          },
-          "Scott Wedgewood": {
-            "over": -130,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637533723&selectionId=74880670",
-            "point": 21.5,
-            "under": -102,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637533723&selectionId=74880668"
-          }
-        }
-      },
-      "matchup": "St Louis Blues @ Colorado Avalanche"
     },
     "52c5f49ae1d74d56519ccc29c09e94ce": {
       "commence_time": "2026-12-31T00:50:00Z",
