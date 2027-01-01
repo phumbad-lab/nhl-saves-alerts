@@ -1289,7 +1289,7 @@
     }
   },
   "corrections_checked": "2027-01-01",
-  "credits_remaining": 19950,
+  "credits_remaining": 19949,
   "events": {
     "07ccd6d514e65a8a31a3dd41323b6560": {
       "commence_time": "2026-12-31T00:10:00Z",
@@ -1905,9 +1905,16 @@
     "f40f7bd395573df6789eb2a286f9ea4f": {
       "commence_time": "2027-01-01T19:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2027-01-01T16:17:11Z",
+      "last_paid_check": "2027-01-01T16:32:12Z",
       "lines": {
         "fanduel": {
+          "Akira Schmid": {
+            "over": -102,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.638066791&selectionId=82335730",
+            "point": 23.5,
+            "under": -130,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.638066791&selectionId=82335729"
+          },
           "Justus Annunen": {
             "over": -114,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.638051485&selectionId=75313419",
@@ -23913,6 +23920,12 @@
       "book": "DK",
       "event_id": "ea45dd769f60f2e0e0770554f0f1d3fe",
       "goalie": "Jesper Wallstedt"
+    },
+    "3630": {
+      "at": "2027-01-01T16:32:12Z",
+      "book": null,
+      "event_id": "f40f7bd395573df6789eb2a286f9ea4f",
+      "goalie": "Akira Schmid"
     }
   },
   "shot_stats": {
