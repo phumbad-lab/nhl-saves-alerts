@@ -17,6 +17,7 @@
       "alt": {
         "FD": 23.5
       },
+      "done": true,
       "lines": {
         "DK": 24.5
       },
@@ -655,6 +656,10 @@
     "5c712e15e1cd4b9283b4bf410fb334f4|Connor Hellebuyck": {
       "d": "2026-10-30",
       "r": "L"
+    },
+    "5ee4c90ae3b0e36645afdfc5b4e6ce29|Connor Hellebuyck": {
+      "d": "2027-01-01",
+      "r": "W"
     },
     "5f16cb74336431221c132f05c0e31d04|Leevi Merilainen": {
       "d": "2026-10-27",
@@ -23447,7 +23452,8 @@
   "low_credit_warned": false,
   "night_graded": {
     "2027-01-01": [
-      "f40f7bd395573df6789eb2a286f9ea4f|Akira Schmid"
+      "f40f7bd395573df6789eb2a286f9ea4f|Akira Schmid",
+      "5ee4c90ae3b0e36645afdfc5b4e6ce29|Connor Hellebuyck"
     ]
   },
   "picks_channel": {
