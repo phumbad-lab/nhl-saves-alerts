@@ -21245,24 +21245,6 @@
       "seen": "2026-11-07T00:56:11Z",
       "status": "OUT"
     },
-    "CHI:8474141": {
-      "alerted": true,
-      "missing_since": "2027-01-01T19:00:24Z",
-      "out_at": "2026-12-29T17:32:30Z",
-      "player": {
-        "first": "Patrick",
-        "gp": 23,
-        "id": 8474141,
-        "last": "Kane",
-        "pos": "R",
-        "role": "shooter",
-        "shots": 50,
-        "sog": 2.2,
-        "toi": 18.0
-      },
-      "seen": "2026-12-28T17:59:26Z",
-      "status": "DTD"
-    },
     "CHI:8481524": {
       "alerted": true,
       "out_at": "2026-11-02T18:01:12Z",
