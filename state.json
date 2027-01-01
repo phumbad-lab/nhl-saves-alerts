@@ -1289,7 +1289,7 @@
     }
   },
   "corrections_checked": "2027-01-01",
-  "credits_remaining": 19968,
+  "credits_remaining": 19967,
   "events": {
     "07ccd6d514e65a8a31a3dd41323b6560": {
       "commence_time": "2026-12-31T00:10:00Z",
@@ -1881,7 +1881,7 @@
     "f40f7bd395573df6789eb2a286f9ea4f": {
       "commence_time": "2027-01-01T19:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2027-01-01T14:43:09Z",
+      "last_paid_check": "2027-01-01T14:58:13Z",
       "lines": {
         "fanduel": {
           "Justus Annunen": {
