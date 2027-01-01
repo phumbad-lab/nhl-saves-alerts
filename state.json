@@ -1289,7 +1289,7 @@
     }
   },
   "corrections_checked": "2027-01-01",
-  "credits_remaining": 19947,
+  "credits_remaining": 19946,
   "events": {
     "07ccd6d514e65a8a31a3dd41323b6560": {
       "commence_time": "2026-12-31T00:10:00Z",
@@ -1905,8 +1905,17 @@
     "f40f7bd395573df6789eb2a286f9ea4f": {
       "commence_time": "2027-01-01T19:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2027-01-01T16:32:12Z",
+      "last_paid_check": "2027-01-01T16:48:10Z",
       "lines": {
+        "draftkings": {
+          "Akira Schmid": {
+            "over": -105,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA401254200%232423171841_13L42133Q1-1895367418Q20",
+            "point": 23.5,
+            "under": -130,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA401254200%232423171842_15L42133Q184490156Q20"
+          }
+        },
         "fanduel": {
           "Akira Schmid": {
             "over": -102,
@@ -23918,6 +23927,12 @@
     "3630": {
       "at": "2027-01-01T16:32:12Z",
       "book": null,
+      "event_id": "f40f7bd395573df6789eb2a286f9ea4f",
+      "goalie": "Akira Schmid"
+    },
+    "3631": {
+      "at": "2027-01-01T16:48:10Z",
+      "book": "DK",
       "event_id": "f40f7bd395573df6789eb2a286f9ea4f",
       "goalie": "Akira Schmid"
     }
