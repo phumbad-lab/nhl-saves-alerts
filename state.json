@@ -13,6 +13,18 @@
       "start": "2026-12-30T02:50:00Z",
       "text": "Vladar (PHI) - PHI@SEA 9:50PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.637471890&selectionId=74843681\u0004o21.5\u0005"
     },
+    "5ee4c90ae3b0e36645afdfc5b4e6ce29|Connor Hellebuyck": {
+      "alt": {
+        "FD": 23.5
+      },
+      "lines": {
+        "DK": 24.5
+      },
+      "mid": 851,
+      "side": "UNDER",
+      "start": "2027-01-01T21:10:00Z",
+      "text": "Hellebuyck (NJD) - NJD@ANA 4:10PM\n\ud83d\udc49 in at DK \u0003https://sportsbook.draftkings.com/?outcomes=0QA401143390%232423244561_15L42133Q1731448625Q20\u0004u24.5\u0005\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.638084618&selectionId=74843124\u0004u23.5\u0005"
+    },
     "7403b7533f0b37572dcc9e58e54b7bff|Juuse Saros": {
       "alt": {
         "DK": 26.5
@@ -21474,7 +21486,7 @@
       "status": "OUT"
     },
     "TBL:8479542": {
-      "alerted": false,
+      "alerted": true,
       "out_at": "2027-01-01T19:12:11Z",
       "player": {
         "first": "Brandon",
@@ -26012,6 +26024,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088548,
+  "tg_offset": 69088549,
   "watch": {}
 }
