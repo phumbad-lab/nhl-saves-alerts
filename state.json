@@ -134,6 +134,7 @@
       "alt": {
         "DK": 20.5
       },
+      "done": true,
       "lines": {
         "FD": 19.5
       },
@@ -929,6 +930,10 @@
     "a0fd3f9821500a51ecf57afc386f6547|Anton Forsberg": {
       "d": "2026-12-30",
       "r": "W"
+    },
+    "a2c4b2d6dca9176a28784f7708b9082d|Casey DeSmith": {
+      "d": "2026-12-31",
+      "r": "L"
     },
     "a3066dd507a75c9412afe7c8c369591b|Nico Daws": {
       "d": "2026-12-12",
@@ -23029,7 +23034,8 @@
       "b99000fb6de5782563a48e05c5a88e8c|Charlie Lindgren",
       "9a7c53c18b811a8aff90aaea0aff9b3f|Michal Postava",
       "7f574a0b266a333e413928b1db45dea6|Carter Hart",
-      "beeb3b029b1b138857f81fde05503439|Stuart Skinner"
+      "beeb3b029b1b138857f81fde05503439|Stuart Skinner",
+      "a2c4b2d6dca9176a28784f7708b9082d|Casey DeSmith"
     ]
   },
   "picks_channel": {
