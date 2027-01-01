@@ -209,7 +209,7 @@
       "text": "Comrie (SJS) - SJS@CGY 8:10PM\n\ud83d\udc49 in at DK \u0003https://sportsbook.draftkings.com/?outcomes=0QA400504534%232419851468_15L42133Q11150106798Q20\u0004u26.5\u0005\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.637465467&selectionId=75304114\u0004u25.5\u0005"
     }
   },
-  "channel_recap_sent": "2026-12-31",
+  "channel_recap_sent": "2027-01-01",
   "channel_record": {
     "026d37181dd4ace0df7565d9b208ce7e|Dustin Wolf": {
       "d": "2026-10-30",
@@ -1288,7 +1288,7 @@
       "r": "W"
     }
   },
-  "corrections_checked": "2026-12-31",
+  "corrections_checked": "2027-01-01",
   "credits_remaining": 19974,
   "events": {
     "07ccd6d514e65a8a31a3dd41323b6560": {
@@ -6719,7 +6719,7 @@
     ]
   },
   "gl_8476483": {
-    "fetched": "2026-12-31T12:00:30Z",
+    "fetched": "2027-01-01T12:00:25Z",
     "value": [
       "2026-09-30",
       "2026-10-03",
@@ -6758,7 +6758,7 @@
     ]
   },
   "gl_8476854": {
-    "fetched": "2026-12-30T11:09:15Z",
+    "fetched": "2027-01-01T12:00:25Z",
     "value": [
       "2026-09-29",
       "2026-10-02",
@@ -7404,7 +7404,7 @@
     ]
   },
   "gl_8478873": {
-    "fetched": "2026-12-30T01:10:22Z",
+    "fetched": "2027-01-01T12:00:25Z",
     "value": [
       "2026-11-11",
       "2026-11-14",
@@ -7561,7 +7561,7 @@
     ]
   },
   "gl_8480015": {
-    "fetched": "2026-12-29T17:52:15Z",
+    "fetched": "2027-01-01T12:00:25Z",
     "value": [
       "2026-09-30",
       "2026-10-01",
@@ -7859,7 +7859,7 @@
     ]
   },
   "gl_8481524": {
-    "fetched": "2026-12-30T00:40:23Z",
+    "fetched": "2027-01-01T12:00:25Z",
     "value": [
       "2026-09-29",
       "2026-10-01",
@@ -8018,7 +8018,7 @@
     ]
   },
   "gl_8484144": {
-    "fetched": "2026-12-30T00:40:23Z",
+    "fetched": "2027-01-01T12:00:25Z",
     "value": [
       "2026-10-13",
       "2026-10-15",
@@ -21295,7 +21295,7 @@
     "WPG",
     "WSH"
   ],
-  "injury_update_sent": "2026-12-31",
+  "injury_update_sent": "2027-01-01",
   "keys_ANA": {
     "fetched": "2027-01-01T01:07:30Z",
     "value": [
@@ -23085,16 +23085,7 @@
     ]
   },
   "low_credit_warned": false,
-  "night_graded": {
-    "2026-12-31": [
-      "b99000fb6de5782563a48e05c5a88e8c|Cam Talbot",
-      "b99000fb6de5782563a48e05c5a88e8c|Charlie Lindgren",
-      "9a7c53c18b811a8aff90aaea0aff9b3f|Michal Postava",
-      "7f574a0b266a333e413928b1db45dea6|Carter Hart",
-      "beeb3b029b1b138857f81fde05503439|Stuart Skinner",
-      "a2c4b2d6dca9176a28784f7708b9082d|Casey DeSmith"
-    ]
-  },
+  "night_graded": {},
   "picks_channel": {
     "id": -1004494282683,
     "title": "TheSaveMan"
