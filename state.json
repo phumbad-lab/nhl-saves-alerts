@@ -21296,6 +21296,23 @@
       "seen": "2026-11-18T03:47:15Z",
       "status": "OUT"
     },
+    "CHI:8485391": {
+      "alerted": false,
+      "out_at": null,
+      "player": {
+        "first": "Anton",
+        "gp": 49,
+        "id": 8485391,
+        "last": "Frondell",
+        "pos": "C",
+        "role": "shooter",
+        "shots": 108,
+        "sog": 2.2,
+        "toi": 16.9
+      },
+      "seen": "2027-01-01T23:13:10Z",
+      "status": "DTD"
+    },
     "DAL:8478420": {
       "alerted": true,
       "out_at": "2026-12-20T16:39:16Z",
@@ -21415,6 +21432,23 @@
       "seen": "2026-12-19T06:23:21Z",
       "status": "OUT"
     },
+    "PHI:8478439": {
+      "alerted": false,
+      "out_at": null,
+      "player": {
+        "first": "Travis",
+        "gp": 108,
+        "id": 8478439,
+        "last": "Konecny",
+        "pos": "R",
+        "role": "shooter",
+        "shots": 228,
+        "sog": 2.1,
+        "toi": 18.6
+      },
+      "seen": "2027-01-01T23:13:10Z",
+      "status": "DTD"
+    },
     "PHI:8480015": {
       "alerted": true,
       "out_at": "2026-12-22T20:40:19Z",
@@ -21500,6 +21534,23 @@
       },
       "seen": "2026-12-28T16:12:31Z",
       "status": "OUT"
+    },
+    "TOR:8476931": {
+      "alerted": false,
+      "out_at": null,
+      "player": {
+        "first": "Jake",
+        "gp": 122,
+        "id": 8476931,
+        "last": "McCabe",
+        "pos": "D",
+        "role": "defense",
+        "shots": 118,
+        "sog": 1.0,
+        "toi": 21.8
+      },
+      "seen": "2027-01-01T23:13:10Z",
+      "status": "DTD"
     },
     "VAN:8478498": {
       "alerted": true,
