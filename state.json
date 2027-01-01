@@ -21468,7 +21468,7 @@
       "status": "OUT"
     },
     "PIT:8471215": {
-      "alerted": false,
+      "alerted": true,
       "out_at": "2027-01-01T20:59:10Z",
       "player": {
         "first": "Evgeni",
