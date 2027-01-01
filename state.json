@@ -1301,7 +1301,7 @@
     }
   },
   "corrections_checked": "2027-01-01",
-  "credits_remaining": 19919,
+  "credits_remaining": 19917,
   "events": {
     "06206fcfecee73decb99d12ea54803fa": {
       "commence_time": "2027-01-03T00:10:00Z",
@@ -1841,8 +1841,17 @@
     "b602c18b40d6e46d9e9b4f1dff9b4d03": {
       "commence_time": "2027-01-01T20:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2027-01-01T18:52:20Z",
+      "last_paid_check": "2027-01-01T19:08:10Z",
       "lines": {
+        "draftkings": {
+          "Jeremy Swayman": {
+            "over": -110,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA401139105%232422963281_13L42133Q1-598579072Q20",
+            "point": 22.5,
+            "under": -125,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA401139105%232422963282_15L42133Q1874096526Q20"
+          }
+        },
         "fanduel": {
           "Jeremy Swayman": {
             "over": -114,
@@ -24015,6 +24024,12 @@
       "book": "DK",
       "event_id": "641e60c8f48f57a221fc315cb5330534",
       "goalie": "Alex Nedeljkovic"
+    },
+    "3643": {
+      "at": "2027-01-01T19:08:10Z",
+      "book": "DK",
+      "event_id": "b602c18b40d6e46d9e9b4f1dff9b4d03",
+      "goalie": "Jeremy Swayman"
     }
   },
   "shot_stats": {
