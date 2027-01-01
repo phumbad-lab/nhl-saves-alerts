@@ -26,19 +26,6 @@
       "start": "2026-12-29T02:40:00Z",
       "text": "Lankinen (VAN) - LAK@VAN 9:40PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.637340652&selectionId=74923651\u0004o24.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA400511923%232419247313_13L42133Q1-1695742073Q20\u0004o24.5\u0005"
     },
-    "48793bcb274ba526dc7fcec8f236566c|Logan Thompson": {
-      "alt": {
-        "DK": 22.5
-      },
-      "done": true,
-      "lines": {
-        "FD": 21.5
-      },
-      "mid": 789,
-      "side": "OVER",
-      "start": "2026-12-29T00:10:00Z",
-      "text": "Thompson (WSH) - EDM@WSH 7:10PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.637325202&selectionId=75074479\u0004o21.5\u0005"
-    },
     "53f76d19454a095c52d3b5e40e43f9e5|Dan Vladar": {
       "alt": {
         "DK": 22.5
@@ -156,19 +143,6 @@
       "start": "2026-12-31T19:10:00Z",
       "text": "Postava (DET) - CAR@DET 2:10PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.637930522&selectionId=104349737\u0004o25.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA400941109%232422329821_13L42133Q1-54034395Q20\u0004o26.5\u0005"
     },
-    "9bd3d6ead60b2da1986273290a6a5975|Pyotr Kochetkov": {
-      "alt": {
-        "DK": 20.5
-      },
-      "done": true,
-      "lines": {
-        "FD": 21.5
-      },
-      "mid": 790,
-      "side": "UNDER",
-      "start": "2026-12-29T00:10:00Z",
-      "text": "Kochetkov (CAR) - TBL@CAR 7:10PM\nFD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.637290516&selectionId=75074343\u0004u21.5\u0005"
-    },
     "a0fd3f9821500a51ecf57afc386f6547|Anton Forsberg": {
       "alt": {
         "DK": 22.5
@@ -193,19 +167,6 @@
       "side": "OVER",
       "start": "2027-01-01T02:10:00Z",
       "text": "DeSmith (DAL) - NYR@DAL 9:10PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.637918388&selectionId=69574675\u0004o19.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA400946628%232421543554_13L42133Q1-1959470774Q20\u0004o20.5\u0005"
-    },
-    "adacbf80f8e838205af348bb486af4ea|Michal Postava": {
-      "alt": {
-        "DK": 22.5
-      },
-      "done": true,
-      "lines": {
-        "FD": 22.5
-      },
-      "mid": 794,
-      "side": "OVER",
-      "start": "2026-12-29T00:10:00Z",
-      "text": "Postava (DET) - DET@BUF 7:10PM\n\ud83d\udc49 in at FD \u0003https://sportsbook.fanduel.com/addToBetslip?marketId=42.637343589&selectionId=104349737\u0004o22.5\u0005\nDK \u0003https://sportsbook.draftkings.com/?outcomes=0QA400315784%232418906371_13L42133Q1-598579072Q20\u0004o22.5\u0005"
     },
     "b99000fb6de5782563a48e05c5a88e8c|Cam Talbot": {
       "alt": {
@@ -1425,46 +1386,6 @@
         }
       },
       "matchup": "Seattle Kraken @ Vancouver Canucks"
-    },
-    "13517b835ce722c42b965a7fad917f75": {
-      "commence_time": "2026-12-30T00:10:00Z",
-      "h2h_sent": true,
-      "last_paid_check": "2026-12-29T17:40:24Z",
-      "lines": {
-        "draftkings": {
-          "Jake Oettinger": {
-            "over": -130,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA400516116%232419835217_13L42133Q1-659212771Q20",
-            "point": 21.5,
-            "under": -105,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA400516116%232419835235_15L42133Q1888607062Q20"
-          },
-          "Linus Ullmark": {
-            "over": -110,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA400515880%232419260232_13L42133Q1-659212771Q20",
-            "point": 21.5,
-            "under": -120,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA400515880%232419260285_15L42133Q1888607062Q20"
-          }
-        },
-        "fanduel": {
-          "Jake Oettinger": {
-            "over": -130,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637532664&selectionId=74880669",
-            "point": 21.5,
-            "under": -102,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637532664&selectionId=74880671"
-          },
-          "Linus Ullmark": {
-            "over": -130,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637517054&selectionId=74880127",
-            "point": 20.5,
-            "under": -102,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637517054&selectionId=74880126"
-          }
-        }
-      },
-      "matchup": "Dallas Stars @ Ottawa Senators"
     },
     "1aeb9d5e195d1cea9881837f6ec2f450": {
       "commence_time": "2026-12-30T00:15:00Z",
