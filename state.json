@@ -21447,6 +21447,8 @@
     "TBL:8479542": {
       "alerted": true,
       "out_at": "2026-12-31T18:27:17Z",
+      "pending": "OUT",
+      "pending_since": "2027-01-01T19:02:12Z",
       "player": {
         "first": "Brandon",
         "gp": 94,
@@ -23594,12 +23596,6 @@
     ]
   },
   "sent": {
-    "3502": {
-      "at": "2026-12-29T19:01:14Z",
-      "book": null,
-      "event_id": "8c4290a778a296857e993e9afd56a4ce",
-      "goalie": "Connor Hellebuyck"
-    },
     "3506": {
       "at": "2026-12-29T19:31:15Z",
       "book": "DK",
