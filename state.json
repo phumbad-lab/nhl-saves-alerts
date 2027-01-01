@@ -1301,7 +1301,7 @@
     }
   },
   "corrections_checked": "2027-01-01",
-  "credits_remaining": 19926,
+  "credits_remaining": 19925,
   "events": {
     "06206fcfecee73decb99d12ea54803fa": {
       "commence_time": "2027-01-03T00:10:00Z",
@@ -1515,8 +1515,19 @@
     },
     "641e60c8f48f57a221fc315cb5330534": {
       "commence_time": "2027-01-01T21:10:00Z",
-      "last_paid_check": null,
-      "lines": {},
+      "h2h_sent": true,
+      "last_paid_check": "2027-01-01T18:43:10Z",
+      "lines": {
+        "fanduel": {
+          "Alex Nedeljkovic": {
+            "over": -110,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.638082247&selectionId=75304747",
+            "point": 22.5,
+            "under": -120,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.638082247&selectionId=75304746"
+          }
+        }
+      },
       "matchup": "Philadelphia Flyers @ San Jose Sharks"
     },
     "66a76c7f11627c9a53b23b6e705da200": {
@@ -7715,7 +7726,7 @@
     ]
   },
   "gl_8480015": {
-    "fetched": "2027-01-01T12:00:25Z",
+    "fetched": "2027-01-01T18:43:10Z",
     "value": [
       "2026-09-30",
       "2026-10-01",
@@ -19569,6 +19580,39 @@
       ]
     ]
   },
+  "h2h_PHI-SJS": {
+    "fetched": "2027-01-01T18:43:10Z",
+    "value": [
+      [
+        "2026-03-21",
+        "PHI",
+        "SJS",
+        28,
+        25
+      ],
+      [
+        "2025-12-09",
+        "SJS",
+        "PHI",
+        18,
+        30
+      ],
+      [
+        "2024-12-31",
+        "PHI",
+        "SJS",
+        34,
+        22
+      ],
+      [
+        "2024-11-11",
+        "SJS",
+        "PHI",
+        31,
+        43
+      ]
+    ]
+  },
   "h2h_PHI-TOR": {
     "fetched": "2026-11-30T15:54:10Z",
     "value": [
@@ -23443,7 +23487,7 @@
     ]
   },
   "roster_PHI": {
-    "fetched": "2026-12-29T11:18:14Z",
+    "fetched": "2027-01-01T18:43:10Z",
     "value": [
       "Dan Vladar",
       "Joseph Woll"
@@ -23464,7 +23508,7 @@
     ]
   },
   "roster_SJS": {
-    "fetched": "2026-12-29T15:51:22Z",
+    "fetched": "2027-01-01T18:43:10Z",
     "value": [
       "Yaroslav Askarov",
       "Eric Comrie",
@@ -23948,6 +23992,12 @@
       "book": "DK",
       "event_id": "f40f7bd395573df6789eb2a286f9ea4f",
       "goalie": "Justus Annunen"
+    },
+    "3640": {
+      "at": "2027-01-01T18:43:10Z",
+      "book": null,
+      "event_id": "641e60c8f48f57a221fc315cb5330534",
+      "goalie": "Alex Nedeljkovic"
     }
   },
   "shot_stats": {
