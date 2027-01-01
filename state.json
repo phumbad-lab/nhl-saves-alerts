@@ -1289,7 +1289,7 @@
     }
   },
   "corrections_checked": "2027-01-01",
-  "credits_remaining": 19933,
+  "credits_remaining": 19930,
   "events": {
     "07ccd6d514e65a8a31a3dd41323b6560": {
       "commence_time": "2026-12-31T00:10:00Z",
@@ -1460,7 +1460,7 @@
     "5ee4c90ae3b0e36645afdfc5b4e6ce29": {
       "commence_time": "2027-01-01T21:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2027-01-01T17:50:18Z",
+      "last_paid_check": "2027-01-01T17:54:12Z",
       "lines": {
         "draftkings": {
           "Laurent Brossoit": {
@@ -1872,7 +1872,7 @@
     "ea45dd769f60f2e0e0770554f0f1d3fe": {
       "commence_time": "2027-01-01T23:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2027-01-01T17:36:11Z",
+      "last_paid_check": "2027-01-01T17:54:12Z",
       "lines": {
         "draftkings": {
           "Jesper Wallstedt": {
@@ -1912,7 +1912,7 @@
     "f40f7bd395573df6789eb2a286f9ea4f": {
       "commence_time": "2027-01-01T19:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2027-01-01T17:50:18Z",
+      "last_paid_check": "2027-01-01T17:54:12Z",
       "lines": {
         "draftkings": {
           "Akira Schmid": {
@@ -25860,6 +25860,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088545,
+  "tg_offset": 69088546,
   "watch": {}
 }
