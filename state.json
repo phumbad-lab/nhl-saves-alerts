@@ -1301,7 +1301,7 @@
     }
   },
   "corrections_checked": "2027-01-01",
-  "credits_remaining": 19916,
+  "credits_remaining": 19915,
   "events": {
     "06206fcfecee73decb99d12ea54803fa": {
       "commence_time": "2027-01-03T00:10:00Z",
@@ -1490,9 +1490,16 @@
     "5ee4c90ae3b0e36645afdfc5b4e6ce29": {
       "commence_time": "2027-01-01T21:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2027-01-01T18:56:28Z",
+      "last_paid_check": "2027-01-01T19:12:11Z",
       "lines": {
         "draftkings": {
+          "Connor Hellebuyck": {
+            "over": -120,
+            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA401143390%232423244560_13L42133Q1-1695742073Q20",
+            "point": 24.5,
+            "under": -115,
+            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA401143390%232423244561_15L42133Q1731448625Q20"
+          },
           "Laurent Brossoit": {
             "over": -115,
             "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA401143196%232422952740_13L42133Q1-1695742073Q20",
@@ -1502,6 +1509,13 @@
           }
         },
         "fanduel": {
+          "Connor Hellebuyck": {
+            "over": -132,
+            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.638084618&selectionId=74843125",
+            "point": 23.5,
+            "under": 100,
+            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.638084618&selectionId=74843124"
+          },
           "Laurent Brossoit": {
             "over": -112,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.638051581&selectionId=96409455",
@@ -7604,7 +7618,7 @@
     ]
   },
   "gl_8478873": {
-    "fetched": "2027-01-01T12:00:25Z",
+    "fetched": "2027-01-01T19:12:11Z",
     "value": [
       "2026-11-11",
       "2026-11-14",
@@ -21460,10 +21474,8 @@
       "status": "OUT"
     },
     "TBL:8479542": {
-      "alerted": true,
-      "out_at": "2026-12-31T18:27:17Z",
-      "pending": "OUT",
-      "pending_since": "2027-01-01T19:07:10Z",
+      "alerted": false,
+      "out_at": "2027-01-01T19:12:11Z",
       "player": {
         "first": "Brandon",
         "gp": 94,
@@ -21476,7 +21488,7 @@
         "toi": 19.8
       },
       "seen": "2026-12-28T16:12:31Z",
-      "status": "DTD"
+      "status": "OUT"
     },
     "VAN:8478498": {
       "alerted": true,
@@ -24036,6 +24048,12 @@
       "book": "DK",
       "event_id": "b602c18b40d6e46d9e9b4f1dff9b4d03",
       "goalie": "Jeremy Swayman"
+    },
+    "3644": {
+      "at": "2027-01-01T19:12:11Z",
+      "book": null,
+      "event_id": "5ee4c90ae3b0e36645afdfc5b4e6ce29",
+      "goalie": "Connor Hellebuyck"
     }
   },
   "shot_stats": {
