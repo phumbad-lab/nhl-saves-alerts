@@ -1318,7 +1318,7 @@
     }
   },
   "corrections_checked": "2027-01-01",
-  "credits_remaining": 19891,
+  "credits_remaining": 19890,
   "events": {
     "06206fcfecee73decb99d12ea54803fa": {
       "commence_time": "2027-01-03T00:10:00Z",
@@ -2015,18 +2015,18 @@
     "ea45dd769f60f2e0e0770554f0f1d3fe": {
       "commence_time": "2027-01-01T23:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2027-01-01T17:54:12Z",
+      "last_paid_check": "2027-01-01T22:52:11Z",
       "lines": {
         "draftkings": {
           "Jesper Wallstedt": {
-            "over": -130,
+            "over": -105,
             "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA401141182%232423094273_13L42133Q1-598579072Q20",
             "point": 22.5,
-            "under": -105,
+            "under": -130,
             "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA401141182%232423094274_15L42133Q1874096526Q20"
           },
           "Sergei Murashov": {
-            "over": -125,
+            "over": -130,
             "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA401140941%232422648795_13L42133Q1-389637312Q20",
             "point": 25.5,
             "under": -105,
@@ -2042,10 +2042,10 @@
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.638051598&selectionId=78172459"
           },
           "Sergei Murashov": {
-            "over": -102,
+            "over": -106,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.638051624&selectionId=91004572",
             "point": 25.5,
-            "under": -130,
+            "under": -125,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.638051624&selectionId=91004573"
           }
         }
@@ -26041,6 +26041,6 @@
       "winnipegjets": "WPG"
     }
   },
-  "tg_offset": 69088550,
+  "tg_offset": 69088551,
   "watch": {}
 }
