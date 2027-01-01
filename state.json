@@ -1301,7 +1301,7 @@
     }
   },
   "corrections_checked": "2027-01-01",
-  "credits_remaining": 19920,
+  "credits_remaining": 19919,
   "events": {
     "06206fcfecee73decb99d12ea54803fa": {
       "commence_time": "2027-01-03T00:10:00Z",
@@ -21447,6 +21447,8 @@
     "TBL:8479542": {
       "alerted": true,
       "out_at": "2026-12-31T18:27:17Z",
+      "pending": "OUT",
+      "pending_since": "2027-01-01T19:07:10Z",
       "player": {
         "first": "Brandon",
         "gp": 94,
