@@ -1289,7 +1289,7 @@
     }
   },
   "corrections_checked": "2027-01-01",
-  "credits_remaining": 19938,
+  "credits_remaining": 19936,
   "events": {
     "07ccd6d514e65a8a31a3dd41323b6560": {
       "commence_time": "2026-12-31T00:10:00Z",
@@ -1460,7 +1460,7 @@
     "5ee4c90ae3b0e36645afdfc5b4e6ce29": {
       "commence_time": "2027-01-01T21:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2027-01-01T17:19:12Z",
+      "last_paid_check": "2027-01-01T17:34:12Z",
       "lines": {
         "draftkings": {
           "Laurent Brossoit": {
@@ -1905,7 +1905,7 @@
     "f40f7bd395573df6789eb2a286f9ea4f": {
       "commence_time": "2027-01-01T19:10:00Z",
       "h2h_sent": true,
-      "last_paid_check": "2027-01-01T17:19:12Z",
+      "last_paid_check": "2027-01-01T17:34:12Z",
       "lines": {
         "draftkings": {
           "Akira Schmid": {
@@ -1918,17 +1918,17 @@
         },
         "fanduel": {
           "Akira Schmid": {
-            "over": -104,
+            "over": -136,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.638066791&selectionId=82335730",
-            "point": 23.5,
-            "under": -128,
+            "point": 22.5,
+            "under": 102,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.638066791&selectionId=82335729"
           },
           "Justus Annunen": {
-            "over": -114,
+            "over": -110,
             "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.638051485&selectionId=75313419",
             "point": 25.5,
-            "under": -114,
+            "under": -120,
             "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.638051485&selectionId=75313420"
           }
         }
@@ -23444,12 +23444,6 @@
     ]
   },
   "sent": {
-    "3487": {
-      "at": "2026-12-29T17:33:15Z",
-      "book": null,
-      "event_id": "3082078e6a56568eb27e7a87b641c9da",
-      "goalie": "Scott Wedgewood"
-    },
     "3488": {
       "at": "2026-12-29T17:36:16Z",
       "book": "DK",
