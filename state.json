@@ -21467,6 +21467,23 @@
       "seen": "2026-12-20T16:20:21Z",
       "status": "OUT"
     },
+    "PIT:8471215": {
+      "alerted": false,
+      "out_at": "2027-01-01T20:59:10Z",
+      "player": {
+        "first": "Evgeni",
+        "gp": 89,
+        "id": 8471215,
+        "last": "Malkin",
+        "pos": "C",
+        "role": "shooter",
+        "shots": 219,
+        "sog": 2.5,
+        "toi": 17.7
+      },
+      "seen": "2027-01-01T20:59:10Z",
+      "status": "OUT"
+    },
     "PIT:8476483": {
       "alerted": true,
       "out_at": "2026-12-18T18:46:34Z",
