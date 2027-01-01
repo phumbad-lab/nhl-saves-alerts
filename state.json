@@ -21382,8 +21382,6 @@
     "TBL:8479542": {
       "alerted": true,
       "out_at": "2026-12-31T18:27:17Z",
-      "pending": "DTD",
-      "pending_since": "2027-01-01T18:22:10Z",
       "player": {
         "first": "Brandon",
         "gp": 94,
@@ -21396,7 +21394,7 @@
         "toi": 19.8
       },
       "seen": "2026-12-28T16:12:31Z",
-      "status": "OUT"
+      "status": "DTD"
     },
     "VAN:8478498": {
       "alerted": true,
