@@ -224,6 +224,7 @@
       "alt": {
         "FD": 22.5
       },
+      "done": true,
       "lines": {
         "DK": 22.5
       },
@@ -1246,6 +1247,10 @@
     "f3b622fed365136e09be1f7b53052543|Jet Greaves": {
       "d": "2026-11-14",
       "r": "L"
+    },
+    "f40f7bd395573df6789eb2a286f9ea4f|Akira Schmid": {
+      "d": "2027-01-01",
+      "r": "W"
     },
     "f4c392afa60ccead6063cc2a8f466541|Casey DeSmith": {
       "d": "2026-12-03",
@@ -23389,7 +23394,11 @@
     ]
   },
   "low_credit_warned": false,
-  "night_graded": {},
+  "night_graded": {
+    "2027-01-01": [
+      "f40f7bd395573df6789eb2a286f9ea4f|Akira Schmid"
+    ]
+  },
   "picks_channel": {
     "id": -1004494282683,
     "title": "TheSaveMan"
