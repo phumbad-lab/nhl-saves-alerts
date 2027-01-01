@@ -21382,8 +21382,6 @@
     "TBL:8479542": {
       "alerted": true,
       "out_at": "2026-12-31T18:27:17Z",
-      "pending": "DTD",
-      "pending_since": "2027-01-01T18:20:20Z",
       "player": {
         "first": "Brandon",
         "gp": 94,
