@@ -1396,46 +1396,6 @@
       "lines": {},
       "matchup": "Ottawa Senators @ Washington Capitals"
     },
-    "52c5f49ae1d74d56519ccc29c09e94ce": {
-      "commence_time": "2026-12-31T00:50:00Z",
-      "h2h_sent": true,
-      "last_paid_check": "2026-12-30T18:58:14Z",
-      "lines": {
-        "draftkings": {
-          "Devon Levi": {
-            "over": -105,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA400680017%232421309957_13L42133Q1-1895367418Q20",
-            "point": 23.5,
-            "under": -125,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA400680017%232421309958_15L42133Q184490156Q20"
-          },
-          "Michael DiPietro": {
-            "over": -105,
-            "over_link": "https://sportsbook.draftkings.com/?outcomes=0QA400681787%232421080656_13L42133Q1-1895367418Q20",
-            "point": 23.5,
-            "under": -125,
-            "under_link": "https://sportsbook.draftkings.com/?outcomes=0QA400681787%232421080657_15L42133Q184490156Q20"
-          }
-        },
-        "fanduel": {
-          "Devon Levi": {
-            "over": -102,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637734746&selectionId=74676067",
-            "point": 23.5,
-            "under": -130,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637734746&selectionId=74676066"
-          },
-          "Michael DiPietro": {
-            "over": 100,
-            "over_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637686486&selectionId=103992256",
-            "point": 23.5,
-            "under": -132,
-            "under_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637686486&selectionId=103992255"
-          }
-        }
-      },
-      "matchup": "Edmonton Oilers @ Boston Bruins"
-    },
     "5a109fcbde347dd505fb86eb1949e97f": {
       "commence_time": "2027-01-03T02:10:00Z",
       "last_paid_check": null,
